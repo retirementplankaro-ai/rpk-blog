@@ -39,6 +39,12 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 - Use the plan's `faq` questions as `### ...?` headings in `## FAQ` (add 1-2 more).
 - Link 1-2 older related posts inside the body (`/slug/`), plus the calculator. build.py also adds a "Ye bhi padhein" block automatically.
 
+## Carousel images (always use the template)
+- Write `public/social/<folder>/slides.json` and run `python3 scripts/slides.py public/social/<folder>/slides.json public/social/<folder>` (makes ig1.jpg... 1080x1350). Do not hand-draw slides.
+- 6 slides, in this order: `hook` (search question, highlight 1 word, pick person: man/woman/oldman/oldwoman/couple/oldcouple), `stat` (the direct answer number, with `bars` invested vs gain if it fits), `compare` (A vs B with winner), `bars` (table numbers as bars), `list` (3 tips/mistakes, with person), `cta` (tool name). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
+- View the images after rendering; if any text looks cramped, shorten it and re-render.
+- The 1080x1920 video can reuse these slides (pad onto a 1080x1920 dark green canvas).
+
 ## Writing rules
 - Audience: Indian salaried families, 25–60. Simple Hinglish (Roman script) or Hindi; short sentences.
 - 800–1,200 words. Real worked numbers, computed in code, never guessed.

@@ -24,7 +24,7 @@ def _wrap(draw, text, font, width):
     return lines
 
 
-def make_cover(title, tool_name, out_path):
+def make_cover_old(title, tool_name, out_path):
     W = H = 1200
     img = Image.new("RGB", (W, H), GREEN)
     d = ImageDraw.Draw(img)
@@ -53,3 +53,26 @@ def make_cover(title, tool_name, out_path):
            fill=WHITE, anchor="mm")
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "JPEG", quality=88)
+
+
+def make_cover(title, tool_name, out_path):
+    """Attractive square cover: big title, illustrated people, calculator pill."""
+    import sys as _s
+    _s.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
+    import slides as S
+    S.W, S.H = 1200, 1200
+    img, d = S.background(1, 1)
+    f, lines, lh = S.fit(d, title, "black", 1080, 520, 92, 46)
+    y = S.draw_lines(d, 60, 190, lines, f, lh, S.WHITE)
+    kind = "oldcouple" if any(k in title.lower() for k in ("retire", "pension", "senior", "scss")) else "couple"
+    S.people(img, kind, 960, S.H - 150, 0.9)
+    d = ImageDraw.Draw(img)
+    if tool_name:
+        tf = S.F("xbold", 34)
+        tw = d.textlength(tool_name, font=tf)
+        d.rounded_rectangle((60, S.H - 260, 60 + tw + 60, S.H - 186), radius=37, fill=S.WHITE)
+        d.text((90, S.H - 223), tool_name, font=tf, fill=S.GREEN, anchor="lm")
+        d.text((60, S.H - 150), "Free  |  30 second", font=S.F("semi", 28), fill=S.CREAM, anchor="lm")
+    Path(out_path).parent.mkdir(parents=True, exist_ok=True)
+    img.convert("RGB").save(out_path, "JPEG", quality=88)
+    S.W, S.H = 1080, 1350
