@@ -2,12 +2,15 @@
   "date": "2026-11-28-night",
   "slug": "retirement-ke-liye-kitna-corpus-chahiye",
   "instagram": {
-    "ok": false,
-    "error": "17841454126136275/media: The image format is not supported."
+    "ok": true,
+    "id": "18080578616429399",
+    "note": "posted via Windsor (night task, raw GitHub image URLs)"
   },
   "facebook": {
-    "ok": false,
-    "error": "1521147887744395/photos: Invalid parameter"
+    "ok": true,
+    "id": "1521147887744395_122103245535560053",
+    "url": "https://www.facebook.com/1521147887744395_122103245535560053",
+    "note": "posted via Windsor (night task)"
   },
   "instagram_reel": {
     "ok": true,
