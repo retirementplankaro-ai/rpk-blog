@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-28-night",
+  "slug": "retirement-ke-liye-kitna-corpus-chahiye",
+  "instagram": {
+    "ok": false,
+    "error": "17841454126136275/media: The image format is not supported."
+  },
+  "facebook": {
+    "ok": false,
+    "error": "1521147887744395/photos: Invalid parameter"
+  },
+  "instagram_reel": {
+    "ok": true,
+    "id": "18131491753851882",
+    "url": "https://www.instagram.com/reel/DgS01m8hGZP/"
+  },
+  "facebook_video": {
+    "ok": true,
+    "id": "1702563601482358",
+    "url": "https://www.facebook.com/reel/1702563601482358"
+  },
+  "telegram": {
+    "ok": true,
+    "id": "17",
+    "url": "https://t.me/RetirementPlankaro_001/17"
+  },
+  "threads": {
+    "ok": true,
+    "id": "17905526904611691",
+    "url": "https://www.threads.com/@retirementplankaro/post/DgS0-VIlmg3"
+  }
+}
