@@ -157,9 +157,20 @@ def build():
                  "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"\s+", " ", a).strip()}}
                 for q, a in faq]}
             head += f'\n<script type="application/ld+json">{json.dumps(faq_schema, ensure_ascii=False)}</script>'
+        crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Blog", "item": f"{SITE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": p["title"], "item": url}]}
+        head += f'\n<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>'
+        # Internal links: same calculator first, then shared words in slug, then newest.
+        words = set(p["slug"].split("-")) - {"kitna", "kitni", "ke", "ki", "se", "mein", "liye", "hona", "chahiye"}
+        others = [o for o in posts if o["slug"] != p["slug"]]
+        others.sort(key=lambda o: (o.get("tool_url", "").split("?")[0] == p.get("tool_url", "").split("?")[0],
+                                   len(words & set(o["slug"].split("-"))), o["date"]), reverse=True)
+        related = "".join(f'<li><a href="/{o["slug"]}/">{html.escape(o["title"])}</a></li>' for o in others[:4])
+        related = f'<section class="related"><h2>Ye bhi padhein</h2><ul>{related}</ul></section>' if related else ""
         body = (f'<article><h1>{html.escape(p["title"])}</h1>'
                 f'<div class="meta">{p["dt"].strftime("%d %B %Y")} &middot; Retirement Plan Karo</div>'
-                f'{body_html}{tool}<p class="disclaimer">{DISCLAIMER}</p></article>')
+                f'{body_html}{tool}{related}<p class="disclaimer">{DISCLAIMER}</p></article>')
         d = OUT / p["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page(p["title"], p["description"], url, body, head), encoding="utf-8")
