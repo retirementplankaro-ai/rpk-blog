@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "slug": "swp-se-har-mahine-kitna-nikal-sakte-hain",
+  "instagram": {
+    "ok": false,
+    "error": "17841454126136275/media: The image format is not supported."
+  },
+  "facebook": {
+    "ok": false,
+    "error": "1521147887744395/photos: Invalid parameter"
+  },
+  "instagram_reel": {
+    "ok": true,
+    "id": "18016413770992677",
+    "url": "https://www.instagram.com/reel/DgToxReB5vO/"
+  },
+  "facebook_video": {
+    "ok": true,
+    "id": "2972305996478762",
+    "url": "https://www.facebook.com/reel/2972305996478762"
+  },
+  "telegram": {
+    "ok": true,
+    "id": "18",
+    "url": "https://t.me/RetirementPlankaro_001/18"
+  },
+  "threads": {
+    "ok": false,
+    "error": "Threads 29344665485188965/threads: The image format is not supported."
+  }
+}
