@@ -1,0 +1,86 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "SWP calculator",
+   "title": "₹50 lakh se har mahine kitna milega?",
+   "highlight": "kitna",
+   "sub": "Retirement income ka hisaab",
+   "person": "oldcouple"
+  },
+  {
+   "type": "stat",
+   "label": "₹50 lakh par har mahine",
+   "value": "₹37,671",
+   "caption": "25 saal tak (8% return maan kar)",
+   "bars": [
+    [
+     "Lagaya ₹50 L",
+     50
+    ],
+    [
+     "Mila ₹1.13 cr",
+     113
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "₹30k vs ₹50k mahina",
+   "left": {
+    "name": "₹30,000",
+    "value": "Khatam nahi",
+    "points": [
+     "20 saal baad bhi",
+     "₹62 lakh bacha"
+    ]
+   },
+   "right": {
+    "name": "₹50,000",
+    "value": "13.4 saal",
+    "points": [
+     "Jaldi khatam",
+     "Risky"
+    ]
+   },
+   "winner": "left",
+   "note": "₹50 lakh corpus, 8% return maan kar. Guarantee nahi."
+  },
+  {
+   "type": "bars",
+   "title": "Paisa kitne saal chalega",
+   "unit": "",
+   "items": [
+    [
+     "₹50k",
+     13.4
+    ],
+    [
+     "₹40k",
+     21.3
+    ],
+    [
+     "₹35k",
+     32.8
+    ]
+   ],
+   "caption": "Saal, ₹50 lakh par 8% maan kar"
+  },
+  {
+   "type": "list",
+   "title": "3 galtiyan na karein",
+   "items": [
+    "Saal mein 8% se zyaada na nikaalein",
+    "2-3 saal ka kharcha safe rakhein",
+    "Pehle 12 mahine SWP na karein"
+   ],
+   "person": "oldman"
+  },
+  {
+   "type": "cta",
+   "title": "Apna SWP khud nikaalein",
+   "tool": "Free SWP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
