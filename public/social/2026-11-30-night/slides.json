@@ -1,0 +1,8 @@
+{"slides":[
+{"type":"hook","kicker":"₹5000 SIP","title":"20 saal mein kitna banega?","highlight":"kitna","sub":"Seedha hisaab, 30 second","person":"man"},
+{"type":"stat","label":"₹5,000 mahina x 20 saal","value":"₹50 lakh","caption":"Aapne daale sirf ₹12 lakh","bars":[["Aapka paisa",12],["Kamaai",38]]},
+{"type":"compare","title":"Aaj shuru vs 5 saal baad","left":{"name":"5 saal der","value":"₹25.2 L","points":["Sirf 15 saal","Daala ₹9 L"]},"right":{"name":"Aaj shuru","value":"₹50 L","points":["Poore 20 saal","Daala ₹12 L"]},"winner":"right","note":"12% return maan kar. Guarantee nahi."},
+{"type":"bars","title":"₹5000 SIP kitne saal mein","unit":"","items":[["10 saal",11.6],["15 saal",25.2],["20 saal",50],["25 saal",94.9],["30 saal",176.5]],"labels":{"10 saal":"₹11.6 L","15 saal":"₹25.2 L","20 saal":"₹50 L","25 saal":"₹94.9 L","30 saal":"₹1.77 Cr"},"caption":"12% return maan kar"},
+{"type":"list","title":"3 galtiyan na karein","items":["Market gire to SIP mat roko","Har saal SIP thoda badhao","Beech mein paisa mat nikalo"],"person":"woman"},
+{"type":"cta","title":"Apna SIP hisaab nikaalein","tool":"Free SIP Calculator","url":"retirementplankaro.com"}
+]}
