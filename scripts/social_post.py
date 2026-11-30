@@ -56,11 +56,16 @@ def api(method, path, **params):
 
 
 def wait_url(url, minutes=12):
+    """Wait until the file is really live. Cloudflare Pages answers 200 with an
+    HTML page for files that are not deployed yet, so check the content type too."""
+    want = "video/" if url.lower().endswith((".mp4", ".mov")) else "image/"
     end = time.time() + minutes * 60
     while time.time() < end:
         try:
-            r = requests.head(url, timeout=30, allow_redirects=True)
-            if r.status_code == 200:
+            r = requests.get(url, timeout=30, allow_redirects=True, stream=True)
+            ctype = r.headers.get("content-type", "")
+            r.close()
+            if r.status_code == 200 and ctype.startswith(want):
                 return True
         except requests.RequestException:
             pass
@@ -314,10 +319,12 @@ def post_folder(date):
 
     images = spec.get("images", [])
     video = spec.get("video")
-    if images and not wait_url(images[-1]):
-        raise SystemExit("Blog files never went live; not posting.")
-    if video:
-        wait_url(video, minutes=3)
+    for url in images:
+        if not wait_url(url):
+            raise SystemExit(f"Blog file never went live: {url}; not posting.")
+    if video and not wait_url(video, minutes=6):
+        log("video not live yet:", video)
+    time.sleep(20)  # let every Cloudflare edge pick up the new files
 
     ig = None
     tasks = []

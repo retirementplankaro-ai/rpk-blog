@@ -1,0 +1,8 @@
+{"slides":[
+{"type":"hook","kicker":"Step Up SIP","title":"₹10,000 SIP ko dugna kaise karein?","highlight":"dugna","sub":"Bas har saal 10% badhao","person":"man"},
+{"type":"stat","label":"₹10,000 SIP, 20 saal, 10% step up","value":"₹1.99 Cr","caption":"Normal SIP se sirf ₹99.9 lakh","bars":[["Normal ₹99.9 L",99.9],["Step up ₹199 L",198.9]]},
+{"type":"compare","title":"20 saal: Normal vs Step Up","left":{"name":"Normal","value":"₹99.9 L","points":["₹10,000 fixed","Daala ₹24 L"]},"right":{"name":"Step Up","value":"₹1.99 Cr","points":["Har saal +10%","Daala ₹68.7 L"]},"winner":"right","note":"12% return maan kar. Guarantee nahi."},
+{"type":"bars","title":"10% step up se extra","unit":"","items":[["10 saal",10.5],["15 saal",36.4],["20 saal",99],["25 saal",237.8]],"labels":{"10 saal":"₹10.5 L","15 saal":"₹36.4 L","20 saal":"₹99 L","25 saal":"₹2.38 Cr"},"caption":"Normal SIP ke mukable kitna zyada"},
+{"type":"list","title":"3 galtiyan na karein","items":["20-25% step up mat rakho","Increment aate hi SIP badhao","Market gire to step up mat roko"],"person":"woman"},
+{"type":"cta","title":"Apna step up hisaab nikaalein","tool":"Free SIP Calculator","url":"retirementplankaro.com"}
+]}
