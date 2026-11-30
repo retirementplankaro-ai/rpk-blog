@@ -43,7 +43,12 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 - Write `public/social/<folder>/slides.json` and run `python3 scripts/slides.py public/social/<folder>/slides.json public/social/<folder>` (makes ig1.jpg... 1080x1350). Do not hand-draw slides.
 - 6 slides, in this order: `hook` (search question, highlight 1 word, pick person: man/woman/oldman/oldwoman/couple/oldcouple), `stat` (the direct answer number, with `bars` invested vs gain if it fits), `compare` (A vs B with winner), `bars` (table numbers as bars), `list` (3 tips/mistakes, with person), `cta` (tool name). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
 - View the images after rendering; if any text looks cramped, shorten it and re-render.
-- The 1080x1920 video can reuse these slides (pad onto a 1080x1920 dark green canvas).
+- Video (short.mp4): ALWAYS make it with `python3 scripts/reel.py public/social/<folder> "<top line>" "<big number>" "<unit>" "<green pill>" "<bottom line>" "<header>"` (read its docstring). It opens on the answer number full screen, adds zoom motion and an original music bed. Never make a silent padded slideshow: those got 90% skip in 3 s.
+
+## Reach rules (from the Nov 2026 audit)
+- Every ig_caption / reel_caption / fb_message asks ONE simple question to comment on, plus "Save kar lo".
+- fb_video_description (Facebook Reel) has NO links; links go only in fb_message (photo post).
+- Lead caption line = keyword + the answer number.
 
 ## Writing rules
 - Audience: Indian salaried families, 25–60. Simple Hinglish (Roman script) or Hindi; short sentences.
