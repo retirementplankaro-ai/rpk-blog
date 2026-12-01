@@ -28,6 +28,6 @@
   },
   "threads": {
     "ok": false,
-    "error": "Threads me: Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions."
+    "error": "Threads me: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
   }
 }
