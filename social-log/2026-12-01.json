@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "slug": "lumpsum-vs-sip-kya-behtar",
+  "instagram": {
+    "ok": false,
+    "error": "Facebook token: me: API access blocked."
+  },
+  "facebook": {
+    "ok": false,
+    "error": "Facebook token: me: API access blocked."
+  },
+  "instagram_reel": {
+    "ok": false,
+    "error": "Facebook token: me: API access blocked."
+  },
+  "facebook_video": {
+    "ok": false,
+    "error": "Facebook token: me: API access blocked."
+  },
+  "telegram": {
+    "ok": true,
+    "id": "25",
+    "url": "https://t.me/RetirementPlankaro_001/25"
+  },
+  "threads": {
+    "ok": false,
+    "error": "Threads me: Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions."
+  }
+}
