@@ -1,0 +1,8 @@
+{"slides":[
+{"type":"hook","kicker":"₹5 lakh haath mein hai?","title":"Ek saath lagayein ya SIP karein?","highlight":"SIP","sub":"Seedha hisaab, 30 second","person":"couple"},
+{"type":"stat","label":"₹5 lakh ek saath x 10 saal","value":"₹15.5 lakh","caption":"12% return maan kar. Guarantee nahi.","bars":[["Aapka paisa",5],["Kamaai",10.5]]},
+{"type":"compare","title":"Market 20% gira to?","left":{"name":"Lumpsum","value":"₹11.1 L","points":["Ek din mein","Mehenga rate"]},"right":{"name":"12 mahine SIP","value":"₹12.3 L","points":["Har mahine","Sasti units"]},"winner":"right","note":"₹5 lakh, 10 saal. Sirf example."},
+{"type":"bars","title":"₹5 lakh: 3 tareeke","unit":"","items":[["Lumpsum",15.5],["12 mahine SIP",14.8],["10 saal SIP",9.3]],"labels":{"Lumpsum":"₹15.5 L","12 mahine SIP":"₹14.8 L","10 saal SIP":"₹9.3 L"},"caption":"10 saal, 12% return maan kar"},
+{"type":"list","title":"Bonus aaya? 3 kaam","items":["Pehle emergency fund","5 saal se kam goal: FD/debt","Lamba goal: 6-12 mahine STP"],"person":"man"},
+{"type":"cta","title":"Apna lumpsum hisaab nikaalein","tool":"Lumpsum Calculator","url":"retirementplankaro.com"}
+]}
