@@ -14,7 +14,7 @@ import requests
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT = os.environ.get("TELEGRAM_CHAT", "").strip()
-SITE, BLOG = "https://retirementplankaro.com", "https://blog.retirementplankaro.com"
+SITE, BLOG = "https://retirementplankaro.com", "https://www.retirementplankaro.com/blog"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 FOLLOW = "\n\n📲 Instagram: instagram.com/retirementplankaro\nEducational only, not investment advice."
 

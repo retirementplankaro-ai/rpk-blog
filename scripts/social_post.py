@@ -4,8 +4,8 @@ using Meta's free Graph API. Runs inside GitHub Actions.
 Reads public/social/<date>/post.json (written by the daily content task):
 {
   "slug": "...",
-  "images": ["https://blog.retirementplankaro.com/social/<date>/ig1.jpg", ...],
-  "video": "https://blog.retirementplankaro.com/social/<date>/<name>.mp4",   (optional)
+  "images": ["https://www.retirementplankaro.com/blog/social/<date>/ig1.jpg", ...],
+  "video": "https://www.retirementplankaro.com/blog/social/<date>/<name>.mp4",   (optional)
   "ig_caption": "...",
   "fb_message": "...",
   "reel_caption": "..."        (optional; posts the video as an IG + FB Reel)
@@ -174,7 +174,7 @@ def _fetch_image(urls, tries=20):
 
 
 def post_telegram(spec, images):
-    cover = f"https://blog.retirementplankaro.com/{spec['slug']}/cover.jpg"
+    cover = f"https://www.retirementplankaro.com/blog/{spec['slug']}/cover.jpg"
     data = _fetch_image([cover] + list(images[:1]))
     cap = social_text(spec, "telegram", 1024)
     if data:

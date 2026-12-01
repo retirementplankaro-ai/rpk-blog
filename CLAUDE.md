@@ -1,6 +1,6 @@
 # Retirement Plan Karo Blog
 
-Static blog for https://blog.retirementplankaro.com (Cloudflare Pages project, deploys `public/` from `main` automatically on every push, no build command).
+Static blog served at https://www.retirementplankaro.com/blog/ (old blog.retirementplankaro.com redirects there) (Cloudflare Pages project, deploys `public/` from `main` automatically on every push, no build command).
 
 ## Adding an article
 1. Create `content/posts/YYYY-MM-DD-<slug>.md` with front matter:

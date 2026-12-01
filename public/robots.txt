@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://blog.retirementplankaro.com/sitemap.xml
+Sitemap: https://www.retirementplankaro.com/blog/sitemap.xml

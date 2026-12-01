@@ -17,7 +17,8 @@ from cover import make_cover
 ROOT = Path(__file__).parent
 POSTS_DIR = ROOT / "content" / "posts"
 OUT = ROOT / "public"
-SITE_URL = "https://blog.retirementplankaro.com"
+SITE_URL = "https://www.retirementplankaro.com/blog"
+OLD_URL = "https://blog.retirementplankaro.com"  # kept only as RSS/LinkedIn guid so Zapier does not repost old items
 MAIN_SITE = "https://retirementplankaro.com"
 SITE_NAME = "Retirement Plan Karo Blog"
 
@@ -67,6 +68,15 @@ def parse(path):
 
 
 def page(title, description, canonical, body, extra_head=""):
+    return _blogify(_page(title, description, canonical, body, extra_head))
+
+
+def _blogify(h):
+    import re as _re
+    return _re.sub(r'(href|src)="/(?!blog/|/)', r'\1="/blog/', h)
+
+
+def _page(title, description, canonical, body, extra_head=""):
     t, d = html.escape(title), html.escape(description)
     return f"""<!DOCTYPE html>
 <html lang="{'hi' if re.search('[ऀ-ॿ]', title) else 'en'}">
@@ -193,7 +203,7 @@ def build():
         + "".join(urls) + "</urlset>\n", encoding="utf-8")
     rss_items = "".join(
         f"<item><title>{html.escape(p['title'])}</title><link>{SITE_URL}/{p['slug']}/</link>"
-        f"<guid>{SITE_URL}/{p['slug']}/</guid><pubDate>{p['dt'].strftime('%a, %d %b %Y 06:00:00 +0530')}</pubDate>"
+        f"<guid>{OLD_URL}/{p['slug']}/</guid><pubDate>{p['dt'].strftime('%a, %d %b %Y 06:00:00 +0530')}</pubDate>"
         f"<description>{html.escape(p['description'])}</description></item>" for p in posts[:30])
     (OUT / "rss.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{SITE_NAME}</title>'
@@ -212,7 +222,7 @@ def build():
             + f"Pura article padhein: {link}\n\n#RetirementPlanning #PersonalFinance #MoneyTips")
         li_items.append(
             f"<item><title>{html.escape(p['title'])}</title><link>{html.escape(link)}</link>"
-            f"<guid isPermaLink=\"false\">{SITE_URL}/{p['slug']}/</guid>"
+            f"<guid isPermaLink=\"false\">{OLD_URL}/{p['slug']}/</guid>"
             f"<pubDate>{p['dt'].strftime('%a, %d %b %Y 06:00:00 +0530')}</pubDate>"
             f"<description>{html.escape(text)}</description>"
             f'<enclosure url="{SITE_URL}/{p["slug"]}/cover.jpg" type="image/jpeg" length="0"/></item>')

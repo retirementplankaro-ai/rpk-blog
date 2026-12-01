@@ -49,7 +49,7 @@ def make_cover_old(title, tool_name, out_path):
         d.text((80, 950), f"{tool_name}  →  retirementplankaro.com",
                font=_font("DejaVuSans-Bold.ttf", 36), fill=GOLD)
     d.rectangle((0, H - 110, W, H), fill=DARK)
-    d.text((W // 2, H - 55), "Padhein: blog.retirementplankaro.com", font=_font("DejaVuSans.ttf", 36),
+    d.text((W // 2, H - 55), "retirementplankaro.com/blog", font=_font("DejaVuSans.ttf", 36),
            fill=WHITE, anchor="mm")
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "JPEG", quality=88)
