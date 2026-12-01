@@ -16,7 +16,7 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT = os.environ.get("TELEGRAM_CHAT", "").strip()
 SITE, BLOG = "https://retirementplankaro.com", "https://www.retirementplankaro.com/blog"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-FOLLOW = "\n\n📲 Instagram: instagram.com/retirementplankaro\nEducational only, not investment advice."
+FOLLOW = "\n\nInstagram: instagram.com/retirementplankaro\nEducational only, not investment advice."
 
 
 def send(method, **data):
@@ -31,7 +31,7 @@ def calculator(today):
     c = calcs[today.toordinal() % len(calcs)]
     slug = "calc-" + c["path"].strip("/")
     link = f"{SITE}{c['path']}?utm_source=telegram&utm_medium=social&utm_campaign={slug}"
-    send("sendMessage", chat_id=CHAT, text=f"🧮 Aaj ka free tool: {c['name']}\n\n{c['text']}\n\n👉 {link}{FOLLOW}")
+    send("sendMessage", chat_id=CHAT, text=f"Aaj ka free tool: {c['name']}\n\n{c['text']}\n\n{link}{FOLLOW}")
 
 
 def posts():
@@ -50,9 +50,9 @@ def old_article(today):
     p = pool[today.toordinal() % len(pool)]
     utm = f"utm_source=telegram&utm_medium=social&utm_campaign={p['slug']}"
     tool = p.get("tool_url", "")
-    tool_line = f"\n🧮 {p.get('tool_name', 'Free calculator')}: {tool}{'&' if '?' in tool else '?'}{utm}" if tool else ""
-    caption = (f"📖 Agar miss ho gaya ho:\n\n{p['title']}\n\n{p['description']}\n\n"
-               f"👉 Pura article: {BLOG}/{p['slug']}/?{utm}{tool_line}")
+    tool_line = f"\n{p.get('tool_name', 'Free calculator')}: {tool}{'&' if '?' in tool else '?'}{utm}" if tool else ""
+    caption = (f"Agar miss ho gaya ho:\n\n{p['title']}\n\n{p['description']}\n\n"
+               f"Pura article: {BLOG}/{p['slug']}/?{utm}{tool_line}")
     send("sendPhoto", chat_id=CHAT, photo=f"{BLOG}/{p['slug']}/cover.jpg", caption=caption[:1024])
 
 
