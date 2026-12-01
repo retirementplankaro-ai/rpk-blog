@@ -41,7 +41,7 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 
 ## Carousel images (always use the template)
 - Write `public/social/<folder>/slides.json` and run `python3 scripts/slides.py public/social/<folder>/slides.json public/social/<folder>` (makes ig1.jpg... 1080x1350). Do not hand-draw slides.
-- 6 slides, in this order: `hook` (search question, highlight 1 word), `stat` (the direct answer number, with `bars` invested vs gain if it fits), `compare` (A vs B with winner), `bars` (table numbers as bars), `list` (3 tips/mistakes), `cta` (tool name). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
+- 7-9 slides: first `hook` (the angle's hook, highlight 1 word), last `cta` (title = the send prompt, e.g. "Ye post us dost ko bhejo jo abhi tak SIP nahi karta"; tool = calculator name). In between, tell the story with `stat`, `compare`, `bars` and `list` slides (a type may repeat). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
 - View the images after rendering; if any text looks cramped, shorten it and re-render.
 - Video (short.mp4): ALWAYS make it with `python3 scripts/reel.py public/social/<folder> "<top line>" "<big number>" "<unit>" "<green pill>" "<bottom line>" "<header>"` (read its docstring). It opens on the answer number full screen, adds zoom motion and an original music bed. Never make a silent padded slideshow: those got 90% skip in 3 s.
 
