@@ -2,20 +2,24 @@
   "date": "2026-12-01",
   "slug": "lumpsum-vs-sip-kya-behtar",
   "instagram": {
-    "ok": false,
-    "error": "Facebook token: me: API access blocked."
+    "ok": true,
+    "id": "17976439785169884",
+    "url": "https://www.instagram.com/p/DgZcg8EG5W4/"
   },
   "facebook": {
-    "ok": false,
-    "error": "Facebook token: me: API access blocked."
+    "ok": true,
+    "id": "1521147887744395_122105589927560053",
+    "url": "https://www.facebook.com/1521147887744395/posts/122105589927560053"
   },
   "instagram_reel": {
-    "ok": false,
-    "error": "Facebook token: me: API access blocked."
+    "ok": true,
+    "id": "18342588280278610",
+    "url": "https://www.instagram.com/reel/DgZckL5JjjA/"
   },
   "facebook_video": {
-    "ok": false,
-    "error": "Facebook token: me: API access blocked."
+    "ok": true,
+    "id": "2240843036866635",
+    "url": "https://www.facebook.com/reel/2240843036866635"
   },
   "telegram": {
     "ok": true,
