@@ -50,6 +50,23 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 - Write for retention, like a good teacher: line 1 = a surprising number or question that stops the scroll; then a short story-like flow (situation -> the number -> the twist most people miss -> one clear takeaway). Short lines, plain words, no hype, no ALL CAPS, max 2-3 hashtags at the very end.
 - Each carousel slide must make the reader want the next one (open a question on one slide, answer it on the next).
 
+## Viral formats (research, Dec 2026) - pick ONE angle per post and build everything around it
+Instagram ranks by watch time, sends (DMs) per reach and likes per reach; send-to-a-friend is the strongest signal. So every post must be something a person forwards to a friend/spouse/parent.
+Rotate these proven angles (write the angle name in slides.json as "angle"):
+1. "Galti jo 90% log karte hain": one common money mistake + its rupee cost.
+2. "Myth vs Sach": a popular belief, then the number that breaks it.
+3. "Do log, ek salary": two people (Rahul vs Amit) same income, different choice, shocking difference after N years.
+4. "Umar ke hisaab se": 25 / 35 / 45 / 55 table, reader finds his own row (people tag friends of their age).
+5. "Sirf X rupaye se": tiny daily/monthly amount -> big result (chai, petrol, EMI comparison).
+6. "Ye check karo abhi": 3-step checklist the reader can do in 2 minutes (salary slip, PF passbook, policy).
+Rules:
+- Hook (slide 1 / first 1.5 s of the reel / first caption line) = a specific rupee number or a pinpointed situation ("35 saal, ₹60,000 salary, abhi tak 0 retirement saving?"). Never a generic title.
+- Carousel: 7-9 slides, one idea per slide, each slide ends with a tiny open loop ("Par asli fark yahan hai..."). Last slide: "Is post ko us dost ko bhejo jo ___" (send prompt) + calculator.
+- Reel: 15-25 s, the answer number in the first second, a new line of on-screen text every 2-3 s, end on a line that loops back to the start.
+- Caption: line 1 = hook number, then 4-6 short lines that tell the story, then ONE comment question, then "Kisi ko bhejna ho to bhej do" + "Save kar lo". 2-3 hashtags max.
+- Threads/Telegram: write it like a message from a friend: 3-5 short lines, the number, the twist, no hashtags.
+- LinkedIn is built automatically by build.py: one post per day, native text, no link (external links cut LinkedIn reach). You may add `linkedin_text:` in front matter (900-1,300 characters: hook number, short story, takeaway, one question; no links, no hashtags).
+
 ## Reach rules (from the Nov 2026 audit)
 - Every ig_caption / reel_caption / fb_message asks ONE simple question to comment on, plus "Save kar lo".
 - fb_video_description (Facebook Reel) has NO links; links go only in fb_message (photo post).

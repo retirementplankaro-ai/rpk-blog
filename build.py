@@ -121,6 +121,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 """
 
 
+
+def _linkedin_text(p):
+    """Native LinkedIn text: hook + first paragraphs of the article, no links, no hashtags."""
+    paras = []
+    for block in re.split(r"\n\s*\n", p.get("body_md", "")):
+        b = block.strip()
+        if not b or b.startswith(("#", "|", "- ", "* ", ">", "<")):
+            if paras and b.startswith("#"):
+                break
+            continue
+        b = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", b)
+        b = re.sub(r"[*_`]", "", b)
+        b = " ".join(x for x in re.split(r"(?<=[.?!])\s+", b) if "Python" not in x)
+        paras.append(b)
+        if sum(len(x) for x in paras) > 900:
+            break
+    body = "\n\n".join(paras)[:1300]
+    return (f"{p['title']}\n\n{body}\n\n"
+            f"Poora hisaab, table aur free {p.get('tool_name', 'calculator').replace('Free ', '')}: "
+            f"Google par search karein \"Retirement Plan Karo blog\".\n\n"
+            f"Aap kya karte? Comment mein batao.\n\n"
+            f"Educational only, not investment advice.")
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -212,14 +235,19 @@ def build():
     # LinkedIn feed: every article with its cover image (enclosure), links carry LinkedIn UTM tags.
     # Read by the free Zapier "RSS -> LinkedIn company update" automation (posts as an image post).
     li_items = []
-    for p in posts[:15]:
+    # LinkedIn (2026): posts with external links lose ~20-60% reach and twice-a-day posting
+    # cuts reach per post. So: ONE post per day, native long text, NO link in the text.
+    seen_days = set()
+    li_posts = []
+    for p in posts:
+        if p["date"] in seen_days:
+            continue
+        seen_days.add(p["date"])
+        li_posts.append(p)
+    for p in li_posts[:15]:
         utm = f"utm_source=linkedin&utm_medium=social&utm_campaign={p['slug']}"
         link = f"{SITE_URL}/{p['slug']}/?{utm}"
-        tool = re.sub(r"utm_source=blog&utm_medium=article", "utm_source=linkedin&utm_medium=social", p.get("tool_url", ""))
-        text = p.get("linkedin_text") or (
-            f"{p['title']}\n\n{p['description']}\n\n"
-            + (f"{p.get('tool_name', 'Free calculator')}: {tool}\n\n" if tool else "")
-            + f"Pura article padhein: {link}\n\n#RetirementPlanning #PersonalFinance #MoneyTips")
+        text = p.get("linkedin_text") or _linkedin_text(p)
         li_items.append(
             f"<item><title>{html.escape(p['title'])}</title><link>{html.escape(link)}</link>"
             f"<guid isPermaLink=\"false\">{OLD_URL}/{p['slug']}/</guid>"
