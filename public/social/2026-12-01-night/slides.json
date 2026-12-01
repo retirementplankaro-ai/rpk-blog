@@ -1,0 +1,10 @@
+{"angle":"Myth vs Sach","slides":[
+{"type":"hook","kicker":"₹12 lakh salary hai?","title":"Kahin aap ₹1.1 lakh extra tax to nahi de rahe?","highlight":"extra","sub":"Myth vs sach, swipe karein"},
+{"type":"stat","label":"Sach: ₹12 lakh salary, new regime","value":"₹0 tax","caption":"Par old regime chuna to kitna lagta?"},
+{"type":"compare","title":"Same ₹12 lakh, do regime","left":{"name":"New","value":"₹0","points":["₹75,000 std deduction","₹12L tak rebate"]},"right":{"name":"Old","value":"₹1.12 L","points":["80C + 80D ke baad bhi"]},"winner":"left","note":"₹9,300 har mahine. Par limit kahan tak?"},
+{"type":"stat","label":"₹12.75 lakh salary - ₹75,000","value":"₹12 lakh","caption":"Taxable ₹12 lakh tak, tax zero. Aur 13 lakh par?"},
+{"type":"stat","label":"Myth: 13 lakh par ₹60,000+ tax","value":"₹26,000","caption":"Sach: marginal relief se sirf itna"},
+{"type":"bars","title":"Salary badhi to new regime tax?","unit":"₹","items":[["₹12.75 L",0],["₹13 L",26000],["₹15 L",97500],["₹20 L",192400]],"caption":"Cess ke saath. Old regime kab jeetega?"},
+{"type":"list","title":"Old regime tabhi, jab deductions itne hon","items":["12 lakh salary: ₹6.5 lakh se zyada","15 lakh salary: ₹5.4 lakh se zyada","20 lakh salary: ₹7.1 lakh se zyada"]},
+{"type":"cta","title":"Ye post us dost ko bhejo jo abhi bhi old regime mein hai","tool":"Free Income Tax Calculator","url":"retirementplankaro.com"}
+]}
