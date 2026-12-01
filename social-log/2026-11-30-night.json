@@ -27,7 +27,8 @@
     "url": "https://t.me/RetirementPlankaro_001/23"
   },
   "threads": {
-    "ok": false,
-    "error": "Threads me: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    "ok": true,
+    "id": "18401953069163985",
+    "url": "https://www.threads.com/@retirementplankaro/post/DgZtEj1oFvJ"
   }
 }
