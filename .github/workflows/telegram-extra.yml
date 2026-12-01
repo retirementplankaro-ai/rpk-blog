@@ -3,7 +3,7 @@ name: Telegram extra posts
 on:
   schedule:
     - cron: "30 7 * * *"    # 1:00 PM IST - calculator of the day
-    - cron: "30 13 * * *"   # 7:00 PM IST - older article with cover photo
+    - cron: "30 16 * * *"   # 10:00 PM IST - older article with cover photo
   workflow_dispatch:
     inputs:
       kind:
