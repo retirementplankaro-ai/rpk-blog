@@ -56,23 +56,21 @@ def make_cover_old(title, tool_name, out_path):
 
 
 def make_cover(title, tool_name, out_path):
-    """Attractive square cover: big title, illustrated people, calculator pill."""
+    """Clean square cover: paper background, big title, one accent colour, no images."""
     import sys as _s
     _s.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
     import slides as S
     S.W, S.H = 1200, 1200
     img, d = S.background(1, 1)
-    f, lines, lh = S.fit(d, title, "black", 1080, 520, 92, 46)
-    y = S.draw_lines(d, 60, 190, lines, f, lh, S.WHITE)
-    kind = "oldcouple" if any(k in title.lower() for k in ("retire", "pension", "senior", "scss")) else "couple"
-    S.people(img, kind, 960, S.H - 150, 0.9)
-    d = ImageDraw.Draw(img)
+    y = 300
+    d.rectangle((S.M, y, S.M + 90, y + 8), fill=S.ACCENT)
+    f, lines, lh = S.fit(d, title, "black", S.W - 2 * S.M, 560, 96, 46, 1.12)
+    y = S.draw_lines(d, S.M, y + 50, lines, f, lh, S.INK) + 50
     if tool_name:
-        tf = S.F("xbold", 34)
+        tf = S.F("semi", 36)
         tw = d.textlength(tool_name, font=tf)
-        d.rounded_rectangle((60, S.H - 260, 60 + tw + 60, S.H - 186), radius=37, fill=S.WHITE)
-        d.text((90, S.H - 223), tool_name, font=tf, fill=S.GREEN, anchor="lm")
-        d.text((60, S.H - 150), "Free  |  30 second", font=S.F("semi", 28), fill=S.CREAM, anchor="lm")
+        d.rectangle((S.M, y, S.M + tw + 70, y + 84), fill=S.ACCENT)
+        d.text((S.M + 35, y + 42), tool_name, font=tf, fill=S.PAPER, anchor="lm")
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
-    img.convert("RGB").save(out_path, "JPEG", quality=88)
+    img.save(out_path, "JPEG", quality=90)
     S.W, S.H = 1080, 1350

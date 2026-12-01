@@ -41,9 +41,14 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 
 ## Carousel images (always use the template)
 - Write `public/social/<folder>/slides.json` and run `python3 scripts/slides.py public/social/<folder>/slides.json public/social/<folder>` (makes ig1.jpg... 1080x1350). Do not hand-draw slides.
-- 6 slides, in this order: `hook` (search question, highlight 1 word, pick person: man/woman/oldman/oldwoman/couple/oldcouple), `stat` (the direct answer number, with `bars` invested vs gain if it fits), `compare` (A vs B with winner), `bars` (table numbers as bars), `list` (3 tips/mistakes, with person), `cta` (tool name). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
+- 6 slides, in this order: `hook` (search question, highlight 1 word), `stat` (the direct answer number, with `bars` invested vs gain if it fits), `compare` (A vs B with winner), `bars` (table numbers as bars), `list` (3 tips/mistakes), `cta` (tool name). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
 - View the images after rendering; if any text looks cramped, shorten it and re-render.
 - Video (short.mp4): ALWAYS make it with `python3 scripts/reel.py public/social/<folder> "<top line>" "<big number>" "<unit>" "<green pill>" "<bottom line>" "<header>"` (read its docstring). It opens on the answer number full screen, adds zoom motion and an original music bed. Never make a silent padded slideshow: those got 90% skip in 3 s.
+
+## Style (owner's rule, Dec 2026): simple, neat, clean
+- NO emoji anywhere: captions, slides, Telegram, Threads, video text. No cartoon/illustration images. Clean typography only (scripts/slides.py does this).
+- Write for retention, like a good teacher: line 1 = a surprising number or question that stops the scroll; then a short story-like flow (situation -> the number -> the twist most people miss -> one clear takeaway). Short lines, plain words, no hype, no ALL CAPS, max 2-3 hashtags at the very end.
+- Each carousel slide must make the reader want the next one (open a question on one slide, answer it on the next).
 
 ## Reach rules (from the Nov 2026 audit)
 - Every ig_caption / reel_caption / fb_message asks ONE simple question to comment on, plus "Save kar lo".
