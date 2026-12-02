@@ -145,9 +145,17 @@ def _linkedin_text(p):
             f"Educational only, not investment advice.")
 
 def build():
+    keep = OUT / "social"
+    tmp_social = OUT.parent / ".social_keep"
+    if keep.exists():
+        if tmp_social.exists():
+            shutil.rmtree(tmp_social)
+        shutil.move(str(keep), str(tmp_social))
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
+    if tmp_social.exists():
+        shutil.move(str(tmp_social), str(keep))
     posts = sorted((parse(p) for p in POSTS_DIR.glob("*.md")),
                    key=lambda p: p["date"], reverse=True)
     slugs = [p["slug"] for p in posts]
@@ -247,7 +255,7 @@ def build():
     for p in li_posts[:15]:
         utm = f"utm_source=linkedin&utm_medium=social&utm_campaign={p['slug']}"
         link = f"{SITE_URL}/{p['slug']}/?{utm}"
-        text = p.get("linkedin_text") or _linkedin_text(p)
+        text = (p.get("linkedin_text") or "").replace("\\n", "\n") or _linkedin_text(p)
         li_items.append(
             f"<item><title>{html.escape(p['title'])}</title><link>{html.escape(link)}</link>"
             f"<guid isPermaLink=\"false\">{OLD_URL}/{p['slug']}/</guid>"

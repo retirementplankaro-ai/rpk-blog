@@ -1,0 +1,11 @@
+{"angle":"Do log, ek salary","slides":[
+{"type":"hook","kicker":"₹10 lakh CTC, do dost","title":"Same CTC, phir bhi ek ke haath mein ₹6,400 kam kyun?","highlight":"₹6,400","sub":"Swipe karke dekho"},
+{"type":"stat","label":"Offer letter: ₹10 lakh CTC","value":"₹83,333","caption":"Mahina dikhta hai. Par haath mein kitna aata hai?"},
+{"type":"compare","title":"Amit vs Rahul, same ₹10 lakh CTC","left":{"name":"Amit","value":"₹77,521","points":["PF ₹15,000 limit par","₹1,800 PF mahina"]},"right":{"name":"Rahul","value":"₹71,121","points":["PF poore basic par","₹5,000 PF mahina"]},"winner":"left","note":"In hand mahina. Amit jeet gaya? Ruko..."},
+{"type":"list","title":"Rahul ke ₹83,333 se kya kata?","items":["Employer PF: ₹5,000","Gratuity: ₹2,004","Apna PF: ₹5,000","Professional tax: ₹208","Income tax: ₹0"]},
+{"type":"stat","label":"Rahul ka extra PF har mahine","value":"₹6,400","caption":"₹3,200 uska, ₹3,200 company ka. 25 saal baad?"},
+{"type":"compare","title":"25 saal baad PF mein extra","left":{"name":"Rahul","value":"₹60.8 L","points":["Extra ₹6,400 mahina","8.25% maan kar"]},"right":{"name":"Amit","value":"₹0","points":["Extra in hand mila","PF nahi badha"]},"winner":"left","note":"Aur ab naya niyam sabko badlega..."},
+{"type":"stat","label":"Naya labour code, April 2026","value":"50%","caption":"Basic ab CTC ka kam se kam aadha. PF, gratuity badhenge."},
+{"type":"bars","title":"CTC par in hand, har mahina","unit":"₹","items":[["₹6 L",42589],["₹10 L",71121],["₹15 L",100299],["₹20 L",129330]],"caption":"PF poore basic par, new regime. Aapka kitna?"},
+{"type":"cta","title":"Ye post us dost ko bhejo jo naya job offer dekh raha hai","tool":"Free Income Tax Calculator","url":"retirementplankaro.com"}
+]}
