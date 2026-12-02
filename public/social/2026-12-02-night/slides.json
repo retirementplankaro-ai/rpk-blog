@@ -1,0 +1,11 @@
+{"angle":"Galti jo 90% log karte hain","slides":[
+{"type":"hook","kicker":"4 saal 10 mahine baad resign?","title":"Ek jaldi ka resign, ₹1,15,385 gaye","highlight":"₹1,15,385","sub":"Gratuity ka 60 second hisaab"},
+{"type":"stat","label":"₹40,000 basic, 5 saal naukri","value":"₹1,15,385","caption":"Formula: 15/26 x basic x saal. Par ek shart hai..."},
+{"type":"list","title":"Shart: 5 saal lagatar naukri","items":["4 saal 10 mahine: aam taur par ₹0","5 saal poore: ₹1,15,385","Fark sirf kuch hafton ka"]},
+{"type":"compare","title":"Do mahine idhar, do udhar","left":{"name":"4 saal 10 mahine","value":"₹0","points":["5 saal poore nahi"]},"right":{"name":"5 saal 7 mahine","value":"₹1,38,462","points":["6 saal gina jaata hai"]},"winner":"right","note":"₹40,000 basic maan kar. Aur ye har saal badhta hai..."},
+{"type":"bars","title":"Har saal gratuity badhti hai","unit":"₹","items":[["5 saal",115385],["10 saal",230769],["20 saal",461538],["30 saal",692308]],"caption":"₹40,000 basic par. Naye code ne ek aur cheez badli..."},
+{"type":"bars","title":"Same ₹10 lakh CTC, basic alag","unit":"₹","items":[["Basic 30%",144231],["Basic 40%",192308],["Basic 50%",240385]],"caption":"10 saal ki gratuity. Ab basic kam se kam 50%."},
+{"type":"stat","label":"Private job, tax-free limit","value":"₹20 lakh","caption":"Fixed-term contract? Ab 1 saal par bhi gratuity mil sakti hai."},
+{"type":"list","title":"Resign se pehle 3 kaam","items":["HR se joining date confirm karo","5 saal kab poore ho rahe, dekho","Notice period bhi service mein ginta hai"]},
+{"type":"cta","title":"Ye post us dost ko bhejo jo job badalne wala hai","tool":"Free Gratuity Calculator","url":"retirementplankaro.com"}
+]}
