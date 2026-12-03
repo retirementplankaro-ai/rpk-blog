@@ -55,6 +55,15 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 - Write for retention, like a good teacher: line 1 = a surprising number or question that stops the scroll; then a short story-like flow (situation -> the number -> the twist most people miss -> one clear takeaway). Short lines, plain words, no hype, no ALL CAPS, max 2-3 hashtags at the very end.
 - Each carousel slide must make the reader want the next one (open a question on one slide, answer it on the next).
 
+## Viral research BEFORE every post (owner's standing rule, Dec 2026)
+Never post first and research later. Every run (morning and evening) does this before writing slides, reel or captions:
+1. WebSearch (extended) at least 3 queries: "<keyword> shorts", "<keyword> reel hindi", "<topic> viral finance shorts india". Also search the big Indian finance creators (warikoo, CA Rachana Ranade, Invest Aaj For Kal, Finance With Sharan, Pranjal Kamra, Labour Law Advisor) on the topic.
+2. Pick the top 3-5 results with the MOST views/likes visible (open them with WebFetch if counts are not in the snippet). Note for each: title/hook words, the number used, the format (shock number, X vs Y, galti, myth, umar ke hisaab se, rich vs poor), thumbnail layout (number-first, versus split, question).
+3. Write public/social/<F>/research.json: {"queries":[...], "top":[{"url","views","hook","format","thumb_layout"}], "chosen_pattern":"...", "why":"..."}.
+4. Build the post on the winning pattern: same hook STRUCTURE and thumbnail layout (number-first or VS split via reel.py), carousel angle that matches, caption line 1 in the same style. Our own numbers (computed in Python), our own words, our own design.
+5. Never copy, download or re-upload anyone else's image, video, thumbnail or exact title (copyright, and Instagram cuts reach of copied content). Pattern only.
+6. In the owner message, add one line: "Viral pattern: <format> (example: <top video title>, <views> views)".
+
 ## Viral formats (research, Dec 2026) - pick ONE angle per post and build everything around it
 Instagram ranks by watch time, sends (DMs) per reach and likes per reach; send-to-a-friend is the strongest signal. So every post must be something a person forwards to a friend/spouse/parent.
 Rotate these proven angles (write the angle name in slides.json as "angle"):
