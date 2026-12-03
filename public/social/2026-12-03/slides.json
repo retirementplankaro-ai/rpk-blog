@@ -1,0 +1,11 @@
+{"angle":"Umar ke hisaab se","slides":[
+{"type":"hook","kicker":"₹30,000 basic, sirf PF","title":"58 tak PF mein kitna banega? Jawab aapki umar mein hai","highlight":"umar","sub":"Swipe karke apni row dhoondho"},
+{"type":"stat","label":"₹30,000 basic par har mahine PF mein","value":"₹5,117","caption":"₹7,200 nahi. Baaki ₹2,083 kahan gaya?"},
+{"type":"list","title":"Company ka 12% poora PF mein nahi jaata","items":["Aapka 12%: ₹3,600 PF mein","Company ka 12%: ₹3,600","Isme se EPS pension: ₹2,083","PF mein bacha: ₹1,517","Ab dekho 33 saal mein kya banta hai"]},
+{"type":"stat","label":"25 se 58 tak, ₹30,000 basic","value":"₹2.01 crore","caption":"Isme aapka apna jama kitna hai? Andaza lagao."},
+{"type":"stat","label":"₹2.01 crore mein jama paisa sirf","value":"₹60.9 lakh","caption":"Baaki ₹1.40 crore byaaj. Par umar badli to?","bars":[["Jama",60.9],["Byaaj",140]]},
+{"type":"bars","title":"58 tak PF, shuru hone ki umar se","unit":"₹","items":[["45 se",19.8],["35 se",70.2],["30 se",121],["25 se",201]],"labels":{"45 se":"₹19.8 L","35 se":"₹70.2 L","30 se":"₹1.21 Cr","25 se":"₹2.01 Cr"},"caption":"₹30,000 basic, 5% salary badhotri, 8.25% maan kar"},
+{"type":"compare","title":"25 vs 35 se PF","left":{"name":"25 se","value":"₹2.01 Cr","points":["33 saal compounding"]},"right":{"name":"35 se","value":"₹70.2 L","points":["Sirf 23 saal"]},"winner":"left","note":"10 saal der, teen guna kam. Aur ek galti..."},
+{"type":"stat","label":"30 ki umar mein PF se nikaale ₹2 lakh","value":"₹18.4 lakh","caption":"58 tak itna ban sakta tha. Job badlo, PF transfer karo."},
+{"type":"cta","title":"Ye post us dost ko bhejo jo job change par PF nikaalne wala hai","tool":"Free EPF Calculator","url":"retirementplankaro.com"}
+]}
