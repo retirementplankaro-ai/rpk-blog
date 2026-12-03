@@ -1,0 +1,19 @@
+{
+  "researched_on": "2026-12-03",
+  "source": "vidIQ vidiq_instagram_tiktok_outlier_search (Instagram, India audience, since 2026-06-01, sort outlier_score)",
+  "top": [
+    {"url": "https://www.instagram.com/reel/DfqyI8htIqf", "views": "1.9M", "outlier": "174x", "hook": "PF ka paisa nikalna hai? Agent ko Rs 1 bhi mat do", "format": "how-to / save money", "thumb_layout": "question + money line, split screen"},
+    {"url": "https://www.instagram.com/reel/Dd3xxNqyOqq", "views": "1.5M", "outlier": "510x", "hook": "Good news for salaried", "format": "news impact", "thumb_layout": "short headline"},
+    {"url": "https://www.instagram.com/reel/DgRSwMviFDy", "views": "1.5M", "outlier": "440x", "hook": "PF walon ke liye badi khabar: 12 mahine ka intezaar ab sirf 2 mahine", "format": "before vs after number", "thumb_layout": "versus (12 vs 2)"},
+    {"url": "https://www.instagram.com/reel/DdYNQiIy1zJ", "views": "1.2M", "outlier": "221x", "hook": "In-hand salary will drop by Rs 2,400", "format": "specific rupee impact", "thumb_layout": "big number"},
+    {"url": "https://www.instagram.com/reel/DgSedu_zq0k", "views": "294K", "outlier": "97x", "hook": "EPFO 3.0: 6 PF changes", "format": "listicle with before vs after", "thumb_layout": "number list"}
+  ],
+  "news_hooks_to_verify_before_use": [
+    "EPFO wage ceiling Rs 15,000 -> Rs 25,000 (reported effective 17 Sep 2026)",
+    "PF withdrawal waiting period 12 months -> 2 months (reported Nov 2026)",
+    "PF withdrawal via UPI / BHIM",
+    "EPFO 3.0 minimum balance rule (25%)"
+  ],
+  "chosen_pattern": "Before vs after number (old rule vs new rule) with a pinpointed salaried-person hook; VS cover",
+  "why": "3 of the top 5 PF reels lead with a concrete change or rupee impact for salaried people; the 12-vs-2 style versus is the clearest single-number contrast"
+}

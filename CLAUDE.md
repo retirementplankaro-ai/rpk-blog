@@ -57,7 +57,12 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 
 ## Viral research BEFORE every post (owner's standing rule, Dec 2026)
 Never post first and research later. Every run (morning and evening) does this before writing slides, reel or captions:
-1. WebSearch (extended) at least 3 queries: "<keyword> shorts", "<keyword> reel hindi", "<topic> viral finance shorts india". Also search the big Indian finance creators (warikoo, CA Rachana Ranade, Invest Aaj For Kal, Finance With Sharan, Pranjal Kamra, Labour Law Advisor) on the topic.
+0. If `data/viral_research/<slug>.json` already exists (pre-researched), use it and skip the paid calls.
+1. vidIQ first (connector "vidIQ", free plan = 150 credits/month, 5 credits per search; it resets on the 3rd of each month):
+   - Call `vidiq_balance` (free). Morning run: if totalCredits >= 5, make ONE call. Evening run: make ONE call only if totalCredits - 5 >= 5 x (days left until renewableResetsAt), so the morning runs never run out.
+   - The call: `vidiq_instagram_tiktok_outlier_search` with query = the topic in plain words, audienceQuery "Culture/Region: India; Global: false; Demographics: salaried Indian men and women 25-50, personal finance, retirement;", platforms ["instagram"], descriptionLanguage ["en","hi"], datePostedAfter = 6 months ago, resultsPerPlatform 8, sort "outlier_score". (YouTube Shorts outliers do not support Hindi, so do not use vidiq_outliers for Shorts.)
+   - Save the useful results to `data/viral_research/<slug>.json` too.
+   Fallback (no credits or connector missing): WebSearch (extended) at least 3 queries: "<keyword> shorts", "<keyword> reel hindi", "<topic> viral finance shorts india", plus big Indian finance creators (warikoo, CA Rachana Ranade, Invest Aaj For Kal, Finance With Sharan, Pranjal Kamra, Labour Law Advisor) on the topic.
 2. Pick the top 3-5 results with the MOST views/likes visible (open them with WebFetch if counts are not in the snippet). Note for each: title/hook words, the number used, the format (shock number, X vs Y, galti, myth, umar ke hisaab se, rich vs poor), thumbnail layout (number-first, versus split, question).
 3. Write public/social/<F>/research.json: {"queries":[...], "top":[{"url","views","hook","format","thumb_layout"}], "chosen_pattern":"...", "why":"..."}.
 4. Build the post on the winning pattern: same hook STRUCTURE and thumbnail layout (number-first or VS split via reel.py), carousel angle that matches, caption line 1 in the same style. Our own numbers (computed in Python), our own words, our own design.
