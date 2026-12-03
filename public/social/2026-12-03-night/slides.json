@@ -1,0 +1,10 @@
+{"angle":"Myth vs Sach","slides":[
+{"type":"hook","kicker":"PF katta hai? Ye zaroor dekho","title":"33 saal naukri ke baad PF wali pension kitni milegi?","highlight":"pension","sub":"Number dekh kar khush mat hona. Twist aage hai."},
+{"type":"stat","label":"₹25,000 salary, 25 se 58 tak naukri","value":"₹12,500","caption":"Har mahine EPS pension. Par ye aayi kahan se?"},
+{"type":"list","title":"EPS ka formula seedha hai","items":["Salary x Service / 70","Salary: max ₹25,000 (nayi ceiling)","20+ saal par 2 saal bonus","Kam se kam 10 saal zaroori","Ab ek myth todte hain"]},
+{"type":"compare","title":"Myth: pension se ghar chal jaayega","left":{"name":"33 saal baad","value":"₹12,500","points":["Kaagaz par mahina"]},"right":{"name":"Aaj ki keemat","value":"₹1,827","points":["6% mehngai maan kar"]},"note":"Sach: aur ye pension kabhi badhti bhi nahi. Kyun?"},
+{"type":"stat","label":"EPS pension mein mehngai bhatta","value":"Zero","caption":"Jitni shuru hui, utni hi rahegi. To kya EPS bekaar hai?"},
+{"type":"stat","label":"33 saal mein company ka EPS hissa","value":"₹8.25 lakh","caption":"Pension se ye sirf 5.5 saal mein wapas. Bekaar nahi, base hai.","bars":[["EPS mein gaya",8.25],["Pehle 15 saal ki pension",22.5]]},
+{"type":"bars","title":"Service ke hisaab se pension","unit":"₹","items":[["10 saal",3571],["20 saal",7857],["30 saal",11429],["33 saal",12500]],"caption":"₹25,000 salary. Aapki row kaunsi hai?"},
+{"type":"cta","title":"Ye post us dost ko bhejo jo sochta hai PF pension kaafi hai","tool":"Free EPF Calculator","url":"retirementplankaro.com"}
+]}
