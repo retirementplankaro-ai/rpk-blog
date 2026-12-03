@@ -30,37 +30,49 @@ def center(d, y, t, f, fill, maxw=980):
 
 
 def thumbnail(folder, top, big, unit, pill, bottom, header):
-    """Clean, bold cover (1080x1920). Key text sits inside the middle 1080x1350 so the
-    Instagram grid (4:5 crop) and the Reels tab both show it. Also used as the first frame."""
-    PAPER, INK, ACC, MUTED, SOFT = (247, 245, 240), (24, 28, 26), (14, 92, 64), (110, 116, 112), (222, 236, 228)
-    im = Image.new("RGB", (1080, 1920), PAPER); d = ImageDraw.Draw(im)
-    d.rectangle((0, 0, 1080, 14), fill=ACC)
-    center(d, 330, "RETIREMENT PLAN KARO", F("s", 36), ACC)
-    # hook question (2 lines max)
-    hf = F("x", 92)
-    words, lines, cur = header.split(), [], ""
+    """Cover built on what top finance thumbnails share (Dec 2026 research):
+    ONE big number, 3-6 words of hook text, high contrast, plain background,
+    everything inside the centre square so the Instagram grid never cuts it.
+    If <pill> contains " vs " (e.g. "₹92 L vs ₹34 L"), a split VERSUS cover is drawn."""
+    BG, WHITE_, YEL, MUT = (16, 22, 20), (255, 255, 255), (255, 206, 60), (150, 160, 155)
+    im = Image.new("RGB", (1080, 1920), BG); d = ImageDraw.Draw(im)
+    # centre square = y 420..1500
+    d.rectangle((0, 420, 1080, 432), fill=YEL)
+    words = header.split()
+    hf = F("b", 96); lines, cur = [], ""
     for w in words:
         t = (cur + " " + w).strip()
-        if d.textlength(t, font=hf) <= 940 or not cur: cur = t
+        if d.textlength(t, font=hf) <= 960 or not cur: cur = t
         else: lines.append(cur); cur = w
     lines.append(cur)
-    if len(lines) > 2:
-        hf = F("x", 72); lines, cur = [], ""
+    while len(lines) > 2 and hf.size > 64:
+        hf = ImageFont.truetype(hf.path, hf.size - 8); lines, cur = [], ""
         for w in words:
             t = (cur + " " + w).strip()
-            if d.textlength(t, font=hf) <= 960 or not cur: cur = t
+            if d.textlength(t, font=hf) <= 980 or not cur: cur = t
             else: lines.append(cur); cur = w
         lines.append(cur)
-    y = 430
+    y = 500
     for ln in lines[:3]:
-        center(d, y, ln, hf, INK, 960); y += int(hf.size * 1.15)
-    y = max(y + 40, 700)
-    d.rectangle((90, y, 990, y + 560), fill=SOFT)
-    center(d, y + 40, top, F("s", 56), MUTED, 860)
-    center(d, y + 140, big, F("b", 220), ACC, 880)
-    center(d, y + 400, unit, F("b", 96), ACC, 880)
-    center(d, y + 610, pill, F("x", 64), INK, 940)
-    center(d, 1560, "Pura hisaab is Reel mein", F("s", 40), MUTED)
+        center(d, y, ln, hf, WHITE_, 980); y += int(hf.size * 1.12)
+    if " vs " in pill.lower():
+        a_, b_ = [x.strip() for x in pill.replace(" VS ", " vs ").split(" vs ", 1)]
+        top_y = max(y + 60, 800)
+        d.rectangle((60, top_y, 520, top_y + 430), fill=YEL)
+        d.rectangle((560, top_y, 1020, top_y + 430), fill=(36, 46, 42))
+        f1 = F("b", 120)
+        for txt, x0, col in ((a_, 60, BG), (b_, 560, WHITE_)):
+            f = f1
+            while d.textlength(txt, font=f) > 420 and f.size > 50:
+                f = ImageFont.truetype(f.path, f.size - 6)
+            d.text((x0 + 230 - d.textlength(txt, font=f) / 2, top_y + 150), txt, font=f, fill=col)
+        d.ellipse((470, top_y + 160, 610, top_y + 300), fill=BG, outline=YEL, width=6)
+        center(d, top_y + 195, "VS", F("b", 56), YEL)
+    else:
+        top_y = max(y + 40, 780)
+        center(d, top_y, big, F("b", 300), YEL, 1000)
+        center(d, top_y + 340, unit, F("b", 120), YEL, 1000)
+    center(d, 1440, "RETIREMENT PLAN KARO", F("s", 34), MUT)
     im.save(folder / "cover.jpg", "JPEG", quality=92)
     return im
 
