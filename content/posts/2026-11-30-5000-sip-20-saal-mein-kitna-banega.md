@@ -3,6 +3,7 @@ title: "5000 SIP for 20 years: ₹5000 SIP 20 saal mein kitna banega?"
 description: 5000 SIP for 20 years ka seedha hisaab. 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25, 30 saal ki table bhi.
 date: 2026-11-30
 slug: 5000-sip-20-saal-mein-kitna-banega
+updated: 2026-12-03
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 ---
@@ -15,7 +16,7 @@ Agar return 10% mile to ye **₹38.3 lakh** aur 14% mile to **₹65.8 lakh** ho 
 
 SIP mein har mahine ki kisht alag-alag samay tak badhti hai. Pehli kisht 240 mahine kaam karti hai, aakhri kisht sirf 1 mahina. Isliye total aapke daale hue paise ka seedha guna nahi hota.
 
-20 saal ka hisaab (12% return maan kar):
+20 saal ka hisaab (12% return maan kar, SIP har mahine ki shuruaat mein jaati hai):
 
 - Har mahine: ₹5,000
 - Kul kishtein: 240

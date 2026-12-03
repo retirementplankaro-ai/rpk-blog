@@ -19,8 +19,35 @@ POSTS_DIR = ROOT / "content" / "posts"
 OUT = ROOT / "public"
 SITE_URL = "https://www.retirementplankaro.com/blog"
 OLD_URL = "https://blog.retirementplankaro.com"  # kept only as RSS/LinkedIn guid so Zapier does not repost old items
-MAIN_SITE = "https://retirementplankaro.com"
+MAIN_SITE = "https://www.retirementplankaro.com"  # canonical host (www)
 SITE_NAME = "Retirement Plan Karo Blog"
+
+# Calculator path -> (category shown on cards, detailed guide on the main site, category hub).
+# Links blog posts to the main /articles/ guides so Google sees one connected site.
+TOPICS = {
+    "/retirement-planner/": ("Retirement", "/articles/how-much-money-to-retire-in-india/", "/articles/retirement/"),
+    "/swp-calculator/": ("Retirement", "/articles/annuity-vs-swp-retirement-income/", "/articles/retirement/"),
+    "/nps-calculator/": ("Retirement", "/articles/epf-vs-ppf-vs-nps-for-retirement/", "/articles/retirement/"),
+    "/epf-calculator/": ("Retirement", "/articles/epf-vs-ppf-vs-nps-for-retirement/", "/articles/retirement/"),
+    "/inflation-calculator/": ("Retirement", "/articles/lifestyle-inflation/", "/articles/retirement/"),
+    "/ppf-calculator/": ("Safe Savings", "/articles/epf-vs-ppf-vs-nps-for-retirement/", "/articles/safe-savings/"),
+    "/sip-calculator/": ("Mutual Funds", "/articles/step-up-sip-explained/", "/articles/mutual-funds/"),
+    "/lumpsum-calculator/": ("Mutual Funds", "/articles/lumpsum-vs-sip/", "/articles/mutual-funds/"),
+    "/cagr-calculator/": ("Mutual Funds", "/articles/index-funds-vs-active-funds/", "/articles/mutual-funds/"),
+    "/income-tax-calculator/": ("Income Tax", "/articles/new-vs-old-tax-regime/", "/articles/income-tax/"),
+    "/gratuity-calculator/": ("Income Tax", "/articles/new-vs-old-tax-regime/", "/articles/income-tax/"),
+    "/expense-calculator/": ("Budgeting", "/articles/emergency-fund-how-much-and-where/", "/articles/budgeting/"),
+}
+
+
+def _www(u):
+    """Use the canonical www host for every link to the main site."""
+    return u.replace("https://retirementplankaro.com", "https://www.retirementplankaro.com")
+
+
+def _topic(p):
+    path = re.sub(r"^https?://[^/]+", "", (p.get("tool_url") or "").split("?")[0])
+    return TOPICS.get(path)
 
 CSS = """
 :root{--brand:#0f5132;--brand2:#198754;--accent:#f59f00;--ink:#1d2433;--muted:#5b6475;--bg:#f7f8fa;--card:#fff;--line:#e6e9ef}
@@ -39,6 +66,9 @@ blockquote{margin:16px 0;padding:12px 16px;background:#fff8e6;border-left:4px so
 .post-list{list-style:none;padding:0;margin:0}.post-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
 .post-list a.t{font-size:20px;font-weight:700;text-decoration:none;color:var(--ink)}.post-list p{margin:6px 0 0;color:var(--muted)}
 .disclaimer{font-size:13px;color:var(--muted);margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 12px}.crumbs a{color:var(--muted)}
+.post-list .when{font-size:13px;color:var(--muted);margin:0 0 4px}
+.guides{margin:30px 0 0}.guides a{display:inline-block;margin:4px 8px 4px 0}
 footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 0 40px}
 footer .social{margin-top:8px;line-height:1.9}
 @media(max-width:600px){h1{font-size:25px}article{padding:18px}body{font-size:16px}}
@@ -79,7 +109,7 @@ def _blogify(h):
 def _page(title, description, canonical, body, extra_head=""):
     t, d = html.escape(title), html.escape(description)
     return f"""<!DOCTYPE html>
-<html lang="{'hi' if re.search('[ऀ-ॿ]', title) else 'en'}">
+<html lang="{'hi' if re.search('[ऀ-ॿ]', title) else 'en-IN'}">
 <head>
 <script>(function(l){{if(l.hostname==='blog.retirementplankaro.com'||/\\.pages\\.dev$/.test(l.hostname)){{var p=l.pathname.indexOf('/blog/')===0?l.pathname:'/blog'+l.pathname;l.replace('https://www.retirementplankaro.com'+p+l.search+l.hash);}}}})(location);</script>
 <!-- Google Tag Manager -->
@@ -166,7 +196,9 @@ def build():
     md = markdown.Markdown(extensions=["tables", "toc", "sane_lists"])
     for p in posts:
         md.reset()
-        body_html = md.convert(p["body_md"])
+        body_html = _www(md.convert(p["body_md"]))
+        if p.get("tool_url"):
+            p["tool_url"] = _www(p["tool_url"])
         url = f"{SITE_URL}/{p['slug']}/"
         tool = ""
         if p.get("tool_url"):
@@ -179,8 +211,10 @@ def build():
         schema = {
             "@context": "https://schema.org", "@type": "BlogPosting",
             "headline": p["title"], "description": p["description"],
-            "datePublished": p["date"], "dateModified": p["date"],
+            "datePublished": p["date"], "dateModified": p.get("updated") or p["date"],
+            "inLanguage": "en-IN",
             "mainEntityOfPage": url,
+            "isPartOf": {"@type": "Blog", "name": SITE_NAME, "url": f"{SITE_URL}/"},
             "author": {"@type": "Organization", "name": "Retirement Plan Karo", "url": MAIN_SITE},
             "publisher": {"@type": "Organization", "name": "Retirement Plan Karo", "url": MAIN_SITE},
         }
@@ -200,8 +234,9 @@ def build():
                 for q, a in faq]}
             head += f'\n<script type="application/ld+json">{json.dumps(faq_schema, ensure_ascii=False)}</script>'
         crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Blog", "item": f"{SITE_URL}/"},
-            {"@type": "ListItem", "position": 2, "name": p["title"], "item": url}]}
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{MAIN_SITE}/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE_URL}/"},
+            {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}
         head += f'\n<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>'
         # Internal links: same calculator first, then shared words in slug, then newest.
         words = set(p["slug"].split("-")) - {"kitna", "kitni", "ke", "ki", "se", "mein", "liye", "hona", "chahiye"}
@@ -210,26 +245,56 @@ def build():
                                    len(words & set(o["slug"].split("-"))), o["date"]), reverse=True)
         related = "".join(f'<li><a href="/{o["slug"]}/">{html.escape(o["title"])}</a></li>' for o in others[:4])
         related = f'<section class="related"><h2>Ye bhi padhein</h2><ul>{related}</ul></section>' if related else ""
-        body = (f'<article><h1>{html.escape(p["title"])}</h1>'
-                f'<div class="meta">{p["dt"].strftime("%d %B %Y")} &middot; Retirement Plan Karo</div>'
-                f'{body_html}{tool}{related}<p class="disclaimer">{DISCLAIMER}</p></article>')
+        topic = _topic(p)
+        guide = ""
+        if topic:
+            guide = (f'<section class="guide"><h2>Detailed guide padhein</h2><ul>'
+                     f'<li><a href="{MAIN_SITE}{topic[1]}">Is topic par poori English guide</a></li>'
+                     f'<li><a href="{MAIN_SITE}{topic[2]}">Saari {html.escape(topic[0])} guides</a></li>'
+                     f'<li><a href="{MAIN_SITE}/articles/">Retirement Plan Karo ke sabhi articles</a></li></ul></section>')
+        crumb = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{MAIN_SITE}/">Home</a> &rsaquo; '
+                 f'<a href="/">Blog</a> &rsaquo; <span>{html.escape(p["title"])}</span></nav>')
+        dates = f'<time datetime="{p["date"]}">{p["dt"].strftime("%d %B %Y")}</time>'
+        if p.get("updated") and p["updated"] != p["date"]:
+            dates += f' &middot; Updated <time datetime="{p["updated"]}">{p["updated"]}</time>'
+        cat = f' &middot; {html.escape(topic[0])}' if topic else ""
+        body = (f'{crumb}<article><h1>{html.escape(p["title"])}</h1>'
+                f'<div class="meta">{dates} &middot; Retirement Plan Karo{cat}</div>'
+                f'{body_html}{tool}{guide}{related}<p class="disclaimer">{DISCLAIMER}</p></article>')
         d = OUT / p["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page(p["title"], p["description"], url, body, head), encoding="utf-8")
 
-    items = "".join(
-        f'<li><a class="t" href="/{p["slug"]}/">{html.escape(p["title"])}</a>'
-        f'<p>{html.escape(p["description"])}</p></li>' for p in posts)
-    index_body = ('<h1>Retirement Plan Karo Blog</h1>'
-                  '<p class="meta">Retirement, SIP, tax, EPF, NPS, PPF: simple language mein, roz ek naya article.</p>'
-                  f'<ul class="post-list">{items}</ul>')
+    def _card(p):
+        t = _topic(p)
+        cat = f' &middot; {html.escape(t[0])}' if t else ""
+        return (f'<li><p class="when"><time datetime="{p["date"]}">{p["dt"].strftime("%d %B %Y")}</time>{cat}</p>'
+                f'<a class="t" href="/{p["slug"]}/">{html.escape(p["title"])}</a>'
+                f'<p>{html.escape(p["description"])}</p></li>')
+    items = "".join(_card(p) for p in posts)
+    hubs = [("Retirement", "retirement"), ("Mutual Funds", "mutual-funds"), ("Income Tax", "income-tax"),
+            ("Safe Savings", "safe-savings"), ("Budgeting", "budgeting"), ("Insurance", "insurance"),
+            ("Loans and Credit", "loans-and-credit"), ("Goals and Family", "goals-and-family")]
+    guides = "".join(f'<a href="{MAIN_SITE}/articles/{s}/">{n}</a>' for n, s in hubs)
+    index_body = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="' + MAIN_SITE + '/">Home</a> &rsaquo; <span>Blog</span></nav>'
+                  '<h1>Retirement Plan Karo Blog</h1>'
+                  '<p class="meta">Retirement, SIP, tax, EPF, NPS, PPF: simple language mein, roz naya article.</p>'
+                  f'<ul class="post-list">{items}</ul>'
+                  f'<section class="guides"><h2>Detailed guides (English)</h2><p>{guides}</p></section>')
+    blog_schema = {"@context": "https://schema.org", "@type": "Blog", "name": SITE_NAME,
+                   "url": f"{SITE_URL}/", "inLanguage": "en-IN",
+                   "publisher": {"@type": "Organization", "name": "Retirement Plan Karo", "url": MAIN_SITE},
+                   "blogPost": [{"@type": "BlogPosting", "headline": p["title"],
+                                 "url": f"{SITE_URL}/{p['slug']}/", "datePublished": p["date"]} for p in posts[:30]]}
+    index_head = f'<script type="application/ld+json">{json.dumps(blog_schema, ensure_ascii=False)}</script>'
     (OUT / "index.html").write_text(page(
         "Retirement Plan Karo Blog: Retirement, SIP, Tax and Pension Guides",
         "Simple guides on retirement planning, SIP, income tax, EPF, NPS and PPF for Indian families.",
-        SITE_URL + "/", index_body), encoding="utf-8")
+        SITE_URL + "/", index_body, index_head), encoding="utf-8")
 
-    urls = [f"<url><loc>{SITE_URL}/</loc></url>"] + [
-        f"<url><loc>{SITE_URL}/{p['slug']}/</loc><lastmod>{p['date']}</lastmod></url>" for p in posts]
+    newest = posts[0]["date"] if posts else datetime.now().strftime("%Y-%m-%d")
+    urls = [f"<url><loc>{SITE_URL}/</loc><lastmod>{newest}</lastmod></url>"] + [
+        f"<url><loc>{SITE_URL}/{p['slug']}/</loc><lastmod>{p.get('updated') or p['date']}</lastmod></url>" for p in posts]
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(urls) + "</urlset>\n", encoding="utf-8")
