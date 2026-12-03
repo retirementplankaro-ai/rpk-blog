@@ -29,15 +29,44 @@ def center(d, y, t, f, fill, maxw=980):
     d.text(((1080 - d.textlength(t, font=f)) / 2, y), t, font=f, fill=fill)
 
 
+def thumbnail(folder, top, big, unit, pill, bottom, header):
+    """Clean, bold cover (1080x1920). Key text sits inside the middle 1080x1350 so the
+    Instagram grid (4:5 crop) and the Reels tab both show it. Also used as the first frame."""
+    PAPER, INK, ACC, MUTED, SOFT = (247, 245, 240), (24, 28, 26), (14, 92, 64), (110, 116, 112), (222, 236, 228)
+    im = Image.new("RGB", (1080, 1920), PAPER); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, 1080, 14), fill=ACC)
+    center(d, 330, "RETIREMENT PLAN KARO", F("s", 36), ACC)
+    # hook question (2 lines max)
+    hf = F("x", 92)
+    words, lines, cur = header.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=hf) <= 940 or not cur: cur = t
+        else: lines.append(cur); cur = w
+    lines.append(cur)
+    if len(lines) > 2:
+        hf = F("x", 72); lines, cur = [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=hf) <= 960 or not cur: cur = t
+            else: lines.append(cur); cur = w
+        lines.append(cur)
+    y = 430
+    for ln in lines[:3]:
+        center(d, y, ln, hf, INK, 960); y += int(hf.size * 1.15)
+    y = max(y + 40, 700)
+    d.rectangle((90, y, 990, y + 560), fill=SOFT)
+    center(d, y + 40, top, F("s", 56), MUTED, 860)
+    center(d, y + 140, big, F("b", 220), ACC, 880)
+    center(d, y + 400, unit, F("b", 96), ACC, 880)
+    center(d, y + 610, pill, F("x", 64), INK, 940)
+    center(d, 1560, "Pura hisaab is Reel mein", F("s", 40), MUTED)
+    im.save(folder / "cover.jpg", "JPEG", quality=92)
+    return im
+
+
 def frames(folder, top, big, unit, pill, bottom, header, out):
-    im = Image.new("RGB", (1080, 1920), DEEP); d = ImageDraw.Draw(im)
-    d.rounded_rectangle((90, 300, 990, 1560), radius=48, fill=GREEN)
-    center(d, 380, top, F("x", 110), CREAM)
-    center(d, 680, big, F("b", 230), GOLD, 860)
-    center(d, 930, unit, F("b", 150), GOLD, 860)
-    d.rounded_rectangle((150, 1150, 930, 1290), radius=70, fill=MINT)
-    center(d, 1180, pill, F("b", 76), DEEP, 740)
-    center(d, 1380, bottom, F("s", 60), MINT)
+    im = thumbnail(folder, top, big, unit, pill, bottom, header)
     im.save(out / "f0.png")
     n = 0
     for i in range(1, 11):

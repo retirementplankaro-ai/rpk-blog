@@ -110,8 +110,22 @@ def post_instagram_carousel(ig, images, caption):
     return {"id": pub["id"], "url": link or "https://www.instagram.com/retirementplankaro/"}
 
 
+def cover_for(video):
+    """cover.jpg made by reel.py next to short.mp4, if it is live."""
+    url = video.rsplit("/", 1)[0] + "/cover.jpg"
+    try:
+        r = requests.get(url, timeout=30)
+        if r.ok and r.headers.get("content-type", "").startswith("image/"):
+            return url, r.content
+    except requests.RequestException:
+        pass
+    return None, None
+
+
 def post_instagram_reel(ig, video, caption):
-    c = api("POST", f"{ig}/media", media_type="REELS", video_url=video, caption=caption, share_to_feed="true")
+    cover, _ = cover_for(video)
+    extra = {"cover_url": cover} if cover else {"thumb_offset": "0"}
+    c = api("POST", f"{ig}/media", media_type="REELS", video_url=video, caption=caption, share_to_feed="true", **extra)
     wait_container(c["id"], minutes=15)
     pub = api("POST", f"{ig}/media_publish", creation_id=c["id"])
     link = api("GET", pub["id"], fields="permalink").get("permalink")
@@ -141,6 +155,14 @@ def post_facebook_video(video, description, title):
         raise RuntimeError(f"Facebook reel upload: {r.text[:200]}")
     api("POST", f"{PAGE_ID}/video_reels", upload_phase="finish", video_id=vid,
         video_state="PUBLISHED", description=description, title=title[:250])
+    _, img = cover_for(video)
+    if img:
+        try:
+            requests.post(f"{GRAPH}/{vid}/thumbnails", timeout=120,
+                          data={"access_token": TOKEN, "is_preferred": "true"},
+                          files={"source": ("cover.jpg", img, "image/jpeg")})
+        except requests.RequestException as e:
+            log("facebook thumbnail skipped:", e)
     return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
 
 
