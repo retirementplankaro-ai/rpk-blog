@@ -7,7 +7,9 @@ Design: off-white paper, near-black text, ONE accent colour (deep green) for the
 number/word, thin rules, lots of white space. Reads like a good finance newsletter.
 
 Slide types (all text short, plain Hinglish, no emoji):
-  hook    : {"type":"hook","kicker":"Private job hai?","title":"Retirement ke baad pension kahan se aayegi?","highlight":"pension","sub":"30 second ka hisaab"}
+  hook    : {"type":"hook","kicker":"Private job wale","title":"PF nikaala? 41 lakh ka nuksaan","highlight":"41 lakh","number":"₹41 lakh","number_label":"58 ki umar tak ka fark"}
+            (dark bold feed cover; kicker = red tag; highlight words get a yellow box;
+             number + number_label optional; else "sub")
   stat    : {"type":"stat","label":"₹5,000 mahina x 30 saal","value":"₹92.2 lakh","caption":"Aapne daale sirf ₹18 lakh","bars":[["Aapka paisa",18],["Kamaai",74.2]]}
   compare : {"type":"compare","title":"25 vs 40 se shuru","left":{"name":"25 se","value":"₹92.2 L","points":["30 saal compounding"]},"right":{"name":"40 se","value":"₹33.6 L","points":["Sirf 20 saal"]},"winner":"left","note":"9% maan kar"}
   bars    : {"type":"bars","title":"Kitni pension milegi?","unit":"₹","items":[["40% annuity",18445],["60% annuity",27668]],"caption":"6% annuity rate"}
@@ -47,8 +49,8 @@ def wrap(d, text, font, width):
     out = []
     for para in str(text).split("\n"):
         cur = ""
-        for w in para.split():
-            t = (cur + " " + w).strip()
+        for w in [x for x in para.split(" ") if x]:
+            t = (cur + " " + w).strip(" ")
             if d.textlength(t, font=font) <= width or not cur:
                 cur = t
             else:
@@ -102,7 +104,53 @@ def people(*a, **k):
     return None
 
 
+YEL, RED, DARK = (255, 210, 48), (226, 45, 45), (12, 14, 13)
+
+
 def s_hook(sl, img, d):
+    """First slide = the feed cover: dark, bold, one highlighted phrase, optional big number."""
+    d.rectangle((0, 0, W, H), fill=DARK)
+    d.text((M, 88), "RETIREMENT PLAN KARO", font=F("semi", 24), fill=(170, 176, 172), anchor="lm")
+    d.text((W - M, H - 66), "Swipe karein  >", font=F("semi", 28), fill=YEL, anchor="rm")
+    d.text((M, H - 66), "retirementplankaro.com", font=F("semi", 26), fill=(170, 176, 172), anchor="lm")
+    y = 250
+    if sl.get("kicker"):
+        kf = F("xbold", 36); t = sl["kicker"].upper(); tw = d.textlength(t, font=kf)
+        d.rounded_rectangle((M, y, M + tw + 52, y + 70), 12, fill=RED)
+        d.text((M + 26, y + 12), t, font=kf, fill=(255, 255, 255))
+        y += 120
+    phrase = (sl.get("highlight") or "").strip()
+    title = sl["title"]
+    if phrase and phrase in title:
+        title = title.replace(phrase, phrase.replace(" ", "\u00a0"))
+    hl = {phrase.lower().strip(".,?!:")} | {w.lower().strip(".,?!:") for w in phrase.split()}
+    f, lines, lh = fit(d, title, "black", W - 2 * M, 470 if sl.get("number") else 620, 116, 56, 1.14)
+    for ln in lines:
+        x = M
+        for i, word in enumerate(ln.split(" ")):
+            piece = word + " "
+            if word.replace("\u00a0", " ").lower().strip(".,?!:") in hl:
+                pw = d.textlength(word, font=f)
+                d.rectangle((x - 8, y + f.size * 0.16, x + pw + 8, y + f.size * 1.12), fill=YEL)
+                d.text((x, y), piece, font=f, fill=DARK)
+            else:
+                d.text((x, y), piece, font=f, fill=(255, 255, 255))
+            x += d.textlength(piece, font=f)
+        y += lh
+    if sl.get("number"):
+        num = sl["number"].replace("→", "se").replace("->", "se")
+        nf, nl, nlh = fit(d, num, "black", W - 2 * M, 230, 200, 90, 1.0)
+        draw_lines(d, M, y + 40, nl, nf, nlh, YEL)
+        y += 40 + nlh * len(nl)
+        if sl.get("number_label"):
+            f3, l3, lh3 = fit(d, sl["number_label"], "semi", W - 2 * M, 120, 40, 28, 1.3)
+            draw_lines(d, M, y + 36, l3, f3, lh3, (255, 255, 255))
+    elif sl.get("sub"):
+        f2, l2, lh2 = fit(d, sl["sub"], "semi", W - 2 * M, 160, 40, 26, 1.35)
+        draw_lines(d, M, y + 40, l2, f2, lh2, (170, 176, 172))
+
+
+def s_hook_old(sl, img, d):
     y = 300
     if sl.get("kicker"):
         d.text((M, y), sl["kicker"].upper(), font=F("semi", 30), fill=MUTED)
