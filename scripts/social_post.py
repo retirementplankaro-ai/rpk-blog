@@ -350,11 +350,18 @@ def post_folder(date):
 
     ig = None
     tasks = []
+    cfg_file = ROOT / "data" / "social_config.json"
+    cfg = json.loads(cfg_file.read_text()) if cfg_file.exists() else {}
+    ig_on = cfg.get("instagram", True)
+    if not ig_on:
+        log("instagram: OFF (owner posts on Instagram manually; data/social_config.json)")
     if len(images) >= 2:
-        tasks.append(("instagram", lambda: post_instagram_carousel(ig, images, spec["ig_caption"])))
+        if ig_on:
+            tasks.append(("instagram", lambda: post_instagram_carousel(ig, images, spec["ig_caption"])))
         tasks.append(("facebook", lambda: post_facebook_photos(images, spec["fb_message"])))
     if video and spec.get("reel_caption"):
-        tasks.append(("instagram_reel", lambda: post_instagram_reel(ig, video, spec["reel_caption"])))
+        if ig_on:
+            tasks.append(("instagram_reel", lambda: post_instagram_reel(ig, video, spec["reel_caption"])))
         if os.environ.get("FB_VIDEO") == "1":  # needs publish_video permission; off for now
           tasks.append(("facebook_video", lambda: post_facebook_video(
             video, spec.get("fb_video_description", spec["reel_caption"]), spec.get("video_title", spec.get("slug", "")))))

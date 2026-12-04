@@ -39,6 +39,10 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 - Use the plan's `faq` questions as `### ...?` headings in `## FAQ` (add 1-2 more).
 - Link 1-2 older related posts inside the body (`/slug/`), plus the calculator. build.py also adds a "Ye bhi padhein" block automatically.
 
+## Instagram is MANUAL (owner's choice, 4 Dec 2026)
+- Never post to Instagram automatically: not through the GitHub Action (data/social_config.json has "instagram": false), not through Windsor, vidIQ or any other tool. Facebook, Threads, Telegram, LinkedIn and the blog continue as before.
+- Still make the carousel images, short.mp4, cover.jpg, ig_caption and reel_caption, and send them to the owner (SendUserFile + the caption text) so he can post them himself.
+
 ## Carousel images (always use the template)
 - Write `public/social/<folder>/slides.json` and run `python3 scripts/slides.py public/social/<folder>/slides.json public/social/<folder>` (makes ig1.jpg... 1080x1350). Do not hand-draw slides.
 - 7-9 slides: first `hook` (the angle's hook, highlight 1 word), last `cta` (title = the send prompt, e.g. "Ye post us dost ko bhejo jo abhi tak SIP nahi karta"; tool = calculator name). In between, tell the story with `stat`, `compare`, `bars` and `list` slides (a type may repeat). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
