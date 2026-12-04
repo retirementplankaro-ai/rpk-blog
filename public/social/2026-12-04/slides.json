@@ -1,0 +1,10 @@
+{"angle":"Galti jo 90% log karte hain","slides":[
+{"type":"hook","kicker":"30 saal, job change, PF mein ₹6 lakh","title":"PF nikaalne se pehle ye ek number dekh lo","highlight":"number","sub":"Naye PF withdrawal rules 2026"},
+{"type":"stat","label":"₹6 lakh PF mein se abhi nikaal sakte ho","value":"₹4.5 lakh","caption":"Poora kyun nahi? Agli slide.","bars":[["Nikaal sakte",4.5],["Rakhna zaroori",1.5]]},
+{"type":"list","title":"Naye niyam, seedhe shabdon mein","items":["75% tak kabhi bhi (12 mahine membership)","25% account mein rakhna zaroori","Poora paisa: naukri chhodne ke 12 mahine baad","₹5 lakh tak claim auto-settle","Par asli sawaal ye nahi hai..."]},
+{"type":"stat","label":"30 ki umar mein nikaale ₹4.5 lakh","value":"₹41.4 lakh","caption":"58 tak itna ban sakta tha. 8.25% maan kar."},
+{"type":"compare","title":"Nikaala vs chhoda","left":{"name":"PF mein chhoda","value":"₹41.4 L","points":["58 ki umar par"]},"right":{"name":"Aaj nikaala","value":"₹4.5 L","points":["Job change bonus"]},"winner":"left","note":"Har ₹1 lagbhag ₹9.2 ban jaata. Umar badi ho to?"},
+{"type":"bars","title":"₹4.5 lakh nikaale, 58 tak nuksaan","unit":"₹","items":[["50 par",8.5],["45 par",12.6],["40 par",18.7],["35 par",27.9],["30 par",41.4]],"labels":{"50 par":"₹8.5 L","45 par":"₹12.6 L","40 par":"₹18.7 L","35 par":"₹27.9 L","30 par":"₹41.4 L"},"caption":"Aur 5 saal se pehle nikaala to tax bhi..."},
+{"type":"list","title":"5 saal se pehle nikaala to","items":["Final withdrawal taxable ho sakta hai","₹50,000 se zyada par 10% TDS","₹3 lakh par lagbhag ₹30,000 kat sakte hain","Nayi naukri mili? PF transfer karo"]},
+{"type":"cta","title":"Ye post us dost ko bhejo jo job change par PF nikaalne wala hai","tool":"Free EPF Calculator","url":"retirementplankaro.com"}
+]}

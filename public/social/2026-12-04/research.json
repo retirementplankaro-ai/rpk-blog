@@ -1,0 +1,44 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: PF withdrawal rules (pre-researched 2026-12-03)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DfqyI8htIqf",
+   "views": "1.9M",
+   "hook": "PF ka paisa nikalna hai? Agent ko Rs 1 bhi mat do",
+   "format": "how-to / save money",
+   "thumb_layout": "question + money line, split screen"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dd3xxNqyOqq",
+   "views": "1.5M",
+   "hook": "Good news for salaried",
+   "format": "news impact",
+   "thumb_layout": "short headline"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgRSwMviFDy",
+   "views": "1.5M",
+   "hook": "PF walon ke liye badi khabar: 12 mahine ka intezaar ab sirf 2 mahine",
+   "format": "before vs after number",
+   "thumb_layout": "versus (12 vs 2)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdYNQiIy1zJ",
+   "views": "1.2M",
+   "hook": "In-hand salary will drop by Rs 2,400",
+   "format": "specific rupee impact",
+   "thumb_layout": "big number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgSedu_zq0k",
+   "views": "294K",
+   "hook": "EPFO 3.0: 6 PF changes",
+   "format": "listicle with before vs after",
+   "thumb_layout": "number list"
+  }
+ ],
+ "chosen_pattern": "Before vs after number with a pinpointed salaried hook, VERSUS cover (nikaala vs chhoda); angle: Galti jo 90% log karte hain",
+ "why": "3 of the top 5 PF reels lead with a concrete change or rupee impact for salaried people; the 12-vs-2 style versus is the clearest single-number contrast. News hooks verified 2026-12-04: wage ceiling Rs 25,000 (newsonair, Sep 2026) confirmed; 25%->10% minimum balance and 12->2 months waiting period are only CBT-approved (19 Nov 2026), pending notification, so used as 'aane wala badlaav' not as current rule; UPI withdrawal not confirmed, not used."
+}
