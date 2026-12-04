@@ -127,7 +127,14 @@ def thumbnail(folder, top, big, unit, pill, bottom, header):
 
 
 def frames(folder, top, big, unit, pill, bottom, header, out):
-    im = thumbnail(folder, top, big, unit, pill, bottom, header)
+    spec = folder / "thumb.json"
+    if spec.exists():  # thumbnails v4: one design for every cover (scripts/thumbs.py)
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import thumbs
+        thumbs.main(spec)
+        im = Image.open(folder / "cover.jpg").convert("RGB")
+    else:
+        im = thumbnail(folder, top, big, unit, pill, bottom, header)
     im.save(out / "f0.png")
     n = 0
     for i in range(1, 11):

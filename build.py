@@ -13,10 +13,21 @@ from pathlib import Path
 
 import markdown
 from cover import make_cover
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).parent / "scripts"))
+from thumbs import render_blog_cover  # noqa: E402
 
 ROOT = Path(__file__).parent
 POSTS_DIR = ROOT / "content" / "posts"
 OUT = ROOT / "public"
+THUMBS = {}
+for _tp in sorted((ROOT / "public" / "social").glob("*/thumb.json")):
+    try:
+        _t = json.loads(_tp.read_text(encoding="utf-8"))
+        if _t.get("slug") and _t.get("_theme_used"):
+            THUMBS[_t["slug"]] = _t
+    except Exception:
+        pass
 SITE_URL = "https://www.retirementplankaro.com/blog"
 OLD_URL = "https://blog.retirementplankaro.com"  # kept only as RSS/LinkedIn guid so Zapier does not repost old items
 MAIN_SITE = "https://www.retirementplankaro.com"  # canonical host (www)
@@ -218,7 +229,11 @@ def build():
             "author": {"@type": "Organization", "name": "Retirement Plan Karo", "url": MAIN_SITE},
             "publisher": {"@type": "Organization", "name": "Retirement Plan Karo", "url": MAIN_SITE},
         }
-        make_cover(p["title"], p.get("tool_name", ""), OUT / p["slug"] / "cover.jpg")
+        tspec = THUMBS.get(p["slug"])
+        if tspec:  # thumbnails v4: same design as the Reel/carousel cover (scripts/thumbs.py)
+            render_blog_cover(tspec, OUT / p["slug"] / "cover.jpg")
+        else:
+            make_cover(p["title"], p.get("tool_name", ""), OUT / p["slug"] / "cover.jpg")
         cover_url = f"{SITE_URL}/{p['slug']}/cover.jpg"
         schema["image"] = cover_url
         head = (f'<meta property="og:type" content="article"><meta property="og:title" content="{html.escape(p["title"])}">'

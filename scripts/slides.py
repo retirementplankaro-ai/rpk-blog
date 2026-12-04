@@ -274,7 +274,14 @@ def render(spec, out_dir):
     out.mkdir(parents=True, exist_ok=True)
     slides = spec["slides"]
     paths = []
+    feed = out / "thumb_feed.jpg"
     for i, sl in enumerate(slides, 1):
+        if i == 1 and sl["type"] == "hook" and feed.exists():
+            # thumbnails v4: the feed cover comes from scripts/thumbs.py (run it first)
+            p = out / "ig1.jpg"
+            Image.open(feed).convert("RGB").save(p, "JPEG", quality=92)
+            paths.append(p)
+            continue
         img, d = background(i, len(slides))
         TYPES[sl["type"]](sl, img, d)
         p = out / f"ig{i}.jpg"
