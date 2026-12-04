@@ -135,7 +135,7 @@ def frames(folder, top, big, unit, pill, bottom, header, out):
         if not src.exists():
             break
         c = Image.new("RGB", (1080, 1920), DEEP); d = ImageDraw.Draw(c)
-        center(d, 120, header, F("x", 58), GOLD)
+        center(d, 120, header.replace("*", ""), F("x", 58), GOLD)
         center(d, 205, "(Educational only. Guarantee nahi.)", F("s", 34), CREAM)
         c.paste(Image.open(src).convert("RGB"), (0, 300))
         c.save(out / f"f{i}.png"); n = i

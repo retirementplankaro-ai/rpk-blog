@@ -1,0 +1,44 @@
+{
+ "queries": [
+  "vidiq_balance: 139 credits, resets 2027-01-03; 139-5 < 5 x 30 days, so no evening vidIQ call (credits kept for morning runs)",
+  "WebSearch: NPS tax benefits shorts 80CCD(1B) 50000 extra tax saving",
+  "WebSearch: NPS tax saving reel hindi instagram 50000 extra deduction",
+  "WebSearch: NPS viral finance shorts india warikoo / CA Rachana Ranade / Labour Law Advisor / Finance With Sharan NPS tax",
+  "WebSearch: youtube shorts NPS tax 50,000 salaried new regime employer NPS 14% hindi",
+  "WebSearch: instagram reel NPS tax save 15,600"
+ ],
+ "top": [
+  {
+   "url": "https://www.businesstoday.in/personal-finance/tax/story/banker-shows-how-a-rs50000-nps-trick-can-cut-your-tax-bill-by-over-rs15000-493924-2025-09-14",
+   "views": "not shown (viral LinkedIn post picked up by Business Today)",
+   "hook": "Friend complained about tax, one NPS step saved Rs 15,600",
+   "format": "story + specific rupee saving",
+   "thumb_layout": "headline with rupee number"
+  },
+  {
+   "url": "https://www.businesstoday.in/personal-finance/tax/story/nps-and-tax-2026-this-hack-can-give-you-extra-rs50000-deduction-works-in-both-tax-regimes-520177-2026-03-11",
+   "views": "not shown",
+   "hook": "This hack can give you extra Rs 50,000 deduction, works in both tax regimes",
+   "format": "myth-buster / hack (works in new regime too)",
+   "thumb_layout": "headline with rupee number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgRSwMviFDy",
+   "views": "1.5M",
+   "hook": "PF walon ke liye badi khabar: 12 mahine ka intezaar ab sirf 2 mahine",
+   "format": "before vs after number",
+   "thumb_layout": "versus (12 vs 2)",
+   "note": "from this morning's vidIQ data, same salaried audience"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdYNQiIy1zJ",
+   "views": "1.2M",
+   "hook": "In-hand salary will drop by Rs 2,400",
+   "format": "specific rupee impact",
+   "thumb_layout": "big number",
+   "note": "from this morning's vidIQ data"
+  }
+ ],
+ "chosen_pattern": "Myth vs Sach with a specific rupee saving and a before-vs-after VERSUS cover (tax bina NPS vs NPS ke saath)",
+ "why": "NPS search results that got picked up widely all lead with one exact rupee saving (15,600) and the 'works in new regime too' surprise; the morning vidIQ data shows before-vs-after number covers getting 1.2-1.5M views with salaried Indians. Morning angle was 'Galti', so tonight uses 'Myth vs Sach'. View counts for NPS-specific reels were not visible in search results."
+}

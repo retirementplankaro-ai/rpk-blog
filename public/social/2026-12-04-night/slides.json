@@ -1,0 +1,105 @@
+{
+"angle": "Myth vs Sach",
+"slides": [
+{
+"type": "hook",
+"kicker": "New regime wale dhyan do",
+"title": "New regime mein bhi NPS se ₹13,104 bachat",
+"highlight": "₹13,104 bachat",
+"number": "Tax ₹97,500 se ₹84,396",
+"number_label": "₹15 lakh CTC, employer NPS 14% ke saath"
+},
+{
+"type": "list",
+"title": "Myth: new regime mein NPS bekaar hai",
+"items": [
+"Apne ₹50,000 NPS par deduction nahi",
+"80C bhi nahi",
+"Isliye log NPS chhod dete hain",
+"Par ek darwaza abhi bhi khula hai..."
+]
+},
+{
+"type": "stat",
+"label": "Sach: company ka NPS tax-free hai",
+"value": "Basic ka 14%",
+"caption": "New regime mein bhi. Hisaab agli slide par."
+},
+{
+"type": "compare",
+"title": "₹15 lakh CTC, new regime",
+"left": {
+"name": "Employer NPS ke saath",
+"value": "₹84,396",
+"points": [
+"Saal ka tax"
+]
+},
+"right": {
+"name": "Bina NPS",
+"value": "₹97,500",
+"points": [
+"Saal ka tax"
+]
+},
+"winner": "left",
+"note": "Fark ₹13,104. Salary badi ho to?"
+},
+{
+"type": "bars",
+"title": "Employer NPS se saal ki tax bachat",
+"unit": "₹",
+"items": [
+[
+"₹15 L CTC",
+13104
+],
+[
+"₹20 L CTC",
+23296
+],
+[
+"₹25 L CTC",
+37700
+]
+],
+"labels": {
+"₹15 L CTC": "₹13,104",
+"₹20 L CTC": "₹23,296",
+"₹25 L CTC": "₹37,700"
+},
+"caption": "Basic 40% maan kar. Old regime wale?"
+},
+{
+"type": "stat",
+"label": "Old regime: NPS mein extra ₹50,000",
+"value": "₹15,600",
+"caption": "30% slab ki bachat. 20% slab par ₹10,400. Par ek twist hai..."
+},
+{
+"type": "list",
+"title": "Twist: ye paisa 60 tak lock",
+"items": [
+"In-hand thoda kam hoga",
+"₹84,000 saal, 25 saal, 10% maan kar",
+"Lagbhag ₹90.9 lakh ban sakta hai",
+"Return guarantee nahi hai"
+]
+},
+{
+"type": "list",
+"title": "Aaj hi ye 3 kaam karo",
+"items": [
+"HR se poocho: corporate NPS milta hai?",
+"Old regime ho to 31 March se pehle ₹50,000 Tier-I mein",
+"Form 16 mein deduction check karo"
+]
+},
+{
+"type": "cta",
+"title": "Ye post us dost ko bhejo jo kehta hai new regime mein NPS bekaar hai",
+"tool": "Free NPS Calculator",
+"url": "retirementplankaro.com"
+}
+]
+}
