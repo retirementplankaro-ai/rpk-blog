@@ -1,0 +1,122 @@
+{
+ "angle": "Do log, ek salary",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "₹12,500 mahina bachate ho?",
+   "title": "25 saal baad NPS ₹52 lakh zyada?",
+   "highlight": "₹52 lakh zyada",
+   "number": "₹1.03 Cr vs ₹1.55 Cr",
+   "number_label": "PPF (7.1%) vs NPS (10% par)"
+  },
+  {
+   "type": "compare",
+   "title": "Do dost, ek salary",
+   "left": {
+    "name": "Rahul: PPF",
+    "value": "₹1.03 Cr",
+    "points": [
+     "7.1% sarkari rate",
+     "Poora tax-free"
+    ]
+   },
+   "right": {
+    "name": "Amit: NPS",
+    "value": "₹1.55 Cr",
+    "points": [
+     "10% maan kar",
+     "Guarantee nahi"
+    ]
+   },
+   "winner": "right",
+   "note": "Dono ₹12,500 mahina, 25 saal. Par kahani yahan khatam nahi..."
+  },
+  {
+   "type": "bars",
+   "title": "NPS 10% na de to?",
+   "unit": "",
+   "items": [
+    [
+     "PPF 7.1%",
+     103
+    ],
+    [
+     "NPS 8%",
+     114
+    ],
+    [
+     "NPS 10%",
+     155
+    ]
+   ],
+   "caption": "25 saal baad. 8% par fark sirf ₹11 lakh. Aur ek twist baaki hai...",
+   "labels": {
+    "PPF 7.1%": "₹1.03 Cr",
+    "NPS 8%": "₹1.14 Cr",
+    "NPS 10%": "₹1.55 Cr"
+   }
+  },
+  {
+   "type": "stat",
+   "label": "60 par NPS ka twist",
+   "value": "20% lock",
+   "caption": "₹1.55 Cr mein se ₹31 lakh annuity mein. Haath mein ₹1.24 Cr",
+   "bars": [
+    [
+     "Haath mein",
+     124
+    ],
+    [
+     "Annuity",
+     31
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "8% par haath mein kitna?",
+   "left": {
+    "name": "PPF",
+    "value": "₹1.03 Cr",
+    "points": [
+     "Ek saath, tax-free"
+    ]
+   },
+   "right": {
+    "name": "NPS 8%",
+    "value": "₹91.5 L",
+    "points": [
+     "+ ₹11,400 mahina pension"
+    ]
+   },
+   "winner": "left",
+   "note": "6% annuity rate maan kar. To phir NPS kyun?"
+  },
+  {
+   "type": "list",
+   "title": "NPS ka asli faayda",
+   "items": [
+    "Old regime: extra ₹50,000 deduction",
+    "30% slab: ₹15,600 tax bachat",
+    "Lambe samay mein equity growth",
+    "Par 60 tak lock, beech mein sirf 25%"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "To kya karein?",
+   "items": [
+    "20+ saal baaki: NPS ka hissa rakho",
+    "Pakka paisa chahiye: PPF",
+    "Sabse behtar: dono",
+    "Jaise ₹7,500 PPF + ₹5,000 NPS"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo sirf PPF mein paisa daalta hai",
+   "tool": "Free NPS Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

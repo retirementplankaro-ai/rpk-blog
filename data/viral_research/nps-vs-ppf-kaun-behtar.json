@@ -1,0 +1,44 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: 'NPS vs PPF which is better for retirement' (India, en/hi, since 2026-06-05, sort outlier_score, 8 results)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dfo2qAgS9AC",
+   "views": "5.3M",
+   "hook": "SIP vs LIC, two people compare the same monthly money",
+   "format": "X vs Y (do log, ek paisa)",
+   "thumb_layout": "versus split (SIP | LIC header)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfPXVTlEuup",
+   "views": "2.7M",
+   "hook": "SIP karte ho?",
+   "format": "question to the saver",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DezNF56ReaE",
+   "views": "2.6M",
+   "hook": "6 Government Schemes Better than FD",
+   "format": "govt scheme vs FD, list",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdQSA9KSs13",
+   "views": "457K",
+   "hook": "PPF 12500 per month to 39.44 lakh",
+   "format": "shock number, ₹12,500 mahina",
+   "thumb_layout": "big number table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgQI5uaSf2F",
+   "views": "451K",
+   "hook": "National Pension Yojana: ₹1,000 se ₹2 crore",
+   "format": "shock number, NPS table",
+   "thumb_layout": "big number"
+  }
+ ],
+ "chosen_pattern": "X vs Y with the same monthly amount (SIP vs LIC 5.3M) + the ₹12,500/month PPF number hook (457K). Versus split cover: PPF ₹1.03 Cr vs NPS ₹1.55 Cr.",
+ "why": "Versus split was the top outlier (544x median) and the ₹12,500 PPF reel shows this exact amount pulls savers. Angle 'Do log, ek salary' was not used in the last 2 posts (Galti, Myth vs Sach)."
+}
