@@ -1,0 +1,25 @@
+{
+ "queries": [
+  "vidIQ balance: 124 credits, resets 2027-01-03 (29 days). Evening rule 124-5 < 5x29, so no paid vidIQ search; WebSearch fallback used",
+  "WebSearch extended: PPF vs SIP shorts reel hindi views 2026",
+  "WebSearch extended: \"PPF vs SIP\" youtube shorts warikoo / Rachana Ranade / Invest Aaj For Kal / Pranjal Kamra",
+  "WebSearch extended: PPF vs SIP 15 years viral finance reel india instagram",
+  "vidiq_get_images (free) on 5 top YouTube results to read their thumbnail layouts"
+ ],
+ "top": [
+  {"url":"https://www.instagram.com/reel/Dfo2qAgS9AC","views":"5.3M (vidIQ outlier data, this morning's research)","hook":"SIP vs LIC, two options compared for the same monthly money","format":"X vs Y","thumb_layout":"versus split"},
+  {"url":"https://www.instagram.com/reel/DfPXVTlEuup","views":"2.7M (vidIQ outlier data, this morning's research)","hook":"SIP karte ho?","format":"question to the saver","thumb_layout":"question"},
+  {"url":"https://www.youtube.com/watch?v=qiAgBJkB6wE","views":"not visible (YouTube bot page)","hook":"SIP vs PPF: 15 saal baad kaun banayega crorepati?","format":"X vs Y + question","thumb_layout":"question headline over versus split"},
+  {"url":"https://www.youtube.com/watch?v=0EaSxNWfGyc","views":"not visible","hook":"PPF vs SIP: sirf ₹2000 mahine par kahan zyada fund? (TV9 Bharatvarsh)","format":"Sirf X rupaye se + question","thumb_layout":"rupee number top + versus + question bottom"},
+  {"url":"https://www.youtube.com/shorts/1ZKSmXPynaI","views":"not visible","hook":"SIP vs PPF mein kisme hai zyada fayda?","format":"question","thumb_layout":"question band over face"}
+ ],
+ "chosen_pattern":"Question + answer number ('kisme zyada?' with the rupee answer stamped), story told as Myth vs Sach",
+ "why":"Every top PPF vs SIP video frames it as a question ('kaun zyada dega / kisme zyada fayda?') with a rupee amount. Versus layout was used this morning, so the question layout carries the same hook with our own computed answer (₹15 lakh) and the twist most videos skip: after tax at 8% return PPF wins.",
+ "cover_check": {
+  "who_is_it_for":"Jo ₹10,000 mahina bachata hai aur PPF ya SIP mein confuse hai (headline line 1)",
+  "lose_or_gain_rupees":"₹15 lakh zyada (SIP 12% par), ya 8% par PPF aage",
+  "every_number_labelled":"Yes: ₹15 lakh = 'Fark', ₹47.6 L = SIP, ₹32.5 L = PPF, 12% and 8% marked as SIP return",
+  "readable_at_phone_grid":"Yes: headline and ₹15 lakh large, two colours only",
+  "result":"pass"
+ }
+}

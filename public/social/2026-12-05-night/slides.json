@@ -1,0 +1,13 @@
+{
+ "angle": "Myth vs Sach",
+ "slides": [
+  {"type":"hook","kicker":"₹10,000 mahina bachate ho?","title":"15 saal: PPF ya SIP, kisme ₹15 lakh zyada?","highlight":"₹15 lakh zyada","number":"₹47.6 L vs ₹32.5 L","number_label":"SIP (12%) vs PPF (7.1%)"},
+  {"type":"list","title":"Myth: SIP hamesha PPF se zyada deta hai","items":["Sab yahi bolte hain","Par SIP ka return pakka nahi","Aaj hisaab se check karte hain..."]},
+  {"type":"stat","label":"PPF: ₹10,000 mahina x 15 saal","value":"₹32.5 lakh","caption":"Daala ₹18 lakh. Poora tax-free, sarkar ki guarantee","bars":[["Aapka paisa",18],["Byaaj",14.5]]},
+  {"type":"bars","title":"SIP: return par sab tika hai","unit":"","items":[["SIP 8%",34.0],["SIP 10%",40.2],["SIP 12%",47.6]],"labels":{"SIP 8%":"₹34.0 L","SIP 10%":"₹40.2 L","SIP 12%":"₹47.6 L"},"caption":"Same ₹18 lakh, 15 saal. Par abhi tax baaki hai..."},
+  {"type":"compare","title":"Tax ke baad, 12% par","left":{"name":"PPF","value":"₹32.5 L","points":["Tax zero"]},"right":{"name":"SIP","value":"₹44.1 L","points":["LTCG ₹3.5 L kata"]},"winner":"right","note":"SIP ₹11.5 lakh aage. Par agar market sirf 8% de to?"},
+  {"type":"compare","title":"Sach: 8% par kaun jeeta?","left":{"name":"PPF","value":"₹32.5 L","points":["Pakka 7.1%"]},"right":{"name":"SIP","value":"₹32.1 L","points":["Tax ke baad"]},"winner":"left","note":"PPF ₹41,000 aage. To fir kya karein?"},
+  {"type":"list","title":"Samajhdaar raasta: dono","items":["15+ saal ka paisa: SIP","Pakka paisa: PPF","Jaise ₹4,000 PPF + ₹6,000 SIP"]},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo kehta hai SIP hamesha jeetta hai","tool":"Free PPF Calculator","url":"retirementplankaro.com"}
+ ]
+}
