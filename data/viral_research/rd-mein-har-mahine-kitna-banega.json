@@ -1,0 +1,49 @@
+{
+ "queries": [
+  "vidIQ skipped: 37 credits, 28 days to reset on 3 Jan; evening rule needs 140+, kept for morning runs",
+  "WebSearch: rd calculator shorts 5000 RD kitna banega viral reel hindi",
+  "WebSearch: recurring deposit vs SIP viral finance shorts india views",
+  "WebSearch: post office RD 5000 monthly youtube shorts views",
+  "WebSearch: RD Labour Law Advisor / Finance With Sharan / warikoo recurring deposit reel views",
+  "Reused vidIQ Instagram outliers from today's morning research (data/viral_research/fd-vs-sip-kya-chunein.json)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "monthly amount + shock maturity number",
+   "thumb_layout": "question / big number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc-fajEJmCu",
+   "views": "4.5M (262.7x median)",
+   "hook": "SIP vs FD",
+   "format": "X vs Y table",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YfsY4KXdsv4",
+   "views": "22,008",
+   "hook": "₹5000 jama karne par 5 saal mein milenge 3,56,000",
+   "format": "monthly amount + maturity number in title",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/post-office/post-office-rd-calculator-maturity-amount-2000-3000-5000-deposit-interest-rate-215875",
+   "views": "n/a (news article, repeated format)",
+   "hook": "₹2000, ₹3000 ya ₹5000 jama karne par 5 saal baad kitne milenge",
+   "format": "amount ladder",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "Monthly amount + shock maturity number first (₹5,000 mahina se ₹X), then the twist (tax on byaaj, 10 saal par 4.5 guna byaaj)",
+ "why": "Every RD piece that travels leads with 'har mahine ₹5000 se kitna milega' and the maturity number; the biggest related reel (3.4M) is the same 'monthly amount to big number' hook. Last 2 covers used question and list, so big_number layout. Angle 'Sirf X rupaye se' (morning used 'Galti jo 90% log karte hain').",
+ "youtube_outliers": "Skipped: vidIQ credits kept for morning runs.",
+ "cover_check": {
+  "who": "RD karne wale (tag: RD karte ho?)",
+  "gain_or_loss": "₹5,000 mahina RD 5 saal baad ₹3.57 lakh; byaaj ₹56,830, 30% slab tax ke baad sirf ₹39,100",
+  "every_number_labelled": "yes: ₹5,000 mahina, 5 saal, ₹3.57 lakh maturity, ₹56,830 = 5 saal ka byaaj 6.7% par, ₹39,100 = tax ke baad",
+  "readable_at_grid_size": "yes, headline aur yellow number bade font mein, navy theme (last 2 posts: news_red, white_red)"
+ }
+}
