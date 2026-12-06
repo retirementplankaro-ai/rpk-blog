@@ -1,0 +1,51 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: FD vs SIP which is better, fixed deposit vs mutual fund SIP returns comparison (India, en+hi, since 2026-06-06, sort outlier_score)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dc-fajEJmCu",
+   "views": "4.5M (262.7x median)",
+   "hook": "SIP vs FD",
+   "format": "X vs Y table, rows fill one by one across amounts",
+   "thumb_layout": "list (table on screen with two columns)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dfo2qAgS9AC",
+   "views": "5.3M (545x median)",
+   "hook": "SIP vs LIC split header",
+   "format": "X vs Y debate",
+   "thumb_layout": "versus split"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "shock number question",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgaA7cPxxo3",
+   "views": "489.6K (338x median)",
+   "hook": "How to use FDs like a millionaire",
+   "format": "FD tips + truth reveal",
+   "thumb_layout": "big text headline"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdZ5lpAR2WE",
+   "views": "440.2K (249x median)",
+   "hook": "If you have Rs.1.5 crore in a fixed deposit at 7%, you can earn",
+   "format": "shock number, static text",
+   "thumb_layout": "big_number text"
+  }
+ ],
+ "chosen_pattern": "SIP vs FD comparison table (rows: what you get), with the twist most people miss: FD after tax and inflation",
+ "why": "The biggest FD-vs-SIP reel (4.5M) is a simple side-by-side table of outcomes. Versus and question layouts were used in the last 2 posts, so the table pattern maps to the 'list' layout. Angle: Galti jo 90% log karte hain (only counting FD's pre-tax rate), not used in the last 2 posts.",
+ "youtube_outliers": "Skipped: only 37 vidIQ credits left until 3 Jan, morning runs need them.",
+ "cover_check": {
+  "who": "FD mein paisa rakhne wale (tag: FD mein paisa rakhte ho?)",
+  "gain_or_loss": "₹1 lakh FD 10 saal baad tax ke baad sirf ₹1.57 L, mehngai ke liye ₹1.63 L chahiye, fund 10% par ₹2.55 L",
+  "every_number_labelled": "yes, har row ka label hai",
+  "readable_at_grid_size": "yes, headline aur red row bade font mein"
+ }
+}

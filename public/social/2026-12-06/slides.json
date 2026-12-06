@@ -1,0 +1,10 @@
+{"angle":"Galti jo 90% log karte hain","slides":[
+{"type":"hook","kicker":"FD mein paisa rakhte ho?","title":"FD ka ₹1 lakh, 10 saal baad sirf ₹1.57 L","highlight":"sirf ₹1.57 L","number":"₹1.57 lakh","number_label":"30% slab, tax ke baad"},
+{"type":"stat","label":"₹1 lakh FD, 6.5%, 10 saal","value":"₹1.91 lakh","caption":"Bank yahi dikhata hai. Par ye poora aapka nahi..."},
+{"type":"bars","title":"Tax ke baad haath mein kitna?","unit":"₹","items":[["Tax se pehle",191000],["20% slab",167000],["30% slab",157000]],"caption":"Byaaj har saal salary mein judta hai. Asli jhatka agle slide par"},
+{"type":"stat","label":"5% mehngai, 10 saal baad","value":"₹1.63 lakh","caption":"Itna chahiye sirf aaj ki kharid-shakti bachane ko. FD ne diye ₹1.57 L","bars":[["FD (30% slab)",157],["Mehngai barabar",163]]},
+{"type":"compare","title":"Wahi ₹1 lakh, 10 saal","left":{"name":"FD 6.5%","value":"₹1.57 L","points":["Pakka","30% slab tax ke baad"]},"right":{"name":"Fund 10%","value":"₹2.55 L","points":["Pakka nahi","LTCG tax ke baad"]},"winner":"right","note":"Fund ka return sirf anumaan hai"},
+{"type":"stat","label":"10 saal mein tax kitna gaya?","value":"₹25,600","caption":"FD byaaj par tax. Fund par sirf ₹4,500, kyunki ₹1.25 L tak munafa tax-free","bars":[["FD tax",25600],["Fund tax",4500]]},
+{"type":"list","title":"To FD kab theek hai?","items":["Paisa 3 saal ke andar chahiye","Emergency fund","Senior citizen ki pakki income","7+ saal ka paisa: bada hissa SIP mein"]},
+{"type":"cta","title":"Ye post us dost ko bhejo jiska saara paisa FD mein hai","tool":"Free FD Calculator","url":"retirementplankaro.com"}
+]}

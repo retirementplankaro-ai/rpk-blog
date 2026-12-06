@@ -1,0 +1,27 @@
+{
+ "slug": "fd-vs-sip-kya-chunein",
+ "layout": "list",
+ "theme": "white_red",
+ "tag": "FD mein paisa rakhte ho?",
+ "headline": "FD ka ₹1 lakh, 10 saal baad *sirf ₹1.57 L*",
+ "items": [
+  [
+   "FD 6.5% (tax se pehle)",
+   "₹1.91 L"
+  ],
+  [
+   "FD, 30% slab tax ke baad",
+   "₹1.57 L"
+  ],
+  [
+   "Mehngai barabar karne ko",
+   "₹1.63 L"
+  ],
+  [
+   "Fund 10% (tax ke baad)",
+   "₹2.55 L"
+  ]
+ ],
+ "sub": "Fund ka return pakka nahi. Ye sirf anumaan hai",
+ "_theme_used": "white_red"
+}
