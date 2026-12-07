@@ -1,0 +1,58 @@
+{
+ "keyword": "home loan eligibility calculator",
+ "date": "2026-12-07",
+ "source": "Google search fallback (vidIQ: 32 credits, evening rule needs 135+ for 27 days left) + vidIQ Instagram outliers for home loan saved this morning in data/viral_research/30-lakh-home-loan-emi-kitni.json",
+ "queries": [
+  "salary par kitna home loan milega shorts",
+  "home loan eligibility salary reel hindi instagram viral",
+  "how much home loan on 50000 salary viral finance shorts india (warikoo, labour law advisor, finance with sharan)",
+  "home loan interest rate December 2026 SBI repo rate"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dewb2-rv3z9",
+   "views": "17.2M (421.5x median, vidIQ 7 Dec)",
+   "hook": "Amir log EMI kaise bharte hai",
+   "format": "list / steps sheet",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgcP3f2xlQD",
+   "views": "11.4M (565.7x median, vidIQ 7 Dec)",
+   "hook": "₹33 lakh ka flat, EMI jaankar udd jaayenge hosh",
+   "format": "shock number news",
+   "thumb_layout": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kOyUJoko_ho",
+   "views": "not visible (bot page)",
+   "hook": "₹25K, ₹30K, ₹35K & ₹40K salary par SBI se kitna home loan milega 2026",
+   "format": "salary ladder: reader finds own row",
+   "thumb_layout": "list (salary rows)"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/_aYw-sLeykw",
+   "views": "not visible",
+   "hook": "₹30,000 salary? Kitna home loan milega",
+   "format": "question + answer number",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.priyankapersonalfinance.com/hi/blog/home-loan-eligibility-on-salary",
+   "views": "n/a (article ranking on Google)",
+   "hook": "Meri salary par kitna home loan mil sakta hai (₹30K se ₹1L)",
+   "format": "salary table",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Salary ladder list (₹30K / ₹50K / ₹75K / ₹1L rows), find-your-row, plus a twist number (car EMI cuts ₹11.5 lakh)",
+ "angle": "Umar ke hisaab se (salary ke hisaab se variant)",
+ "why": "Top home-loan reel this week (17.2M) uses a list layout; salary-ladder titles dominate search results for this keyword; people tag friends with the same salary. Layout 'list' was not used in the last 2 posts (strike, big_number). Morning angle was Do log ek salary, so this is different.",
+ "cover_check": {
+  "who": "Ghar lena chahne wale salaried log (tag: Ghar lena hai?), har salary row ke liye",
+  "gain_loss_rupees": "₹50,000 salary par ₹28.8 lakh loan; har salary ka loan amount rupees mein",
+  "every_number_labelled": "Haan: har loan amount ke saath salary label, sub line mein in-hand, 8.5%, 20 saal",
+  "readable_phone_grid": "Haan: headline aur 4 rows bade bold font mein, checked at 270px",
+  "result": "pass"
+ }
+}

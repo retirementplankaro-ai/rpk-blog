@@ -1,0 +1,135 @@
+{
+"angle": "Umar ke hisaab se (salary ke hisaab se)",
+"slides": [
+{
+"type": "hook",
+"kicker": "Ghar lena hai?",
+"title": "₹50,000 salary par ₹28.8 lakh home loan",
+"highlight": "₹28.8 lakh",
+"number": "₹28.8 lakh",
+"number_label": "In-hand ₹50,000, 8.5%, 20 saal"
+},
+{
+"type": "stat",
+"label": "Bank ka formula",
+"value": "50%",
+"caption": "In-hand salary ka 50% tak EMI. Par ye 50% kitna loan banta hai?"
+},
+{
+"type": "stat",
+"label": "8.5%, 20 saal par",
+"value": "₹868",
+"caption": "Har ₹1 lakh loan ki EMI. Ab apni row dhoondo..."
+},
+{
+"type": "bars",
+"title": "Salary ke hisaab se loan",
+"unit": "₹",
+"items": [
+[
+"₹30,000 salary",
+1730000
+],
+[
+"₹50,000 salary",
+2880000
+],
+[
+"₹75,000 salary",
+4320000
+],
+[
+"₹1 lakh salary",
+5760000
+]
+],
+"caption": "Par ek cheez ye sab bigaad deti hai...",
+"labels": {
+"₹30,000 salary": "₹17.3 lakh",
+"₹50,000 salary": "₹28.8 lakh",
+"₹75,000 salary": "₹43.2 lakh",
+"₹1 lakh salary": "₹57.6 lakh"
+}
+},
+{
+"type": "compare",
+"title": "₹50,000 salary, ek car EMI",
+"left": {
+"name": "Koi loan nahi",
+"value": "₹28.8 L",
+"points": [
+"EMI ₹25,000"
+]
+},
+"right": {
+"name": "₹10k car EMI",
+"value": "₹17.3 L",
+"points": [
+"Bache sirf ₹15,000"
+]
+},
+"winner": "left",
+"note": "₹11.5 lakh kam. Aur rate bhi badh raha hai..."
+},
+{
+"type": "bars",
+"title": "Repo 6%: rate badha to",
+"unit": "₹",
+"items": [
+[
+"8% par",
+2990000
+],
+[
+"8.5% par",
+2880000
+],
+[
+"9% par",
+2780000
+]
+],
+"caption": "₹50,000 salary, 20 saal. To loan badhaayein kaise?",
+"labels": {
+"8% par": "₹29.9 lakh",
+"8.5% par": "₹28.8 lakh",
+"9% par": "₹27.8 lakh"
+}
+},
+{
+"type": "compare",
+"title": "Joint loan ka fayda",
+"left": {
+"name": "Akele",
+"value": "₹28.8 L",
+"points": [
+"₹50,000 salary"
+]
+},
+"right": {
+"name": "Pati + patni",
+"value": "₹51.9 L",
+"points": [
+"₹50k + ₹40k"
+]
+},
+"winner": "right",
+"note": "8.5%, 20 saal, EMI 50%"
+},
+{
+"type": "list",
+"title": "Ghar dekhne se pehle 3 kaam",
+"items": [
+"Chhote loan band karo",
+"CIBIL 750+ rakho",
+"Down payment 10-20% jodo"
+]
+},
+{
+"type": "cta",
+"title": "Ye post us dost ko bhejo jo ghar lene ka soch raha hai",
+"tool": "Free Home Loan Eligibility Calculator",
+"url": "retirementplankaro.com"
+}
+]
+}
