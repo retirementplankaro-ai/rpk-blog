@@ -1,0 +1,42 @@
+{
+ "keyword": "home loan emi calculator",
+ "date": "2026-12-07",
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dewb2-rv3z9",
+   "views": "17.2M (421.5x median)",
+   "hook": "Amir log EMI kaise bharte hai",
+   "format": "rich vs poor / smart EMI strategy explained on a printed infographic",
+   "thumb_layout": "list (title + steps sheet)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgcP3f2xlQD",
+   "views": "11.4M (565.7x median)",
+   "hook": "₹33 lakh ka flat, EMI jaankar udd jaayenge hosh",
+   "format": "shock number news",
+   "thumb_layout": "news (red band headline + number)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfmfyPLhJQS",
+   "views": "4.5M (510x median)",
+   "hook": "Amir log EMI kaise bharte hai",
+   "format": "smart EMI strategy",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DeCXjzXTFtj",
+   "views": "2.1M (725.1x median)",
+   "hook": "Banks won't tell you! This home loan trick: 25 years se 10 years",
+   "format": "secret trick, status quo vs improved (tenure struck down)",
+   "thumb_layout": "strike (25 YEARS to 10 YEARS, then 3 methods)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DejmOkgSOdk",
+   "views": "393.6K (302.2x median)",
+   "hook": "Banks will hate you: 25 years se 10 years",
+   "format": "tenure cut with EMI step-up / extra EMI",
+   "thumb_layout": "strike (pen crosses out 25 years, writes 10 years)"
+  }
+ ],
+ "chosen_pattern": "Tenure strike (20 saal se 12 saal) + Do log ek loan (Rahul sirf EMI vs Amit EMI har saal 5% badhata hai), with the repo-6% news as the twist"
+}

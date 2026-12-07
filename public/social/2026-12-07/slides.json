@@ -1,0 +1,10 @@
+{"angle":"Do log, ek salary","slides":[
+{"type":"hook","kicker":"Home loan wale dhyan do","title":"₹30 lakh loan, ₹11.7 lakh byaaj bachao","highlight":"₹11.7 lakh","number":"12 saal","number_label":"20 saal ka loan, sirf EMI 5% badha kar"},
+{"type":"stat","label":"₹30 lakh, 8.5%, 20 saal","value":"₹26,035","caption":"Ye EMI hai. Par 20 saal mein bank ko kitna dete ho?"},
+{"type":"stat","label":"20 saal mein kul chukaaya","value":"₹62.5 lakh","caption":"₹32.5 lakh sirf byaaj. Aur ab ek nayi khabar...","bars":[["Loan",30],["Byaaj",32.5]]},
+{"type":"compare","title":"Repo 6%: rate 8% se 8.5%","left":{"name":"EMI badhe","value":"+₹941","points":["Har mahine"]},"right":{"name":"EMI wahi","value":"+2 saal","points":["Byaaj ₹4.2 L zyada"]},"winner":"left","note":"Bank aksar chupke se tenure badhata hai. Ab do log dekho..."},
+{"type":"compare","title":"Rahul vs Amit, same loan","left":{"name":"Rahul","value":"₹32.5 L","points":["Sirf EMI","20 saal"]},"right":{"name":"Amit","value":"₹20.8 L","points":["EMI har saal +5%","12 saal 3 mahine"]},"winner":"right","note":"Byaaj ka fark ₹11.7 lakh. Aur bhi tarike hain..."},
+{"type":"bars","title":"Kitna byaaj bachega?","unit":"₹","items":[["1 extra EMI har saal",617484],["EMI har saal 5% badhao",1171027],["EMI har saal 10% badhao",1573698]],"caption":"₹30 lakh, 8.5%, 20 saal ka loan"},
+{"type":"list","title":"Aaj hi 3 kaam karo","items":["Bank app mein tenure check karo","Prepay par likho: tenure kam karo","Salary badhe, EMI bhi badhao"]},
+{"type":"cta","title":"Ye post us dost ko bhejo jiska home loan chal raha hai","tool":"Free Loan EMI Calculator","url":"retirementplankaro.com"}
+]}
