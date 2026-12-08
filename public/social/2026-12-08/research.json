@@ -1,0 +1,56 @@
+{
+ "keyword": "inflation calculator india",
+ "date": "2026-12-08",
+ "source": "vidIQ vidiq_instagram_tiktok_outlier_search (Instagram, en/hi, after 2026-06-08, sort outlier_score), 5 credits; balance 32 before, 27 after",
+ "queries": [
+  "inflation: aaj ke 1 lakh rupaye ki value 20 saal baad kitni hogi, mehngai se paisa ki value ghatna"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DfKT4djTyk8",
+   "views": "3.4M (447x median)",
+   "hook": "₹5,00,000 of gold in 1986 vs 2026",
+   "format": "then vs now side-by-side (inflation shown visually)",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "X vs Y, reveal final totals",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfylUeQShII",
+   "views": "505K (140x median)",
+   "hook": "Papa ne ₹1 lakh FD mein daala",
+   "format": "myth vs sach: FD hit by tax + inflation",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DehLXsEu8Z0",
+   "views": "496K (328x median)",
+   "hook": "Current value of 10 Lakhs invested just 5 years ago",
+   "format": "value then vs now across options",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdrEOYUPXSi",
+   "views": "4.2M (1317x median)",
+   "hook": "People think ₹2 lakh a month means you've made it",
+   "format": "contrarian myth + breakdown",
+   "thumb_layout": "question"
+  }
+ ],
+ "chosen_pattern": "Then vs now VERSUS split (Aaj ₹1,00,000 vs 20 saal baad ₹31,180) + 'Papa ki FD' myth-buster twist (₹2.6 lakh in account = ₹81,169 real)",
+ "angle": "Myth vs Sach",
+ "why": "Top inflation reel (3.4M) and a 1.4M outlier both use a side-by-side then-vs-now / X-vs-Y frame; the FD myth reel (505K) gives the twist. Layout versus not used in last 2 posts (list, strike); angle Myth vs Sach not used in last 2 posts (Do log ek salary, Umar/salary ke hisaab se).",
+ "cover_check": {
+  "who": "Jinka paisa FD, savings ya ghar mein pada hai (tag: Paisa FD ya ghar mein?)",
+  "gain_loss_rupees": "Aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180, yaani ₹68,820 ki taakat ghati",
+  "every_number_labelled": "Haan: ₹1,00,000 = Aaj, ₹31,180 = 20 saal baad, sub line: 6% mehngai par, aaj ki keemat mein",
+  "readable_phone_grid": "Haan: headline aur dono boxes bade bold font, contact sheet 360px par padhne layak",
+  "video_mid_frame": "Checked at 11 s (FD ka sach slide), header readable",
+  "result": "pass"
+ }
+}

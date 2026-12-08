@@ -1,0 +1,98 @@
+{
+ "angle": "Myth vs Sach",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Paisa FD ya ghar mein?",
+   "title": "Aaj ke ₹1 lakh ki value sirf ₹31,180",
+   "highlight": "₹31,180",
+   "number": "20 saal baad",
+   "number_label": "6% mehngai par"
+  },
+  {
+   "type": "stat",
+   "label": "Myth: paisa pada hai, to safe hai",
+   "value": "₹1 lakh",
+   "caption": "Note wahi rahega. Par usse kitna saaman aayega?"
+  },
+  {
+   "type": "bars",
+   "title": "₹1 lakh ki taakat, 6% mehngai",
+   "unit": "₹",
+   "items": [
+    [
+     "Aaj",
+     100000
+    ],
+    [
+     "10 saal",
+     55839
+    ],
+    [
+     "20 saal",
+     31180
+    ],
+    [
+     "30 saal",
+     17411
+    ]
+   ],
+   "caption": "12 saal mein hi aadhi. Par FD wale bach gaye?"
+  },
+  {
+   "type": "stat",
+   "label": "Papa ki FD: 7%, 20 saal",
+   "value": "₹2.60 lakh",
+   "caption": "30% slab, tax ke baad. Dekhne mein achha. Ab asli sach..."
+  },
+  {
+   "type": "compare",
+   "title": "FD ka sach",
+   "left": {
+    "name": "Account mein",
+    "value": "₹2.60 L",
+    "points": [
+     "20 saal baad",
+     "Dekhne mein bada"
+    ]
+   },
+   "right": {
+    "name": "Aaj ki value",
+    "value": "₹81,169",
+    "points": [
+     "6% mehngai ke baad",
+     "₹1 lakh se bhi kam"
+    ]
+   },
+   "winner": "none",
+   "note": "Paisa badha, taakat ₹18,831 ghati"
+  },
+  {
+   "type": "stat",
+   "label": "Mehngai abhi kitni hai?",
+   "value": "6.09%",
+   "caption": "October 2026 retail inflation. RBI ne repo 6% kiya. Aur ek kharcha isse bhi tez..."
+  },
+  {
+   "type": "stat",
+   "label": "Aaj ₹10 lakh ka course, 10% mehngai",
+   "value": "₹55.6 lakh",
+   "caption": "18 saal baad. Bachche ka goal aaj ke daam par mat banao"
+  },
+  {
+   "type": "list",
+   "title": "Mehngai se bachne ke 3 kadam",
+   "items": [
+    "Goal future rupaye mein likho",
+    "Lamba paisa mehngai se tez jagah",
+    "Har saal saving 10% badhao"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska saara paisa FD mein hai",
+   "tool": "Free Inflation Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
