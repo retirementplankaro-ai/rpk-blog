@@ -1,0 +1,28 @@
+{
+ "keyword": "asset allocation by age",
+ "date": "2026-12-08",
+ "source": "Google search fallback (vidIQ balance 2 credits, below the 5 needed for one search; resets 3 Jan 2027). View counts were not visible for the topic results, so the same-day vidIQ Instagram outliers from this morning's research (same niche and audience) were used as the view-backed pattern reference.",
+ "queries": [
+  "asset allocation by age shorts hindi equity debt gold 100 minus age",
+  "asset allocation umar ke hisaab se reel hindi instagram",
+  "asset allocation viral finance shorts india warikoo / Rachana Ranade / Pranjal Kamra / Finance With Sharan age rule",
+  "\"asset allocation\" youtube shorts hindi age 25 35 45 equity percentage views"
+ ],
+ "top": [
+  {"url": "https://www.instagram.com/reel/DghhLXtgHgX", "views": "1.4M (11262x median, vidIQ, 8 Dec morning research)", "hook": "2 people invested 50 lakh 15 years ago", "format": "Do log, X vs Y, reveal final totals", "thumb_layout": "versus"},
+  {"url": "https://www.instagram.com/reel/DfylUeQShII", "views": "505K (140x median, vidIQ, 8 Dec morning research)", "hook": "Papa ne ₹1 lakh FD mein daala", "format": "FD myth, one shock number", "thumb_layout": "big_number"},
+  {"url": "https://www.youtube.com/watch?v=9Hb18VclHx4", "views": "not visible (bot page)", "hook": "35 ki umar tak ye 5 assets bana lo", "format": "umar ke hisaab se + Rahul vs Deepak story + checklist", "thumb_layout": "question"},
+  {"url": "https://www.zeebiz.com/hindi/videos/jeb-jaroorat-zindagi/asset-allocation-guide-equity-debt-gold-investment-strategy-268361", "views": "not visible", "hook": "Asset Allocation: paisa kahan aur kitna lagayein?", "format": "question + equity/debt/gold split", "thumb_layout": "question"},
+  {"url": "https://www.arthshah.in/2026/08/nps-equity-allocation-by-age-2026.html", "views": "n/a (search result)", "hook": "25, 35, 45 aur 55 ki umar mein equity kitna rakhein?", "format": "umar ke hisaab se table", "thumb_layout": "list"}
+ ],
+ "chosen_pattern": "Age-targeted hook (35 saal ke ho?) + Do log ek bachat reveal (Rahul sab FD vs Amit umar ka mix) + one big labelled shock number on the cover",
+ "why": "Age-pinpointed hooks make people tag friends of the same age; the X vs Y reveal is the strongest view-backed pattern in today's niche data (1.4M). Cover layout big_number because versus and list were used in the last two posts.",
+ "angle": "Umar ke hisaab se (with a Do log twist)",
+ "cover_check": {
+  "who_is_it_for": "35 saal ke salaried log jinka paisa FD mein hai (tag: 35 SAAL KE HO?)",
+  "lose_or_gain_rupees": "₹43.7 lakh kam banega (sab FD ₹1.17 Cr vs umar ka mix ₹1.61 Cr)",
+  "every_number_labelled": "Yes: ₹43.7 lakh = ₹15,000 mahina, 35 se 60 tak ka fark; ₹1.17 Cr = sab FD; ₹1.61 Cr = umar ka mix",
+  "readable_at_phone_grid": "Yes: headline + giant yellow number on navy, checked cover.jpg, thumb_feed.jpg, yt.jpg and blog cover",
+  "video_mid_frame": "Checked frame at 11 s (100 minus umar bars): clean, readable"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "angle": "Umar ke hisaab se",
+ "slides": [
+  {"type":"hook","kicker":"35 saal ke ho?","title":"Sab paisa FD mein? ₹43.7 lakh kam banega","highlight":"₹43.7 lakh","number":"₹43.7 lakh","number_label":"₹15,000 mahina, 35 se 60 tak ka fark"},
+  {"type":"stat","label":"Rahul: ₹15,000 mahina, 35 se 60 tak, sab FD (7%)","value":"₹1.17 Cr","caption":"Jama kiye ₹45 lakh. Achha laga? Par uska dost Amit...","bars":[["Jama kiya",45],["Byaaj",72.5]]},
+  {"type":"compare","title":"Same bachat, alag mix","left":{"name":"Rahul: sab FD","value":"₹1.17 Cr","points":["Sirf 7%","Koi risk nahi"]},"right":{"name":"Amit: umar ka mix","value":"₹1.61 Cr","points":["100 minus umar","Har saal equity kam"]},"winner":"right","note":"Fark ₹43.7 lakh. Amit ka rule kya hai?"},
+  {"type":"bars","title":"Rule: 100 minus umar = equity %","unit":"","items":[["25 saal",75],["35 saal",65],["45 saal",55],["55 saal",45]],"caption":"Baaki debt (PF, PPF, FD). Aur gold?"},
+  {"type":"list","title":"Baaki paisa kahan?","items":["Debt: PF, PPF, FD, debt fund","Gold: sirf 5-10%","Pehle 6 mahine ka emergency fund","Par zyada equity bhi galti hai..."]},
+  {"type":"stat","label":"58 saal, ₹50 lakh corpus, 80% equity. Market 30% gira","value":"₹12 lakh","caption":"Ek jhatke mein gaye. 45% equity par sirf ₹6.75 lakh","bars":[["80% equity",12],["45% equity",6.75]]},
+  {"type":"list","title":"Saal mein ek baar, 10 minute","items":["Ek tareekh fix karo","Apna equity % nikaalo (PF debt hai)","5% se zyada fark? Wapas laao","Har saal equity 1% kam"]},
+  {"type":"cta","title":"Ye post us dost ko bhejo jiska sab paisa FD mein hai","tool":"Free Asset Allocation Planner","url":"retirementplankaro.com"}
+ ]
+}
