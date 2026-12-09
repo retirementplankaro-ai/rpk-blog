@@ -1,0 +1,131 @@
+{
+ "angle": "Do log, ek salary",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "SIP karte ho?",
+   "title": "Zyada risk liya, ₹18 lakh kam bana",
+   "highlight": "₹18 lakh",
+   "number": "₹45.2 lakh vs ₹63.1 lakh",
+   "number_label": "same ₹10,000 SIP, 20 saal"
+  },
+  {
+   "type": "compare",
+   "title": "Do dost, ek jaisi SIP",
+   "left": {
+    "name": "Rahul",
+    "value": "80% equity",
+    "points": [
+     "₹10,000 har mahine",
+     "20 saal"
+    ]
+   },
+   "right": {
+    "name": "Amit",
+    "value": "50% equity",
+    "points": [
+     "₹10,000 har mahine",
+     "20 saal"
+    ]
+   },
+   "note": "Rahul ko laga zyada risk = zyada paisa. Par 10ve saal..."
+  },
+  {
+   "type": "stat",
+   "label": "10ve saal market 35% gira",
+   "value": "₹18 L se ₹14.2 L",
+   "caption": "Rahul ka portfolio. Neend udd gayi. Usne kya kiya?",
+   "bars": [
+    [
+     "Crash se pehle",
+     18
+    ],
+    [
+     "Crash ke baad",
+     14.2
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Rahul ne saari equity bech di",
+   "items": [
+    "Baaki 10 saal sirf FD jaisi jagah",
+    "Market 2 saal mein wapas utha",
+    "Rahul bahar baitha raha"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "20 saal baad kiske paas kitna?",
+   "unit": "",
+   "items": [
+    [
+     "Rahul (80%, becha)",
+     45.2
+    ],
+    [
+     "Conservative (20%, tika)",
+     55.8
+    ],
+    [
+     "Amit (50%, tika)",
+     63.1
+    ],
+    [
+     "Rahul agar tikta",
+     70.2
+    ]
+   ],
+   "caption": "Jo tika, wo jeeta. Par tike kaise?",
+   "labels": {
+    "Rahul (80%, becha)": "₹45.2 lakh",
+    "Conservative (20%, tika)": "₹55.8 lakh",
+    "Amit (50%, tika)": "₹63.1 lakh",
+    "Rahul agar tikta": "₹70.2 lakh"
+   }
+  },
+  {
+   "type": "stat",
+   "label": "Risk profile = girawat kitni jhel sakte ho",
+   "value": "₹2.8 lakh",
+   "caption": "₹10 lakh par 80% equity ka ek bura saal. 50% par sirf ₹1.75 lakh"
+  },
+  {
+   "type": "list",
+   "title": "2 minute ka test: score jodo",
+   "items": [
+    "Umar 35 se kam? +3",
+    "Paisa 7+ saal baad chahiye? +3",
+    "6 mahine ka emergency fund? +3",
+    "30% girawat mein SIP chalu? +3",
+    "Naukri pakki? +3"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Aapka score kya kehta hai?",
+   "left": {
+    "name": "5-8",
+    "value": "20-30%",
+    "points": [
+     "Conservative"
+    ]
+   },
+   "right": {
+    "name": "13-15",
+    "value": "70-80%",
+    "points": [
+     "Aggressive"
+    ]
+   },
+   "note": "9-12 = moderate, 40-60% equity. Andaaza hai, guarantee nahi"
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo crash mein SIP rok deta hai",
+   "tool": "Free Risk Profile Test",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

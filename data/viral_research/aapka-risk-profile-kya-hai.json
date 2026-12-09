@@ -1,0 +1,51 @@
+{
+ "keyword": "risk profile test",
+ "date": "2026-12-09",
+ "source": "WebSearch fallback (vidIQ balance 2 credits, below the 5 needed; resets 3 Jan 2027). Topic searches showed no view counts, so the view-backed vidIQ Instagram outliers from the 8 Dec research (same niche and audience) are the pattern reference.",
+ "queries": [
+  "risk profile test reel hindi aggressive conservative investor",
+  "risk profile shorts india finance creator equity allocation age rule 100 minus age",
+  "\"risk\" investor reel instagram warikoo OR \"Rachana Ranade\" OR \"Sharan\" crash panic sell SIP stop views",
+  "SEBI risk profiling mutual fund riskometer investor risk profile 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ 8 Dec)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdrEOYUPXSi",
+   "views": "4.2M (1317x median, vidIQ 8 Dec)",
+   "hook": "People think ₹2 lakh a month means you've made it",
+   "format": "contrarian myth",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfylUeQShII",
+   "views": "505K (140x median, vidIQ 8 Dec)",
+   "hook": "Papa ne ₹1 lakh FD mein daala",
+   "format": "myth vs sach, one shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://thefederal.com/category/personal-finance/riskometer-change-mutual-fund-investors-what-to-do-263872",
+   "views": "n/a (news, 23 Nov 2026)",
+   "hook": "Riskometer change: should it worry MF investors?",
+   "format": "news hook, verified: several AMCs revised riskometer levels in Nov 2026",
+   "thumb_layout": "news"
+  }
+ ],
+ "chosen_pattern": "Do log, X vs Y reveal (2 people, same money, different choice, final totals) with a versus cover",
+ "why": "The X vs Y reveal is the biggest outlier in this niche (1.4M, 11262x median) and fits risk profile exactly: same SIP, one takes more risk than he can stomach and sells in the crash. Versus layout not used in the last 2 posts (question, big_number). Angle Do log, ek salary, different from this morning's Galti angle.",
+ "angle": "Do log, ek salary",
+ "cover_check": {
+  "who_is_it_for": "SIP karne wale salaried log: red tag 'SIP karte ho?'",
+  "lose_or_gain_rupees": "₹18 lakh kam: crash mein bechne wala Rahul ₹45.2 lakh vs tika rehne wala Amit ₹63.1 lakh",
+  "every_number_labelled": "Yes: ₹63.1 lakh = Amit 50% equity, tika; ₹45.2 lakh = Rahul 80% equity, becha; sub line ₹10,000 SIP, 20 saal, ek 35% crash",
+  "readable_at_phone_grid": "Yes: checked cover.jpg, thumb_feed.jpg (ig1), yt.jpg and blog cover; first labels were too long and clipped, shortened and re-rendered",
+  "video_mid_frame": "Checked frames at 0.5 s (cover with answer number) and 11 s (crash slide): readable; reel 22 s, H.264 High yuv420p 30fps, AAC 48k"
+ }
+}
