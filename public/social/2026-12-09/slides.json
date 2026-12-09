@@ -1,0 +1,120 @@
+{
+ "angle": "Galti jo 90% log karte hain",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "35 saal, ₹1 lakh salary?",
+   "title": "Ghar gin ke ₹50.5 lakh net worth? Asli kitni?",
+   "highlight": "₹50.5 lakh",
+   "number": "₹19.5 lakh",
+   "number_label": "ghar aur car hata kar asli net worth"
+  },
+  {
+   "type": "stat",
+   "label": "Rule: umar x saalana income / 10",
+   "value": "₹42 lakh",
+   "caption": "35 saal, ₹12 lakh income ka target. Vikas ne gina: ₹50.5 lakh. Khush ho gaya. Par..."
+  },
+  {
+   "type": "list",
+   "title": "Vikas ne kya gina",
+   "items": [
+    "PF, MF, FD, bank, gold: ₹23.5 lakh",
+    "Flat: ₹80 lakh",
+    "Car: ₹6 lakh",
+    "Loans: ₹59 lakh",
+    "Galti kahan hai? Agli slide"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Galti: ghar aur car",
+   "items": [
+    "Jis ghar mein rehte ho, wo kharcha nahi chalata",
+    "Car har saal sasti hoti hai",
+    "Home loan ko ghar ke saath alag rakho",
+    "Car loan aur card bill pakka gino"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Ek aadmi, do net worth",
+   "left": {
+    "name": "Sab gin kar",
+    "value": "₹50.5 L",
+    "points": [
+     "Ghar + car bhi"
+    ]
+   },
+   "right": {
+    "name": "Asli",
+    "value": "₹19.5 L",
+    "points": [
+     "Sirf kaam aane wala"
+    ]
+   },
+   "note": "Target ₹42 lakh tha. Asli number uska aadha bhi nahi"
+  },
+  {
+   "type": "bars",
+   "title": "Target se kitna peeche?",
+   "unit": "₹",
+   "items": [
+    [
+     "Target",
+     42
+    ],
+    [
+     "Aadha (danger line)",
+     21
+    ],
+    [
+     "Vikas asli",
+     19.5
+    ]
+   ],
+   "caption": "₹22.5 lakh peeche. Ab kya karein?",
+   "labels": {
+    "Target": "₹42 lakh",
+    "Aadha (danger line)": "₹21 lakh",
+    "Vikas asli": "₹19.5 lakh"
+   }
+  },
+  {
+   "type": "compare",
+   "title": "40 ki umar tak kitna?",
+   "left": {
+    "name": "₹15,000/mahina",
+    "value": "₹41.8 L",
+    "points": [
+     "Target se kam"
+    ]
+   },
+   "right": {
+    "name": "₹25,000/mahina",
+    "value": "₹49.4 L",
+    "points": [
+     "Target ₹48 L paar"
+    ]
+   },
+   "winner": "right",
+   "note": "9% saalana maan kar. Return andaaza hai, guarantee nahi"
+  },
+  {
+   "type": "list",
+   "title": "Ye check karo abhi",
+   "items": [
+    "PF passbook, MF, FD, gold jodo",
+    "Saare loans ka baaki jodo",
+    "Ghar aur car alag line mein",
+    "Umar x income / 10 se milao"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo ghar ko hi apni bachat samajhta hai",
+   "tool": "Free Net Worth Tracker",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
