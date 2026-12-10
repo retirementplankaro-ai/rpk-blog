@@ -1,0 +1,84 @@
+{
+ "angle": "Do log, ek salary",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "15 lakh salary hai?",
+   "title": "Galat regime chuna to itna zyada tax",
+   "highlight": "itna zyada tax",
+   "number": "₹89,700",
+   "number_label": "har saal, old vs new regime"
+  },
+  {
+   "type": "compare",
+   "title": "Do dost, dono ki salary ₹15 lakh",
+   "left": {
+    "name": "Rahul",
+    "value": "New regime",
+    "points": [
+     "Koi deduction nahi",
+     "Sirf ₹75,000 standard"
+    ]
+   },
+   "right": {
+    "name": "Amit",
+    "value": "Old regime",
+    "points": [
+     "80C + 80D + NPS",
+     "₹2.25 lakh claim kiya"
+    ]
+   },
+   "note": "Kiska tax kam? Agli slide dekho"
+  },
+  {
+   "type": "stat",
+   "label": "Rahul ka tax, new regime",
+   "value": "₹97,500",
+   "caption": "Mahine ka sirf ₹8,125. Ab Amit ka dekho..."
+  },
+  {
+   "type": "stat",
+   "label": "Amit ka tax, old regime",
+   "value": "₹1,87,200",
+   "caption": "Itni bachat ke baad bhi ₹89,700 zyada"
+  },
+  {
+   "type": "bars",
+   "title": "Ek saal ka tax",
+   "unit": "₹",
+   "items": [
+    [
+     "Rahul, new",
+     97500
+    ],
+    [
+     "Amit, old",
+     187200
+    ]
+   ],
+   "caption": "Par ek case mein Amit jeet sakta hai..."
+  },
+  {
+   "type": "stat",
+   "label": "Old regime tabhi jeetega jab deductions isse zyada hon",
+   "value": "₹5.44 L",
+   "caption": "Matlab badi HRA + home loan, dono saath"
+  },
+  {
+   "type": "list",
+   "title": "2 minute mein check karo",
+   "items": [
+    "Salary slip mein HRA kitni hai?",
+    "Home loan interest kitna hai?",
+    "80C + 80D + NPS jodo",
+    "₹5.44 lakh se kam? New regime"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo abhi bhi old regime mein hai",
+   "tool": "Free Income Tax Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

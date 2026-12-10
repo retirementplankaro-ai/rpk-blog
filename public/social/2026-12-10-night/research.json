@@ -1,0 +1,59 @@
+{
+ "keyword": "15 lakh salary tax",
+ "date": "2026-12-10",
+ "source": "WebSearch fallback (vidIQ balance 2 credits, below the 5 needed; resets 3 Jan 2027). Topic searches gave articles and YouTube results without visible view counts (YouTube pages could not be fetched), so view-backed vidIQ Instagram outliers from earlier research (same salaried audience) are the pattern reference.",
+ "queries": [
+  "15 lakh salary tax new regime reel",
+  "15 lakh salary in hand tax shorts hindi viral",
+  "new tax regime vs old regime 15 lakh salary viral finance shorts india warikoo CA Rachana Ranade",
+  "\"15 lakh\" salary tax \"new regime\" shorts youtube views 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dfo2qAgS9AC",
+   "views": "5.3M (545x median, vidIQ earlier)",
+   "hook": "SIP vs LIC: same monthly money, two choices",
+   "format": "Do log / X vs Y",
+   "thumb_layout": "versus split"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ 8 Dec)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdYNQiIy1zJ",
+   "views": "1.2M (221x median, vidIQ earlier)",
+   "hook": "In-hand salary will drop by Rs 2,400",
+   "format": "salary + specific rupee impact",
+   "thumb_layout": "big number"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vqVhlcCvdkY",
+   "views": "not visible",
+   "hook": "ZERO Tax on 15 Lakhs Salary",
+   "format": "shock number on exact salary",
+   "thumb_layout": "big number"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/9Xv25HJcGZA",
+   "views": "not visible",
+   "hook": "Salary = 15 Lakhs? Here is how to save taxes",
+   "format": "pinpointed salary situation",
+   "thumb_layout": "question"
+  }
+ ],
+ "chosen_pattern": "Do log, ek salary (Rahul new regime vs Amit old regime) with ONE big rupee number on the cover",
+ "why": "X vs Y with two people is the top view-backed pattern for this audience (5.3M, 1.4M). The salary-specific rupee impact hook (1.2M) fits a tax topic. Cover uses big_number instead of versus because versus was used 2 posts ago (12-09-night); the carousel and reel keep the two-people story.",
+ "angle": "Do log, ek salary (morning angle was Sirf X rupaye se)",
+ "cover_check": {
+  "who_is_it_for": "₹15 lakh salary wale: red tag '15 lakh salary hai?'",
+  "lose_or_gain_rupees": "₹89,700 zyada tax har saal agar galat regime (old, ₹2.25L deductions) chuna",
+  "every_number_labelled": "Yes: ₹89,700 labelled 'har saal, old vs new regime'",
+  "readable_at_phone_grid": "Yes: checked cover.jpg, thumb_feed.jpg (ig1), yt.jpg; 13 words, huge yellow number on purple",
+  "colour_not_in_last_7": "Yes: royal_purple, not used in last 7 posts (thumbs.py auto)",
+  "video_mid_frame": "Checked 0.5 s (cover with answer number) and 11 s (Rahul vs Amit slide): readable. Reel 22 s from 5 key slides (8-slide version was 33 s, over the 25 s limit)."
+ }
+}
