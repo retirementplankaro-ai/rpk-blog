@@ -1,465 +1,325 @@
-"""Thumbnails v4 (Dec 2026): one spec -> every cover, a different look on every post.
+"""Thumbnails v5 (owner approved 10 Dec 2026): one spec -> every cover.
+
+Style: glowing gradient background with soft light rays, a red "who is it for" tag,
+one white line, one tilted highlight sticker, ONE giant outlined number (or a
+labelled A vs B / struck-out old value / short list), a white label sticker.
+Few words, very high contrast. No photos, no emoji, no cartoons.
+COLOUR RULE (owner): every post gets a different colour theme, and no theme may
+repeat within the previous 7 posts (10 themes rotate; see pick_theme).
 
 Usage:  python3 scripts/thumbs.py public/social/<folder>/thumb.json
 
 Writes, from the same design:
-  <folder>/cover.jpg        1080x1920  Reel first frame + Instagram Reel cover + FB Reel thumbnail
-                                       (and the YouTube Short frame: reel.py opens on it)
+  <folder>/cover.jpg        1080x1920  Reel / Short first frame + Instagram Reel cover + FB Reel thumbnail
   <folder>/thumb_feed.jpg   1080x1350  carousel slide 1 (slides.py uses it as ig1.jpg automatically)
-  <folder>/yt.jpg           1280x720   YouTube thumbnail (long videos / manual upload)
-  public/<slug>/cover.jpg   1200x1200  blog cover: og:image (Google, WhatsApp), LinkedIn, Telegram
-                                       (build.py also re-renders it from thumb.json)
+  <folder>/yt.jpg           1280x720   YouTube thumbnail (manual upload / long videos)
+  public/<slug>/cover.jpg   1200x1200  blog cover: og:image, LinkedIn, Telegram (build.py re-renders it)
 
-thumb.json fields (all text short, plain Hinglish, NO emoji, NO arrow characters):
+thumb.json fields (short plain Hinglish, NO emoji, NO arrow characters):
   "slug":     article slug (required)
-  "layout":   pick the one that matches the WINNING thumbnail pattern in today's viral research:
-     big_number : tag + headline + one giant labelled number           ("big number")
-     versus     : tag + headline + two labelled boxes A vs B            ("before vs after", "X vs Y")
-     strike     : tag + headline + old value struck out, new value      ("limit badli", "rule change")
-     list       : tag + headline + 3-4 rows "label .... value"          ("N changes", "listicle")
-     news       : full-width coloured band + headline panel + number    ("news headline", "badi khabar")
-     question   : big question + answer number in a stamp               ("question + answer")
-  "theme":    "auto" (default: rotates, never the same as the last 2 posts) or one of THEMES below
-  "tag":      2-4 words, WHO it is for ("PF wale dhyan do", "35 saal ke ho?")
-  "headline": 4-9 words, the consequence with the number; wrap the highlight in *stars*
-  "number", "number_label"      (big_number, news, question)
-  "a": ["label","value"], "b": ["label","value"]   (versus; b is the winner/shock side)
-  "old", "new", "strike_label"  (strike)
+  "layout":   the WINNING pattern in today's viral research:
+     big_number : giant number + label sticker                        ("big number")
+     versus     : two labelled boxes A vs B                           ("before vs after", "X vs Y")
+     strike     : old value struck out above, new value giant         ("rule change", "limit badli")
+     list       : 3-4 rows "label  value" in a dark panel             ("N changes")
+     news       : like big_number, tag reads like a headline band     ("badi khabar")
+     question   : like big_number, l2 is the question, number = answer
+  "theme":    "auto" (default) or one of THEMES; auto never repeats a theme used in the last 7 posts
+  "tag":      2-4 words, WHO it is for ("SIP karte ho?", "PF wale dhyan do")
+  "l1":       white line, 2-5 words ("1 Crore kitne")          } if missing, taken from "headline":
+  "l2":       highlight sticker, 2-4 words ("saal mein?")       } text outside *stars* = l1, inside = l2
+  "number", "number_label"            (big_number, news, question, strike: number = new value)
+  "old"                               (strike: the old value, shown struck out)
+  "a": ["label","value"], "b": ["label","value"]   (versus; b = the shock / winner side)
   "items": [["label","value"], ...] 3-4 rows       (list)
-  "sub":      optional small line under everything ("Zyadatar log ye miss karte hain")
+  "chart": true                        optional rising bar chart behind the number (growth topics)
+Keep the total text on a cover under ~15 words. Every number needs its label.
 """
 import json
+import math
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "assets" / "fonts"
-
-THEMES = {
-    # bg, text, highlight bg, highlight text, tag bg, tag text, panel, panel text, number, muted
-    "night_yellow": dict(bg=(12, 14, 13), fg=(255, 255, 255), hl=(255, 210, 48), hlf=(12, 14, 13),
-                         tag=(226, 45, 45), tagf=(255, 255, 255), pan=(44, 48, 46), panf=(255, 255, 255),
-                         num=(255, 210, 48), mut=(170, 176, 172)),
-    "news_red": dict(bg=(176, 18, 24), fg=(255, 255, 255), hl=(255, 222, 0), hlf=(20, 20, 20),
-                     tag=(255, 222, 0), tagf=(20, 20, 20), pan=(255, 255, 255), panf=(20, 20, 20),
-                     num=(255, 222, 0), mut=(255, 205, 205)),
-    "white_red": dict(bg=(250, 250, 247), fg=(18, 18, 18), hl=(214, 30, 36), hlf=(255, 255, 255),
-                      tag=(18, 18, 18), tagf=(255, 255, 255), pan=(255, 236, 160), panf=(18, 18, 18),
-                      num=(214, 30, 36), mut=(110, 110, 110)),
-    "navy_gold": dict(bg=(10, 26, 64), fg=(255, 255, 255), hl=(255, 196, 37), hlf=(10, 26, 64),
-                      tag=(0, 168, 107), tagf=(255, 255, 255), pan=(255, 255, 255), panf=(10, 26, 64),
-                      num=(255, 196, 37), mut=(170, 186, 220)),
-    "money_green": dict(bg=(6, 78, 52), fg=(255, 255, 255), hl=(255, 255, 255), hlf=(6, 78, 52),
-                        tag=(255, 214, 10), tagf=(6, 40, 28), pan=(255, 214, 10), panf=(6, 40, 28),
-                        num=(255, 214, 10), mut=(170, 220, 196)),
-    "yellow_black": dict(bg=(255, 207, 0), fg=(15, 15, 15), hl=(15, 15, 15), hlf=(255, 207, 0),
-                         tag=(214, 30, 36), tagf=(255, 255, 255), pan=(15, 15, 15), panf=(255, 255, 255),
-                         num=(214, 30, 36), mut=(70, 60, 0)),
-}
 LAYOUTS = ["big_number", "versus", "strike", "list", "news", "question"]
+REPEAT_GAP = 7   # a theme may not appear again within this many previous posts
+
+# c1 = glow centre, c2 = edges, hl = highlight sticker, hlf = its text, tag = tag pill,
+# tagf = tag text, num = giant number fill
+THEMES = {
+    "royal_blue":   dict(c1=(26, 70, 170), c2=(6, 14, 48), hl=(255, 214, 0), hlf=(12, 12, 12), tag=(230, 36, 44), tagf=(255, 255, 255), num=(255, 214, 0)),
+    "jet_black":    dict(c1=(56, 56, 56), c2=(6, 6, 6), hl=(255, 214, 0), hlf=(12, 12, 12), tag=(230, 36, 44), tagf=(255, 255, 255), num=(255, 214, 0)),
+    "crimson":      dict(c1=(206, 34, 44), c2=(70, 4, 10), hl=(255, 214, 0), hlf=(12, 12, 12), tag=(18, 18, 18), tagf=(255, 255, 255), num=(255, 214, 0)),
+    "emerald":      dict(c1=(12, 128, 84), c2=(2, 30, 20), hl=(255, 214, 0), hlf=(12, 12, 12), tag=(230, 36, 44), tagf=(255, 255, 255), num=(255, 214, 0)),
+    "royal_purple": dict(c1=(118, 44, 180), c2=(30, 8, 62), hl=(255, 214, 0), hlf=(12, 12, 12), tag=(255, 64, 129), tagf=(255, 255, 255), num=(255, 214, 0)),
+    "sunset_orange": dict(c1=(255, 126, 24), c2=(150, 40, 0), hl=(255, 255, 255), hlf=(20, 20, 20), tag=(18, 18, 18), tagf=(255, 255, 255), num=(255, 255, 255)),
+    "deep_teal":    dict(c1=(0, 146, 156), c2=(0, 38, 48), hl=(255, 214, 0), hlf=(12, 12, 12), tag=(230, 36, 44), tagf=(255, 255, 255), num=(255, 214, 0)),
+    "maroon_gold":  dict(c1=(128, 22, 44), c2=(40, 4, 12), hl=(255, 190, 40), hlf=(20, 10, 0), tag=(255, 255, 255), tagf=(128, 22, 44), num=(255, 190, 40)),
+    "navy_cyan":    dict(c1=(22, 44, 100), c2=(4, 8, 24), hl=(0, 229, 255), hlf=(4, 16, 30), tag=(255, 214, 0), tagf=(12, 12, 12), num=(0, 229, 255)),
+    "charcoal_lime": dict(c1=(44, 54, 44), c2=(8, 12, 8), hl=(184, 255, 0), hlf=(12, 20, 0), tag=(230, 36, 44), tagf=(255, 255, 255), num=(184, 255, 0)),
+}
+# colour families of the older (v4) theme names, so the 7-post rule also counts posts made before v5
+OLD_FAMILY = {"night_yellow": "jet_black", "news_red": "crimson", "navy_gold": "royal_blue",
+              "money_green": "emerald", "yellow_black": "yellow_black", "white_red": "white_red"}
+WHITE, INK = (255, 255, 255), (12, 12, 12)
 
 
-def F(w, s):
-    n = {"b": "Poppins_900Black.ttf", "x": "Poppins_800ExtraBold.ttf",
-         "s": "Poppins_600SemiBold.ttf", "r": "Poppins_400Regular.ttf"}[w]
-    return ImageFont.truetype(str(FONTS / n), max(10, int(s)))
+def F(size, w="900Black"):
+    return ImageFont.truetype(str(FONTS / f"Poppins_{w}.ttf"), max(10, int(size)))
 
 
-_D = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-
-
-def tl(t, f):
-    return _D.textlength(t, font=f)
-
-
-def fit_size(text, w, start, weight="b", minimum=24):
+def fit(text, maxw, start, w="900Black", minimum=28):
     s = start
-    while s > minimum and tl(text, F(weight, s)) > w:
+    while F(s, w).getlength(text) > maxw and s > minimum:
         s -= 2
     return s
 
 
-def parse_hl(text):
-    words, on = [], False
-    for raw in text.split():
-        if raw.startswith("*"):
-            on = True
-        words.append((raw.strip("*"), on))
-        if raw.endswith("*"):
-            on = False
-    return words
+def split_headline(sp):
+    if sp.get("l1") or sp.get("l2"):
+        return sp.get("l1", ""), sp.get("l2", "")
+    h = sp.get("headline", "")
+    if "*" in h:
+        a, b, c = (h.split("*") + ["", ""])[:3]
+        l1, l2 = (a + " " + c).strip(" ,"), b.strip()
+        return l1, l2
+    words = h.split()
+    return " ".join(words[: len(words) // 2]), " ".join(words[len(words) // 2:])
 
 
-def wrap_words(words, f, w):
-    lines, cur = [], []
-    for wd in words:
-        t = " ".join(x for x, _ in cur + [wd])
-        if tl(t, f) <= w or not cur:
-            cur.append(wd)
-        else:
-            lines.append(cur)
-            cur = [wd]
-    if cur:
-        lines.append(cur)
-    return lines
+# ---------------- pieces (each returns an RGBA image) ----------------
 
-
-# ---------- blocks: each returns an RGBA image of the given width ----------
-
-def blk_tag(text, w, s, T, align="center"):
-    f = F("x", 44 * s)
-    t = text.upper()
-    f = F("x", fit_size(t, w - 60 * s, 44 * s, "x"))
-    tw = tl(t, f)
-    h = int(f.size * 1.75)
-    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    x0 = (w - tw) / 2 - 28 * s if align == "center" else 0
-    d.rounded_rectangle((x0, 0, x0 + tw + 56 * s, h), int(12 * s), fill=T["tag"])
-    d.text((x0 + 28 * s, h / 2), t, font=f, fill=T["tagf"], anchor="lm")
-    return im
-
-
-def blk_headline(text, w, s, T, align="center", size=118, max_lines=3, color=None, hl=None, hlf=None):
-    words = parse_hl(text)
-    size = size * s
-    while True:
-        f = F("b", size)
-        lines = wrap_words(words, f, w)
-        if (len(lines) <= max_lines and all(tl(" ".join(x for x, _ in ln), f) <= w for ln in lines)) or size < 30:
-            break
-        size -= 4
-    lh = int(size * 1.25)
-    pad = 12 * s
-
-    def line_w(ln):
-        t = tl(" ".join(x for x, _ in ln), f)
-        runs = sum(1 for i, (_, h) in enumerate(ln) if h and (i == 0 or not ln[i - 1][1]))
-        return t + runs * 2 * pad
-
-    while any(line_w(ln) > w for ln in lines) and size > 30:
-        size -= 4
-        f = F("b", size)
-        lines = wrap_words(words, f, w - 4 * pad)
-        lh = int(size * 1.25)
-    im = Image.new("RGBA", (w, lh * len(lines) + int(size * 0.2)), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    sp_w = tl(" ", f)
-    y = 0
-    for ln in lines:
-        x = (w - line_w(ln)) / 2 if align == "center" else 0
-        i = 0
-        while i < len(ln):
-            h = ln[i][1]
-            j = i
-            while j < len(ln) and ln[j][1] == h:
-                j += 1
-            t = " ".join(x_ for x_, _ in ln[i:j])
-            tw_ = tl(t, f)
-            if h:
-                d.rectangle((x, y + size * 0.10, x + tw_ + 2 * pad, y + size * 1.28), fill=hl or T["hl"])
-                d.text((x + pad, y), t, font=f, fill=hlf or T["hlf"])
-                x += tw_ + 2 * pad
-            else:
-                d.text((x, y), t, font=f, fill=color or T["fg"])
-                x += tw_
-            x += sp_w
-            i = j
-        y += lh
-    return im
-
-
-def blk_number(num, label, w, s, T, align="center", size=230):
-    sz = fit_size(num, w, size * s, "b")
-    f = F("b", sz)
-    lab_im = blk_text(label, w, s, T["fg"], 50, "x", align) if label else None
-    h = int(sz * 1.08) + (lab_im.height + int(10 * s) if lab_im else 0)
-    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    x = (w - tl(num, f)) / 2 if align == "center" else 0
-    d.text((x, -sz * 0.1), num, font=f, fill=T["num"])
-    if lab_im:
-        im.alpha_composite(lab_im, (0, int(sz * 1.0)))
-    return im
-
-
-def blk_text(text, w, s, color, size=40, weight="s", align="center", max_lines=2):
-    size = size * s
-    while True:
-        f = F(weight, size)
-        lines = wrap_words([(x, False) for x in text.split()], f, w)
-        if len(lines) <= max_lines or size < 20:
-            break
-        size -= 2
-    lh = int(size * 1.25)
-    im = Image.new("RGBA", (w, lh * len(lines)), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    for i, ln in enumerate(lines):
-        t = " ".join(x for x, _ in ln)
-        x = (w - tl(t, f)) / 2 if align == "center" else 0
-        d.text((x, i * lh), t, font=f, fill=color)
-    return im
-
-
-def blk_versus(a, b, w, s, T):
-    gap = int(40 * s)
-    bw = (w - gap) // 2
-    bh = int(390 * s)
-    im = Image.new("RGBA", (w, bh), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    for k, (lab, val) in enumerate([a, b]):
-        x0 = 0 if k == 0 else bw + gap
-        fill, col = (T["pan"], T["panf"]) if k == 0 else (T["hl"], T["hlf"])
-        d.rounded_rectangle((x0, 0, x0 + bw, bh), int(26 * s), fill=fill)
-        r = int(56 * s)
-        inner = bw - r - 40 * s
-        cx_ = x0 + (bw - r) / 2 if k == 0 else x0 + r + (bw - r) / 2
-        lf = F("x", fit_size(lab, inner, 44 * s, "x"))
-        d.text((cx_, bh * 0.25), lab, font=lf, fill=col, anchor="mm")
-        vf = F("b", fit_size(val, inner, 130 * s, "b"))
-        d.text((cx_, bh * 0.62), val, font=vf, fill=col, anchor="mm")
-    r = int(56 * s)
-    cx, cy = w / 2, bh / 2
-    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=T["tag"])
-    d.text((cx, cy), "VS", font=F("b", 46 * s), fill=T["tagf"], anchor="mm")
-    return im
-
-
-def blk_strike(old, new, label, w, s, T):
-    k = 1.0
-    while True:
-        of, nf = F("b", 130 * s * k), F("b", 190 * s * k)
-        if tl(old, of) + tl(new, nf) + 110 * s <= w or k < 0.3:
-            break
-        k -= 0.04
-    lab = blk_text(label, w, s, T["fg"], 46, "x") if label else None
-    h = int(nf.size * 1.15) + (lab.height + int(16 * s) if lab else 0)
-    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    ow, nw = tl(old, of), tl(new, nf)
-    gap = 50 * s
-    x = (w - ow - gap - nw) / 2
-    cy = nf.size * 0.58
-    d.text((x, cy), old, font=of, fill=T["mut"], anchor="lm")
-    d.line((x - 8 * s, cy + 4 * s, x + ow + 8 * s, cy - 4 * s), fill=T["tag"], width=int(14 * s))
-    nx = x + ow + gap
-    d.rounded_rectangle((nx - 20 * s, cy - nf.size * 0.62, nx + nw + 20 * s, cy + nf.size * 0.55),
-                        int(20 * s), fill=T["hl"])
-    d.text((nx, cy), new, font=nf, fill=T["hlf"], anchor="lm")
-    if lab:
-        im.alpha_composite(lab, (0, int(nf.size * 1.15) + int(16 * s)))
-    return im
-
-
-def blk_list(items, w, s, T):
-    items = items[:4]
-    rh = int(118 * s)
-    gap = int(16 * s)
-    im = Image.new("RGBA", (w, len(items) * (rh + gap)), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    for i, (lab, val) in enumerate(items):
-        y = i * (rh + gap)
-        last = i == len(items) - 1
-        fill, col = (T["hl"], T["hlf"]) if last else (T["pan"], T["panf"])
-        d.rounded_rectangle((0, y, w, y + rh), int(18 * s), fill=fill)
-        vf = F("b", fit_size(val, w * 0.4, 66 * s, "b"))
-        vw = tl(val, vf)
-        lf = F("x", fit_size(lab, w - vw - 90 * s, 46 * s, "x"))
-        d.text((30 * s, y + rh / 2), lab, font=lf, fill=col, anchor="lm")
-        d.text((w - 30 * s, y + rh / 2), val, font=vf, fill=col, anchor="rm")
-    return im
-
-
-def blk_band(text, w, s, T):
-    f = F("b", fit_size(text.upper(), w - 80 * s, 76 * s, "b"))
-    h = int(f.size * 1.7)
-    im = Image.new("RGBA", (w, h), T["tag"] + (255,))
-    ImageDraw.Draw(im).text((w / 2, h / 2), text.upper(), font=f, fill=T["tagf"], anchor="mm")
-    return im
-
-
-def blk_panel(inner, w, s, T, pad=34):
-    p = int(pad * s)
-    im = Image.new("RGBA", (w, inner.height + 2 * p), (0, 0, 0, 0))
-    ImageDraw.Draw(im).rounded_rectangle((0, 0, w - 1, im.height - 1), int(24 * s), fill=T["pan"])
-    im.alpha_composite(inner, ((w - inner.width) // 2, p))
-    return im
-
-
-def blk_stamp(num, label, w, s, T):
-    nf = F("b", fit_size(num, w * 0.8, 170 * s, "b"))
-    lab = blk_text(label, int(w * 0.8), s, T["hlf"], 42, "x") if label else None
-    bw = int(min(w, max(tl(num, nf), lab.width if lab else 0) + 110 * s))
-    bh = int(nf.size * 1.2 + (lab.height + 20 * s if lab else 0) + 40 * s)
-    im = Image.new("RGBA", (w, bh + int(20 * s)), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    x0 = (w - bw) / 2
-    d.rounded_rectangle((x0 + 12 * s, 14 * s, x0 + bw + 12 * s, bh + 14 * s), int(28 * s), fill=T["tag"])
-    d.rounded_rectangle((x0, 0, x0 + bw, bh), int(28 * s), fill=T["hl"])
-    d.text((w / 2, 20 * s + nf.size * 0.55), num, font=nf, fill=T["hlf"], anchor="mm")
-    if lab:
-        im.alpha_composite(lab, ((w - lab.width) // 2, int(20 * s + nf.size * 1.15)))
-    return im
-
-
-# ---------- layouts -> list of (block_image, gap_after) ----------
-
-def build_blocks(sp, w, s, T, landscape=False, part="all"):
-    """part: all | text (tag+headline) | visual (number/versus/...). Landscape uses text|visual."""
-    L = sp["layout"]
-    al = "left" if landscape else "center"
-    out = []
-    want_text = part in ("all", "text")
-    want_vis = part in ("all", "visual")
-    if want_text:
-        if L == "news":
-            if sp.get("tag"):
-                out.append((blk_band(sp["tag"], w, s, T), 28 * s))
-            pan_T = dict(T, fg=T["panf"])
-            h = blk_headline(sp["headline"], w - int(70 * s), s, pan_T, "center", 104, 3)
-            out.append((blk_panel(h, w, s, T), 36 * s))
-        elif L == "question":
-            out.append((blk_headline(sp["headline"], w, s, T, al, 132, 3), 44 * s))
-        else:
-            if sp.get("tag"):
-                out.append((blk_tag(sp["tag"], w, s, T, al), 34 * s))
-            out.append((blk_headline(sp["headline"], w, s, T, al, 118, 3), 46 * s))
-    if want_vis:
-        if L in ("big_number", "news") and sp.get("number"):
-            out.append((blk_number(sp["number"], sp.get("number_label", ""), w, s, T, "center",
-                                   230 if L == "big_number" else 190), 24 * s))
-        elif L == "question":
-            out.append((blk_stamp(sp["number"], sp.get("number_label", ""), w, s, T), 30 * s))
-        elif L == "versus":
-            out.append((blk_versus(sp["a"], sp["b"], w, s, T), 30 * s))
-        elif L == "strike":
-            out.append((blk_strike(sp["old"], sp["new"], sp.get("strike_label", ""), w, s, T), 24 * s))
-        elif L == "list":
-            out.append((blk_list(sp["items"], w, s, T), 24 * s))
-        if sp.get("sub"):
-            out.append((blk_text(sp["sub"], w, s, T["mut"], 40, "s"), 0))
+def shadowed(layer, off=12, blur=7, alpha=0.55):
+    sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    sh.putalpha(layer.split()[3].point(lambda v: int(v * alpha)))
+    out = Image.new("RGBA", (layer.width + off + 8, layer.height + off + 8), (0, 0, 0, 0))
+    out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(blur)), (off, off))
+    out.alpha_composite(layer, (0, 0))
     return out
 
 
-def stack(sp, w, h, T, landscape=False, part="all", start=1.0):
+def sticker(text, size, fill, tf, angle=0.0, padx=34, pady=12, radius=18, upper=False):
+    t = text.upper() if upper else text
+    f = F(size)
+    w = f.getlength(t)
+    h = size * 1.18
+    L = Image.new("RGBA", (int(w + padx * 2), int(h + pady * 2)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(L)
+    d.rounded_rectangle((0, 0, L.width - 1, L.height - 1), radius, fill=fill)
+    d.text((padx, pady - size * 0.06), t, font=f, fill=tf)
+    out = shadowed(L, 10, 6, 0.5)
+    return out.rotate(angle, expand=True, resample=Image.BICUBIC) if angle else out
+
+
+def outlined(text, size, fill, stroke=None, color=WHITE):
+    stroke = stroke or max(4, int(size * 0.045))
+    f = F(size)
+    w = f.getlength(text)
+    L = Image.new("RGBA", (int(w + stroke * 2 + 30), int(size * 1.32 + stroke * 2)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(L)
+    d.text((stroke + 14, stroke), text, font=f, fill=fill, stroke_width=stroke, stroke_fill=INK)
+    return shadowed(L, max(8, int(size * 0.05)), 5, 0.6)
+
+
+def white_line(text, size):
+    f = F(size)
+    w = f.getlength(text)
+    L = Image.new("RGBA", (int(w + 30), int(size * 1.34)), (0, 0, 0, 0))
+    ImageDraw.Draw(L).text((15, 0), text, font=f, fill=WHITE, stroke_width=max(3, size // 30), stroke_fill=INK)
+    return shadowed(L, 6, 4, 0.45)
+
+
+def versus_block(a, b, w, s, T):
+    bw, bh, gap = int((w - 40 * s) / 2), int(330 * s), int(40 * s)
+    L = Image.new("RGBA", (w, bh + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(L)
+    for k, (lab, val) in enumerate((a, b)):
+        x0 = 0 if k == 0 else bw + gap
+        col = WHITE if k == 0 else T["num"]
+        d.rounded_rectangle((x0, 0, x0 + bw, bh), int(26 * s), fill=(0, 0, 0, 165), outline=col, width=max(3, int(6 * s)))
+        lf = F(fit(lab, bw - 40 * s, 46 * s, "800ExtraBold"), "800ExtraBold")
+        d.text((x0 + bw / 2, bh * 0.24), lab, font=lf, fill=col, anchor="mm")
+        vf = F(fit(val, bw - 40 * s, 130 * s))
+        d.text((x0 + bw / 2, bh * 0.63), val, font=vf, fill=col, anchor="mm", stroke_width=max(3, int(6 * s)), stroke_fill=INK)
+    vs = sticker("VS", int(56 * s), T["tag"], T["tagf"], 0, int(20 * s), int(4 * s), int(14 * s))
+    L.alpha_composite(vs, (int(w / 2 - vs.width / 2 + 4), int(bh / 2 - vs.height / 2)))
+    return L
+
+
+def list_block(items, w, s, T):
+    rows = items[:4]
+    rh = int(108 * s)
+    L = Image.new("RGBA", (w, rh * len(rows) + int(40 * s)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(L)
+    d.rounded_rectangle((0, 0, w - 1, L.height - 1), int(26 * s), fill=(0, 0, 0, 165))
+    for i, (lab, val) in enumerate(rows):
+        y = int(20 * s) + i * rh + rh / 2
+        vf = F(fit(val, w * 0.42, 70 * s))
+        lf = F(fit(lab, w * 0.5, 46 * s, "800ExtraBold"), "800ExtraBold")
+        d.text((36 * s, y), lab, font=lf, fill=WHITE, anchor="lm")
+        d.text((w - 36 * s, y), val, font=vf, fill=T["num"], anchor="rm", stroke_width=max(2, int(3 * s)), stroke_fill=INK)
+        if i < len(rows) - 1:
+            d.line((36 * s, int(20 * s) + (i + 1) * rh, w - 36 * s, int(20 * s) + (i + 1) * rh), fill=(255, 255, 255, 60), width=2)
+    return L
+
+
+def strike_line(old, size, T):
+    f = F(size)
+    w = f.getlength(old)
+    L = Image.new("RGBA", (int(w + 60), int(size * 1.4)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(L)
+    d.text((30, 0), old, font=f, fill=(225, 225, 225), stroke_width=4, stroke_fill=INK)
+    y = size * 0.72
+    d.line((14, y, w + 46, y), fill=(230, 36, 44), width=max(8, size // 7))
+    return L
+
+
+def blocks(sp, w, s, T):
+    """Vertical stack of (image, gap_after) for the given width and scale."""
+    out = []
+    l1, l2 = split_headline(sp)
+    if sp.get("tag"):
+        tg = sp["tag"]
+        out.append((sticker(tg, fit(tg.upper(), w - 90 * s, 46 * s), T["tag"], T["tagf"], 2, int(30 * s), int(10 * s), int(14 * s), upper=True), 18 * s))
+    if l1:
+        out.append((white_line(l1, fit(l1, w - 40 * s, 128 * s)), 0))
+    if l2:
+        out.append((sticker(l2, fit(l2, w - 110 * s, 122 * s), T["hl"], T["hlf"], -3, int(30 * s), int(6 * s)), 36 * s))
+    lay = sp.get("layout", "big_number")
+    if lay == "versus" and sp.get("a") and sp.get("b"):
+        out.append((versus_block(sp["a"], sp["b"], w, s, T), 10 * s))
+    elif lay == "list" and sp.get("items"):
+        out.append((list_block(sp["items"], w, s, T), 10 * s))
+    else:
+        if lay == "strike" and sp.get("old"):
+            out.append((strike_line(sp["old"], int(96 * s), T), -10 * s))
+        num = sp.get("number") or sp.get("new") or ""
+        if num:
+            out.append((outlined(num, fit(num, w - 40 * s, 300 * s), T["num"]), 4 * s))
+        lab = sp.get("number_label") or sp.get("strike_label") or ""
+        if lab:
+            out.append((sticker(lab, fit(lab, w - 120 * s, 54 * s, minimum=26), WHITE, (16, 16, 16), 0, int(28 * s), int(8 * s)), 0))
+    return out
+
+
+def stack(sp, w, max_h, T, start=1.0):
     s = start
     while True:
-        blocks = build_blocks(sp, w, s, T, landscape, part)
-        total = sum(b.height for b, _ in blocks) + sum(g for _, g in blocks[:-1])
-        if total <= h or s < 0.4:
+        bl = blocks(sp, w, s, T)
+        total = sum(b.height for b, _ in bl) + sum(g for _, g in bl[:-1])
+        if total <= max_h or s < 0.35:
             break
         s -= 0.04
-    im = Image.new("RGBA", (w, int(total)), (0, 0, 0, 0))
+    im = Image.new("RGBA", (w, int(total) + 4), (0, 0, 0, 0))
     y = 0
-    for b, g in blocks:
-        im.alpha_composite(b, ((w - b.width) // 2, int(y)))
+    for b, g in bl:
+        bx = (w - b.width) // 2
+        im.alpha_composite(b, (max(0, bx), int(y)))
         y += b.height + g
     return im
 
 
-def canvas(W, H, T, brand_y=None, brand=True):
-    im = Image.new("RGBA", (W, H), T["bg"] + (255,))
-    if brand:
-        d = ImageDraw.Draw(im)
-        f = F("s", max(24, W * 0.03))
-        d.text((W / 2, brand_y or H - 60), "RETIREMENT PLAN KARO", font=f, fill=T["mut"], anchor="mm")
+# ---------------- background ----------------
+
+def background(W, H, T, cy, chart=False, chart_base=None):
+    im = Image.new("RGB", (W, H), T["c2"])
+    R = int(max(W, H) * 0.62)
+    g = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(g)
+    for r in range(R, 0, -max(8, R // 60)):
+        d.ellipse((W / 2 - r, cy - r, W / 2 + r, cy + r), fill=int(255 * (1 - r / R) ** 1.3))
+    im = Image.composite(Image.new("RGB", (W, H), T["c1"]), im, g.filter(ImageFilter.GaussianBlur(40)))
+    rays = Image.new("L", (W, H), 0)
+    rd = ImageDraw.Draw(rays)
+    L = max(W, H) * 2
+    for k in range(18):
+        a = k * math.pi / 9
+        rd.polygon([(W / 2, cy), (W / 2 + L * math.cos(a - 0.06), cy + L * math.sin(a - 0.06)),
+                    (W / 2 + L * math.cos(a + 0.06), cy + L * math.sin(a + 0.06))], fill=22)
+    im = Image.composite(Image.new("RGB", (W, H), WHITE), im, rays.filter(ImageFilter.GaussianBlur(8)))
+    im = im.convert("RGBA")
+    if chart and chart_base:
+        x0, y0, cw, chh = chart_base
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        n, bw = 5, cw / 5 * 0.7
+        pts = []
+        for i in range(n):
+            x = x0 + i * cw / 5
+            h = chh * (0.2 + 0.8 * (i + 1) / n) ** 1.4
+            od.rounded_rectangle((x, y0 - h, x + bw, y0), 12, fill=T["num"] + (55,))
+            pts.append((x + bw / 2, y0 - h - 40))
+        od.line(pts, fill=T["num"] + (170,), width=max(6, int(W * 0.013)))
+        im.alpha_composite(ov)
     return im
 
 
-def faces():
-    fs = sorted((ROOT / "assets/brand/faces").glob("face_*.png"))
-    old = ROOT / "assets/brand/face.png"
-    return fs or ([old] if old.exists() else [])
+def brand(im, y, size):
+    ImageDraw.Draw(im).text((im.width / 2, y), "RETIREMENT PLAN KARO", font=F(size, "800ExtraBold"),
+                            fill=(255, 255, 255, 210), anchor="mm")
 
 
-def pick_face(folder):
-    fs = faces()
-    if not fs:
-        return None
-    n = len(list((ROOT / "public/social").glob("*/thumb.json")))
-    return Image.open(fs[n % len(fs)]).convert("RGBA")
-
-
-def with_face(sp, T, W, H, face, text_box, face_h, brand_y):
-    """Viral-Reel style: tag + headline (+ number) on top, the owner big at the bottom centre."""
-    im = canvas(W, H, T, brand_y, brand=False)
-    d = ImageDraw.Draw(im)
-    # soft spotlight behind the person
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
-    gd.ellipse((W * 0.08, H - face_h * 1.05, W * 0.92, H + face_h * 0.4), fill=T["hl"] + (70,))
-    im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(60)))
-    fc = face.copy(); fc.thumbnail((int(W * 0.95), face_h))
-    im.alpha_composite(fc, ((W - fc.width) // 2, H - fc.height))
-    sp2 = {k: v for k, v in sp.items() if k != "sub"}
-    x0, y0, x1, y1 = text_box
-    st = stack(sp2, x1 - x0, y1 - y0, T, start=1.25)
-    im.alpha_composite(st, (x0, y0))
-    d.text((W / 2, 40 + W * 0.02), "RETIREMENT PLAN KARO", font=F("s", max(22, W * 0.026)), fill=T["mut"], anchor="mm")
-    return im
-
-
-def face_paste(im, box_bottom, max_wh):
-    return False
-
-
-def render_vertical(sp, T, W, H, box, brand_y):
-    im = canvas(W, H, T, brand_y)
+def render_vertical(sp, T, W, H, box, brand_y, start=1.0):
     x0, y0, x1, y1 = box
-    st = stack(sp, x1 - x0, y1 - y0, T, start=1.3)
-    im.alpha_composite(st, (x0, y0 + (y1 - y0 - st.height) // 2))
-    return im.convert("RGB")
+    st = stack(sp, x1 - x0, y1 - y0, T, start)
+    top = y0 + (y1 - y0 - st.height) // 2
+    im = background(W, H, T, top + st.height * 0.45, sp.get("chart"),
+                    (W * 0.16, top + st.height * 0.92, W * 0.7, st.height * 0.38))
+    im.alpha_composite(st, (x0, top))
+    brand(im, brand_y, max(22, W * 0.031))
+    return im
 
 
 def render_landscape(sp, T, W=1280, H=720):
-    im = canvas(W, H, T, H - 34)
-    pad = 56
-    lw = int(W * (0.52 if sp["layout"] in ("big_number", "question", "news") else 0.45))
-    txt = stack(sp, lw - pad, H - 2 * pad - 40, T, True, "text")
-    vis = stack(sp, W - lw - pad - 40, H - 2 * pad - 40, T, True, "visual")
-    im.alpha_composite(txt, (pad, (H - 40 - txt.height) // 2))
-    im.alpha_composite(vis, (lw + 40, (H - 40 - vis.height) // 2))
-    return im.convert("RGB")
+    im = background(W, H, T, H * 0.45, sp.get("chart"), (W * 0.55, H * 0.85, W * 0.38, H * 0.5))
+    text_sp = {k: v for k, v in sp.items() if k not in ("number", "number_label", "a", "b", "items", "old", "new", "strike_label")}
+    vis_sp = {k: v for k, v in sp.items() if k not in ("tag", "l1", "l2", "headline")}
+    vis_sp["l1"] = vis_sp["l2"] = ""
+    left = stack(text_sp, int(W * 0.5), H - 140, T, 0.85)
+    right = stack(vis_sp, int(W * 0.42), H - 140, T, 0.85)
+    im.alpha_composite(left, (40, (H - 30 - left.height) // 2))
+    im.alpha_composite(right, (int(W * 0.55), (H - 30 - right.height) // 2))
+    brand(im, H - 26, 22)
+    return im
 
 
-def pick_theme(sp, folder):
-    t = sp.get("theme", "auto")
-    if t in THEMES:
-        return t
-    recent = []
-    for p in sorted((ROOT / "public/social").glob("*/thumb.json")):
-        if p.parent == folder:
-            continue
-        try:
-            recent.append(json.loads(p.read_text(encoding="utf-8")).get("_theme_used"))
-        except Exception:
-            pass
-    last2 = set(recent[-2:])
-    names = list(THEMES)
-    start = (names.index(recent[-1]) + 1) if recent and recent[-1] in names else 0
-    for k in range(len(names)):
-        n = names[(start + k) % len(names)]
-        if n not in last2:
-            return n
-    return names[0]
+# ---------------- theme rotation ----------------
 
-
-def recent_layouts(folder, n=2):
+def recent(folder, key, n):
     out = []
     for p in sorted((ROOT / "public/social").glob("*/thumb.json")):
-        if p.parent != folder:
-            try:
-                out.append(json.loads(p.read_text(encoding="utf-8")).get("layout"))
-            except Exception:
-                pass
+        if p.parent.resolve() == Path(folder).resolve():
+            continue
+        try:
+            out.append(json.loads(p.read_text(encoding="utf-8")).get(key))
+        except Exception:
+            pass
     return out[-n:]
 
 
+def pick_theme(sp, folder):
+    if sp.get("_theme_used") in THEMES:          # re-run of the same post: keep its colour
+        return sp["_theme_used"]
+    if sp.get("theme") in THEMES and sp["theme"] not in [OLD_FAMILY.get(u, u) for u in recent(folder, "_theme_used", REPEAT_GAP)]:
+        return sp["theme"]
+    used = [OLD_FAMILY.get(u, u) for u in recent(folder, "_theme_used", REPEAT_GAP)]
+    names = list(THEMES)
+    last = next((u for u in reversed(used) if u in names), None)
+    start = names.index(last) + 1 if last else 0
+    for k in range(len(names)):
+        n = names[(start + k) % len(names)]
+        if n not in used:
+            return n
+    return names[start % len(names)]
+
+
 def render_blog_cover(sp, out_path):
-    T = THEMES[sp.get("_theme_used") or "night_yellow"]
-    im = render_vertical(sp, T, 1200, 1200, (70, 70, 1130, 1090), 1145)
+    T = THEMES.get(sp.get("_theme_used")) or THEMES["royal_blue"]
+    im = render_vertical(sp, T, 1200, 1200, (80, 80, 1120, 1100), 1150, 0.95)
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
-    im.save(out_path, "JPEG", quality=90)
+    im.convert("RGB").save(out_path, "JPEG", quality=90)
     return im
 
 
@@ -468,28 +328,20 @@ def main(spec_path):
     folder = spec_path.parent
     sp = json.loads(spec_path.read_text(encoding="utf-8"))
     assert sp.get("layout") in LAYOUTS, f"layout must be one of {LAYOUTS}"
-    if sp["layout"] in recent_layouts(folder):
+    if sp["layout"] in recent(folder, "layout", 2):
         print(f"note: layout '{sp['layout']}' was used in the last 2 posts; pick another if the research allows")
     theme = pick_theme(sp, folder)
     sp["_theme_used"] = theme
     spec_path.write_text(json.dumps(sp, ensure_ascii=False, indent=1), encoding="utf-8")
     T = THEMES[theme]
-    face = pick_face(folder)
-    if face is not None:
-        reel = with_face(sp, T, 1080, 1920, face, (50, 230, 1030, 1000), 1000, 1880)
-        feed = with_face(sp, T, 1080, 1350, face, (50, 110, 1030, 720), 660, 1300)
-    else:
-        reel = render_vertical(sp, T, 1080, 1920, (60, 300, 1020, 1560), 1610).convert("RGBA")
-        feed = canvas(1080, 1350, T, 1290)
-        st = stack(sp, 960, 1150, T, start=1.2)
-        feed.alpha_composite(st, (60, 70 + (1150 - st.height) // 2))
-    reel.convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
-    d = ImageDraw.Draw(feed)
-    d.text((1020, 1290), "Swipe karein  >", font=F("x", 30), fill=T["num"], anchor="rm")
+    # Reel / Short cover: key content inside the 4:5 grid crop (y 285..1635)
+    render_vertical(sp, T, 1080, 1920, (50, 300, 1030, 1540), 1600).convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
+    feed = render_vertical(sp, T, 1080, 1350, (50, 90, 1030, 1230), 1300, 0.95)
+    ImageDraw.Draw(feed).text((1030, 1300), "Swipe karein  >", font=F(30, "800ExtraBold"), fill=T["num"], anchor="rm")
     feed.convert("RGB").save(folder / "thumb_feed.jpg", "JPEG", quality=92)
     if (folder / "ig1.jpg").exists():
         feed.convert("RGB").save(folder / "ig1.jpg", "JPEG", quality=92)
-    render_landscape(sp, T).save(folder / "yt.jpg", "JPEG", quality=92)
+    render_landscape(sp, T).convert("RGB").save(folder / "yt.jpg", "JPEG", quality=92)
     render_blog_cover(sp, ROOT / "public" / sp["slug"] / "cover.jpg")
     print(f"theme={theme} layout={sp['layout']}")
     for n in ("cover.jpg", "thumb_feed.jpg", "yt.jpg"):
