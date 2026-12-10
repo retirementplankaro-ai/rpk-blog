@@ -1,0 +1,49 @@
+{
+ "keyword": "1 crore kitne saal mein",
+ "date": "2026-12-10",
+ "source": "WebSearch fallback (vidIQ balance 2 credits, below the 5 needed; resets 3 Jan 2027). Topic searches returned articles without view counts, so view-backed vidIQ Instagram outliers from earlier research (same niche, same audience) are the pattern reference.",
+ "queries": [
+  "10000 SIP 1 crore kitne saal mein shorts",
+  "1 crore kitne saal mein reel hindi SIP instagram views",
+  "\"1 crore\" SIP viral finance shorts india warikoo OR \"Rachana Ranade\" OR \"Sharan\" OR \"Pranjal Kamra\" how many years"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DeCXjzXTFtj",
+   "views": "2.1M (725x median, vidIQ 7 Dec)",
+   "hook": "Banks won't tell you! This home loan trick: 25 years se 10 years",
+   "format": "secret trick, old tenure struck out, new shorter tenure",
+   "thumb_layout": "strike"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DejmOkgSOdk",
+   "views": "393.6K (302x median, vidIQ 7 Dec)",
+   "hook": "Banks will hate you: 25 years se 10 years",
+   "format": "tenure cut with step-up, pen strikes old number",
+   "thumb_layout": "strike"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median, vidIQ)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "Sirf X rupaye se: small monthly amount, shock maturity number",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfPXVTlEuup",
+   "views": "2.7M (vidIQ)",
+   "hook": "SIP karte ho?",
+   "format": "question tag to the saver",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.businessleague.in/how-long-a-%E2%82%B910000-%E2%82%B930000-monthly-sip-takes-to-reach-%E2%82%B91-crore-at-10-12-returns/",
+   "views": "n/a (article ranking for the keyword)",
+   "hook": "How long a ₹10,000-₹30,000 SIP takes to reach ₹1 crore",
+   "format": "amount ladder, reader finds own row",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Time cut with a small step: old number struck out, new shorter number (20 saal se 16 saal) + 'SIP karte ho?' tag, Sirf X rupaye se angle (pehle saal sirf ₹1,000 extra)",
+ "why": "The '25 years se 10 years' strike reels are 2.1M (725x median) and map exactly to our question (kitne saal mein). The ₹1,000 SIP shock-number reel (3.4M) shows small-amount framing works. Strike layout not used in the last 2 posts (question, versus); angle Sirf X rupaye se differs from Galti and Do log used in the last 2."
+}
