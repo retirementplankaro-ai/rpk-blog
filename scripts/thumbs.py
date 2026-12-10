@@ -31,7 +31,7 @@ thumb.json fields (all text short, plain Hinglish, NO emoji, NO arrow characters
 import json
 import sys
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "assets" / "fonts"
@@ -367,13 +367,39 @@ def canvas(W, H, T, brand_y=None, brand=True):
     return im
 
 
+def faces():
+    fs = sorted((ROOT / "assets/brand/faces").glob("face_*.png"))
+    old = ROOT / "assets/brand/face.png"
+    return fs or ([old] if old.exists() else [])
+
+
+def pick_face(folder):
+    fs = faces()
+    if not fs:
+        return None
+    n = len(list((ROOT / "public/social").glob("*/thumb.json")))
+    return Image.open(fs[n % len(fs)]).convert("RGBA")
+
+
+def with_face(sp, T, W, H, face, text_box, face_h, brand_y):
+    """Viral-Reel style: tag + headline (+ number) on top, the owner big at the bottom centre."""
+    im = canvas(W, H, T, brand_y, brand=False)
+    d = ImageDraw.Draw(im)
+    # soft spotlight behind the person
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
+    gd.ellipse((W * 0.08, H - face_h * 1.05, W * 0.92, H + face_h * 0.4), fill=T["hl"] + (70,))
+    im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(60)))
+    fc = face.copy(); fc.thumbnail((int(W * 0.95), face_h))
+    im.alpha_composite(fc, ((W - fc.width) // 2, H - fc.height))
+    sp2 = {k: v for k, v in sp.items() if k != "sub"}
+    x0, y0, x1, y1 = text_box
+    st = stack(sp2, x1 - x0, y1 - y0, T, start=1.25)
+    im.alpha_composite(st, (x0, y0))
+    d.text((W / 2, 40 + W * 0.02), "RETIREMENT PLAN KARO", font=F("s", max(22, W * 0.026)), fill=T["mut"], anchor="mm")
+    return im
+
+
 def face_paste(im, box_bottom, max_wh):
-    face = ROOT / "assets/brand/face.png"
-    if face.exists():
-        fc = Image.open(face).convert("RGBA")
-        fc.thumbnail(max_wh)
-        im.alpha_composite(fc, (im.width - fc.width - 10, box_bottom - fc.height))
-        return True
     return False
 
 
@@ -448,13 +474,16 @@ def main(spec_path):
     sp["_theme_used"] = theme
     spec_path.write_text(json.dumps(sp, ensure_ascii=False, indent=1), encoding="utf-8")
     T = THEMES[theme]
-    reel = render_vertical(sp, T, 1080, 1920, (60, 300, 1020, 1560), 1610)
-    reel = reel.convert("RGBA")
-    face_paste(reel, 1560, (480, 560))
+    face = pick_face(folder)
+    if face is not None:
+        reel = with_face(sp, T, 1080, 1920, face, (50, 230, 1030, 1000), 1000, 1880)
+        feed = with_face(sp, T, 1080, 1350, face, (50, 110, 1030, 720), 660, 1300)
+    else:
+        reel = render_vertical(sp, T, 1080, 1920, (60, 300, 1020, 1560), 1610).convert("RGBA")
+        feed = canvas(1080, 1350, T, 1290)
+        st = stack(sp, 960, 1150, T, start=1.2)
+        feed.alpha_composite(st, (60, 70 + (1150 - st.height) // 2))
     reel.convert("RGB").save(folder / "cover.jpg", "JPEG", quality=92)
-    feed = canvas(1080, 1350, T, 1290)
-    st = stack(sp, 960, 1150, T, start=1.2)
-    feed.alpha_composite(st, (60, 70 + (1150 - st.height) // 2))
     d = ImageDraw.Draw(feed)
     d.text((1020, 1290), "Swipe karein  >", font=F("x", 30), fill=T["num"], anchor="rm")
     feed.convert("RGB").save(folder / "thumb_feed.jpg", "JPEG", quality=92)

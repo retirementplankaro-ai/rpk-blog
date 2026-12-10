@@ -56,7 +56,7 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
   - reel.py args stay the same (see its docstring); `<header>` is the line shown above every slide in the video, so use the thumb.json headline there.
   - Same rules as before: no emoji, no cartoons, no arrow characters (write "se"), no fake "Breaking news", no copying or downloading anyone else's thumbnail; we reuse the PATTERN only, in our own words and design.
   - YouTube Shorts take the first frame (cover.jpg) as the thumbnail; the API cannot set a custom Shorts thumbnail. yt.jpg is for long videos or manual upload.
-  - If `assets/brand/face.png` exists (owner's photo cut-out), thumbs.py puts it on the Reel cover; top videos in this niche almost all show a face.
+  - FACE (10 Dec 2026): every top Reel cover in this niche shows a real person big, with 3-6 bold words on top. When the owner sends photos, run `python3 scripts/make_face.py <photos>`: it cuts the person out into assets/brand/faces/face_N.png. From then on thumbs.py automatically draws the face layout (text on top, the owner big at the bottom, a different photo each post) for the Reel cover and the feed cover. Never use a stranger's, stock or AI-generated face as if it were the owner.
 
 ## Style (owner's rule, Dec 2026): simple, neat, clean
 - NO emoji anywhere: captions, slides, Telegram, Threads, video text. No cartoon/illustration images. Clean typography only (scripts/slides.py does this).
