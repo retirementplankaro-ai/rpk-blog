@@ -1,0 +1,101 @@
+{
+ "angle": "Galti jo 90% log karte hain",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "50 lakh home loan?",
+   "title": "Ye galti mat karo: 30 saal loan",
+   "highlight": "30 saal",
+   "number": "₹34.3 lakh",
+   "number_label": "extra byaaj"
+  },
+  {
+   "type": "stat",
+   "label": "₹50 lakh loan, 8.5% byaaj",
+   "value": "₹43,391",
+   "caption": "20 saal ki EMI. Par zyadatar log 30 saal chunte hain. Kyun?"
+  },
+  {
+   "type": "compare",
+   "title": "Sirf ₹4,945 ka fark",
+   "left": {
+    "name": "20 saal",
+    "value": "₹43,391",
+    "points": [
+     "Kul byaaj ₹54.1 L"
+    ]
+   },
+   "right": {
+    "name": "30 saal",
+    "value": "₹38,446",
+    "points": [
+     "Kul byaaj ₹88.4 L"
+    ]
+   },
+   "winner": "left",
+   "note": "EMI halki, par asli keemat agle slide par"
+  },
+  {
+   "type": "bars",
+   "title": "Kul byaaj kitna?",
+   "unit": "",
+   "items": [
+    [
+     "20 saal",
+     54.1
+    ],
+    [
+     "25 saal",
+     70.8
+    ],
+    [
+     "30 saal",
+     88.4
+    ]
+   ],
+   "caption": "30 saal mein ₹34.3 lakh zyada. Aur pehle saal ka sach...",
+   "labels": {
+    "20 saal": "₹54.1 lakh",
+    "25 saal": "₹70.8 lakh",
+    "30 saal": "₹88.4 lakh"
+   }
+  },
+  {
+   "type": "stat",
+   "label": "30 saal loan, pehla saal",
+   "value": "₹37,798",
+   "caption": "₹4.61 lakh EMI bhari, loan sirf itna kam hua. Baaki 92% byaaj.",
+   "bars": [
+    [
+     "Principal",
+     0.38
+    ],
+    [
+     "Byaaj",
+     4.24
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Repo rate 6% (4 Dec 2026)",
+   "value": "+₹1,757",
+   "caption": "8% se 8.5% hua to 30 saal loan ki EMI itni badhegi. To bachein kaise?"
+  },
+  {
+   "type": "list",
+   "title": "₹45.9 lakh kaise bachega",
+   "items": [
+    "Har saal EMI 5% badhaao: loan 14 saal 3 mahine mein khatam",
+    "10% badhaao: 10 saal 10 mahine, ₹55.8 L bachat",
+    "Bonus se saal mein 1 extra EMI: ₹25.3 L bachat"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo ghar lene wala hai",
+   "tool": "Free Loan EMI Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
