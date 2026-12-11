@@ -1,0 +1,58 @@
+{
+ "keyword": "20 lakh salary tax",
+ "date": "2026-12-11",
+ "source": "WebSearch fallback (vidIQ balance 2 credits, below the 5 needed; resets 3 Jan 2027). Topic searches show many '20 lakh salary par zero tax' headlines (ClearTax, Zee Business, news sites) but no visible reel view counts, so view-backed vidIQ Instagram outliers from earlier research (same salaried audience) are the pattern reference.",
+ "queries": [
+  "20 lakh salary tax new regime reel hindi",
+  "\"20 lakh\" salary zero tax new regime shorts viral",
+  "20 lakh salary tax CA Rachana Ranade OR warikoo OR Labour Law Advisor OR Finance With Sharan new regime 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DdrEOYUPXSi",
+   "views": "4.2M (1317x median, vidIQ 8 Dec)",
+   "hook": "People think ₹2 lakh a month means you've made it",
+   "format": "contrarian myth: what people think vs the real number",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dfo2qAgS9AC",
+   "views": "5.3M (545x median, vidIQ)",
+   "hook": "SIP vs LIC split header",
+   "format": "X vs Y",
+   "thumb_layout": "versus split"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfylUeQShII",
+   "views": "505K (140x median, vidIQ 8 Dec)",
+   "hook": "Papa ne ₹1 lakh FD mein daala",
+   "format": "myth vs sach, one shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdYNQiIy1zJ",
+   "views": "1.2M (221x median, vidIQ)",
+   "hook": "In-hand salary will drop by Rs 2,400",
+   "format": "salary + specific rupee impact",
+   "thumb_layout": "big number"
+  },
+  {
+   "url": "https://cleartax.in/s/zero-tax-on-20-lakh-salary-new-tax-regime",
+   "views": "not visible (article)",
+   "hook": "Zero Tax on Rs 20 Lakh CTC",
+   "format": "shock claim on exact salary (the myth we answer)",
+   "thumb_layout": "n/a"
+  }
+ ],
+ "chosen_pattern": "Myth vs Sach with a VERSUS cover: 'Log sochte: 30% = ₹6 lakh' vs 'Asli tax: ₹1.92 lakh'",
+ "angle": "Myth vs Sach",
+ "why": "The biggest view-backed outlier in this audience (4.2M) is a contrarian 'what people think vs the real number' myth, and the X vs Y split (5.3M) is the strongest cover. The '20 lakh par zero tax' headlines are everywhere, so myth-busting fits search intent too. Versus layout not used in the last 2 posts (strike, big_number); Myth vs Sach angle not used in the last 2 posts (Sirf X rupaye se, Do log ek salary).",
+ "cover_check": {
+  "who_is_it_for": "₹20 lakh salary wale: red tag '20 lakh salary hai?'",
+  "lose_or_gain_rupees": "Log ₹6 lakh tax sochte hain, asli tax ₹1.92 lakh (new regime): ₹4.08 lakh ka bhram",
+  "every_number_labelled": "Yes: ₹6 lakh = 'Log sochte (30%)', ₹1.92 lakh = 'Asli tax'",
+  "readable_at_phone_grid": "Yes: checked cover.jpg, ig1.jpg (thumb_feed), yt.jpg and a 360px contact sheet; about 13 words",
+  "colour_not_in_last_7": "Yes: sunset_orange (auto pick), not used in the last 7 posts",
+  "video_mid_frame": "Checked 0.6 s (cover with both numbers) and 11 s (₹1,92,400 sach slide): readable. Reel 22 s from 4 key slides (full 8-slide version was 33 s)."
+ }
+}

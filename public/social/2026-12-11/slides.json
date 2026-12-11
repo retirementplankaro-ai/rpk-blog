@@ -1,0 +1,85 @@
+{
+ "angle": "Myth vs Sach",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "20 lakh salary hai?",
+   "title": "Tax ka sabse bada myth",
+   "highlight": "myth",
+   "number": "₹1.92 lakh",
+   "number_label": "asli tax, ₹6 lakh nahi"
+  },
+  {
+   "type": "stat",
+   "label": "Myth: 30% slab, to tax",
+   "value": "₹6 lakh",
+   "caption": "Sach kitna hai? Agli slide..."
+  },
+  {
+   "type": "stat",
+   "label": "Sach: new regime mein tax",
+   "value": "₹1,92,400",
+   "caption": "Salary ka sirf 9.6%. Par 30% kahan gaya?"
+  },
+  {
+   "type": "list",
+   "title": "Har slab apne hisse par",
+   "items": [
+    "₹4 L tak: 0",
+    "₹4-8 L: 5% = ₹20,000",
+    "₹8-12 L: 10% = ₹40,000",
+    "₹12-16 L: 15% = ₹60,000",
+    "₹16-19.25 L: 20% = ₹65,000"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Myth 2: old regime bachayega",
+   "left": {
+    "name": "New regime",
+    "value": "₹1.92 L",
+    "points": [
+     "Koi deduction nahi"
+    ]
+   },
+   "right": {
+    "name": "Old regime",
+    "value": "₹3.43 L",
+    "points": [
+     "80C + 80D + NPS",
+     "₹2.25 L claim"
+    ]
+   },
+   "winner": "left",
+   "note": "Old tabhi jeetega jab deductions ₹7.08 L se upar"
+  },
+  {
+   "type": "stat",
+   "label": "Myth 3: 20 lakh par zero tax? Iske liye income aur ghatani hogi",
+   "value": "₹7.25 L",
+   "caption": "Car lease, meal card sab chahiye. Asli upaay agli slide mein"
+  },
+  {
+   "type": "bars",
+   "title": "Employer NPS se tax",
+   "unit": "₹",
+   "items": [
+    [
+     "Bina NPS",
+     192400
+    ],
+    [
+     "Basic ₹8 L, 14% NPS",
+     169104
+    ]
+   ],
+   "caption": "₹23,296 bachat, paisa retirement mein"
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo sochta hai 30% tax lagta hai",
+   "tool": "Free Income Tax Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
