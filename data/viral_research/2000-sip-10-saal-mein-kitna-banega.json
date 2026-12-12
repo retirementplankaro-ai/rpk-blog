@@ -1,0 +1,54 @@
+{
+ "keyword": "2000 sip for 10 years",
+ "date": "2026-12-12",
+ "source": "WebSearch fallback (vidIQ balance 1 credit, below the 5 needed; resets 3 Jan 2027). Topic searches returned articles and calculator pages without reel view counts, so view-backed vidIQ Instagram outliers on small-SIP topics from earlier research (same audience) are the pattern reference.",
+ "queries": [
+  "2000 SIP 10 saal mein kitna banega reel hindi",
+  "2000 rupees SIP viral finance shorts india instagram views",
+  "small SIP 2000 per month shorts warikoo OR Rachana Ranade OR Finance With Sharan OR Pranjal Kamra OR Labour Law Advisor",
+  "₹2000 SIP 10 years how much return 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median, vidIQ)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "Sirf X rupaye se: small monthly amount, shock maturity number",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfPXVTlEuup",
+   "views": "2.7M (vidIQ)",
+   "hook": "SIP karte ho?",
+   "format": "question tag to the saver",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc-fajEJmCu",
+   "views": "4.5M (262.7x median, vidIQ)",
+   "hook": "SIP vs FD",
+   "format": "X vs Y table, rows fill one by one",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/7Zns3AXWSKI",
+   "views": "not visible",
+   "hook": "₹2000 SIP for 20 Years = ₹26.54 Lakh!",
+   "format": "shock number for a small SIP",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "Sirf X rupaye se + question cover (top: '₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?', 3.4M views): question l2 'kitna banega?', answer number ₹4.65 lakh, then the twist (10 se 20 saal mein ₹20 lakh).",
+ "why": "Small-SIP question hook has the highest outlier score for this audience; layout 'question' and angle 'Sirf X rupaye se' were not used in the previous 2 posts (versus/list, Myth vs Sach/Galti).",
+ "news_verified": [
+  "Equity MF LTCG 12.5% above ₹1.25 lakh per FY, unchanged (Tata Mutual Fund, updated for Budget 2026)"
+ ],
+ "cover_check": {
+  "who_is_it_for": "Yes: tag '₹2000 SIP wale'",
+  "lose_or_gain_rupees": "Yes: ₹4.65 lakh banega, paisa laga ₹2.4 lakh",
+  "every_number_labelled": "Yes: ₹4.65 lakh with '12% return, paisa laga ₹2.4 lakh'; 10 saal in the headline",
+  "readable_phone_grid": "Yes: checked cover.jpg, ig1.jpg, yt.jpg; huge number, high contrast",
+  "colour_not_in_last_7": "Yes: maroon_gold (last 7: deep_teal, sunset_orange, royal_purple, night_yellow, yellow_black, money_green, ...)",
+  "video_mid_frame": "checked at 12 s: bars slide with header, readable"
+ }
+}

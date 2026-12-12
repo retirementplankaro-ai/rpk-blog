@@ -1,0 +1,13 @@
+{
+ "angle": "Sirf X rupaye se",
+ "slides": [
+  {"type":"hook","kicker":"₹2000 SIP wale","title":"10 saal mein kitna banega?","highlight":"kitna banega?","number":"₹4.65 lakh","number_label":"12% return maan kar"},
+  {"type":"stat","label":"₹2,000 mahina = din ke ₹67","value":"₹4.65 lakh","caption":"10 saal baad. Aapne daale sirf ₹2.4 lakh. Par zyadatar log yahin galti karte hain...","bars":[["Aapka paisa",2.4],["Kamaai",2.25]]},
+  {"type":"list","title":"10 saal baad log sochte hain","items":["\"Bas 4.65 lakh? Itne se kya hoga?\"","SIP band kar dete hain","Paisa nikaal kar kharch","Par agle 10 saal mein kya hota?"]},
+  {"type":"compare","title":"Rok diya vs chalne diya","left":{"name":"10 saal","value":"₹4.65 L","points":["Paisa laga ₹2.4 L"]},"right":{"name":"20 saal","value":"₹19.98 L","points":["Paisa laga ₹4.8 L"]},"winner":"right","note":"Paisa dugna, corpus 4 guna se zyada. Aur aage?"},
+  {"type":"bars","title":"₹2,000 SIP, saal ke hisaab se","unit":"","items":[["5 saal",1.65],["10 saal",4.65],["15 saal",10.09],["20 saal",19.98],["25 saal",37.95]],"labels":{"5 saal":"₹1.65 L","10 saal":"₹4.65 L","15 saal":"₹10.1 L","20 saal":"₹20 L","25 saal":"₹38 L"},"caption":"12% return maan kar. Ek aur tareeka hai..."},
+  {"type":"stat","label":"Har saal SIP 10% badhaao","value":"₹6.75 lakh","caption":"10 saal mein, ₹4.65 lakh ki jagah. 20 saal mein lagbhag ₹40 lakh. Par ek sach bhi jaan lo..."},
+  {"type":"list","title":"Imaandaar baatein","items":["Return pakka nahi, 12% andaaza","Mehangai baad: aaj ke ₹2.59 L","₹1.25 lakh tak ka gain har saal tax free","₹2,000 shuruaat hai, manzil nahi"]},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo kehta hai ₹2,000 se kya hoga","tool":"Free SIP Calculator","url":"retirementplankaro.com"}
+ ]
+}
