@@ -1,0 +1,61 @@
+{
+ "keyword": "25000 sip for 15 years",
+ "date": "2026-12-12",
+ "source": "Google search fallback (vidIQ balance 1 credit, below the 5 needed; resets 3 Jan 2027). Topic searches returned calculator pages and articles without reel view counts, so view-backed vidIQ Instagram outliers on the same SIP / step-up theme from earlier research (same audience, last 10 days) are the pattern reference.",
+ "queries": [
+  "25000 SIP 15 years reel hindi kitna banega",
+  "25000 SIP for 15 years shorts youtube views",
+  "SIP 15 years crore viral finance shorts india warikoo OR Rachana Ranade OR Finance With Sharan OR Pranjal Kamra",
+  "equity mutual fund LTCG tax rate 12.5% 1.25 lakh exemption December 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DeCXjzXTFtj",
+   "views": "2.1M (725x median, vidIQ 7 Dec)",
+   "hook": "Banks won't tell you! 25 years se 10 years",
+   "format": "secret trick: old number struck out, new number big (step-up)",
+   "thumb_layout": "strike"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ 8 Dec)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal after 15 years",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DejmOkgSOdk",
+   "views": "393.6K (302x median, vidIQ 7 Dec)",
+   "hook": "Banks will hate you: 25 years se 10 years",
+   "format": "tenure cut with step-up, pen strikes old number",
+   "thumb_layout": "strike"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median, vidIQ)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "Sirf X rupaye se (used this morning)",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.money9live.com/personal-finance/sip-investment-25000-monthly-step-up-10-percent-15-years-2-crore-article-114745.html",
+   "views": "n/a (news article ranking for the keyword)",
+   "hook": "₹25,000 ki SIP se 15 saal mein ₹2.17 crore (10% step up)",
+   "format": "step-up shock number",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "Strike cover (old ₹1.26 crore struck out, new ₹2.17 crore giant, like the 2.1M 'Banks won't tell you' step-up reel) + 'Do log, ek salary' story (Rahul flat SIP vs Amit 10% step-up, like the 1.4M '2 people invested 15 years ago').",
+ "why": "Step-up reveal with a struck-out number has the strongest view-backed outliers for this audience. Layout 'strike' not used in the previous 2 posts (versus, question); angle 'Do log, ek salary' differs from this morning ('Sirf X rupaye se').",
+ "news_verified": [
+  "Equity MF LTCG 12.5% above ₹1.25 lakh per FY, unchanged in Budget 2026 (Tata Mutual Fund equity taxation 2026 blog, Bajaj Finserv LTCG Budget 2026 page)"
+ ],
+ "cover_check": {
+  "who_is_it_for": "Yes: tag '₹25,000 SIP wale'",
+  "lose_or_gain_rupees": "Yes: ₹1.26 crore struck out, ₹2.17 crore giant (gain ~₹91 lakh)",
+  "every_number_labelled": "Yes: '15 saal mein'; ₹2.17 crore labelled 'seedhi SIP nahi, har saal 10% badhaao' (old struck value = seedhi SIP)",
+  "readable_phone_grid": "Yes: checked cover.jpg, ig1.jpg (thumb_feed), yt.jpg; huge cyan number on navy",
+  "colour_not_in_last_7": "Yes: navy_cyan (last 7 incl. maroon_gold, sunset_orange, deep_teal, jet_black/night_yellow, royal_purple ...)",
+  "video_mid_frame": "checked at 12 s: corpus bars slide with header, readable; first frame = cover"
+ }
+}

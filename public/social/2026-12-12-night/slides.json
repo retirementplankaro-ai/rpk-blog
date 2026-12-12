@@ -1,0 +1,126 @@
+{
+ "angle": "Do log, ek salary",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "₹25,000 SIP wale",
+   "title": "15 saal mein ₹1.26 crore ya ₹2.17 crore?",
+   "highlight": "₹2.17 crore",
+   "number": "₹2.17 crore",
+   "number_label": "har saal SIP 10% badhaao"
+  },
+  {
+   "type": "stat",
+   "label": "₹25,000 mahina x 15 saal, 12% return",
+   "value": "₹1.26 crore",
+   "caption": "Aapka paisa sirf ₹45 lakh. Par kahani yahan khatam nahi...",
+   "bars": [
+    [
+     "Aapka paisa",
+     45
+    ],
+    [
+     "Kamaai",
+     81.1
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Do dost, ek jaisi SIP",
+   "left": {
+    "name": "Rahul",
+    "value": "₹25,000",
+    "points": [
+     "15 saal same SIP",
+     "Hike aaya, SIP wahi"
+    ]
+   },
+   "right": {
+    "name": "Amit",
+    "value": "₹25,000",
+    "points": [
+     "Har hike par +10%",
+     "Saal 2: ₹27,500"
+    ]
+   },
+   "winner": "right",
+   "note": "Dono 30 saal ke. 15 saal baad kya hua?"
+  },
+  {
+   "type": "bars",
+   "title": "15 saal baad corpus",
+   "unit": "",
+   "items": [
+    [
+     "Rahul (seedhi)",
+     126
+    ],
+    [
+     "Amit (step up)",
+     217
+    ]
+   ],
+   "caption": "Fark lagbhag ₹91 lakh. Par Amit ne paisa bhi zyada daala na?",
+   "labels": {
+    "Rahul (seedhi)": "₹1.26 Cr",
+    "Amit (step up)": "₹2.17 Cr"
+   }
+  },
+  {
+   "type": "compare",
+   "title": "Haan, aur ye sach hai",
+   "left": {
+    "name": "Rahul ne daala",
+    "value": "₹45 L",
+    "points": [
+     "Corpus ₹1.26 Cr"
+    ]
+   },
+   "right": {
+    "name": "Amit ne daala",
+    "value": "₹95 L",
+    "points": [
+     "Corpus ₹2.17 Cr"
+    ]
+   },
+   "winner": "right",
+   "note": "Asli fark paise mein nahi, time mein hai..."
+  },
+  {
+   "type": "bars",
+   "title": "₹2 crore kab tak?",
+   "unit": "",
+   "items": [
+    [
+     "Rahul (18 saal 4 mahine)",
+     18.3
+    ],
+    [
+     "Amit (14 saal 7 mahine)",
+     14.6
+    ]
+   ],
+   "caption": "Amit lagbhag 4 saal pehle pahuncha",
+   "labels": {
+    "Rahul (18 saal 4 mahine)": "18.3 saal",
+    "Amit (14 saal 7 mahine)": "14.6 saal"
+   }
+  },
+  {
+   "type": "list",
+   "title": "Aaj ka ek kaam",
+   "items": [
+    "Pichhla hike kitna tha? Dekho",
+    "SIP mein utna % badhaao",
+    "App mein auto step up on karo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiski SIP 5 saal se nahi badhi",
+   "tool": "Free SIP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
