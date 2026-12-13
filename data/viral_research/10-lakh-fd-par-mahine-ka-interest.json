@@ -1,0 +1,51 @@
+{
+ "keyword": "10 lakh fd interest per month",
+ "queries": [
+  "10 lakh FD monthly interest shorts",
+  "10 lakh FD interest per month reel hindi instagram",
+  "FD monthly income viral finance shorts india warikoo OR Labour Law Advisor OR Pranjal Kamra FD interest",
+  "youtube shorts FD 10 lakh interest har mahine views",
+  "FD interest rates December 2026 SBI HDFC ICICI 1 year senior citizen",
+  "RBI repo rate December 2026 policy decision",
+  "FD interest TDS limit 2026 section 194A senior citizen Form 15G 15H new income tax act"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DdZ5lpAR2WE",
+   "views": "440.2K (249x median, vidIQ)",
+   "hook": "If you have Rs.1.5 crore in a fixed deposit at 7%, you can earn",
+   "format": "FD amount to monthly income shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgaA7cPxxo3",
+   "views": "489.6K (338x median, vidIQ)",
+   "hook": "How to use FDs like a millionaire",
+   "format": "FD truth reveal / galti",
+   "thumb_layout": "big text headline"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc-fajEJmCu",
+   "views": "4.5M (262.7x median, vidIQ)",
+   "hook": "SIP vs FD",
+   "format": "options in a table",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CtebNnn3U4c",
+   "views": "n/a (ranks for topic)",
+   "hook": "10 Lakh Ki FD Par Kitna Byaj Milta Hai",
+   "format": "amount to interest question",
+   "thumb_layout": "question / big_number"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dia23vmeFyM",
+   "views": "n/a (ranks for topic)",
+   "hook": "₹10 Lakh FD: 1 badi FD ya 10 chhoti FDs?",
+   "format": "galti / smart trick",
+   "thumb_layout": "versus"
+  }
+ ],
+ "chosen_pattern": "Big number cover (amount to monthly income, like the 440K '1.5 crore FD at 7% you can earn' reel) with a Galti twist: the number shown is the after-tax ₹3,583, not the ₹5,208 everyone quotes.",
+ "why": "FD amount-to-monthly-income is the strongest view-backed pattern for this audience. Last 2 covers used strike and list, so big_number. Morning angle was Myth vs Sach, so tonight is 'Galti jo 90% log karte hain' (counting pre-tax interest as income)."
+}

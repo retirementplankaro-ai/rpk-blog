@@ -1,0 +1,14 @@
+{
+ "angle": "Galti jo 90% log karte hain",
+ "slides": [
+  {"type":"hook","kicker":"FD wale dhyan do","title":"10 lakh FD se haath mein kitna?","highlight":"haath mein kitna?","number":"₹3,583","number_label":"mahina, 30% tax ke baad"},
+  {"type":"stat","label":"₹10 lakh FD, 6.25% par","value":"₹5,208 mahina","caption":"Sab yahi number dekhte hain. Par ye poora nahi aata."},
+  {"type":"bars","title":"Bank ke hisaab se kitna?","unit":"₹","items":[["SBI 6.25%",5208],["HDFC/ICICI 6.60%",5500],["SBI senior 7.05%",5875],["Senior 7.20%",6000]],"caption":"Ye sab tax se pehle hai. Ab asli hisaab..."},
+  {"type":"bars","title":"Tax ke baad haath mein","unit":"₹","items":[["5% slab",4938],["20% slab",4125],["30% slab",3583]],"caption":"30% slab: ₹1,625 har mahine tax mein"},
+  {"type":"stat","label":"Byaaj ₹62,500, limit ₹50,000","value":"₹6,250 TDS","caption":"Senior ki limit ₹1 lakh. Par ek twist aur hai..."},
+  {"type":"bars","title":"₹5,208 ki asli value","unit":"₹","items":[["Aaj",5208],["5 saal baad",3892],["10 saal baad",2908],["20 saal baad",1624]],"caption":"6% mehngaai maan kar. Byaaj nahi badhta."},
+  {"type":"compare","title":"Byaaj kharch nahi karna?","left":{"name":"Monthly liya","value":"₹3.53 L","points":["5 saal ka byaaj"]},"right":{"name":"Cumulative","value":"₹4.18 L","points":["Byaaj par byaaj"]},"winner":"right","note":"₹10 lakh, 7.05%, 5 saal"},
+  {"type":"list","title":"Abhi 2 minute mein check karo","items":["Apne slab se asli byaaj nikaalo","Tax nahi banta? Form 121 do","Mummy-papa 60+? Senior rate dekho"]},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo FD ko hi sab kuch maanta hai","tool":"Free FD Calculator","url":"retirementplankaro.com"}
+ ]
+}
