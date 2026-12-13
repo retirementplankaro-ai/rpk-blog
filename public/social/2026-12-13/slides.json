@@ -1,0 +1,106 @@
+{
+ "angle": "Myth vs Sach",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "1 crore wale retiree",
+   "title": "1 crore se har mahine kitna?",
+   "highlight": "kitna?",
+   "number": "₹42,000",
+   "number_label": "asli jawab"
+  },
+  {
+   "type": "stat",
+   "label": "Myth: ₹1 crore FD mein, 7% byaaj",
+   "value": "₹58,333",
+   "caption": "har mahine, zindagi bhar. Sach mein?"
+  },
+  {
+   "type": "bars",
+   "title": "Teen raaste, ₹1 crore",
+   "unit": "₹",
+   "items": [
+    [
+     "FD 7%",
+     58333
+    ],
+    [
+     "Annuity 6.5%",
+     54167
+    ],
+    [
+     "SWP, badhti",
+     42060
+    ]
+   ],
+   "caption": "Sabse chhota number hi sahi kyun? Aage dekho"
+  },
+  {
+   "type": "stat",
+   "label": "₹58,333 ki value 20 saal baad",
+   "value": "₹18,189",
+   "caption": "6% mehngaai par. Income wahi, kharcha 3 guna",
+   "bars": [
+    [
+     "Aaj",
+     58333
+    ],
+    [
+     "20 saal baad",
+     18189
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Aaj ka lifestyle, 20 saal baad",
+   "left": {
+    "name": "FD byaaj",
+    "value": "₹58,333",
+    "points": [
+     "30 saal fixed"
+    ]
+   },
+   "right": {
+    "name": "Zaroorat",
+    "value": "₹1.87 L",
+    "points": [
+     "har mahine"
+    ]
+   },
+   "winner": "right",
+   "note": "6% mehngaai maan kar"
+  },
+  {
+   "type": "list",
+   "title": "Kitne saal chalega? (badhti nikaasi)",
+   "items": [
+    "₹40,000 se shuru: 32 saal",
+    "₹50,000 se shuru: 23 saal",
+    "₹75,000 se shuru: 14 saal",
+    "₹1 lakh se shuru: 10 saal"
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Sach: 30 saal, har saal 6% badhti income",
+   "value": "₹42,060",
+   "caption": "shuruaat, 9% return maan kar. Guaranteed nahi"
+  },
+  {
+   "type": "list",
+   "title": "To kya karein?",
+   "items": [
+    "2-5 saal ka kharcha FD mein",
+    "Base income annuity se",
+    "Baaki SWP mein, badhti income"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo sochta hai 1 crore kaafi hai",
+   "tool": "Free SWP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

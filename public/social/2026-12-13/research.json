@@ -1,0 +1,66 @@
+{
+ "keyword": "1 crore retirement mein kitna milega",
+ "date": "2026-12-13",
+ "source": "WebSearch fallback (vidIQ balance 1 credit, below the 5 needed; resets 3 Jan 2027). Topic searches returned articles and YouTube without view counts, so view-backed vidIQ Instagram outliers on the same FD / retirement income theme from earlier research (same audience, last 10 days) are the pattern reference.",
+ "queries": [
+  "1 crore retirement monthly income SWP reel hindi viral",
+  "\"1 crore\" retirement kitne saal chalega reel instagram views finance hindi",
+  "1 crore SWP FD annuity monthly income shorts warikoo OR Rachana Ranade OR Finance With Sharan OR Labour Law Advisor",
+  "RBI MPC December 2026 repo rate decision",
+  "senior citizen FD rates December 2026 SBI repo rate RBI",
+  "LIC Jeevan Akshay VII annuity rate age 60 per lakh 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dc-fajEJmCu",
+   "views": "4.5M (262.7x median, vidIQ)",
+   "hook": "SIP vs FD",
+   "format": "options compared side by side in a table",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdrEOYUPXSi",
+   "views": "4.2M (1317x median, vidIQ 8 Dec)",
+   "hook": "People think ₹2 lakh a month means you've made it",
+   "format": "Myth vs Sach: popular belief, then the number that breaks it",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DezNF56ReaE",
+   "views": "2.6M (vidIQ)",
+   "hook": "6 Government Schemes Better than FD",
+   "format": "list of options",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdZ5lpAR2WE",
+   "views": "440.2K (249x median, vidIQ)",
+   "hook": "If you have Rs.1.5 crore in a fixed deposit at 7%, you can earn",
+   "format": "corpus to monthly income shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HiC6w1jvCrM",
+   "views": "n/a (ranks for topic)",
+   "hook": "₹1 Crore Can Generate THIS Much Monthly Income (SWP strategy)",
+   "format": "corpus to monthly income",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "List cover (3 options with their monthly number, like the 4.5M 'SIP vs FD' table reel) + Myth vs Sach story (belief: 1 crore = ₹58,333 for life; sach: inflation-proof income is only ~₹42,000, like the 4.2M 'People think ₹2 lakh a month means you've made it').",
+ "why": "Corpus-to-monthly-income with options in a list has the strongest view-backed outliers for this audience. Layout 'list' not used in the previous 2 posts (question, strike); angle 'Myth vs Sach' differs from the previous 2 (Sirf X rupaye se, Do log ek salary).",
+ "news_verified": [
+  "RBI hiked repo rate by 50 bps to 6% on 4 Dec 2026 (goodreturns, moneylife, Deccan Herald)",
+  "Big bank senior citizen 5-year FD around 7% (SBI 7.05%, Upstox Oct 2026)",
+  "EPFO CBT approved SWP in principle on 19 Nov 2026, rules not final, not live (Business Today 20 Nov 2026)",
+  "LIC Jeevan Akshay VII Option F age 60 ~6.8% illustrative (licplancalc); article uses conservative 6.5%"
+ ],
+ "cover_check": {
+  "who_is_it_for": "Yes: tag '1 crore wale retiree'",
+  "lose_or_gain_rupees": "Yes: monthly rupees from ₹1 crore: FD ₹58,333, Annuity ₹54,167, SWP badhti ₹42,000",
+  "every_number_labelled": "Yes: each row labelled (FD 7%, Annuity, SWP badhti); labels shortened after yt.jpg overlap",
+  "readable_phone_grid": "Yes: checked cover.jpg, ig1.jpg (thumb_feed), yt.jpg; lime numbers on charcoal",
+  "colour_not_in_last_7": "Yes: charcoal_lime picked by auto (last post navy_cyan)",
+  "video_mid_frame": "checked at 11 s: ₹18,189 slide with header readable; first frame = cover; 22 s (5 key slides)"
+ }
+}
