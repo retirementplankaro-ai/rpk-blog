@@ -1,11 +1,15 @@
 ---
-title: PPF mein 15 saal mein kitna milega? ₹12,000 se ₹1.5 lakh tak ka pura hisaab
-description: PPF mein har saal paisa daalne par 15, 20 aur 25 saal baad kitna banega? 7.1% rate par table, 5 tareekh ka rule aur extension ka simple hisaab.
+title: "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table"
+description: "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension."
 date: 2026-11-26
 slug: ppf-15-saal-mein-kitna-milega
 tool_name: Free PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
+updated: 2026-12-14
+audited: 2026-12-14
 ---
+
+**Seedha jawab:** PPF mein 15 saal mein kitna milega, ye har saal ke jama par depend karta hai. 7.1% rate par **₹1.5 lakh saal se ₹40.68 lakh**, ₹1 lakh saal se ₹27.12 lakh aur ₹12,000 saal (₹1,000 mahina) se ₹3.25 lakh banta hai.
 
 Ghar mein papa ya chacha ne kabhi na kabhi zaroor kaha hoga: **"Beta, PPF khulwa lo, paisa safe rehta hai."** Baat sahi hai. Lekin zyaadatar log ye nahi jaante ki PPF mein har saal paisa daalne par 15 saal baad **actually kitna milega**, aur thodi si samajhdaari se ye amount kaise kaafi badh sakta hai.
 
@@ -17,13 +21,13 @@ PPF (Public Provident Fund) Sarkar ki ek **long-term savings scheme** hai. Isme:
 
 - Lock-in **15 saal** ka hota hai
 - Saal mein kam se kam **₹500** aur zyaada se zyaada **₹1.5 lakh** daal sakte hain
-- Abhi interest rate **7.1% saalana** hai (October–December 2026 quarter ke liye)
+- Abhi interest rate **7.1% saalana** hai (October–December 2026 quarter ke liye; January–March 2027 ka rate December ke aakhir tak aayega)
 - Interest **har saal compound** hota hai, yaani interest par bhi interest milta hai
 - Maturity amount aur interest dono **tax-free** hain
 
 Dhyan rahe: PPF ka rate har teen mahine mein Sarkar review karti hai. Ye fixed ya guaranteed nahi hai. Neeche ke saare numbers is assumption par hain ki rate **7.1% hi bana rahe**. Rate badla to final amount bhi badlega.
 
-## Table: har saal kitna daalein, kitna milega
+## PPF 15 saal mein kitna milega: table
 
 Maan lijiye aap har saal **1 April se 5 April ke beech** poora paisa ek saath daal dete hain. 7.1% rate par hisaab kuch aisa banta hai:
 
@@ -36,7 +40,7 @@ Maan lijiye aap har saal **1 April se 5 April ke beech** poora paisa ek saath da
 
 Sabse badi seekh last column mein hai. ₹1.5 lakh saal daalne wale ka paisa **15 saal mein ₹40.7 lakh** banta hai, lekin agar wahi aadmi 10 saal aur continue kare to **25 saal mein ₹1.03 crore** ban jaata hai. Matlab aakhri 10 saal mein corpus dhai guna ho jaata hai. Ye compounding ka asli kamaal hai.
 
-Apni amount aur saal daal kar exact hisaab dekhne ke liye [free PPF Calculator](https://retirementplankaro.com/ppf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ppf-15-saal-mein-kitna-milega) use karein.
+Apni amount aur saal daal kar exact hisaab dekhne ke liye [free PPF Calculator](https://retirementplankaro.com/ppf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ppf-15-saal-mein-kitna-milega) use karein. Sirf ₹1.5 lakh saal ka saal-dar-saal hisaab aur 30 saal tak ki table [PPF 1.5 lakh 15 years maturity](/ppf-mein-1-5-lakh-15-saal-maturity/) mein hai.
 
 ## 5 tareekh ka rule: chhoti galti, bada nuksaan
 
@@ -66,7 +70,7 @@ Example: ₹1.5 lakh saal se 15 saal mein ₹40.68 lakh bana. Agar uske baad ek 
 
 PPF ko **EEE** kaha jaata hai: jama karne par, interest par aur maturity par, teeno jagah tax nahi.
 
-Lekin ek baat clear kar lein. Jama karne par **Section 80C ki deduction sirf old tax regime** mein milti hai. Agar aap new regime mein hain, to deposit par deduction nahi milegi. Haan, interest aur maturity amount **dono regime mein tax-free** rehte hain.
+Lekin ek baat clear kar lein. Jama karne par **Section 80C ki deduction sirf old tax regime** mein milti hai. Agar aap new regime mein hain, to deposit par deduction nahi milegi. (1 April 2026 se naya Income-tax Act 2025 laagu hai aur section number badle hain, lekin log ise aaj bhi 80C ke naam se hi jaante hain.) Haan, interest aur maturity amount **dono regime mein tax-free** rehte hain.
 
 ## PPF kis kaam ke liye sahi hai?
 
@@ -78,7 +82,7 @@ PPF in cheezon ke liye accha fit hai:
 - **Bachchon ki padhai** jaisa goal jo 15+ saal door ho
 - Un logon ke liye jo old regime mein **80C** bharna chahte hain
 
-Retirement ke liye total kitna chahiye aur PPF usme kitna cover karega, ye dekhne ke liye [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=ppf-15-saal-mein-kitna-milega) mein apne numbers daal kar dekhein.
+PPF aur SIP mein 15-20 saal mein kitna fark aata hai, ye [PPF vs SIP](/ppf-vs-sip-kahan-zyada-paisa/) mein dekhein. Retirement ke liye total kitna chahiye aur PPF usme kitna cover karega, ye dekhne ke liye [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=ppf-15-saal-mein-kitna-milega) mein apne numbers daal kar dekhein.
 
 ## Common galtiyan jo log karte hain
 
@@ -96,7 +100,7 @@ Retirement ke liye total kitna chahiye aur PPF usme kitna cover karega, ye dekhn
 
 ### PPF ka interest rate abhi kitna hai?
 
-October–December 2026 quarter ke liye PPF ka rate 7.1% saalana hai. Sarkar har quarter rate review karti hai, isliye ye aage badal bhi sakta hai.
+October–December 2026 quarter ke liye PPF ka rate 7.1% saalana hai (Sarkar ne 30 September 2026 ko ise unchanged rakha). Sarkar har quarter rate review karti hai, isliye ye aage badal bhi sakta hai.
 
 ### Kya PPF se 15 saal se pehle paisa nikaal sakte hain?
 
@@ -105,6 +109,10 @@ Haan, kuch shart ke saath. Account ke 5 poore financial year ke baad saal mein e
 ### New tax regime mein PPF ka koi fayda hai?
 
 New regime mein jama par 80C deduction nahi milti. Lekin PPF ka interest aur maturity amount phir bhi poori tarah tax-free rehta hai, jo ek safe hisse ke liye accha fayda hai.
+
+### PPF mein ₹1,000 mahina daalne par 15 saal mein kitna milega?
+
+₹1,000 mahina yaani ₹12,000 saal, har saal April 1-5 tak daalne par 7.1% rate par 15 saal baad lagbhag ₹3,25,457 milega. Isme ₹1.8 lakh aapka jama aur ₹1.45 lakh byaaj hai.
 
 ### Ek saath daalna behtar hai ya har mahine?
 

@@ -1,11 +1,15 @@
 ---
-title: Aaj ka ₹50,000 kharcha retirement par kitna hoga? Inflation ka pura hisaab
-description: 6% inflation par aaj ka ₹50,000 mahina kharcha 25 saal baad ₹2.15 lakh ban jaata hai. Simple table aur corpus ka hisaab samjhiye.
+title: "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh"
+description: "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab."
 date: 2026-11-27
 slug: inflation-se-retirement-kharcha-kitna-badhega
 tool_name: Free Inflation Calculator
 tool_url: https://retirementplankaro.com/inflation-calculator/
+updated: 2026-12-14
+audited: 2026-12-14
 ---
+
+**Seedha jawab:** Inflation se retirement kharcha kitna badhega? 6% mehngai par aaj ka **₹50,000 mahina kharcha 25 saal baad ₹2.15 lakh** mahina ho jaata hai, aur 30 saal baad ₹2.87 lakh. Isi wajah se 35 saal ke Amit ko 60 ki umar par lagbhag ₹5.76 crore corpus chahiye.
 
 Yaad kijiye, 15-20 saal pehle ek litre doodh kitne ka tha? Aur aaj kitne ka hai? Yahi hai **inflation (mehngai)**. Ye chupchaap har saal aapke paise ki taakat kam karti rehti hai.
 
@@ -17,9 +21,9 @@ Agar mehngai 6% saal hai, to aaj jo cheez ₹100 ki hai, wo agle saal ₹106 ki 
 
 Ek example: aaj doodh ₹60 litre maan lijiye. 6% mehngai par **25 saal baad** wahi doodh lagbhag **₹258 litre** hoga.
 
-Isi tarah, aaj ka ₹1 crore 25 saal baad sirf **₹23.3 lakh** jitni cheezein khareed paayega (aaj ki keemat mein). Yaani "1 crore kaafi hai" wali soch purani ho chuki hai.
+Isi tarah, aaj ka ₹1 crore 25 saal baad sirf **₹23.3 lakh** jitni cheezein khareed paayega (aaj ki keemat mein). Yaani "1 crore kaafi hai" wali soch purani ho chuki hai. Aaj ke paise ki value aage kitni bachti hai, iska hisaab [aaj ke 1 lakh ki value 20 saal baad](/aaj-ke-1-lakh-ki-value-20-saal-baad/) mein hai.
 
-## Table: aaj ka ₹50,000 kharcha aage kitna banega
+## Inflation se retirement kharcha kitna badhega: table
 
 Maan lijiye aaj aapke ghar ka mahine ka kharcha ₹50,000 hai. Alag-alag mehngai rate par ye kharcha aage aisa dikhega:
 
@@ -48,7 +52,7 @@ Ab numbers dekhiye:
 - Ye kharcha har saal 6% badhta rahega, 25 saal tak
 - Iske liye 60 ki umar par corpus chahiye: lagbhag **₹5.76 crore**
 
-Chaunk gaye? Zyaadatar log ₹1-2 crore ko bada target samajhte hain. Lekin mehngai jod dein to asli zaroorat kaafi upar nikalti hai. (EPF, PPF jaisi savings jo pehle se hain, wo isme se kam ho jaayengi.)
+Chaunk gaye? Zyaadatar log ₹1-2 crore ko bada target samajhte hain. Lekin mehngai jod dein to asli zaroorat kaafi upar nikalti hai. Corpus nikaalne ka poora tareeka [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) mein samjhaaya gaya hai. (EPF, PPF jaisi savings jo pehle se hain, wo isme se kam ho jaayengi.)
 
 Amit ye kaise jodega? Agar uske investment par lambe samay mein **10% saal** ka return maan lein (ye guarantee nahi, sirf assumption hai):
 - Fixed SIP: lagbhag **₹43,090 mahina**, 25 saal tak
@@ -87,6 +91,10 @@ Haan. Retire hone ke baad bhi kharche har saal badhte hain. Isliye corpus aisa h
 ### Inflation se bachne ke liye kahan invest karein?
 
 Koi ek product sahi jawab nahi hai. Lambe goal ke liye equity, debt aur EPF/PPF jaise options ka mix apne risk profile ke hisaab se rakhein. Zaroorat ho to SEBI-registered adviser se baat karein.
+
+### Aaj ka ₹50,000 kharcha 20 saal baad kitna hoga?
+
+6% mehngai par lagbhag ₹1,60,357 mahina, aur 7% par ₹1,93,484 mahina.
 
 ### Kya step-up SIP sach mein madad karta hai?
 

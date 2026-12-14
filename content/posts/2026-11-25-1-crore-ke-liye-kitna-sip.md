@@ -1,15 +1,19 @@
 ---
-title: 1 Crore ke liye kitna SIP karna padega? 10, 15, 20, 25 saal ki table
-description: 1 crore banane ke liye monthly SIP kitni chahiye? 10%, 12% return par 10 se 25 saal ki simple table, examples aur galtiyan jo log karte hain.
+title: "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table"
+description: "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table."
 date: 2026-11-25
 slug: 1-crore-ke-liye-kitna-sip
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
+updated: 2026-12-14
+audited: 2026-12-14
 ---
+
+**Seedha jawab:** 1 crore ke liye kitna SIP chahiye, ye time par depend karta hai. 12% saalana return maan kar **20 saal mein ₹10,000 mahina**, 15 saal mein ₹19,800 aur 10 saal mein ₹43,000 mahina ki SIP 1 crore bana deti hai.
 
 "1 crore" bahut logon ka pehla bada financial goal hota hai: bachchon ki padhai, ghar, ya retirement ka base. Achhi baat ye hai ki sahi time se shuru karein to ye goal ek normal salary se bhi possible hai. Is article mein simple table se samjhenge ki **1 crore ke liye har mahine kitna SIP** karna hoga.
 
-## Short answer
+## 1 crore ke liye kitna SIP: short answer
 
 Agar aap **12% saalana return** maan kar chalein (equity mutual funds ka lamba-time ka average assumption), to 1 crore ke liye:
 
@@ -43,7 +47,7 @@ Dono ke paas end mein lagbhag 1 crore hai, lekin Amit ko apni jeb se **3 guna se
 
 ## Step-up SIP: chhoti shuruaat, bada result
 
-Agar abhi badi SIP possible nahi hai, to **step-up SIP** sabse practical tareeka hai: har saal salary badhne ke saath SIP ko 10% badha dein. Isse shuruaati SIP kaafi kam rakh kar bhi goal tak pahuncha ja sakta hai, aur jeb pe zyada bojh nahi padta. Apne numbers ke saath try karne ke liye [free SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=1-crore-ke-liye-kitna-sip) use karein.
+Agar abhi badi SIP possible nahi hai, to **step-up SIP** sabse practical tareeka hai: har saal salary badhne ke saath SIP ko 10% badha dein. Isse shuruaati SIP kaafi kam rakh kar bhi goal tak pahuncha ja sakta hai, aur jeb pe zyada bojh nahi padta. Step-up se kitna fark padta hai, ye [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein numbers ke saath dekhein. Apne numbers ke saath try karne ke liye [free SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=1-crore-ke-liye-kitna-sip) use karein.
 
 ## Inflation ko mat bhooliye
 
@@ -65,6 +69,10 @@ Aaj ka 1 crore, 20 saal baad aaj jitna nahi lagega. 6% mehngai maanein to 20 saa
 ### Kya ₹5,000 ki SIP se 1 crore ban sakta hai?
 
 Haan, agar aap ise lagbhag 25–26 saal tak 12% average return par continuously chalate hain. Step-up SIP se ye time aur kam ho sakta hai.
+
+### ₹10,000 SIP se 1 crore kitne saal mein banega?
+
+12% saalana return par lagbhag 20 saal mein. Saal-dar-saal hisaab ke liye [10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) padhein.
 
 ### 12% return kya guaranteed hai?
 

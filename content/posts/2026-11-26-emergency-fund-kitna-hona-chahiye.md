@@ -1,11 +1,15 @@
 ---
-title: Emergency Fund kitna hona chahiye? 3, 6 ya 9 mahine ka simple hisaab
-description: Emergency fund kitna rakhein, kahan rakhein aur kaise banayein? Salaried family ke liye 3-6-9 mahine ki table, RD se banane ka plan aur common galtiyan.
+title: "Emergency Fund kitna hona chahiye? Kharche ka 6 guna, hisaab"
+description: "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein."
 date: 2026-11-26
 slug: emergency-fund-kitna-hona-chahiye
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
+updated: 2026-12-14
+audited: 2026-12-14
 ---
+
+**Seedha jawab:** Emergency fund kitna hona chahiye? Apne **zaroori monthly kharche ka 6 guna**. Jaise ₹51,000 mahine ke kharche par **₹3.06 lakh**. Akele kamaane wale ya private job wale 9-12 mahine ka rakhein.
 
 Job chali gayi, ghar mein koi bimaar ho gaya, ya gaadi ka bada repair aa gaya. Aise time pe sabse pehla sawaal hota hai: **paisa kahan se aayega?** Jinke paas emergency fund hota hai, woh shaanti se situation sambhaal lete hain. Jinke paas nahi hota, woh credit card, personal loan ya apni SIP todne par majboor ho jaate hain.
 
@@ -24,7 +28,7 @@ Emergency mein ye cheezein aati hain:
 
 Shaadi, vacation, naya phone ya sale ki shopping **emergency nahi** hain. Inke liye alag goal banayein.
 
-## Short answer: kitna rakhein?
+## Emergency fund kitna hona chahiye: short answer
 
 Basic rule: **apne zaroori monthly kharche ka 6 guna**.
 
@@ -74,7 +78,7 @@ Agar woh 9 mahine ka cushion rakhna chahein to ye **₹4,59,000** banega.
 - **24 mahine mein:** lagbhag **₹11,900/month**
 - **36 mahine mein:** lagbhag **₹7,700/month**
 
-Sharma ji ke liye 24 mahine ka plan practical hai: har mahine ₹11,900 aur 2 saal mein fund taiyaar. Apne numbers daal kar dekhne ke liye [free RD Calculator](https://retirementplankaro.com/rd-calculator/?utm_source=blog&utm_medium=article&utm_campaign=emergency-fund-kitna-hona-chahiye) try karein.
+Sharma ji ke liye 24 mahine ka plan practical hai: har mahine ₹11,900 aur 2 saal mein fund taiyaar. Apne numbers daal kar dekhne ke liye [free RD Calculator](https://retirementplankaro.com/rd-calculator/?utm_source=blog&utm_medium=article&utm_campaign=emergency-fund-kitna-hona-chahiye) try karein. RD mein har mahine ka paisa kitna banta hai, iska poora hisaab [RD mein har mahine kitna banega](/rd-mein-har-mahine-kitna-banega/) mein hai.
 
 **Tip:** Bonus, Diwali gift ya tax refund mile to uska ek hissa seedha emergency fund mein daal dein. Isse fund jaldi banta hai.
 
@@ -83,7 +87,7 @@ Sharma ji ke liye 24 mahine ka plan practical hai: har mahine ₹11,900 aur 2 sa
 Teen cheezein dekhni hain: paisa **surakshit** ho, **jaldi** nikle, aur thoda bahut **interest** mile.
 
 1. **Savings account (alag wala):** 1 mahine ka kharcha yahan rakhein, taaki usi din nikal sake. Salary wale account se alag rakhein, warna kharch ho jaayega.
-2. **Fixed Deposit (FD):** baaki ka bada hissa. Chhoti-chhoti kai FD banayein (jaise 3–4 alag FD), taaki zaroorat ho to sirf ek todni pade.
+2. **Fixed Deposit (FD):** baaki ka bada hissa. Chhoti-chhoti kai FD banayein (jaise 3–4 alag FD), taaki zaroorat ho to sirf ek todni pade. FD par har mahine kitna byaaj milta hai, ye [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) mein dekhein.
 3. **Liquid ya overnight debt fund:** kuch log yahan bhi rakhte hain. Paisa aam taur par 1 working day mein aa jaata hai, lekin return fixed nahi hota.
 
 **Kahan na rakhein:** shares, equity mutual funds, gold jewellery ya property. Emergency ke time market gira hua ho sakta hai, aur aapko nuksaan mein bechna padega.
@@ -118,6 +122,10 @@ Behtar hai ki kam se kam 3 mahine ka fund pehle ban jaaye. Uske baad SIP aur fun
 ### Kya emergency fund FD mein rakhna sahi hai?
 
 Haan, FD ek aam aur surakshit option hai. Ek bada FD banane ki jagah 3–4 chhoti FD banayein, aur 1 mahine ka kharcha savings account mein rakhein.
+
+### Emergency fund mein kitna paisa savings account mein rakhein?
+
+Lagbhag 1 mahine ka zaroori kharcha savings account mein rakhein, taaki usi din nikal sake. Baaki paisa chhoti-chhoti FD ya liquid fund mein rakh sakte hain.
 
 ### Kya health insurance hone par emergency fund ki zaroorat nahi?
 

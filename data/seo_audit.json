@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "date": "2026-12-14",
+    "slug": "1-crore-ke-liye-kitna-sip",
+    "old_title": "1 Crore ke liye kitna SIP karna padega? 10, 15, 20, 25 saal ki table",
+    "new_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
+    "old_description": "1 crore banane ke liye monthly SIP kitni chahiye? 10%, 12% return par 10 se 25 saal ki simple table, examples aur galtiyan jo log karte hain.",
+    "new_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
+    "changes": "Title mein answer number; description mein keyword + numbers; top par seedha jawab; keyword wala ## heading; 2 internal links (step-up SIP, 10000 SIP se 1 crore); 1 nayi FAQ. Saare numbers Python se dobara check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "emergency-fund-kitna-hona-chahiye",
+    "old_title": "Emergency Fund kitna hona chahiye? 3, 6 ya 9 mahine ka simple hisaab",
+    "new_title": "Emergency Fund kitna hona chahiye? Kharche ka 6 guna, hisaab",
+    "old_description": "Emergency fund kitna rakhein, kahan rakhein aur kaise banayein? Salaried family ke liye 3-6-9 mahine ki table, RD se banane ka plan aur common galtiyan.",
+    "new_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
+    "changes": "Title/description mein answer; top par seedha jawab (6 guna, ₹3.06 lakh); keyword wala ## heading; 2 internal links (RD, FD interest); 1 nayi FAQ. RD aur inflation numbers Python se check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "ppf-15-saal-mein-kitna-milega",
+    "old_title": "PPF mein 15 saal mein kitna milega? ₹12,000 se ₹1.5 lakh tak ka pura hisaab",
+    "new_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
+    "old_description": "PPF mein har saal paisa daalne par 15, 20 aur 25 saal baad kitna banega? 7.1% rate par table, 5 tareekh ka rule aur extension ka simple hisaab.",
+    "new_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
+    "changes": "PPF rate 7.1% (Oct-Dec 2026) dobara verify kiya; Income-tax Act 2025 (section number badle) ka note; top par seedha jawab; keyword wala ## heading; 2 internal links (PPF 1.5 lakh maturity, PPF vs SIP); 1 nayi FAQ; title/description mein number."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "inflation-se-retirement-kharcha-kitna-badhega",
+    "old_title": "Aaj ka ₹50,000 kharcha retirement par kitna hoga? Inflation ka pura hisaab",
+    "new_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
+    "old_description": "6% inflation par aaj ka ₹50,000 mahina kharcha 25 saal baad ₹2.15 lakh ban jaata hai. Simple table aur corpus ka hisaab samjhiye.",
+    "new_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
+    "changes": "Title mein keyword shuru mein; description 140 characters; top par seedha jawab; keyword wala ## heading; 2 internal links (1 lakh ki value, retirement corpus); 1 nayi FAQ. Table, corpus, SIP aur step-up numbers Python se check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "vpf-mein-extra-paisa-kitna-fayda",
+    "old_title": "VPF mein ₹5,000 extra daalein to retirement par kitna fayda? Pura hisaab",
+    "new_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
+    "old_description": "VPF kya hai, kaise shuru karein aur ₹2,000 se ₹10,000 mahina extra daalne par 10, 20, 30 saal mein kitna banta hai. 8.25% rate par simple table.",
+    "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
+    "changes": "Purana EPS hissa ₹1,250 badal kar ₹2,083 kiya (EPS wage ceiling Sept 2026 se ₹25,000); Rahul ke corpus Python se dobara nikaale: ₹2.21 cr se ₹2.08 cr aur ₹2.95 cr se ₹2.83 cr (VPF ka fayda ₹74 lakh wahi); PF withdrawal FAQ naye EPFO rules (3 category, 12 mahine, 25% balance) se update; EPF 8.25% verify; seedha jawab; keyword ## heading; 2 internal links; 1 nayi FAQ."
+  }
+]
