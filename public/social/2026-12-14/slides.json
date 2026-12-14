@@ -1,0 +1,111 @@
+{
+ "angle": "Do log, ek salary",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "PPF wale dhyan do",
+   "title": "Same ₹1.5 lakh saal, 15 vs 25 saal",
+   "highlight": "15 vs 25 saal",
+   "number": "₹1.03 crore",
+   "number_label": "25 saal, 7.1% par"
+  },
+  {
+   "type": "stat",
+   "label": "₹1.5 lakh saal x 15 saal, 7.1%",
+   "value": "₹40.68 L",
+   "caption": "Jama ₹22.5 lakh, byaaj ₹18.2 lakh. Ab do dost..."
+  },
+  {
+   "type": "compare",
+   "title": "Rahul vs Amit, same PPF",
+   "left": {
+    "name": "Rahul",
+    "value": "₹40.7 L",
+    "points": [
+     "45 par sab nikaala"
+    ]
+   },
+   "right": {
+    "name": "Amit",
+    "value": "₹1.03 Cr",
+    "points": [
+     "15+5+5 saal chalaaya"
+    ]
+   },
+   "winner": "right",
+   "note": "Dono ne ₹1.5 lakh saal daala"
+  },
+  {
+   "type": "stat",
+   "label": "Amit ko zyada mila, jama sirf ₹15 L zyada",
+   "value": "₹62.4 L",
+   "caption": "Ye ₹47 lakh extra kahan se aaye?"
+  },
+  {
+   "type": "bars",
+   "title": "Byaaj kitna bana",
+   "unit": "",
+   "items": [
+    [
+     "15 saal",
+     18.2
+    ],
+    [
+     "20 saal",
+     36.6
+    ],
+    [
+     "25 saal",
+     65.6
+    ]
+   ],
+   "caption": "Aakhri 10 saal mein sabse zyada byaaj. Par paisa nahi daal sakte to?",
+   "labels": {
+    "15 saal": "₹18.2 lakh",
+    "20 saal": "₹36.6 lakh",
+    "25 saal": "₹65.6 lakh"
+   }
+  },
+  {
+   "type": "compare",
+   "title": "15 ke baad naya paisa nahi?",
+   "left": {
+    "name": "Nikaal liya",
+    "value": "₹40.7 L",
+    "points": [
+     "Wahin ruk gaya"
+    ]
+   },
+   "right": {
+    "name": "Pada rehne diya",
+    "value": "₹80.8 L",
+    "points": [
+     "10 saal, bina jama"
+    ]
+   },
+   "winner": "right",
+   "note": "7.1% maan kar"
+  },
+  {
+   "type": "stat",
+   "label": "₹1.03 crore par sirf byaaj",
+   "value": "₹60,989 mahina",
+   "caption": "Tax-free. Rahul ke ₹40.7 lakh par sirf ₹24,070."
+  },
+  {
+   "type": "list",
+   "title": "Maturity se pehle 3 kaam",
+   "items": [
+    "Ek saal ke andar extension form do",
+    "Har saal 5 April tak paisa daalo",
+    "Rate fixed nahi, har quarter check karo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska PPF jaldi mature hone wala hai",
+   "tool": "Free PPF Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

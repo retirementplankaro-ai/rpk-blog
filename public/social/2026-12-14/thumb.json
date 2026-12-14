@@ -1,0 +1,18 @@
+{
+ "slug": "ppf-mein-1-5-lakh-15-saal-maturity",
+ "layout": "versus",
+ "theme": "auto",
+ "tag": "PPF wale dhyan do",
+ "l1": "Same ₹1.5 lakh saal",
+ "l2": "15 vs 25 saal",
+ "a": [
+  "15 saal par band",
+  "₹40.7 lakh"
+ ],
+ "b": [
+  "25 saal chalaaya",
+  "₹1.03 crore"
+ ],
+ "chart": true,
+ "_theme_used": "jet_black"
+}

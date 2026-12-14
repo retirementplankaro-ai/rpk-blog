@@ -1,0 +1,59 @@
+{
+ "keyword": "ppf 1.5 lakh 15 years maturity",
+ "date": "2026-12-14",
+ "source": "WebSearch fallback (vidIQ balance 1 credit, below the 5 needed; resets 3 Jan 2027). Topic searches showed the '15+5+5 formula se PPF 1 crore' story widely republished (Zee Biz Hindi, Bansal News, Angel One '12,500/month se 60,000 pension'), but YouTube view counts could not be read (fetch rate-limited). View-backed vidIQ Instagram outliers on PPF / X vs Y from earlier research (data/viral_research/nps-vs-ppf-kaun-behtar.json, ppf-vs-sip-kahan-zyada-paisa.json, same audience) are the pattern reference.",
+ "queries": [
+  "PPF 1.5 lakh 15 years maturity shorts reel hindi viral",
+  "PPF 1 crore 25 years extension reel instagram views",
+  "PPF viral finance shorts india warikoo OR Rachana Ranade OR Labour Law Advisor OR Finance With Sharan PPF crorepati",
+  "\"PPF\" shorts \"1 crore\" \"25 saal\" OR \"15+5+5\" views youtube hindi",
+  "PPF interest rate October-December 2026 quarter small savings rate"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dfo2qAgS9AC",
+   "views": "5.3M (vidIQ outlier, earlier research)",
+   "hook": "SIP vs LIC, same monthly money, two choices compared",
+   "format": "X vs Y (do log, ek paisa)",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdQSA9KSs13",
+   "views": "457K (vidIQ outlier, earlier research)",
+   "hook": "PPF 12500 per month to 39.44 lakh",
+   "format": "shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DezNF56ReaE",
+   "views": "2.6M (vidIQ outlier, earlier research)",
+   "hook": "6 Government Schemes Better than FD",
+   "format": "list",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/photo-gallery-ppf-millionaire-secret-1555-formula-to-1-crore-60000-monthly-income-how-214940",
+   "views": "n/a (news gallery, topic widely republished)",
+   "hook": "PPF se banein crorepati, 15+5+5 ka jaadu",
+   "format": "formula + shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/Pv3Z_6uDBJY",
+   "views": "n/a (could not read)",
+   "hook": "PPF Maturity After 15 Years: Should You Withdraw Money Or Keep Investing?",
+   "format": "question / decision",
+   "thumb_layout": "question"
+  }
+ ],
+ "chosen_pattern": "X vs Y versus split (Do log, ek salary): Rahul withdraws at 15 years (₹40.68 lakh) vs Amit extends 15+5+5 (₹1.03 crore), same ₹1.5 lakh a year",
+ "why": "X vs Y is the highest-view pattern in our audience research (5.3M); the PPF shock-number reel (457K) and the 15+5+5 crore story show the 15-vs-25 year PPF number is what people share. Previous two posts used Myth vs Sach and Galti, and the last two thumbnails were list and big_number, so versus is fresh.",
+ "cover_check": {
+  "who_is_it_for": "Yes: red tag 'PPF wale dhyan do' (PPF holders, ₹1.5 lakh a year)",
+  "lose_or_gain_in_rupees": "Yes: ₹40.7 lakh (15 saal par band) vs ₹1.03 crore (25 saal chalaaya)",
+  "every_number_labelled": "Yes: both boxes have labels; yt.jpg left label was clipped ('5 saal...') so it was shortened to '15 saal par band' and re-rendered",
+  "readable_at_phone_grid": "Yes: two big numbers and a yellow '15 vs 25 saal' sticker, about 14 words",
+  "colour_not_in_last_7": "Yes: jet_black; last 7 were royal_purple, sunset_orange, deep_teal, maroon_gold, navy_cyan, charcoal_lime, royal_blue",
+  "video_mid_frame": "Checked at 11 s: ₹62.4 L slide with header, readable. Reel 22 s (5 slides used: ig2, ig3, ig4, ig5, ig7)."
+ }
+}
