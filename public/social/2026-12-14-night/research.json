@@ -1,0 +1,59 @@
+{
+ "keyword": "epf 25000 basic salary",
+ "date": "2026-12-14",
+ "source": "WebSearch fallback (vidIQ balance 1 credit, below the 5 needed; resets 3 Jan 2027). View-backed pattern reference: vidIQ Instagram PF outliers saved on 3 Dec in data/viral_research/pf-withdrawal-rules-kab-kitna-nikal-sakte.json (same niche, India audience). Its news hook 'EPFO wage ceiling 15,000 to 25,000' was verified today on PIB (Gazette notification 17 Sep 2026).",
+ "queries": [
+  "25000 basic salary PF kitna katega reel shorts hindi",
+  "EPF viral finance shorts india PF retirement corpus crore salary warikoo OR Labour Law Advisor OR CA Rachana Ranade",
+  "EPFO wage ceiling 15000 to 25000 notification PIB labour ministry 2026",
+  "EPF interest rate 2025-26 notified EPFO",
+  "EPS pension formula after wage ceiling 25000"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DfqyI8htIqf",
+   "views": "1.9M (174x median, vidIQ 3 Dec)",
+   "hook": "PF ka paisa nikalna hai? Agent ko Rs 1 bhi mat do",
+   "format": "how-to / save money",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgRSwMviFDy",
+   "views": "1.5M (440x median, vidIQ 3 Dec)",
+   "hook": "PF walon ke liye badi khabar: 12 mahine ka intezaar ab sirf 2 mahine",
+   "format": "before vs after number",
+   "thumb_layout": "versus / strike"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dd3xxNqyOqq",
+   "views": "1.5M (510x median, vidIQ 3 Dec)",
+   "hook": "Good news for salaried",
+   "format": "news impact",
+   "thumb_layout": "news"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdYNQiIy1zJ",
+   "views": "1.2M (221x median, vidIQ 3 Dec)",
+   "hook": "In-hand salary will drop by Rs 2,400",
+   "format": "specific rupee impact",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/epfo/epfo-new-wage-ceiling-25000-pf-deduction-calculation-salary-15000-20000-25000-266490",
+   "views": "n/a (Google result, topic widely covered)",
+   "hook": "₹25,000 hui vetan seema, ₹15,000/₹20,000/₹25,000 salary par kitna katega PF?",
+   "format": "salary rows + rule change",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Before vs after / specific rupee impact as Myth vs Sach: people think ₹6,000 (12%+12%) goes to PF, sach = ₹3,917 (₹2,083 goes to EPS after the new ₹25,000 ceiling). Strike cover: ₹6,000 struck out, ₹3,917 giant.",
+ "why": "Top PF reels (1.2M-1.9M) lead with a concrete before/after number or rupee impact for salaried people. The wage-ceiling change is verified and directly changes this keyword's answer. Morning post used Do log, ek salary + versus; deep post used question; so Myth vs Sach + strike is fresh.",
+ "cover_check": {
+  "who_is_it_for": "Yes: red tag '₹25,000 basic wale'",
+  "lose_or_gain_in_rupees": "Yes: ₹6,000 struck out, ₹3,917 a month actually in the PF account",
+  "every_number_labelled": "Yes: ₹3,917 has 'har mahine PF khaate mein'; ₹6,000 is the struck-out belief right under 'asal mein kitna?'",
+  "readable_at_phone_grid": "Yes: about 12 words, giant yellow number on dark green",
+  "colour_not_in_last_7": "Yes: emerald; last 7 were navy_cyan, charcoal_lime, royal_blue, jet_black, crimson, deep_teal, maroon_gold (money_green family last on 9 Dec)",
+  "video_mid_frame": "Checked at 11 s: ₹3,917 x 8.25% bars slide with header, readable. Reel 22 s (ig2, ig3, ig4, ig5, ig7) opening on cover.jpg."
+ }
+}

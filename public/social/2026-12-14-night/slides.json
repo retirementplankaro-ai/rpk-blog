@@ -1,0 +1,14 @@
+{
+ "angle": "Myth vs Sach",
+ "slides": [
+  {"type": "hook", "kicker": "₹25,000 basic wale", "title": "PF khaate mein asal mein kitna?", "highlight": "asal mein kitna?", "number": "₹3,917", "number_label": "har mahine, ₹6,000 nahi"},
+  {"type": "compare", "title": "Myth vs Sach", "left": {"name": "Myth", "value": "₹6,000", "points": ["12% + 12% sab PF mein"]}, "right": {"name": "Sach", "value": "₹3,917", "points": ["Itna hi PF khaate mein"]}, "winner": "right", "note": "To baaki ₹2,083 kahan gaye?"},
+  {"type": "stat", "label": "Company ke ₹3,000 mein se", "value": "₹2,083", "caption": "Pension (EPS) mein jaata hai. Ceiling ab ₹25,000 hai. Par PF mein kitna banega?", "bars": [["EPS pension", 2083], ["PF khaata", 917]]},
+  {"type": "bars", "title": "₹3,917 mahina, 8.25% par", "unit": "", "items": [["10 saal", 7.2], ["20 saal", 23.1], ["30 saal", 58.2]], "labels": {"10 saal": "₹7.2 lakh", "20 saal": "₹23.1 lakh", "30 saal": "₹58.2 lakh"}, "caption": "Basic ₹25,000 fixed maan kar. Asli jaadu kahan hai?"},
+  {"type": "stat", "label": "30 saal mein aapka jama sirf ₹14.1 lakh", "value": "₹44.1 L", "caption": "Ye sirf byaaj hai. Aur salary badhe to?", "bars": [["Jama", 14.1], ["Byaaj", 44.1]]},
+  {"type": "compare", "title": "Same ₹25,000 basic, 30 saal", "left": {"name": "Basic fixed", "value": "₹58.2 L", "points": ["Kabhi hike nahi"]}, "right": {"name": "5% hike/saal", "value": "₹1.19 Cr", "points": ["Har saal thoda zyada"]}, "winner": "right", "note": "Aur pension ka kya?"},
+  {"type": "bars", "title": "EPS pension kitni (mahina)", "unit": "₹", "items": [["10 saal", 3571], ["20 saal", 7857], ["30 saal", 11429]], "caption": "Wo ₹2,083 gaya nahi, pension ban raha hai."},
+  {"type": "list", "title": "Aaj 2 minute mein karo", "items": ["Salary slip mein basic dekho", "Passbook mein EPS line check karo", "Job badlo to PF transfer, nikaalo mat"]},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jo sochta hai PF mein ₹6,000 jaata hai", "tool": "Free EPF Calculator", "url": "retirementplankaro.com"}
+ ]
+}
