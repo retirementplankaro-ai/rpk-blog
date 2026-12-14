@@ -109,7 +109,7 @@ Rules:
 
 ## Daily extra posts (owner's instruction, 14 Dec 2026)
 Every day: 2 SEO posts (morning + evening, with social files, as above) + 1 NEWS post + 1 DEEP article + an SEO audit of 5 older posts.
-NEWS and DEEP posts are blog-only: NO social files, no thumb/slides/reel, no post.json (so the GitHub Action posts nothing for them).
+NEWS and DEEP posts are blog-only: no slides, no reel, no captions, no post.json (so the GitHub Action posts nothing for them).
 Both add `linkedin: skip` to front matter (build.py keeps LinkedIn at one post a day, the morning/evening SEO post).
 Both still need cover.jpg: write `public/social/<D>-news/thumb.json` or `public/social/<D>-deep/thumb.json` ("theme": "auto", rules of THUMBNAILS v5) and run scripts/thumbs.py only, which writes public/<slug>/cover.jpg for og:image. Do not create post.json in those folders.
 
