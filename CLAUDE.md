@@ -106,3 +106,30 @@ Rules:
 - Educational only: no named stock or fund recommendations, no guaranteed returns (SEBI rules). The disclaimer is added automatically.
 - Never repeat a topic or slug already in `content/posts/`.
 - Do not use the word "AI" in article copy.
+
+## Daily extra posts (owner's instruction, 14 Dec 2026)
+Every day: 2 SEO posts (morning + evening, with social files, as above) + 1 NEWS post + 1 DEEP article + an SEO audit of 5 older posts.
+NEWS and DEEP posts are blog-only: NO social files, no thumb/slides/reel, no post.json (so the GitHub Action posts nothing for them).
+Both add `linkedin: skip` to front matter (build.py keeps LinkedIn at one post a day, the morning/evening SEO post).
+Both still need cover.jpg: write `public/social/<D>-news/thumb.json` or `public/social/<D>-deep/thumb.json` ("theme": "auto", rules of THUMBNAILS v5) and run scripts/thumbs.py only, which writes public/<slug>/cover.jpg for og:image. Do not create post.json in those folders.
+
+### NEWS post (current business and finance news, simplified)
+- Pick ONE hot Indian business/finance news item from the last 48 hours that changes money decisions of salaried families (RBI policy, tax, EPF/NPS/PPF rules, bank rates, fuel/LPG/gold prices, inflation data, budget, big rule changes, market fall/rise explained generally). Find it with WebSearch (Economic Times, Times of India, plus Mint, Business Standard, Moneycontrol, PIB, RBI).
+- Confirm every fact with an official source (RBI, PIB, ministry, SEBI, EPFO, PFRDA, Income Tax dept, company filing) or at least two reliable outlets. If not confirmed, choose another news item.
+- Write in our own words, simple Hinglish: what happened (2-3 lines), "aapke liye iska matlab" with a worked rupee example computed in Python, what to do / what not to do, one table, ## FAQ with 3-4 ### questions. 600-900 words.
+- Title: the search phrase people will type about this news (e.g. "RBI repo rate December 2026: EMI kitni badhegi?"), under 65 characters. Never copy a news headline or any sentence from the source.
+- End with `## Sources` listing the news articles (Economic Times / Times of India link if that is where we found it) and the official source, as markdown links. Only links that were opened or returned by search; never invent a URL.
+- No stock, fund or IPO recommendations; company news only when it affects households, explained generally.
+- Log it in data/news_log.json (date, slug, topic, sources) and never repeat a news topic already in the log unless there is a new development.
+
+### DEEP article (up to ~2,000 words, deep research)
+- Topic: FIRST entry in data/deep_plan.json whose slug is not in content/posts/. If none is left, add 5 new long-tail, high-intent questions (specific amount/salary/age, not a broad guide the main site already covers) and use the first.
+- Research first: at least 8 WebSearch queries (official rules, current rates, data from RBI/PFRDA/EPFO/IT dept/AMFI/NSO, plus what top-ranking pages cover and miss). Note sources as you go.
+- 1,700-2,200 words, simple Hinglish. SEO title under 65 characters with the keyword at the start; description under 160 characters; keyword in the first 100 words and one ## heading. Direct answer in the first 2-3 lines, then: a summary table, 2-3 worked examples for different people (computed in Python), mistakes to avoid, a step-by-step plan, ## FAQ with 5-6 ### questions, then ## Sources.
+- Link 2-3 older blog posts and 1-2 calculators inside the body.
+
+### SEO audit (5 posts a day)
+- Pick the 5 posts in content/posts/ with the oldest `audited:` date (posts without `audited:` first, oldest publish date first). data/seo_audit.json keeps the log.
+- For each: title under 65 characters with the main keyword at the start and the answer number or year if it helps clicks; description 120-160 characters with keyword + answer number; keyword in first 100 words and one ## heading; direct answer in the first 2-3 lines; FAQ as ### questions; 1-2 internal links to related newer posts; calculator link with UTM; check every rate/rule mentioned is still current (WebSearch; fix with the verified value).
+- NEVER change slug, date or file name (URLs must not break). After changes add/refresh `updated: <today>` (only if content changed) and `audited: <today>` in front matter.
+- Log in data/seo_audit.json: date, slug, old title, new title, what changed.

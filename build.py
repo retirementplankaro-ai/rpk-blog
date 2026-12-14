@@ -329,6 +329,9 @@ def build():
     seen_days = set()
     li_posts = []
     for p in posts:
+        # News, deep and other extra posts set "linkedin: skip" so the day's main SEO post stays the one LinkedIn post.
+        if str(p.get("linkedin", "")).strip().lower() in ("skip", "no", "false"):
+            continue
         if p["date"] in seen_days:
             continue
         seen_days.add(p["date"])

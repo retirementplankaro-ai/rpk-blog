@@ -1,0 +1,15 @@
+{
+ "how_to_use": "Deep article (1,700-2,200 words). Take the FIRST entry whose slug is not in content/posts/. Use keyword exactly in title start, description, first 100 words and one ## heading. See CLAUDE.md 'DEEP article'.",
+ "topics": [
+  {"keyword": "50000 salary retirement planning", "slug": "50000-salary-par-retirement-plan", "title": "50000 salary retirement planning: 30 ki umar se poora plan", "tool": "/retirement-planner/", "tool_name": "Free Retirement Planner"},
+  {"keyword": "40 ki umar mein retirement planning", "slug": "40-ki-umar-mein-retirement-planning-zero-saving", "title": "40 ki umar mein retirement planning: saving zero ho to kya karein", "tool": "/retirement-planner/", "tool_name": "Free Retirement Planner"},
+  {"keyword": "home loan prepayment vs sip", "slug": "home-loan-prepayment-vs-sip-50-lakh", "title": "Home loan prepayment vs SIP: 50 lakh loan par pura hisaab", "tool": "/loan-emi-calculator/", "tool_name": "Free Loan EMI Calculator"},
+  {"keyword": "private job pension kaise milegi", "slug": "private-job-pension-epf-eps-nps-hisaab", "title": "Private job pension kaise milegi: EPF, EPS, NPS ka hisaab", "tool": "/epf-calculator/", "tool_name": "Free EPF Calculator"},
+  {"keyword": "retirement ke baad 1 lakh mahina", "slug": "retirement-ke-baad-1-lakh-mahina-kitna-corpus", "title": "Retirement ke baad 1 lakh mahina: kitna corpus, kahan rakhein", "tool": "/swp-calculator/", "tool_name": "Free SWP Calculator"},
+  {"keyword": "bachche ki padhai ke liye kitna save karein", "slug": "bachche-ki-padhai-ke-liye-25-lakh-plan", "title": "Bachche ki padhai ke liye kitna save karein: 25 lakh ka plan", "tool": "/life-goal-planner/", "tool_name": "Free Life Goal Planner"},
+  {"keyword": "ghar khareedein ya kiraye par rahein", "slug": "ghar-khareedein-ya-kiraye-par-rahein-80-lakh", "title": "Ghar khareedein ya kiraye par rahein: 80 lakh ghar ka hisaab", "tool": "/home-loan-eligibility-calculator/", "tool_name": "Free Home Loan Eligibility Calculator"},
+  {"keyword": "mutual fund par tax kaise lagta hai", "slug": "mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg", "title": "Mutual fund par tax kaise lagta hai: LTCG, STCG ka pura hisaab", "tool": "/income-tax-calculator/", "tool_name": "Free Income Tax Calculator"},
+  {"keyword": "25000 salary money plan", "slug": "25000-salary-money-plan-pehli-naukri", "title": "25000 salary money plan: pehli naukri mein kya karein", "tool": "/expense-calculator/", "tool_name": "Free Expense Calculator"},
+  {"keyword": "4 percent rule india", "slug": "4-percent-rule-india-mein-chalega", "title": "4 percent rule India mein chalega? 30 saal ka retirement hisaab", "tool": "/swp-calculator/", "tool_name": "Free SWP Calculator"}
+ ]
+}
