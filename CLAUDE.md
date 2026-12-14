@@ -43,6 +43,12 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 - Never post to Instagram automatically: not through the GitHub Action (data/social_config.json has "instagram": false), not through Windsor, vidIQ or any other tool. Facebook, Threads, Telegram, LinkedIn and the blog continue as before.
 - Still make the carousel images, short.mp4, cover.jpg, ig_caption and reel_caption, and send them to the owner (SendUserFile + the caption text) so he can post them himself.
 
+## Quora (owner's choice, 14 Dec 2026): 5 answers a day, posted BY HAND
+- A separate daily task prepares 5 answers in English for REAL Quora questions (URLs only from search results, never invented) and sends them to the owner; he or his team posts them. Never post to Quora with any tool or browser: Quora treats automated or bulk promotional posting as spam.
+- Link in at most 2 of the 5 answers, only when a blog post or calculator truly answers the question, with "Disclosure: I am the founder of RetirementPlanKaro.com." and ?utm_source=quora&utm_medium=answer. The other answers: pure help, no link, no brand.
+- 250-400 words, direct number first, worked example computed in Python, current rules only, educational (no fund names, no guaranteed returns), no emoji. Every answer different in structure.
+- Files: data/quora/<date>.md (the day's answers) and data/quora/used.json (question URLs already answered; never answer the same question twice).
+
 ## Carousel images (always use the template)
 - Write `public/social/<folder>/slides.json` and run `python3 scripts/slides.py public/social/<folder>/slides.json public/social/<folder>` (makes ig1.jpg... 1080x1350). Do not hand-draw slides.
 - 7-9 slides: first `hook` (still required; when thumb_feed.jpg exists slides.py uses that thumbnail as ig1.jpg instead), last `cta` (title = the send prompt, e.g. "Ye post us dost ko bhejo jo abhi tak SIP nahi karta"; tool = calculator name). In between, tell the story with `stat`, `compare`, `bars` and `list` slides (a type may repeat). Read the docstring at the top of scripts/slides.py for each field. Keep every text short; numbers come from the article (computed in Python).
