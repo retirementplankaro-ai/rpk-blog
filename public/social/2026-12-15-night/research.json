@@ -1,0 +1,62 @@
+{
+ "keyword": "1 lakh lumpsum 20 saal mein kitna banega",
+ "date": "2026-12-15",
+ "source": "WebSearch fallback (vidIQ balance 1 credit, needs 5; resets 3 Jan 2027). New searches showed no view counts (YouTube pages did not return stats), so view-backed vidIQ Instagram outliers saved from 7-8 Dec research on the same theme are the pattern reference.",
+ "queries": [
+  "1000 SIP 20 saal mein kitna banega shorts hindi viral views",
+  "1 lakh rupees lumpsum invest 20 years kitna milega reel hindi viral mutual fund",
+  "1 lakh one time investment 20 saal youtube shorts lumpsum vs SIP creators",
+  "1 lakh lumpsum mutual fund 20 saal compounding instagram reel"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ 8 Dec)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc-fajEJmCu",
+   "views": "4.5M (262.7x median, vidIQ)",
+   "hook": "SIP vs FD",
+   "format": "X vs Y",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfylUeQShII",
+   "views": "505K (140x median, vidIQ 8 Dec)",
+   "hook": "Papa ne ₹1 lakh FD mein daala",
+   "format": "story with ₹1 lakh FD",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DehLXsEu8Z0",
+   "views": "496K (328x median, vidIQ)",
+   "hook": "Current value of 10 Lakhs invested just 5 years ago",
+   "format": "lumpsum value reveal",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/i8YfLRBAGXc",
+   "views": "not visible",
+   "hook": "₹1 Lakh Today or ₹1,000 per Month for 10 Years?",
+   "format": "X vs Y question",
+   "thumb_layout": "versus"
+  }
+ ],
+ "chosen_pattern": "Do log, ek jaisa ₹1 lakh: FD vs equity reveal after 20 years, versus cover with both numbers labelled.",
+ "why": "Highest outlier (11262x) is exactly a two-people lumpsum reveal, and FD comparisons have the most views. Last 2 social posts used list and strike layouts and the Umar / Myth angles, so this is fresh.",
+ "news_verified": [
+  "Nov 2026 CPI 6.17% (MoSPI)",
+  "Equity LTCG 12.5% above ₹1.25 lakh, FY 2026-27 (Value Research, Bajaj Finserv)",
+  "SBI 1 year FD 6.50% from 15 Dec 2026 (verified in today's news post)"
+ ],
+ "cover_check": {
+  "who_is_it_for": "Jinke paas bonus ya ek saath paisa aaya hai (tag 'Bonus mila hai?')",
+  "rupee_gain_or_loss": "Yes: ₹1 lakh becomes ₹3.63 L vs ₹9.65 L in 20 years",
+  "every_number_labelled": "Yes: FD 6.5% par, Equity 12% par",
+  "readable_at_phone_grid": "Yes: about 14 words, two large numbers",
+  "colour_not_in_last_7": "Yes: navy_cyan, last used 2026-12-12-night (10 posts back), auto-picked"
+ }
+}

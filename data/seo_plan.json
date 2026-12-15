@@ -409,6 +409,18 @@
     "Smoker ka premium kitna zyada?",
     "Premium har saal badhta hai?"
    ]
+  },
+  {
+   "keyword": "1 lakh lumpsum 20 saal mein kitna banega",
+   "slug": "1-lakh-lumpsum-20-saal-mein-kitna-banega",
+   "title": "1 lakh lumpsum 20 saal mein kitna banega? ₹9.65 lakh ka sach",
+   "tool": "/lumpsum-calculator/",
+   "tool_name": "Free Lumpsum Calculator",
+   "faq": [
+    "1 lakh ek baar lagane par 20 saal baad kitna milega?",
+    "1 lakh se 1 crore banne mein kitne saal lagenge?",
+    "1 lakh 10 saal mein kitna hoga?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

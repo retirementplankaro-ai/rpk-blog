@@ -1,0 +1,127 @@
+{
+ "angle": "Do log, ek jaisa ₹1 lakh",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Bonus mila hai?",
+   "title": "₹1 lakh, 20 saal kahan kitna bana?",
+   "highlight": "kahan kitna bana?",
+   "number": "₹9.65 lakh",
+   "number_label": "equity, 12% maan kar"
+  },
+  {
+   "type": "list",
+   "title": "Do log, ek jaisa bonus",
+   "items": [
+    "Suresh: ₹1 lakh ki FD, 6.5% par",
+    "Meena: equity mein, 12% maan kar",
+    "Dono ne 20 saal paisa nahi chhua"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "20 saal baad",
+   "left": {
+    "name": "Suresh, FD",
+    "value": "₹3.63 L",
+    "points": [
+     "6.5% har saal",
+     "Byaaj pakka"
+    ]
+   },
+   "right": {
+    "name": "Meena, equity",
+    "value": "₹9.65 L",
+    "points": [
+     "12% maan kar",
+     "Guarantee nahi"
+    ]
+   },
+   "winner": "",
+   "note": "Tax se pehle fark ₹6 lakh. Tax ke baad?"
+  },
+  {
+   "type": "bars",
+   "title": "Tax ke baad haath mein",
+   "unit": "₹",
+   "items": [
+    [
+     "FD, 30% slab",
+     244994
+    ],
+    [
+     "Equity",
+     868477
+    ]
+   ],
+   "labels": {
+    "FD, 30% slab": "₹2.45 lakh",
+    "Equity": "₹8.68 lakh"
+   },
+   "caption": "Ab sabse bada chor: mehngai."
+  },
+  {
+   "type": "bars",
+   "title": "Aaj ki keemat mein kitna?",
+   "unit": "₹",
+   "items": [
+    [
+     "Ghar mein cash",
+     31180
+    ],
+    [
+     "FD, 30% tax ke baad",
+     76390
+    ],
+    [
+     "Equity, tax ke baad",
+     270795
+    ]
+   ],
+   "labels": {
+    "Ghar mein cash": "₹31,000",
+    "FD, 30% tax ke baad": "₹76,000",
+    "Equity, tax ke baad": "₹2.71 lakh"
+   },
+   "caption": "6% mehngai maan kar. FD mein taakat ghat gayi."
+  },
+  {
+   "type": "stat",
+   "label": "Aakhri 5 saal mein badha",
+   "value": "₹4.17 L",
+   "caption": "Pehle 5 saal mein sirf ₹76,000. Jaldi nikaalna mehnga hai.",
+   "bars": [
+    [
+     "Pehle 5 saal",
+     0.76
+    ],
+    [
+     "Aakhri 5 saal",
+     4.17
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Pehle hi saal market 30% gira to?",
+   "value": "₹6.03 L",
+   "caption": "Phir 19 saal 12% maan kar. Shart: ghabra kar nikaala nahi.",
+   "bars": []
+  },
+  {
+   "type": "list",
+   "title": "₹1 lakh lagaane se pehle",
+   "items": [
+    "6 mahine ka emergency fund alag",
+    "Credit card ka loan pehle khatam",
+    "Paisa 10 saal baad chahiye, tabhi equity"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska bonus bank mein pada hai",
+   "tool": "Free Lumpsum Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
