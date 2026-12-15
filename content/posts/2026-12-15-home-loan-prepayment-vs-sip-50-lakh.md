@@ -54,7 +54,7 @@ Do baatein dekhiye:
 1. SIP ka asli fayda 11% return par **₹12.3 lakh** hai, ₹65 lakh nahi, jo galat tulna se lagta tha.
 2. Return 6% raha to nuksaan bhi lagbhag utna hi hai: **₹12.2 lakh**. Yani ye ek barabar ki baazi hai, jisme ek taraf pakka hai aur doosri taraf market.
 
-### Aapki loan dar par SIP ko kitna return chahiye?
+### Loan dar ke hisaab se SIP ko kitna return chahiye
 
 | Aapka home loan rate | SIP ko itne se zyada chahiye |
 |---|---|
