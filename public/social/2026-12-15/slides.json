@@ -1,0 +1,105 @@
+{
+ "angle": "Umar ke hisaab se",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Term plan lena hai?",
+   "title": "₹1 crore cover, umar ke hisaab se",
+   "highlight": "umar ke hisaab se",
+   "number": "₹12,300",
+   "number_label": "30 ki umar, saal ka premium"
+  },
+  {
+   "type": "stat",
+   "label": "30 ki umar, ₹1 crore, 65 tak",
+   "value": "₹34 roz",
+   "caption": "₹1,022 mahina. Par 5 saal ruke to?",
+   "bars": []
+  },
+  {
+   "type": "bars",
+   "title": "Apni umar dhoondiye",
+   "unit": "₹",
+   "items": [
+    [
+     "25 saal",
+     9895
+    ],
+    [
+     "30 saal",
+     12267
+    ],
+    [
+     "35 saal",
+     15495
+    ],
+    [
+     "40 saal",
+     20070
+    ]
+   ],
+   "caption": "Non-smoker purush, saal ka premium. Fark dekha?"
+  },
+  {
+   "type": "compare",
+   "title": "25 vs 40 par liya",
+   "left": {
+    "name": "25 par",
+    "value": "₹9,895",
+    "points": [
+     "Har saal",
+     "Kul ₹3.96 lakh"
+    ]
+   },
+   "right": {
+    "name": "40 par",
+    "value": "₹20,070",
+    "points": [
+     "Har saal",
+     "Kul ₹5.02 lakh"
+    ]
+   },
+   "winner": "left",
+   "note": "Wahi cover, do guna premium. Aur smoker ho to?"
+  },
+  {
+   "type": "stat",
+   "label": "Smoker ho to premium kitna zyada?",
+   "value": "+75%",
+   "caption": "25 saal: ₹16,264 vs ₹9,294. Chhupaya to claim reject.",
+   "bars": [
+    [
+     "Non-smoker",
+     9294
+    ],
+    [
+     "Smoker",
+     16264
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "4 baatein jo premium bachaati hain",
+   "items": [
+    "Premium fix rehta hai, aaj ki umar lock",
+    "Sept 2025 se GST zero, pehle 18%",
+    "Cover 60-65 tak kaafi, 85 tak nahi",
+    "Pure term lo, return of premium nahi"
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Kitna cover chahiye?",
+   "value": "10-15x",
+   "caption": "Saalana income ka, plus bacha hua loan",
+   "bars": []
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo term plan taal raha hai",
+   "tool": "Free Term Insurance Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

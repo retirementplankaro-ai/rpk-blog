@@ -1,0 +1,58 @@
+{
+ "keyword": "term insurance premium for 1 crore",
+ "date": "2026-12-15",
+ "source": "WebSearch fallback: vidIQ balance 1 credit (needs 5; resets 3 Jan 2027). View counts were not visible: YouTube pages returned no stats to WebFetch.",
+ "queries": [
+  "1 crore term insurance premium reel shorts hindi views",
+  "term insurance viral finance shorts india warikoo OR Labour Law Advisor OR CA Rachana Ranade OR Finance With Sharan term plan",
+  "term insurance mistake 90% people instagram reel india 2026",
+  "1 crore term insurance premium age 30 non smoker 2026 India per year",
+  "term insurance GST exemption 2025 individual life insurance premium GST nil"
+ ],
+ "top": [
+  {
+   "url": "https://www.youtube.com/shorts/eQv4wxFYkT8",
+   "views": "not visible",
+   "hook": "1 Crore Term Plan ka asli premium kitna hai?",
+   "format": "question + shock number",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cecf1N67_iY",
+   "views": "not visible",
+   "hook": "1 Crore Term Insurance at Zero Cost",
+   "format": "myth / sirf X rupaye",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/videos/jeb-jaroorat-zindagi/why-1-crore-term-insurance-is-not-enough-hidden-risks-claim-rejection-and-premium-traps-257650",
+   "views": "not visible (Zee Business video)",
+   "hook": "1 crore ka term insurance bhi pad sakta hai kam, 5 galtiyan",
+   "format": "galti",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/Vg_nIMcNLK0",
+   "views": "not visible",
+   "hook": "Insurance denied 1 crore? Here's the truth",
+   "format": "claim reject shock",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.thequint.com/brandstudio/1-crore-term-insurance-cost-at-25-30-35",
+   "views": "n/a (Google top result)",
+   "hook": "1 crore term insurance: how much at 25, 30 and 35?",
+   "format": "umar ke hisaab se",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Umar ke hisaab se: the top-ranking searches and shorts all lead with 'asli premium kitna' by age. Cover = list layout with 4 age rows (25/30/35/40) and yearly premium; carousel = ₹34 roz hook, age bars, 25 vs 40, smoker +75%, 4 tips, cover size, send prompt.",
+ "why": "Search and short titles repeat the age-wise premium question; an age table makes people find their own row and tag friends of their age. Previous 2 posts used Myth vs Sach (strike) and Do log ek salary (versus), so list layout + Umar ke hisaab se is fresh.",
+ "cover_check": {
+  "who_is_it_for": "People planning to buy a term plan (red tag 'Term plan lena hai?')",
+  "rupee_gain_or_loss": "Yes: premium ₹9,900 at 25 vs ₹20,100 at 40 per year, cost of waiting visible",
+  "every_number_labelled": "Yes: each row labelled with age and '/saal'",
+  "readable_at_phone_grid": "Yes: 4 rows, large bold numbers, about 14 words",
+  "colour_not_in_last_7": "Yes: sunset_orange, last used 2026-12-11 (9 posts back); auto-picked"
+ }
+}
