@@ -1,14 +1,15 @@
 ---
-title: "5000 SIP for 20 years: ₹5000 SIP 20 saal mein kitna banega?"
-description: 5000 SIP for 20 years ka seedha hisaab. 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25, 30 saal ki table bhi.
+title: "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh"
+description: "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan."
 date: 2026-11-30
 slug: 5000-sip-20-saal-mein-kitna-banega
-updated: 2026-12-03
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
+updated: 2026-12-15
+audited: 2026-12-15
 ---
 
-**Seedha jawab:** ₹5,000 mahina SIP, 20 saal, 12% saalana return maan kar lagbhag **₹49.96 lakh** banta hai. Isme aapka khud ka paisa sirf **₹12 lakh** hai, baaki lagbhag **₹38 lakh** compounding ki kamaai hai.
+**Seedha jawab (5000 SIP for 20 years):** ₹5,000 mahina SIP, 20 saal, 12% saalana return maan kar lagbhag **₹49.96 lakh** banta hai. Isme aapka khud ka paisa sirf **₹12 lakh** hai, baaki lagbhag **₹38 lakh** compounding ki kamaai hai.
 
 Agar return 10% mile to ye **₹38.3 lakh** aur 14% mile to **₹65.8 lakh** ho sakta hai. Is article mein **5000 SIP for 20 years** ka poora hisaab table ke saath dekhenge: 10 se 30 saal tak kitna banega, 1 crore kab banega, aur kaunsi galtiyan is number ko chhota kar deti hain. Saare numbers Python mein nikaale gaye hain. Mutual fund mein return guaranteed nahi hota, 12% sirf ek assumption hai.
 
@@ -39,6 +40,8 @@ Yaani aapka paisa lagbhag **4.2 guna** ho jaata hai. Apni SIP aur return daal ka
 | 30 saal | ₹18 lakh | ₹1.77 crore | ₹1.59 crore |
 
 Table ko dhyaan se dekhiye. 10 se 20 saal mein amount lagbhag **4 guna** ho gaya, jabki aapka paisa sirf dugna hua. Aur 20 se 30 saal mein ₹50 lakh se ₹1.77 crore. Yahi compounding hai: aakhri saalon mein sabse zyada paisa banta hai. Isliye SIP beech mein band karna sabse mehenga faisla hota hai.
+
+Amount alag hai? Ye bhi dekhiye: [₹2000 SIP 10 saal mein kitna banega](/2000-sip-10-saal-mein-kitna-banega/) aur [₹25,000 SIP 15 saal mein kitna banega](/25000-sip-15-saal-mein-kitna-banega/).
 
 ## Return 10%, 12% ya 14% mile to kya fark?
 

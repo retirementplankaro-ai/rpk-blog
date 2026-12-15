@@ -43,5 +43,50 @@
     "old_description": "VPF kya hai, kaise shuru karein aur ₹2,000 se ₹10,000 mahina extra daalne par 10, 20, 30 saal mein kitna banta hai. 8.25% rate par simple table.",
     "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
     "changes": "Purana EPS hissa ₹1,250 badal kar ₹2,083 kiya (EPS wage ceiling Sept 2026 se ₹25,000); Rahul ke corpus Python se dobara nikaale: ₹2.21 cr se ₹2.08 cr aur ₹2.95 cr se ₹2.83 cr (VPF ka fayda ₹74 lakh wahi); PF withdrawal FAQ naye EPFO rules (3 category, 12 mahine, 25% balance) se update; EPF 8.25% verify; seedha jawab; keyword ## heading; 2 internal links; 1 nayi FAQ."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "nps-se-kitni-pension-milegi",
+    "old_title": "NPS mein ₹5,000 mahina daalein to 60 par kitni pension milegi? Pura hisaab",
+    "new_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
+    "old_description": "NPS mein ₹3,000, ₹5,000 ya ₹10,000 mahina daalne par 60 ki umar par kitna corpus aur kitni pension banti hai. Naye 80/20 exit rules ke saath simple table.",
+    "new_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
+    "changes": "Exit rules poore update kiye (PFRDA Dec 2025): 60 ya 15 saal par exit, ₹8 lakh tak poora paisa, ₹8-12 lakh ka alag rule; entry age 70 se 85; partial withdrawal 4 baar/25%; lump sum ke 60% se upar wale hisse par slab tax (₹18.44 lakh ka example); seedha jawab, keyword ## heading, 2 internal links, 1 nayi FAQ. Table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "retirement-ke-liye-kitna-corpus-chahiye",
+    "old_title": "Retirement Corpus Calculator: Kitna paisa chahiye? (Age-wise)",
+    "new_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
+    "old_description": "Retirement corpus calculator ka simple hisaab. ₹50,000 mahina kharche par 35 ki umar wale ko 60 par lagbhag ₹5.2 crore chahiye. Age-wise table dekhein.",
+    "new_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
+    "changes": "Inflation October 6.09% se November 2026 ka 6.17% kiya (2 jagah); SCSS 8.2% verify; ₹1 crore kitne saal chalega 19 se 19-20 saal (Python se dobara); pehle 100 shabdon mein keyword; 2 naye internal links (50,000 salary plan, 40 ki umar). Age-wise table check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "swp-se-har-mahine-kitna-nikal-sakte-hain",
+    "old_title": "SWP Calculator: ₹50 lakh se har mahine kitna nikaal sakte hain?",
+    "new_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
+    "old_description": "SWP calculator ka seedha hisaab. ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak nikaal sakte hain. Table, tax aur galtiyan dekhein.",
+    "new_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
+    "changes": "Pehle 100 shabdon mein keyword; 2 naye internal links (1 crore se monthly income, SBI FD rates December 2026); FD wali line mein December 2026 ke SBI rates ka sandarbh; LTCG 12.5%/₹1.25 lakh aur STCG 20% verify (2026-27 mein wahi). Table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "xirr-vs-cagr-kya-fark-hai",
+    "old_title": "XIRR vs CAGR: Kya fark hai, SIP ka sahi return kaise dekhein?",
+    "new_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
+    "old_description": "XIRR vs CAGR ka seedha fark. ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table aur misaal dekhein.",
+    "new_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
+    "changes": "Inflation ka number 5-6% se November 2026 ke 6.17% par update; 2 naye internal links (25000 SIP, 1 lakh lumpsum); title mein answer number. Table aur CAGR numbers Python se check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "5000-sip-20-saal-mein-kitna-banega",
+    "old_title": "5000 SIP for 20 years: ₹5000 SIP 20 saal mein kitna banega?",
+    "new_title": "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh",
+    "old_description": "5000 SIP for 20 years ka seedha hisaab. 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25, 30 saal ki table bhi.",
+    "new_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
+    "changes": "Pehli line mein keyword; 2 naye internal links (2000 SIP, 25000 SIP); LTCG 12.5%/₹1.25 lakh aur STCG 20% verify (2026-27 mein wahi); title mein answer number. Saari table Python se check ki, sahi hai."
   }
 ]

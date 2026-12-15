@@ -1,10 +1,12 @@
 ---
-title: "XIRR vs CAGR: Kya fark hai, SIP ka sahi return kaise dekhein?"
-description: XIRR vs CAGR ka seedha fark. ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table aur misaal dekhein.
+title: "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab"
+description: "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula."
 date: 2026-11-29
 slug: xirr-vs-cagr-kya-fark-hai
 tool_name: Free CAGR Calculator
 tool_url: https://retirementplankaro.com/cagr-calculator/
+updated: 2026-12-15
+audited: 2026-12-15
 ---
 
 **Seedha jawab:** Agar aapne **₹10,000 mahina SIP** 5 saal kiya aur paisa **₹8.11 lakh** ho gaya, to CAGR formula lagaane par return sirf **6.2%** dikhega. Lekin asli return, yaani **XIRR**, **12%** hai. **XIRR vs CAGR** ka yahi fark hai: ek baar ke paise (lumpsum) ke liye CAGR, aur SIP ke liye XIRR.
@@ -53,7 +55,7 @@ Apne lumpsum investment ka CAGR khud nikaalne ke liye [free CAGR Calculator](htt
 
 Ek aur cheez samajhiye. Agar wahi ₹6 lakh aap pehle din **ek saath** 12% par lagaate, to 5 saal baad **₹10.57 lakh** hote. SIP mein same ₹6 lakh ₹8.11 lakh bane.
 
-Iska matlab ye nahi ki SIP ka return kam tha. Dono ka saalana return 12% hi hai. Fark sirf itna hai ki lumpsum mein poora paisa 5 saal laga raha, aur SIP mein paisa dheere-dheere aaya. Isliye final value ko dekh kar return judge na karein, XIRR dekhein.
+Iska matlab ye nahi ki SIP ka return kam tha. Dono ka saalana return 12% hi hai. Fark sirf itna hai ki lumpsum mein poora paisa 5 saal laga raha, aur SIP mein paisa dheere-dheere aaya. Isliye final value ko dekh kar return judge na karein, XIRR dekhein. Lumpsum ka lamba hisaab yahan hai: [1 lakh lumpsum 20 saal mein kitna banega](/1-lakh-lumpsum-20-saal-mein-kitna-banega/).
 
 ## Kab kaunsa number dekhein?
 
@@ -63,7 +65,7 @@ Iska matlab ye nahi ki SIP ka return kam tha. Dono ka saalana return 12% hi hai.
 - **Do funds ko compare karna ho:** Fund ka 3, 5, 10 saal ka CAGR dekhein, kyunki wo sabke liye same tareeke se nikalta hai.
 - **Apna portfolio kaisa chal raha:** App mein apna XIRR dekhein.
 
-Lambi SIP ka plan banana ho to hamara article [₹1 crore ke liye kitni SIP chahiye](/1-crore-ke-liye-kitna-sip/) padhein. Retirement ke baad paisa nikaalne ka hisaab [SWP se har mahine kitna nikaal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/) mein hai.
+Lambi SIP ka plan banana ho to hamara article [₹1 crore ke liye kitni SIP chahiye](/1-crore-ke-liye-kitna-sip/) padhein. Badi SIP ka hisaab: [₹25,000 SIP 15 saal mein kitna banega](/25000-sip-15-saal-mein-kitna-banega/). Retirement ke baad paisa nikaalne ka hisaab [SWP se har mahine kitna nikaal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/) mein hai.
 
 ## 3 aam galtiyan
 
@@ -83,7 +85,7 @@ SIP mein har kisht alag samay tak market mein rehti hai. XIRR har kisht ki taree
 
 ### Achha XIRR kitna hota hai?
 
-Koi fixed number nahi hai. Apne XIRR ko inflation (lagbhag 5-6%) aur FD rate se compare karein. Equity SIP ka 5+ saal ka XIRR agar FD aur inflation se kaafi upar hai, to paisa badh raha hai. Pichhla return future ki guarantee nahi hai.
+Koi fixed number nahi hai. Apne XIRR ko inflation (November 2026 mein 6.17%) aur FD rate se compare karein. Equity SIP ka 5+ saal ka XIRR agar FD aur inflation se kaafi upar hai, to paisa badh raha hai. Pichhla return future ki guarantee nahi hai.
 
 ### Kya XIRR negative ho sakta hai?
 

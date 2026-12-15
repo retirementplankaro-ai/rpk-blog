@@ -1,13 +1,15 @@
 ---
-title: "SWP Calculator: ₹50 lakh se har mahine kitna nikaal sakte hain?"
-description: SWP calculator ka seedha hisaab. ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak nikaal sakte hain. Table, tax aur galtiyan dekhein.
+title: "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak"
+description: "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules."
 date: 2026-11-29
 slug: swp-se-har-mahine-kitna-nikal-sakte-hain
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
+updated: 2026-12-15
+audited: 2026-12-15
 ---
 
-**Seedha jawab:** Agar aapke paas **₹50 lakh** hain aur un par saalana **8% return** maan lein, to aap **₹37,671 mahina** lagatar **25 saal** tak nikaal sakte hain. Agar aap **₹32,170 mahina** tak hi nikaalein, to aapka ₹50 lakh ka mool paisa lagbhag waisa hi bana rehta hai.
+**Seedha jawab (SWP calculator se):** Agar aapke paas **₹50 lakh** hain aur un par saalana **8% return** maan lein, to aap **₹37,671 mahina** lagatar **25 saal** tak nikaal sakte hain. Agar aap **₹32,170 mahina** tak hi nikaalein, to aapka ₹50 lakh ka mool paisa lagbhag waisa hi bana rehta hai.
 
 Retirement ke baad sabse bada sawaal yahi hota hai: jo paisa joda hai, usse har mahine "salary" kaise banaayein? Iska ek tareeka hai SWP. Is article mein hum **SWP calculator** wala poora hisaab simple numbers mein samjhenge: kitna nikaalein, paisa kitne saal chalega, aur tax kitna lagega.
 
@@ -64,11 +66,11 @@ Agar aap har saal SWP **6% badhaate** hain (taaki kharcha mehngai ke saath chal 
 
 Yaani mehngai ko dhyan mein rakhein to ₹50 lakh se safe shuruaat ₹20,000-25,000 mahina ki hai. Mehngai ka poora asar samajhne ke liye padhein: [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/).
 
-Aur agar aap abhi tay kar rahe hain ki retirement par kitna corpus chahiye, to ye article dekhiye: [Retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/).
+Aur agar aap abhi tay kar rahe hain ki retirement par kitna corpus chahiye, to ye article dekhiye: [Retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/). Corpus ₹1 crore hai to FD, SWP aur annuity ka muqabla yahan hai: [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/).
 
 ## SWP vs FD: kya fark hai?
 
-₹50 lakh ki FD 7% par lagbhag **₹29,167 mahina** byaaj deti hai. SWP se 8% maan kar ₹32,170 tak mool paisa bacha rehta hai. Fark sirf return ka nahi hai:
+₹50 lakh ki FD 7% par lagbhag **₹29,167 mahina** byaaj deti hai. (December 2026 mein SBI ki 1 saal ki FD 6.50% aur senior citizen ke liye 7.00% hai. Poori table: [SBI FD rates December 2026](/sbi-fd-rates-december-2026/).) SWP se 8% maan kar ₹32,170 tak mool paisa bacha rehta hai. Fark sirf return ka nahi hai:
 
 - **FD**: return fixed, lekin poora byaaj aapke slab ke hisaab se taxable.
 - **SWP**: return market ke saath upar-neeche hota hai, lekin tax sirf *kamaai wale hisse* par lagta hai.

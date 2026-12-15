@@ -1,13 +1,15 @@
 ---
-title: "Retirement Corpus Calculator: Kitna paisa chahiye? (Age-wise)"
-description: Retirement corpus calculator ka simple hisaab. ₹50,000 mahina kharche par 35 ki umar wale ko 60 par lagbhag ₹5.2 crore chahiye. Age-wise table dekhein.
+title: "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?"
+description: "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP."
 date: 2026-11-28
 slug: retirement-ke-liye-kitna-corpus-chahiye
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
+updated: 2026-12-15
+audited: 2026-12-15
 ---
 
-**Seedha jawab:** Agar aaj aapka ghar ka kharcha **₹50,000 mahina** hai aur aapki umar **35 saal** hai, to 60 par retire hone ke liye lagbhag **₹5.19 crore** ka corpus chahiye. Agar aap aaj hi 60 ke hain, to yahi kharcha chalane ke liye lagbhag **₹1.21 crore** chahiye.
+**Seedha jawab (retirement corpus calculator ke hisaab se):** Agar aaj aapka ghar ka kharcha **₹50,000 mahina** hai aur aapki umar **35 saal** hai, to 60 par retire hone ke liye lagbhag **₹5.19 crore** ka corpus chahiye. Agar aap aaj hi 60 ke hain, to yahi kharcha chalane ke liye lagbhag **₹1.21 crore** chahiye.
 
 Ye number bada lagta hai, lekin iske peeche simple math hai. Is article mein hum **retirement corpus calculator** wala poora hisaab step-by-step samjhenge, age-wise table dekhenge, aur jaanenge ki itna paisa jodne ke liye har mahine kitni SIP chahiye.
 
@@ -22,7 +24,7 @@ Retirement corpus matlab woh total paisa jo 60 ki umar par aapke paas hona chahi
 
 Is article ke saare numbers in assumptions par hain: **mehngai 6%**, retirement ke baad return **8%**, aur **25 saal** ka kharcha. Ye guaranteed nahi hain, sirf samajhne ke liye hain.
 
-Mehngai ka 6% assumption hawa mein nahi hai. October 2026 mein India ki retail inflation (CPI) **6.09%** rahi, jo do saal mein sabse zyaada hai. Isliye 6% ko kam mat samjhiye.
+Mehngai ka 6% assumption hawa mein nahi hai. November 2026 mein India ki retail inflation (CPI) **6.17%** rahi, jo October 2024 ke baad sabse zyaada hai. Isliye 6% ko kam mat samjhiye.
 
 ## Age-wise table: ₹50,000 mahina kharche par kitna corpus
 
@@ -37,7 +39,7 @@ Neeche table mein maana hai ki aaj kharcha ₹50,000 mahina hai aur retirement 6
 | 45 saal | ₹1,19,828 | ₹2.90 crore | ₹57,448 |
 | 50 saal | ₹89,542 | ₹2.17 crore | ₹93,229 |
 
-Table ki sabse badi baat: **25 ki umar** wala ₹14,313 mahina SIP se ₹9.3 crore bana leta hai. **50 ki umar** wale ko ₹2.17 crore ke liye ₹93,229 mahina chahiye. Jaldi shuru karna sabse sasta raasta hai.
+Table ki sabse badi baat: **25 ki umar** wala ₹14,313 mahina SIP se ₹9.3 crore bana leta hai. **50 ki umar** wale ko ₹2.17 crore ke liye ₹93,229 mahina chahiye. Jaldi shuru karna sabse sasta raasta hai. Agar aap 40 ke hain aur abhi tak kuch nahi joda, to ye plan dekhiye: [40 ki umar mein retirement planning](/40-ki-umar-mein-retirement-planning-zero-saving/).
 
 Ye bhi dekhiye ki aaj ka ₹50,000 kharcha 25 saal baad **₹3.84 lakh mahina** ban jata hai. Mehngai ka ye asar detail mein samajhne ke liye padhein: [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/).
 
@@ -64,7 +66,7 @@ Doosri baat: 25 guna rule US market ke data par bana hai, jahan mehngai kam hoti
 
 Ye sabse common sawaal hai. Hisaab dekhiye (8% return, 6% mehngai):
 
-- **₹50,000 mahina kharcha** ho to ₹1 crore lagbhag **19 saal** chalega, yaani 79 ki umar tak. Uske baad paisa khatam.
+- **₹50,000 mahina kharcha** ho to ₹1 crore lagbhag **19-20 saal** chalega, yaani 79-80 ki umar tak. Uske baad paisa khatam.
 - **₹30,000 mahina kharcha** ho to ₹1 crore 85 ki umar ke baad tak chal sakta hai.
 
 Matlab: aaj 60 ke hain aur kharcha kam hai, to 1 crore theek-thaak hai. Lekin agar aap abhi 30-40 ke hain, to 20-25 saal baad ka 1 crore aaj ke lagbhag ₹23-31 lakh jaisa hoga. Is umar mein 1 crore ka target chhota hai.
@@ -72,6 +74,8 @@ Matlab: aaj 60 ke hain aur kharcha kam hai, to 1 crore theek-thaak hai. Lekin ag
 1 crore tak pahunchne ka SIP hisaab yahan hai: [1 crore ke liye kitni SIP chahiye](/1-crore-ke-liye-kitna-sip/).
 
 ## Corpus jodne ke 4 practical kadam
+
+Salary ke hisaab se poora plan chahiye to padhein: [₹50,000 salary par retirement plan](/50000-salary-par-retirement-plan/).
 
 1. **Kharcha likhiye:** 3 mahine ka asli ghar kharcha note kijiye. Andaze se mat chaliye.
 2. **Sab saadhan jodiye:** EPF, PPF, NPS aur SIP, sab milkar corpus banate hain. Sirf ek par depend mat rahiye. NPS se kitni pension banegi, ye [yahan padhein](/nps-se-kitni-pension-milegi/).
@@ -92,11 +96,11 @@ Agar aap aaj hi retire ho rahe hain, to lagbhag ₹1.21 crore. Agar retirement 2
 
 ### Kya 1 crore retirement ke liye kaafi hai?
 
-₹50,000 mahina kharche par 1 crore lagbhag 19 saal chalega. ₹30,000 mahina kharche par ye 25 saal se zyaada chal sakta hai. Kam umar walon ke liye 1 crore ka target chhota hai.
+₹50,000 mahina kharche par 1 crore lagbhag 19-20 saal chalega. ₹30,000 mahina kharche par ye 25 saal se zyaada chal sakta hai. Kam umar walon ke liye 1 crore ka target chhota hai.
 
 ### Retirement corpus calculator mein mehngai kitni maanein?
 
-India mein lambe samay ki average mehngai 5-7% rahi hai. October 2026 mein CPI 6.09% tha. 6% maanna ek theek beech ka assumption hai. Safe side ke liye 7% bhi check kar sakte hain.
+India mein lambe samay ki average mehngai 5-7% rahi hai. November 2026 mein CPI 6.17% tha. 6% maanna ek theek beech ka assumption hai. Safe side ke liye 7% bhi check kar sakte hain.
 
 ### Agar 85 ke baad bhi jeena ho to?
 
