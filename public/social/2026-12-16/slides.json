@@ -1,0 +1,114 @@
+{
+ "angle": "Sirf X rupaye se",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Beti ke mummy papa",
+   "title": "₹5,000 mahina beti ke naam",
+   "highlight": "beti ke naam",
+   "number": "₹27.73 lakh",
+   "number_label": "21 saal baad, 8.2% par"
+  },
+  {
+   "type": "stat",
+   "label": "₹5,000 mahina, 15 saal tak",
+   "value": "₹27.73 L",
+   "caption": "21 saal baad, 8.2% maan kar. Par isme ek galti ₹2 lakh kha jaati hai.",
+   "bars": [
+    [
+     "Aapne daala",
+     9
+    ],
+    [
+     "Byaaj",
+     18.73
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Do papa, ek jaisa paisa",
+   "items": [
+    "Dono saal ke ₹60,000 daalte hain",
+    "Vikas: April ki 5 tareekh tak",
+    "Manoj: March mein, tax bachane ko"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "21 saal baad",
+   "left": {
+    "name": "Vikas, April",
+    "value": "₹28.73 L",
+    "points": [
+     "12 mahine ka byaaj",
+     "har saal"
+    ]
+   },
+   "right": {
+    "name": "Manoj, March",
+    "value": "₹26.73 L",
+    "points": [
+     "1 mahine ka byaaj",
+     "har saal"
+    ]
+   },
+   "winner": "left",
+   "note": "Same paisa, ₹2 lakh ka fark. Har mahine daalte ho to?"
+  },
+  {
+   "type": "stat",
+   "label": "Har mahine daalte ho? Isse pehle daalo",
+   "value": "5 tareekh",
+   "caption": "5 ke baad daala to us mahine ka byaaj us paise par nahi milta.",
+   "bars": []
+  },
+  {
+   "type": "stat",
+   "label": "15 saal ke baad, bina kuch daale",
+   "value": "+₹10.45 L",
+   "caption": "Paisa daalna band, khaata phir bhi badhta hai. Par 18 par kitna nikalega?",
+   "bars": [
+    [
+     "15 saal mein bana",
+     17.28
+    ],
+    [
+     "Aakhri 6 saal mein",
+     10.45
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "18 ki umar mein padhai ke liye",
+   "unit": "₹",
+   "items": [
+    [
+     "Janm par khola",
+     1095000
+    ],
+    [
+     "5 saal par khola",
+     682000
+    ],
+    [
+     "9 saal par khola",
+     394000
+    ]
+   ],
+   "labels": {
+    "Janm par khola": "₹10.95 L tak",
+    "5 saal par khola": "₹6.82 L tak",
+    "9 saal par khola": "₹3.94 L tak"
+   },
+   "caption": "Balance ka 50% tak, asli fees ke hisaab se."
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us papa ko bhejo jiski beti 10 saal se chhoti hai",
+   "tool": "Free Sukanya Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

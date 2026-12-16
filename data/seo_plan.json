@@ -421,6 +421,18 @@
     "1 lakh se 1 crore banne mein kitne saal lagenge?",
     "1 lakh 10 saal mein kitna hoga?"
    ]
+  },
+  {
+   "keyword": "Sukanya Samriddhi Yojana 5000 per month",
+   "slug": "sukanya-samriddhi-yojana-5000-per-month-kitna-milega",
+   "title": "Sukanya Samriddhi Yojana 5000 per month: 21 saal mein ₹27.73 lakh",
+   "tool": "/sukanya-samriddhi-calculator/",
+   "tool_name": "Free Sukanya Samriddhi Calculator",
+   "faq": [
+    "Sukanya Samriddhi mein 5000 mahina jama karne par 21 saal mein kitna milega?",
+    "Sukanya yojana mein 1000 per month par kitna milega?",
+    "Sukanya mein 50 lakh chahiye to har mahine kitna daalein?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
