@@ -1,13 +1,15 @@
 ---
-title: "Lumpsum Calculator: ₹5 lakh ek saath lagayein ya SIP karein?"
-description: Lumpsum calculator se seedha hisaab. ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine SIP se ₹14.8 lakh. Kab kya behtar, table ke saath.
+title: "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh"
+description: "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath."
 date: 2026-12-01
 slug: lumpsum-vs-sip-kya-behtar
 tool_name: Free Lumpsum Calculator
 tool_url: https://retirementplankaro.com/lumpsum-calculator/
+updated: 2026-12-16
+audited: 2026-12-16
 ---
 
-**Seedha jawab:** ₹5 lakh ek saath (lumpsum) 10 saal ke liye 12% saalana return par lagbhag **₹15.5 lakh** banta hai. Wahi ₹5 lakh agar 12 mahine mein SIP se daalein, to lagbhag **₹14.8 lakh** banta hai. Fark sirf ₹78,000 ka hai.
+**Seedha jawab (lumpsum calculator):** ₹5 lakh ek saath (lumpsum) 10 saal ke liye 12% saalana return par lagbhag **₹15.5 lakh** banta hai. Wahi ₹5 lakh agar 12 mahine mein SIP se daalein, to lagbhag **₹14.8 lakh** banta hai. Fark sirf ₹78,000 ka hai.
 
 Lekin agar paisa lagaate hi market 20% gir jaaye, to kahani ulti ho jaati hai: lumpsum **₹11.1 lakh**, aur 12 mahine ki SIP **₹12.3 lakh**. Is article mein **lumpsum calculator** ke numbers se samjhenge ki bonus, PF ya FD ka ek saath aaya paisa kaise lagayein. Saare numbers Python mein nikaale gaye hain. Mutual fund mein return guaranteed nahi hota, 12% sirf ek assumption hai.
 
@@ -23,6 +25,8 @@ Lumpsum ka formula seedha hai: paisa x (1 + return) ki power saal. Saara paisa p
 | 20 saal | ₹9.65 lakh | ₹33.6 lakh | ₹48.2 lakh |
 
 Dekhiye, 12% par ₹5 lakh 20 saal mein lagbhag **9.6 guna** ho jaata hai. Aur sirf 2% kam return (10%) mile to 20 saal baad ₹14.6 lakh kam banta hai. Apna amount aur saal daal kar exact number dekhne ke liye [free Lumpsum Calculator](https://retirementplankaro.com/lumpsum-calculator/?utm_source=blog&utm_medium=article&utm_campaign=lumpsum-vs-sip-kya-behtar) use karein.
+
+Sirf ₹1 lakh se shuru karna hai? Uska alag hisaab: [1 lakh lumpsum 20 saal mein kitna banega](/1-lakh-lumpsum-20-saal-mein-kitna-banega/).
 
 ## Lumpsum vs SIP: ₹5 lakh ke 3 tareeke
 
@@ -61,7 +65,7 @@ Matlab: lambe samay mein lumpsum aksar thoda aage rehta hai, lekin SIP aapko **g
 Ek aasaan aur practical tareeka, jo kaafi log apnaate hain:
 
 1. **Pehle emergency fund:** 6 mahine ka kharcha alag rakhein. Ye kitna ho, yahan padhein: [Emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
-2. **Goal ka samay dekhein:** paisa 5 saal se pehle chahiye to equity mein lumpsum mat lagaayein. FD, RD ya debt option dekhein.
+2. **Goal ka samay dekhein:** paisa 5 saal se pehle chahiye to equity mein lumpsum mat lagaayein. FD, RD ya debt option dekhein. FD aur SIP ka fark yahan samjhein: [FD vs SIP kya chunein](/fd-vs-sip-kya-chunein/).
 3. **Lambe goal ke liye beech ka raasta:** paisa liquid ya debt fund mein rakhein aur 6 se 12 mahine mein STP (Systematic Transfer Plan) se equity mein bhejein. Isse paisa khaali bhi nahi baithta aur timing ka risk bhi kam hota hai.
 4. **Market bahut gira ho to:** bada hissa jaldi daal sakte hain, lekin poora ek din mein daalna zaroori nahi.
 

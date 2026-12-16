@@ -88,5 +88,50 @@
     "old_description": "5000 SIP for 20 years ka seedha hisaab. 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25, 30 saal ki table bhi.",
     "new_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
     "changes": "Pehli line mein keyword; 2 naye internal links (2000 SIP, 25000 SIP); LTCG 12.5%/₹1.25 lakh aur STCG 20% verify (2026-27 mein wahi); title mein answer number. Saari table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "step-up-sip-se-kitna-zyada-banega",
+    "old_title": "Step Up SIP Calculator: 10% badhane se kitna zyada banega?",
+    "new_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
+    "old_description": "Step up SIP calculator ka seedha hisaab. ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada.",
+    "new_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
+    "changes": "Pehli line mein keyword; title mein answer number; 2 naye internal links (10000 SIP se 1 crore, 40 ki umar mein planning). Table aur saare numbers Python se check kiye, sahi hain. LTCG 12.5%/₹1.25 lakh aur STCG 20% verify kiya, abhi bhi wahi."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "12-lakh-salary-par-kitna-tax",
+    "old_title": "12 Lakh Salary Tax: New aur Old regime mein kitna lagega?",
+    "new_title": "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh",
+    "old_description": "12 lakh salary tax new regime mein ₹0, old regime mein ₹1.12 lakh tak. FY 2026-27 ka poora hisaab, 13, 15, 20 lakh salary table ke saath.",
+    "new_description": "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table.",
+    "changes": "Title mein saal aur dono regime ke answer number; 2 naye internal links (15 lakh, 20 lakh salary tax); intro mein table ki range theek ki; ITR FAQ saaf kiya (TDS refund). FY 2026-27 slabs, ₹60,000 rebate aur ₹75,000 standard deduction verify kiye, wahi hain. Poori table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "lumpsum-vs-sip-kya-behtar",
+    "old_title": "Lumpsum Calculator: ₹5 lakh ek saath lagayein ya SIP karein?",
+    "new_title": "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh",
+    "old_description": "Lumpsum calculator se seedha hisaab. ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine SIP se ₹14.8 lakh. Kab kya behtar, table ke saath.",
+    "new_description": "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath.",
+    "changes": "Title mein dono answer numbers; pehli line mein keyword; 2 naye internal links (1 lakh lumpsum 20 saal, FD vs SIP). Table aur dono market scenario Python se check kiye, sahi hain. LTCG/STCG rates verify kiye, wahi hain."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "ctc-se-in-hand-salary-kitni",
+    "old_title": "In Hand Salary Calculator: ₹10 lakh CTC par haath mein kitna?",
+    "new_title": "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina",
+    "old_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,000 se ₹77,500 mahina. PF, gratuity, tax katne ke baad 6 se 25 lakh CTC ki table.",
+    "new_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table.",
+    "changes": "PURANA NIYAM THEEK KIYA: PF wage ceiling ₹15,000 se ₹25,000 (17 Sept 2026), limit par PF ₹1,800 se ₹3,000. 10 lakh CTC ka in hand ₹77,521 se ₹75,121; poori table, tax aur PF corpus (₹60.8 lakh se ₹37.8 lakh, kyunki fark ab ₹4,000 mahina) Python se dobara nikaale. Labour code ki tareekh 1 April 2026 se 21 Nov 2025 ki aur 50% wages rule sahi samjhaya. Nayi PF limit section, 2 naye internal links, linkedin_text ke numbers bhi theek."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "gratuity-kitni-milegi-formula",
+    "old_title": "Gratuity Calculator: 5 saal naukri par kitni gratuity milegi?",
+    "new_title": "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh",
+    "old_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur 25k se 1 lakh basic ki table.",
+    "new_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table.",
+    "changes": "Title mein saal aur answer number; pehli line mein keyword; labour code ki laagu tareekh (21 Nov 2025) jodi aur 50% wages rule sahi samjhaya; 2 naye internal links (EPF retirement tak, private job pension). ₹20 lakh limit, 5 saal / fixed-term 1 saal aur 30 din ka niyam verify kiya. Table Python se check ki, sahi hai."
   }
 ]
