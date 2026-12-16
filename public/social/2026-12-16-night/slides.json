@@ -1,0 +1,113 @@
+{
+ "angle": "Do log, ek jaisi FD (papa aur beta)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Retired mummy papa",
+   "title": "₹50 lakh ki FD mahine ka kitna?",
+   "highlight": "mahine ka kitna?",
+   "number": "₹29,167",
+   "number_label": "60+ ko, SBI FD 7% par"
+  },
+  {
+   "type": "list",
+   "title": "Papa aur beta, ek jaisi FD",
+   "items": [
+    "Dono ki ₹50 lakh ki SBI FD, 1 saal",
+    "Papa 64 ke, retired, rate 7%",
+    "Beta 35 ka, 30% slab, rate 6.5%"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Haath mein har mahine",
+   "left": {
+    "name": "Papa",
+    "value": "₹29,167",
+    "points": [
+     "Tax zero",
+     "Aur koi income nahi"
+    ]
+   },
+   "right": {
+    "name": "Beta",
+    "value": "₹18,633",
+    "points": [
+     "₹27,083 byaaj",
+     "31.2% tax ke baad"
+    ]
+   },
+   "winner": "left",
+   "note": "Fark ₹10,533 mahina. Par papa ki ek galti..."
+  },
+  {
+   "type": "stat",
+   "label": "Poora ₹50 lakh ek hi bank mein?",
+   "value": "₹5 lakh",
+   "caption": "Bank doobe to insurance bas itna. Baaki ₹45 lakh bahar.",
+   "bars": [
+    [
+     "Insurance mein",
+     5
+    ],
+    [
+     "Bahar",
+     45
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Tax zero, phir bhi TDS",
+   "value": "₹35,000",
+   "caption": "Saal ka itna kat sakta hai. Form 121 dene par nahi katta.",
+   "bars": []
+  },
+  {
+   "type": "bars",
+   "title": "60+ ka behtar tareeka",
+   "unit": "₹",
+   "items": [
+    [
+     "SCSS ₹30 lakh, 8.2%",
+     20500
+    ],
+    [
+     "Post office ₹9 lakh, 7.4%",
+     5550
+    ],
+    [
+     "SBI FD ₹11 lakh, 7%",
+     6417
+    ]
+   ],
+   "caption": "Mahine ka ausat. Jod kar kitna hua?"
+  },
+  {
+   "type": "compare",
+   "title": "₹50 lakh se har mahine",
+   "left": {
+    "name": "Sirf SBI FD",
+    "value": "₹29,167",
+    "points": [
+     "1 saal ka rate"
+    ]
+   },
+   "right": {
+    "name": "Teeno mein",
+    "value": "₹32,467",
+    "points": [
+     "₹39 lakh sarkari scheme mein"
+    ]
+   },
+   "winner": "right",
+   "note": "Saal ka ₹39,600 zyada, tax se pehle."
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiske papa retire hone wale hain",
+   "tool": "Free FD Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

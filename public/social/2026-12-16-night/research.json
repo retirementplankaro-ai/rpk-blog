@@ -1,0 +1,51 @@
+{
+ "keyword": "50 lakh fd interest per month",
+ "slug": "50-lakh-fd-interest-per-month",
+ "date": "2026-12-16",
+ "source": "WebSearch fallback. vidIQ had 110 credits, but the evening rule (110-5 >= 5 x 31 days left) was not met, so no paid call. New searches returned no reels with view counts; view-backed vidIQ outliers saved earlier in data/viral_research are the pattern reference. Keyword volume from Ubersuggest India: 5,400/month, difficulty 32. SEO plan topics were all used, so this one was added.",
+ "queries": [
+  "50 lakh FD monthly interest reel hindi viral views instagram retirement papa FD",
+  "50 lakh FD per month interest youtube shorts hindi SBI FD monthly income",
+  "FD bank doob gaya 5 lakh insurance viral finance shorts india warikoo CA Rachana Ranade Labour Law Advisor",
+  "instagram reel fixed deposit 50 lakh monthly income papa retirement FD tax"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ 8 Dec)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfylUeQShII",
+   "views": "505K (140x median, vidIQ 8 Dec)",
+   "hook": "Papa ne ₹1 lakh FD mein daala",
+   "format": "family story, one shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdZ5lpAR2WE",
+   "views": "440.2K (249x median, vidIQ)",
+   "hook": "If you have Rs.1.5 crore in a fixed deposit at 7%, you can earn",
+   "format": "FD amount to monthly income shock number",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "FD amount to monthly income question on the cover (number answers it); inside, a papa vs beta same-FD reveal (₹29,167 vs ₹18,633 in hand).",
+ "why": "The FD-to-monthly-income hook matches the search keyword, and the two-people reveal is the highest outlier. Last 2 social covers were big_number and versus, so the question layout is used.",
+ "news_verified": [
+  "SBI FD rates from 15 Dec 2026",
+  "HDFC Bank FD rates from 16 Dec 2026",
+  "SCSS 8.2% and POMIS 7.4% for Oct-Dec 2026",
+  "DICGC limit ₹5 lakh per depositor per bank",
+  "Form 121 replaces 15G/15H"
+ ],
+ "cover_check": {
+  "who_is_it_for": "Retired mummy papa (tag)",
+  "rupee_gain_or_loss": "Yes: ₹29,167 a month from a ₹50 lakh FD",
+  "every_number_labelled": "Yes: ₹50 lakh ki FD; ₹29,167 = mahine ka, 60+ ko SBI FD 7% par",
+  "readable_at_phone_grid": "Yes: one giant number, about 14 words",
+  "colour_not_in_last_7": "Yes: crimson, last used 2026-12-14-deep, 9 posts ago"
+ }
+}

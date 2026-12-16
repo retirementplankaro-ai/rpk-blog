@@ -433,6 +433,18 @@
     "Sukanya yojana mein 1000 per month par kitna milega?",
     "Sukanya mein 50 lakh chahiye to har mahine kitna daalein?"
    ]
+  },
+  {
+   "keyword": "50 lakh fd interest per month",
+   "slug": "50-lakh-fd-interest-per-month",
+   "title": "50 lakh FD interest per month: ₹27,083, haath mein ₹18,633",
+   "tool": "/fd-calculator/",
+   "tool_name": "Free FD Calculator",
+   "faq": [
+    "SBI mein 50 lakh FD par har mahine kitna byaaj milega?",
+    "50 lakh FD par tax kitna lagega?",
+    "Har mahine ₹50,000 byaaj ke liye kitni FD chahiye?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
