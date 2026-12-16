@@ -1,0 +1,23 @@
+{
+ "slug": "private-job-pension-epf-eps-nps-hisaab",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "Private job, ₹25,000 basic",
+ "l1": "30 saal naukri:",
+ "l2": "mahine ki pension?",
+ "items": [
+  [
+   "EPS pension",
+   "₹11,429"
+  ],
+  [
+   "EPF se",
+   "₹49,102"
+  ],
+  [
+   "NPS se",
+   "₹13,399"
+  ]
+ ],
+ "_theme_used": "jet_black"
+}
