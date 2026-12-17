@@ -1,0 +1,104 @@
+{
+ "angle": "Galti jo car loan lene wale karte hain (flat vs reducing)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "₹10 lakh car loan",
+   "title": "Dono ka rate 8.5% phir ₹1.94 lakh zyada?",
+   "highlight": "₹1.94 lakh zyada?",
+   "number": "₹4.25 lakh",
+   "number_label": "flat rate par byaaj"
+  },
+  {
+   "type": "compare",
+   "title": "₹10 lakh, 5 saal, dono 8.5%",
+   "left": {
+    "name": "Reducing",
+    "value": "₹20,517",
+    "points": [
+     "Mahine ki EMI",
+     "Byaaj ₹2.31 lakh"
+    ]
+   },
+   "right": {
+    "name": "Flat",
+    "value": "₹23,750",
+    "points": [
+     "Mahine ki EMI",
+     "Byaaj ₹4.25 lakh"
+    ]
+   },
+   "winner": "left",
+   "note": "Rate same. Phir ye fark kahan se aaya?"
+  },
+  {
+   "type": "bars",
+   "title": "Reducing: loan ghatta hai, byaaj bhi",
+   "unit": "₹",
+   "items": [
+    [
+     "Shuru mein loan",
+     1000000
+    ],
+    [
+     "1 saal baad",
+     832371
+    ],
+    [
+     "3 saal baad",
+     451352
+    ]
+   ],
+   "caption": "Flat mein byaaj poore ₹10 lakh par, 5 saal tak."
+  },
+  {
+   "type": "stat",
+   "label": "8.5% flat ka asli matlab",
+   "value": "14.9%",
+   "caption": "Reducing rate mein itna. Ab ek sawaal aapke liye...",
+   "bars": []
+  },
+  {
+   "type": "compare",
+   "title": "Kaunsa loan sasta hai?",
+   "left": {
+    "name": "6% flat",
+    "value": "₹3.00 L",
+    "points": [
+     "Byaaj, 5 saal"
+    ]
+   },
+   "right": {
+    "name": "10% reducing",
+    "value": "₹2.75 L",
+    "points": [
+     "Byaaj, 5 saal"
+    ]
+   },
+   "winner": "right",
+   "note": "Chhota dikhne wala rate mehnga nikla."
+  },
+  {
+   "type": "list",
+   "title": "Sign se pehle 3 kaam",
+   "items": [
+    "Poochho: flat ya reducing?",
+    "EMI x mahine, minus loan = asli byaaj",
+    "Key Facts Statement mein APR dekho"
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "5 ki jagah 7 saal kiya to",
+   "value": "₹99,273",
+   "caption": "byaaj zyada. Aur EMI sirf ₹4,680 kam hoti hai. Kya ye sauda theek hai?",
+   "bars": []
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo nayi gaadi lene wala hai",
+   "tool": "Free Loan EMI Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "keyword": "10 lakh car loan emi for 5 years",
+ "slug": "10-lakh-car-loan-emi-5-saal",
+ "date": "2026-12-17",
+ "source": "vidIQ instagram outlier search, 5 credits (110 to 105). Ubersuggest India volume: 880/month, difficulty 52. SEO plan topics all used, so this one was added.",
+ "queries": [
+  "loan EMI how much total interest you pay, personal loan or car loan, salaried people money mistake"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dgr8m5Ozzy1",
+   "views": "3.7M (738x median)",
+   "hook": "Car Loan lete samay ye galti mat karna (flat vs reducing, celebrity Ferrari)",
+   "format": "galti, X vs Y",
+   "thumb_layout": "split screen, versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De84EeWBF6a",
+   "views": "2.2M (615x median)",
+   "hook": "NEVER BUY CAR ON EMI",
+   "format": "galti, flat vs reducing",
+   "thumb_layout": "bold headline, versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgmAIfiCNN5",
+   "views": "7.5M (293x median)",
+   "hook": "Ameer log EMI kaise bharte hain",
+   "format": "handwritten step by step hisaab",
+   "thumb_layout": "question headline"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfmfyPLhJQS",
+   "views": "4.9M (490x median)",
+   "hook": "Ameer log EMI kaise bharte hain",
+   "format": "annotated infographic",
+   "thumb_layout": "question headline"
+  }
+ ],
+ "chosen_pattern": "Car loan galti: same rate, flat vs reducing, shown as a versus split with rupee interest on both sides.",
+ "why": "Two separate creators crossed 2M views on flat vs reducing car loans, 615-738x their median. Last two social covers were question and big_number, so versus is fresh.",
+ "news_verified": [
+  "Repo rate 6.00% from 4 Dec 2026",
+  "Car loan rates, Goodreturns 15 Dec 2026",
+  "RBI KFS and APR rule (Apr 2024 circular)",
+  "RBI no prepayment charge on floating non-business loans to individuals sanctioned from 1 Jan 2026"
+ ],
+ "cover_check": {
+  "who_is_it_for": "₹10 lakh car loan lene wale (tag)",
+  "rupee_gain_or_loss": "Yes: ₹1.94 lakh zyada byaaj, flat rate par",
+  "every_number_labelled": "Yes: rate 8.5%; ₹2.31 L = reducing ka byaaj; ₹4.25 L = flat ka byaaj",
+  "readable_at_phone_grid": "Yes: two big numbers, about 15 words",
+  "colour_not_in_last_7": "Yes: emerald, last used 2026-12-14-night, 8 posts in between"
+ }
+}

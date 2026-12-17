@@ -445,6 +445,18 @@
     "50 lakh FD par tax kitna lagega?",
     "Har mahine ₹50,000 byaaj ke liye kitni FD chahiye?"
    ]
+  },
+  {
+   "keyword": "10 lakh car loan emi for 5 years",
+   "slug": "10-lakh-car-loan-emi-5-saal",
+   "title": "10 lakh car loan EMI for 5 years: ₹20,517 ya ₹23,750?",
+   "tool": "/loan-emi-calculator/",
+   "tool_name": "Free Loan EMI Calculator",
+   "faq": [
+    "10 lakh car loan par 5 saal ki EMI kitni hogi?",
+    "Flat rate aur reducing rate mein kya fark hai?",
+    "10 lakh car loan ke liye kitni salary chahiye?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

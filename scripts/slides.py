@@ -45,6 +45,15 @@ def F(weight, size):
     return ImageFont.truetype(str(p), size)
 
 
+def indian(v):
+    """1000000 -> 10,00,000 (Indian digit grouping)."""
+    n = f"{abs(v):.0f}"
+    head, tail = n[:-3], n[-3:]
+    while head:
+        head, tail = head[:-2], head[-2:] + "," + tail
+    return ("-" if v < 0 else "") + tail
+
+
 def wrap(d, text, font, width):
     out = []
     for para in str(text).split("\n"):
@@ -232,7 +241,7 @@ def s_bars(sl, img, d):
         w = max(40, (W - 2 * M - 260) * v / mx)
         last = i == len(items) - 1
         d.rectangle((M, yy + 52, M + w, yy + 52 + bh), fill=ACCENT if last else RULE)
-        txt = f"{unit}{v:,.0f}" if isinstance(v, (int, float)) else str(v)
+        txt = f"{unit}{indian(v)}" if isinstance(v, (int, float)) else str(v)
         d.text((M + w + 20, yy + 52 + bh / 2), sl.get("labels", {}).get(str(lab), txt),
                font=F("semi", 34), fill=ACCENT if last else INK, anchor="lm")
     if sl.get("caption"):
