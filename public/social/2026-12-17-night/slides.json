@@ -1,0 +1,112 @@
+{
+ "angle": "Do log, ek SIP (Rahul vs Amit)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "SIP karte ho?",
+   "title": "₹10,000 ki SIP 10 saal mein kitna?",
+   "highlight": "10 saal mein kitna?",
+   "number": "₹23.2 lakh",
+   "number_label": "12% par, lagaye ₹12 lakh"
+  },
+  {
+   "type": "stat",
+   "label": "₹10,000 mahina x 10 saal",
+   "value": "₹23.2 lakh",
+   "caption": "12% maan kar. Par asli kahani 10 saal ke baad hai...",
+   "bars": [
+    [
+     "Aapka paisa",
+     12
+    ],
+    [
+     "Kamaai",
+     11.2
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Do dost, umar 25",
+   "items": [
+    "Rahul aaj shuru, 35 par SIP band. Paisa nikaala nahi.",
+    "Amit 35 par shuru, 50 tak chalata hai.",
+    "Dono ₹10,000 mahina, dono 12%"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Kisne kitna lagaya?",
+   "left": {
+    "name": "Rahul",
+    "value": "₹12 L",
+    "points": [
+     "10 saal SIP"
+    ]
+   },
+   "right": {
+    "name": "Amit",
+    "value": "₹18 L",
+    "points": [
+     "15 saal SIP"
+    ]
+   },
+   "note": "Amit ₹6 lakh aage. 50 par kaun jeeta?"
+  },
+  {
+   "type": "compare",
+   "title": "50 ki umar mein",
+   "left": {
+    "name": "Rahul",
+    "value": "₹1.39 Cr",
+    "points": [
+     "₹12 lakh lagaye"
+    ]
+   },
+   "right": {
+    "name": "Amit",
+    "value": "₹50.5 L",
+    "points": [
+     "₹18 lakh lagaye"
+    ]
+   },
+   "winner": "left",
+   "note": "Kam paisa, par 10 saal zyada samay."
+  },
+  {
+   "type": "bars",
+   "title": "Rahul rukta hi nahi to?",
+   "unit": "₹",
+   "items": [
+    [
+     "Amit, der se",
+     5050000
+    ],
+    [
+     "Rahul, 10 saal SIP",
+     13900000
+    ],
+    [
+     "Rahul, 25 saal SIP",
+     19000000
+    ]
+   ],
+   "caption": "12% maan kar, 50 ki umar par. Guarantee nahi."
+  },
+  {
+   "type": "list",
+   "title": "SIP bhaari lage to",
+   "items": [
+    "Band nahi, rakam ghatao",
+    "Ya kuch mahine pause karo",
+    "Rokna pade to paisa mat nikaalo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo SIP band karne wala hai",
+   "tool": "Free SIP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

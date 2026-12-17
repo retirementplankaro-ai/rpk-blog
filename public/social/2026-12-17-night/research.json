@@ -1,0 +1,47 @@
+{
+ "keyword": "10000 sip for 10 years",
+ "slug": "10000-sip-10-saal-mein-kitna-banega",
+ "date": "2026-12-17",
+ "source": "WebSearch fallback. vidIQ had 105 credits, but the evening rule (105-5 >= 5 x 30 days left) was not met, so no paid call. New searches returned no reels with view counts; view-backed vidIQ outliers saved earlier in data/viral_research are the pattern reference. SEO plan topics were all used, so this one was added. Ubersuggest daily quota was used up, so search volume is not checked.",
+ "queries": [
+  "₹10000 SIP 10 saal shorts hindi views kitna milega YouTube shorts",
+  "10000 SIP 10 years reel hindi instagram 2026 SIP band karna galti viral",
+  "SIP stop after 10 years vs start late viral finance shorts india warikoo CA Rachana Ranade Invest Aaj For Kal compounding two friends"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median, vidIQ earlier)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "monthly amount, shock maturity number",
+   "thumb_layout": "big_number / question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ 8 Dec)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfPXVTlEuup",
+   "views": "2.7M (vidIQ earlier)",
+   "hook": "SIP karte ho?",
+   "format": "question tag to the saver",
+   "thumb_layout": "question"
+  }
+ ],
+ "chosen_pattern": "Cover: monthly SIP amount and its maturity number. Inside: two friends, same SIP, 10 year delay, final reveal.",
+ "why": "The amount-to-maturity hook (3.4M) matches the search keyword; the two-people reveal is the highest outlier. The last two social covers were versus and question, so big_number is used.",
+ "news_verified": [
+  "AMFI November 2026: 49.62 lakh SIPs registered, 50.87 lakh discontinued or completed (Outlook Money, Upstox, INDmoney)",
+  "LTCG 12.5% above ₹1.25 lakh, FY 2026-27"
+ ],
+ "cover_check": {
+  "who_is_it_for": "SIP karne wale (tag: SIP karte ho?)",
+  "rupee_gain_or_loss": "Yes: ₹12 lakh lagaye, ₹23.2 lakh bane (12% maan kar)",
+  "every_number_labelled": "Yes: ₹10,000 ki SIP; ₹23.2 L = 10 saal mein, 12% par; ₹12 lakh = lagaye",
+  "readable_at_phone_grid": "Yes: one giant number, about 13 words",
+  "colour_not_in_last_7": "Yes: deep_teal, checked by thumbs.py auto"
+ }
+}

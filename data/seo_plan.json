@@ -457,6 +457,18 @@
     "Flat rate aur reducing rate mein kya fark hai?",
     "10 lakh car loan ke liye kitni salary chahiye?"
    ]
+  },
+  {
+   "keyword": "10000 sip for 10 years",
+   "slug": "10000-sip-10-saal-mein-kitna-banega",
+   "title": "10000 SIP for 10 years: ₹12 lakh se kitna banega?",
+   "tool": "/sip-calculator/",
+   "tool_name": "Free SIP Calculator",
+   "faq": [
+    "10000 SIP se 10 saal mein kitna milega?",
+    "10 saal baad SIP band kar dein to kya hoga?",
+    "10 saal ki SIP mein nuksaan ho sakta hai?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

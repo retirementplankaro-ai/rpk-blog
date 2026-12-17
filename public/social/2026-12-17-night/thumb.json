@@ -1,0 +1,12 @@
+{
+ "slug": "10000-sip-10-saal-mein-kitna-banega",
+ "layout": "big_number",
+ "theme": "auto",
+ "tag": "SIP karte ho?",
+ "l1": "₹10,000 ki SIP",
+ "l2": "10 saal mein kitna?",
+ "number": "₹23.2 L",
+ "number_label": "12% par, lagaye ₹12 lakh",
+ "chart": true,
+ "_theme_used": "deep_teal"
+}
