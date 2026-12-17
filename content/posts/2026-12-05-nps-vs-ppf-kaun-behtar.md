@@ -1,11 +1,13 @@
 ---
-title: "NPS vs PPF: ₹12,500 mahina, 25 saal baad kisme zyada paisa?"
-description: "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Par NPS ka 20% annuity mein lock. Poora hisaab."
+title: "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore"
+description: "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar."
 date: 2026-12-05
 slug: nps-vs-ppf-kaun-behtar
 tool_name: Free NPS Calculator
 tool_url: https://retirementplankaro.com/nps-calculator/
 linkedin_text: "Do dost. Dono ki salary same. Dono har mahine ₹12,500 bachate hain.\n\nRahul PPF mein daalta hai. Amit NPS mein.\n\n25 saal baad Rahul ke paas ₹1.03 crore hain. Poore tax-free, poore uske haath mein.\n\nAmit ka NPS 10% saalana return par ₹1.55 crore ban sakta hai. Yaani ₹52 lakh zyada.\n\nPar twist yahan hai. NPS mein 60 ki umar par kam se kam 20% paisa annuity mein jaata hai. Amit ke haath mein lump sum aata hai ₹1.24 crore, baaki ₹31 lakh se lagbhag ₹15,500 mahine ki pension.\n\nAur agar NPS sirf 8% de, to corpus ₹1.14 crore banta hai, aur haath mein lump sum ₹91.5 lakh. Rahul ke ₹1.03 crore se kam.\n\nMatlab NPS ka fayda market ke return par tika hai. PPF ka 7.1% sarkar tay karti hai aur poora paisa tax-free milta hai.\n\nTakeaway: ye ya-wo ka sawaal nahi hai. Safe hissa PPF mein, growth wala hissa NPS mein. Aur old regime mein NPS ke extra ₹50,000 par alag se tax bachat bhi milti hai.\n\nAap retirement ke liye abhi kis mein paisa daal rahe hain, PPF, NPS ya dono?"
+updated: 2026-12-17
+audited: 2026-12-17
 ---
 
 **Seedha jawab:** **NPS vs PPF** mein har mahine **₹12,500** (saal ka ₹1.5 lakh) **25 saal** tak daalein, to PPF 7.1% par lagbhag **₹1.03 crore** banata hai, jo poora tax-free aur poora aapka hai. NPS agar 10% saalana return de, to lagbhag **₹1.55 crore** ban sakta hai, yaani **₹52 lakh zyada**. Par NPS mein 60 par kam se kam 20% annuity mein jaata hai, aur 8% return par NPS ka faayda sirf ₹11 lakh reh jaata hai.
@@ -16,7 +18,7 @@ To jawab hai: lambe samay aur thoda market risk lene wale ke liye NPS zyada bana
 
 - **Return:** PPF ka 7.1% (Oct-Dec 2026) sarkar har quarter tay karti hai. NPS market se juda hai, guarantee nahi.
 - **Limit:** PPF mein saal ke ₹500 se ₹1.5 lakh. NPS mein upar koi limit nahi.
-- **Lock-in:** PPF 15 saal (phir 5-5 saal badha sakte hain). NPS 60 ki umar tak.
+- **Lock-in:** PPF 15 saal (phir 5-5 saal badha sakte hain). NPS aam taur par 60 tak. All Citizen model mein 15 saal poore hone par bhi normal exit mil sakta hai.
 - **Maturity par tax:** PPF poora tax-free. NPS ka 60% lump sum tax-free, pension taxable.
 - **Old regime deduction:** PPF 80C ke ₹1.5 lakh mein. NPS mein uske upar extra ₹50,000.
 
@@ -48,7 +50,11 @@ Rahul ke haath mein poore **₹1.03 crore**, ek baar mein, bina tax.
 
 Ab dekhiye: 8% return par Amit ka lump sum Rahul se kam hai, haan upar se pension milti hai. 10% par Amit saaf aage hai. Yaani NPS ka faayda is par tika hai ki equity lambe samay mein kitna deti hai.
 
-Tax ka ek point: 60% lump sum tax-free hai. Upar wale extra 20% par tax ka treatment apne CA se confirm kar lijiye. Annuity se aane wali pension aapke slab ke hisaab se taxable hai. PPF mein ye sab jhanjhat nahi, wahan EEE hai: daalte waqt, badhte waqt aur nikaalte waqt, teeno jagah tax nahi.
+**Tax ka twist:** NPS se 80% nikaal sakte hain, par tax ki saaf chhoot abhi corpus ke **60%** tak hi hai. Baaki 20% taxable ho sakta hai. Amit ke ₹1.55 crore mein ye hissa ₹31.1 lakh hai, aur poora 30% slab mein gine to tax lagbhag **₹9.7 lakh**.
+
+Doosra raasta: sirf 60% yaani **₹93.2 lakh** tax-free nikaale aur 40% annuity mein daale. Tab 6% annuity rate par pension lagbhag **₹31,100 mahina**. Nikaalne se pehle CA se confirm kar lijiye.
+
+Annuity se aane wali pension aapke slab ke hisaab se taxable hai. PPF mein ye sab jhanjhat nahi, wahan EEE hai: daalte waqt, badhte waqt aur nikaalte waqt, teeno jagah tax nahi.
 
 ## Tax bachat: kaunse regime mein kya milta hai?
 
@@ -61,7 +67,7 @@ Tax ka ek point: 60% lump sum tax-free hai. Upar wale extra 20% par tax ka treat
 Yahan PPF aage hai:
 
 - **PPF:** 7ve financial year se har saal ek partial withdrawal. 3re se 6the saal tak loan. Khaas wajah (bimari, padhai) par 5 saal baad account band bhi kar sakte hain, thode kam byaaj par.
-- **NPS:** 3 saal baad, apne contribution ka sirf 25% tak, khaas kaam ke liye (bachchon ki padhai, shaadi, ghar, ilaaj). 60 se pehle zyada se zyada 4 baar. 60 se pehle poora exit karein to ₹5 lakh se bade corpus ka 80% annuity mein jaata hai.
+- **NPS:** 3 saal baad, apne contribution ka sirf 25% tak, khaas kaam ke liye (bachchon ki padhai, shaadi, ghar, ilaaj). 60 se pehle zyada se zyada 4 baar, har baar 4 saal ka gap. Normal exit se pehle account band karein to ₹5 lakh se bade corpus ka 80% annuity mein jaata hai.
 
 Matlab NPS ko sirf retirement ka paisa maaniye. Jo paisa 10-15 saal mein chahiye ho sakta hai, woh PPF mein behtar hai.
 
@@ -71,13 +77,13 @@ Matlab NPS ko sirf retirement ka paisa maaniye. Jo paisa 10-15 saal mein chahiye
 2. **Umar 45 ke upar, ya risk se ghabrahat:** PPF ka pakka 7.1% aur poora tax-free paisa zyada sukoon deta hai.
 3. **Sabse samajhdaar raasta:** dono. Safe hissa PPF mein, growth hissa NPS mein. Jaise ₹12,500 ko ₹7,500 PPF aur ₹5,000 NPS mein baant sakte hain.
 
-60 par NPS se kitni pension banegi, ye [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/) mein hai, aur PPF ke 15 saal ka poora chart [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) mein. Apna number nikaalne ke liye [Free NPS Calculator](https://retirementplankaro.com/nps-calculator/?utm_source=blog&utm_medium=article&utm_campaign=nps-vs-ppf-kaun-behtar) aur [PPF Calculator](https://retirementplankaro.com/ppf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=nps-vs-ppf-kaun-behtar) use kijiye. EPF ko bhi saath mein tolna ho to main site par [EPF vs PPF vs NPS](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) ki poori guide hai.
+Har mahine ₹1 lakh kharcha chahiye to kitna corpus lagega, ye [is article](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) mein hai. 60 par NPS se kitni pension banegi, ye [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/) mein hai, aur PPF ke 15 saal ka poora chart [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) mein. Poora ₹1.5 lakh saal daalne ka hisaab [PPF 1.5 lakh maturity](/ppf-mein-1-5-lakh-15-saal-maturity/) mein dekhiye. Apna number nikaalne ke liye [Free NPS Calculator](https://retirementplankaro.com/nps-calculator/?utm_source=blog&utm_medium=article&utm_campaign=nps-vs-ppf-kaun-behtar) aur [PPF Calculator](https://retirementplankaro.com/ppf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=nps-vs-ppf-kaun-behtar) use kijiye. EPF ko bhi saath mein tolna ho to main site par [EPF vs PPF vs NPS](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) ki poori guide hai.
 
 ## FAQ
 
 ### NPS aur PPF mein kya fark hai?
 
-PPF sarkar ki tay byaaj wali scheme hai (abhi 7.1%), 15 saal lock, aur maturity ka poora paisa tax-free. NPS market se juda pension scheme hai, 60 tak lock, return ki guarantee nahi, aur 60 par kam se kam 20% se pension leni padti hai.
+PPF sarkar ki tay byaaj wali scheme hai (abhi 7.1%), 15 saal lock, aur maturity ka poora paisa tax-free. NPS market se juda pension scheme hai, aam taur par 60 tak lock, return ki guarantee nahi, aur 60 par kam se kam 20% se pension leni padti hai.
 
 ### Dono mein invest kar sakte hain?
 

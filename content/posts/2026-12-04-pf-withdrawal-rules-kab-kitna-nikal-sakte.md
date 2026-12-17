@@ -1,11 +1,13 @@
 ---
-title: "PF Withdrawal Rules: Kab aur kitna paisa nikaal sakte hain?"
-description: "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Naukri chhodne, ghar, shaadi aur tax ke niyam."
+title: "PF Withdrawal Rules 2026: 75% abhi, poora PF kab milega?"
+description: "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Poora paisa kab, ghar, shaadi, naukri chhodne aur tax ke niyam."
 date: 2026-12-04
 slug: pf-withdrawal-rules-kab-kitna-nikal-sakte
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin_text: ₹6 lakh PF balance. Aaj kitna nikaal sakte hain?\n\nNaye PF withdrawal rules ke hisaab se ₹4.5 lakh tak, yaani 75%. Baaki 25% (₹1.5 lakh) account mein rakhna zaroori hai. EPFO ke board ne 19 November 2026 ko ise 10% karne ko manzoori di hai, par jab tak notification nahi aata, 25% wala niyam hi chalega.\n\nAb asli baat. 30 ki umar mein nikaale gaye ₹4.5 lakh, agar PF mein hi rehte, to 8.25% par 58 tak lagbhag ₹41.4 lakh ban sakte the. Yaani aaj ka ₹1 retirement par lagbhag ₹9.2 ka.\n\n40 ki umar mein yahi ₹4.5 lakh nikaale, to nuksaan lagbhag ₹18.7 lakh ka.\n\nNiyam ab aasaan ho gaye hain. 13 alag-alag reasons ki jagah ab 3 category hain, aur ₹5 lakh tak ke claim bina employer approval ke settle ho sakte hain. Isliye PF nikaalna aasaan hai. Par aasaan hona aur sahi hona alag baat hai.\n\nTakeaway: Bimari ya ghar jaisi zaroorat ho to PF kaam aata hai. Job change par PF transfer kijiye, nikaaliye mat.\n\nAapne kabhi job change par PF nikaala hai?
+updated: 2026-12-17
+audited: 2026-12-17
 ---
 
 **Seedha jawab:** Naye **PF withdrawal rules** ke hisaab se agar aapke PF mein ₹6 lakh hain, to aap abhi lagbhag **₹4.5 lakh (75%)** tak nikaal sakte hain. **25% (₹1.5 lakh)** account mein rakhna zaroori hai. Poora paisa sirf retirement (55+), retrenchment, VRS, videsh mein basne jaise maukon par ya naukri chhodne ke 12 mahine baad milta hai.
@@ -22,7 +24,9 @@ Lekin ek number aur dekhiye: 30 ki umar mein nikaale gaye ₹4.5 lakh, PF mein r
 - Kam se kam ₹1,000 nikaal sakte hain.
 - EPFO 3.0 mein **₹5 lakh tak ke claim auto-settle** ho sakte hain, employer approval ke bina.
 
-**Aane wala badlaav (abhi lagu nahi):** 19 November 2026 ko EPFO ke Central Board of Trustees ne minimum balance 25% se **10%** karne aur naukri jaane ke baad final settlement ka intezaar 12 mahine se **2 mahine** karne ko manzoori di hai. Ye notification ke baad hi lagu hoga. Tab tak purane niyam hi maaniye.
+**Aane wala badlaav (abhi lagu nahi):** 19 November 2026 ko EPFO ke Central Board of Trustees ne minimum balance 25% se **10%** karne aur naukri jaane ke baad final settlement ka intezaar 12 mahine se **2 mahine** karne ko manzoori di hai. Ye notification ke baad hi lagu hoga. 16 December 2026 ki khabron tak notification nahi aaya tha, isliye abhi 25% aur 12 mahine wale niyam hi maaniye.
+
+Usi meeting mein retirement par PF ek saath lene ki jagah **kishton mein** (har mahine, teen mahine ya chhe mahine) lene ka option bhi manzoor hua. Ye marzi par hoga. PF se monthly income kaise banti hai, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein dekhiye.
 
 ## Kis kaam ke liye kitni baar PF nikaal sakte hain?
 
@@ -67,7 +71,7 @@ Niyam aasaan ho gaye hain, isliye log job change par PF nikaal lete hain. Par us
 
 Matlab 30 ki umar mein nikaala har ₹1, retirement par lagbhag ₹9.2 ka hota. Chhota sa ₹1 lakh bhi 30 se 58 tak lagbhag ₹9.2 lakh ban jaata hai. Apne balance ke saath ye hisaab [EPF calculator](https://retirementplankaro.com/epf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=pf-withdrawal-rules-kab-kitna-nikal-sakte) par kar sakte hain.
 
-Aur agar PF chhoda hi nahi, to 25 se 58 tak ₹30,000 basic par ye kitna ban sakta hai, wo [EPF retirement tak kitna banega](/epf-retirement-tak-kitna-banega/) mein dekhiye.
+Aur agar PF chhoda hi nahi, to 25 se 58 tak ₹30,000 basic par ye kitna ban sakta hai, wo [EPF retirement tak kitna banega](/epf-retirement-tak-kitna-banega/) mein dekhiye. ₹25,000 basic wale [10, 20, 30 saal ki table yahan](/25000-basic-par-pf-kitna-banega/) dekh sakte hain.
 
 ## PF nikaalne par tax kab lagta hai?
 
@@ -105,4 +109,4 @@ Abhi 25%. Jaise ₹6 lakh PF mein ₹1.5 lakh rehna chahiye. Isse 10% karne ka p
 
 ### PF claim kitne din mein aata hai?
 
-Poora claim milne ke 20 din ke andar settle hona chahiye. ₹5 lakh tak ke claim auto-settlement se aksar isse bhi jaldi aa jaate hain.
+Poora claim milne ke 20 din ke andar settle hona chahiye. ₹5 lakh tak ke claim auto-settlement se aksar isse bhi jaldi aa jaate hain. November 2026 mein EPFO ne apna ausat samay 2.57 din bataya, jo pehle 11.15 din tha.

@@ -1,11 +1,13 @@
 ---
-title: "EPF Calculator: Retirement tak PF mein kitna paisa banega?"
-description: "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar aur salary ke hisaab se poori table aur naye niyam."
+title: "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore"
+description: "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam."
 date: 2026-12-03
 slug: epf-retirement-tak-kitna-banega
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin_text: ₹30,000 basic salary. 25 saal ki umar. Sirf PF.\n\n58 tak ye PF lagbhag ₹2.01 crore ban sakta hai (8.25% rate aur har saal 5% salary badhne ke hisaab se).\n\nSabse hairaan karne wali baat: is ₹2.01 crore mein aapka aur company ka jama paisa sirf ₹60.9 lakh hai. Baaki lagbhag ₹1.40 crore sirf byaaj hai. Yaani 70% kamaai compounding ki hai.\n\nAb wahi salary, par PF 35 ki umar se shuru hua. 58 tak banega lagbhag ₹70.2 lakh. 10 saal ki der, aur corpus lagbhag teen guna kam.\n\nEk aur baat jo log miss karte hain: company ka 12% poora PF mein nahi jaata. Uska ek hissa EPS (pension) mein jaata hai. ₹25,000 ki naye wage ceiling par ye lagbhag ₹2,083 mahina hai.\n\nAur sabse mehngi galti: job badalte waqt PF nikaal lena. 30 ki umar mein nikaale gaye ₹2 lakh, 58 tak 8.25% par lagbhag ₹18.4 lakh ban sakte the.\n\nTakeaway: PF ko retirement ka paisa maaniye, job change ka bonus nahi. Naukri badlein to PF transfer kijiye.\n\nAapne aakhri baar apna PF passbook kab check kiya tha?
+updated: 2026-12-17
+audited: 2026-12-17
 ---
 
 **Seedha jawab:** ₹30,000 basic + DA par 25 ki umar se 58 tak PF katta rahe, to **EPF calculator** ke hisaab se retirement par lagbhag **₹2.01 crore** ban sakta hai. Ye 8.25% interest aur har saal 5% salary badhne ke hisaab se hai. Salary na badhe to bhi lagbhag **₹98.6 lakh** banta hai.
@@ -24,10 +26,17 @@ Yahan zyaadatar log galti karte hain. Unhe lagta hai 12% unka aur 12% company ka
 
 - **Aapka hissa:** 12% = ₹3,600, poora EPF mein
 - **Company ka hissa:** 12% = ₹3,600, par isme se ek hissa **EPS (pension scheme)** mein jaata hai
-- Sitambar 2026 mein EPFO ki wage ceiling ₹15,000 se badha kar **₹25,000** ki gayi hai. Is hisaab se EPS mein lagbhag 8.33% x ₹25,000 = **₹2,083** jaata hai
+- 17 September 2026 se EPFO ki wage ceiling ₹15,000 se badh kar **₹25,000** ho gayi hai. Is hisaab se EPS mein lagbhag 8.33% x ₹25,000 = **₹2,083** jaata hai
 - Company ka EPF mein bacha hissa: ₹3,600 - ₹2,083 = **₹1,517**
 
 Yaani har mahine PF account mein lagbhag **₹5,117** judta hai, ₹7,200 nahi. Apni salary slip ya PF passbook mein EPS ki line zaroor dekhiye, kyunki company ke hisaab se ye thoda alag ho sakta hai.
+
+**Do case jahan hisaab badal jaata hai:**
+
+- **Aap EPS mein nahi hain:** jinki PF wali salary PF mein pehli baar aate waqt hi ceiling se upar thi, wo aam taur par EPS member nahi bante. Tab company ka poora 12% PF mein jaata hai, yaani ₹7,200 mahina. Neeche wali hi shart par 58 tak lagbhag **₹2.41 crore**, par EPS pension nahi.
+- **Company sirf ceiling tak PF kaat-ti hai:** to 12% sirf ₹25,000 par lagega. Tab 58 tak lagbhag **₹75.5 lakh** hi banega.
+
+₹25,000 basic wale ka poora breakup [25,000 basic par PF kitna banega](/25000-basic-par-pf-kitna-banega/) mein hai. Neeche ka hisaab us EPS member ka hai jiska PF poori basic par katta hai.
 
 Pehle saal ke ant tak ye lagbhag ₹64,148 ho jaata hai. Shuru mein chhota lagta hai, asli kamaal baad ke saalon mein hota hai.
 
@@ -64,7 +73,7 @@ Neeche table mein dekhiye ki alag umar mein PF shuru hone par 58 tak kitna baneg
 
 Apni row dhoondhiye. 25 aur 35 ke beech sirf 10 saal ka fark hai, par ₹30,000 basic par corpus ₹2.01 crore se ghat kar ₹70.2 lakh reh jaata hai. Lagbhag teen guna kam.
 
-Ab sawaal ye hai ki ye corpus retirement ke liye kaafi hai ya nahi. Uske liye padhiye: [Retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/).
+Ab sawaal ye hai ki ye corpus retirement ke liye kaafi hai ya nahi. Uske liye padhiye: [Retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/). PF ke saath pension kaise jodein, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai.
 
 ## Sabse mehngi galti: job change par PF nikaal lena
 
@@ -80,11 +89,13 @@ Isliye:
 
 ## EPF ka paisa kab nikaal sakte hain?
 
-- **58 ki umar par:** poora EPF nikaal sakte hain.
-- **Naukri ke beech (partial withdrawal):** Oktober 2025 ke naye niyamon mein partial withdrawal ke rules aasaan kiye gaye hain aur kaafi categories ko mila diya gaya hai. Par account mein ek hissa rakhna zaroori hai.
-- **Naukri chhootne par:** poora paisa turant nahi milta. Naye niyamon mein intezaar ka samay tay kiya gaya hai.
+29 June 2026 se EPF Scheme 2026 ke niyam lagu hain:
 
-Niyam pichle ek saal mein kai baar badle hain. Paisa nikaalne se pehle EPFO portal ya UMANG app par apne case ka current niyam zaroor check kijiye.
+- **Retirement par (55 ke baad):** poora EPF nikaal sakte hain.
+- **Naukri ke beech:** 12 mahine ki membership ke baad balance ka **75% tak**. Baaki 25% account mein rakhna zaroori hai.
+- **Naukri chhodne par:** 75% tak pehle, aur poora paisa **12 mahine** bina PF wali naukri ke baad. Company ne nikaala ho (retrenchment) to ye intezaar nahi.
+
+EPFO board ne 19 November 2026 ko 25% ko 10% aur 12 mahine ko 2 mahine karne ki manzoori di hai. Par 17 December 2026 tak humein iska notification nahi mila, isliye abhi purana niyam hi maaniye. Poori list [PF withdrawal rules](/pf-withdrawal-rules-kab-kitna-nikal-sakte/) mein hai.
 
 **Tax ka dhyan:** 5 saal ki lagataar naukri ke baad nikaala gaya EPF aam taur par tax-free hota hai. 5 saal se pehle nikaalne par tax aur TDS lag sakta hai. Saath hi, aapka apna hissa saal mein ₹2.5 lakh se zyada ho to us extra hisse ke byaaj par tax lagta hai.
 
@@ -104,11 +115,11 @@ FY 2025-26 ke liye EPF par 8.25% saalana interest tay hua hai. Ye rate har saal 
 
 ### EPF ka paisa kab nikaal sakte hain?
 
-58 ki umar par poora. Naukri ke beech kuch shart ke saath partial withdrawal ho sakta hai, aur naukri chhootne par tay intezaar ke baad. Niyam haal mein badle hain, isliye EPFO portal par current niyam check karein.
+55 ke baad retirement par poora. Naukri ke beech 12 mahine ki membership ke baad 75% tak, aur naukri chhodne par poora paisa 12 mahine baad. Niyam badal rahe hain, isliye claim se pehle EPFO portal par current niyam check karein.
 
 ### Company ka poora 12% PF mein kyun nahi dikhta?
 
-Company ke 12% mein se ek hissa EPS (pension) mein jaata hai. ₹25,000 ki naye wage ceiling par ye lagbhag ₹2,083 mahina hai. Baaki hissa hi aapke EPF balance mein dikhta hai.
+Company ke 12% mein se ek hissa EPS (pension) mein jaata hai. ₹25,000 ki naye wage ceiling par ye lagbhag ₹2,083 mahina hai. Baaki hissa hi aapke EPF balance mein dikhta hai. Aap EPS member nahi hain, to poora 12% PF mein hi dikhega.
 
 ### Kya job change par PF nikaal lena chahiye?
 

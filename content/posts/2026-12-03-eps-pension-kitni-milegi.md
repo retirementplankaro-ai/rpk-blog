@@ -1,14 +1,16 @@
 ---
-title: "EPS Pension Calculator: PF wali pension kitni milegi?"
-description: "EPS pension calculator: ₹25,000 salary aur 33 saal naukri par pension lagbhag ₹12,500 mahina. 10 saal par ₹3,571. Formula, table aur naye niyam."
+title: "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500"
+description: "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath."
 date: 2026-12-03
 slug: eps-pension-kitni-milegi
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin_text: ₹12,500 mahina pension. PF se. Sunne mein achha lagta hai na?\n\n25 ki umar mein naukri shuru ki, 58 tak PF katta raha, pensionable salary ₹25,000 (naya EPFO wage ceiling). EPS formula ke hisaab se pension banti hai lagbhag ₹12,500 mahina.\n\nAb twist. EPS pension mein mehngai bhatta nahi judta. Pension jitni shuru hui, utni hi rehti hai.\n\nAur 33 saal baad ke ₹12,500 ki keemat, 6% mehngai maan kar, aaj ke sirf lagbhag ₹1,827 jitni hai.\n\nYaani EPS ek achha safety net hai, poora retirement plan nahi. Company ke 12% mein se jo ₹2,083 har mahine pension mein jaata hai, wo aapke PF balance mein nahi dikhta. Isliye log maan lete hain ki pension apne aap kaafi hogi.\n\nEk aur baat: pension ke liye kam se kam 10 saal ki service chahiye. Job badalte waqt EPS nikaal liya, to ye 10 saal phir se shuru ho sakte hain.\n\nTakeaway: EPS ko base maaniye, aur baaki kharche ke liye alag se retirement corpus banaiye.\n\nAapki PF passbook mein EPS ki line kitni dikh rahi hai?
+updated: 2026-12-17
+audited: 2026-12-17
 ---
 
-**Seedha jawab:** **EPS pension calculator** ke formula se, ₹25,000 pensionable salary aur 33 saal naukri (25 se 58) ke baad pension lagbhag **₹12,500 mahina** banti hai. Sirf 10 saal naukri par ye **₹3,571** hai. Purani ₹15,000 ceiling par 33 saal ki pension ₹7,500 thi.
+**Seedha jawab:** **EPS pension calculator** ke formula se, ₹25,000 pensionable salary aur 33 saal naukri (25 se 58) ke baad pension lagbhag **₹12,500 mahina** banti hai. Sirf 10 saal naukri par ye **₹3,571** hai. Ye us naye member ka hisaab hai jiski poori service ₹25,000 ceiling par ho. Aapke 12 saal purani ₹15,000 ceiling par nikle hain, to 33 saal par pension lagbhag **₹10,682** banegi.
 
 PF kat-ta hai to log maan lete hain ki retirement ke baad "PF wali pension" aayegi. Par kitni? Is article mein formula, umar aur service ke hisaab se table, naye niyam aur woh baat jo zyaadatar log miss karte hain. Saare numbers Python mein nikaale gaye hain.
 
@@ -22,7 +24,7 @@ EPS (Employees' Pension Scheme) ka formula seedha hai:
 - **Pensionable service:** Kitne saal EPS mein contribution hua. **20 saal ya usse zyada** service par 2 saal ka bonus milta hai.
 - Pension ke liye kam se kam **10 saal** ki service chahiye, aur poori pension 58 ki umar se milti hai.
 
-Sitambar 2026 mein sarkar ne EPFO ki wage ceiling ₹15,000 se badha kar ₹25,000 ki. 2014 se ye badli nahi thi. Saath hi EPS-95 ki jagah naya EPS 2026 aaya hai, par pension ka formula wahi hai aur minimum pension abhi bhi **₹1,000** mahina hai.
+17 September 2026 se EPFO ki wage ceiling ₹15,000 se badh kar ₹25,000 ho gayi. 2014 se ye badli nahi thi. Saath hi EPS-95 ki jagah naya EPS 2026 aaya hai, par pension ka formula wahi hai aur minimum pension abhi bhi **₹1,000** mahina hai.
 
 ## Har mahine EPS mein kitna jaata hai?
 
@@ -32,11 +34,13 @@ Aapka 12% poora PF (EPF) mein jaata hai. Company ka 12% do hisson mein batta hai
 - Purani ₹15,000 ceiling par ye ₹1,250 tha
 - Sarkar bhi alag se 1.16% (₹25,000 par lagbhag ₹290) deti hai
 
+**Kaun EPS mein nahi hai:** jinki PF wali salary PF mein pehli baar aate waqt hi ceiling se upar thi. Aaj ₹35,000 basic par pehli naukri lene wale ke liye EPS pension nahi banti, company ka poora 12% PF mein jaata hai. Apni passbook zaroor dekhiye.
+
 Ye ₹2,083 aapke PF balance mein nahi dikhta, isliye bahut log ise bhool jaate hain. Har mahine PF mein asal mein kitna judta hai, ye humne [EPF retirement tak kitna banega](/epf-retirement-tak-kitna-banega/) wale article mein detail mein dekha hai.
 
 ## Service ke hisaab se EPS pension kitni milegi?
 
-Ye table formula se nikaali gayi hai. Maan liya hai ki aakhri 5 saal ki average salary ceiling ke barabar ya usse zyada hai.
+Ye table formula se nikaali gayi hai. Maan liya hai ki poori service ek hi ceiling par hui, aur aakhri 5 saal ki average salary us ceiling ke barabar ya usse zyada hai.
 
 | Naukri (saal) | Ginti ki service | ₹15,000 ceiling par | ₹25,000 ceiling par | Fark |
 |---|---|---|---|---|
@@ -49,7 +53,21 @@ Ye table formula se nikaali gayi hai. Maan liya hai ki aakhri 5 saal ki average 
 
 Agar aapki basic + DA ceiling se kam hai, to wahi salary formula mein jaayegi. Jaise ₹20,000 basic par 33 saal ki pension ₹10,000 banti hai, aur ₹12,000 basic par ₹6,000.
 
-**Ek zaroori baat:** 2014 mein jab ceiling ₹6,500 se ₹15,000 hui thi, tab purani service ki pension purani ceiling par aur nayi service ki nayi ceiling par gini gayi thi. Is baar bhi aisa ho sakta hai. Jaise kisi ki 13 saal service ₹15,000 par aur 20 saal ₹25,000 par gine, to pension lagbhag ₹10,643 banegi, ₹12,500 nahi. Final niyam EPFO ki site par zaroor check karein.
+### Purane member ki pension: poori service ₹25,000 par nahi ginti
+
+Ye sabse badi galatfehmi hai. EPS 2026 ke gazette ke hisaab se pension har ceiling ke samay ki **alag-alag (pro rata)** nikalti hai. 17 September 2026 se pehle ki service ₹15,000 par, uske baad ki ₹25,000 par. September 2014 se pehle ki service ki ceiling ₹6,500 thi.
+
+Maan lijiye aapki 12 saal ki service purani ₹15,000 ceiling par hai:
+
+| Kul naukri (saal) | Naya member | Purana member (12 saal ₹15,000 par) |
+|---|---|---|
+| 15 | ₹5,357 | ₹3,643 |
+| 20 | ₹7,857 | ₹5,971 |
+| 25 | ₹9,643 | ₹7,791 |
+| 30 | ₹11,429 | ₹9,600 |
+| 33 | ₹12,500 | ₹10,682 |
+
+Bonus ke 2 saal humne dono hisson mein barabar anupaat mein baante hain. EPFO ke hisaab se thoda fark aa sakta hai.
 
 ## Myth vs sach: kya EPS pension retirement ke liye kaafi hai?
 
@@ -64,11 +82,11 @@ Ye bhi galat hai. 33 saal mein company ka EPS hissa kul lagbhag ₹8.25 lakh hot
 **Myth 3: "Job badalte waqt EPS bhi nikaal lo, kya fark padta hai."**
 10 saal se kam service par EPS ka paisa nikaala ja sakta hai, par tab pension ke liye service ki ginti phir zero se shuru ho sakti hai. Behtar hai ki Scheme Certificate lein ya PF transfer karein, taaki purani service agli naukri mein jud jaaye.
 
-**Takeaway:** EPS ko retirement ka base maaniye, poora plan nahi. Baaki kharche ke liye EPF, PPF, NPS ya mutual fund se alag corpus chahiye. Retirement ke baad mehngai kharcha kitna badha deti hai, ye [is article](/inflation-se-retirement-kharcha-kitna-badhega/) mein dekhiye. EPF, PPF aur NPS mein kya behtar hai, iske liye hamari [poori guide](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) padhein.
+**Takeaway:** EPS ko retirement ka base maaniye, poora plan nahi. Baaki kharche ke liye EPF, PPF, NPS ya mutual fund se alag corpus chahiye. Retirement ke baad mehngai kharcha kitna badha deti hai, ye [is article](/inflation-se-retirement-kharcha-kitna-badhega/) mein dekhiye. Teeno jod kar kitni monthly income ban sakti hai, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai. EPF, PPF aur NPS mein kya behtar hai, iske liye hamari [poori guide](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) padhein.
 
 ## Apni EPS pension kaise check karein?
 
-1. **Salary slip dekhiye:** Basic + DA kitna hai? Ceiling (₹25,000) se zyada hai to formula mein ₹25,000 hi jaayega.
+1. **Salary slip dekhiye:** Basic + DA kitna hai? Ceiling (₹25,000) se zyada hai to 17 September 2026 ke baad ki service ke liye ₹25,000 hi jaayega. ₹25,000 basic ka breakup [yahan](/25000-basic-par-pf-kitna-banega/) hai.
 2. **PF passbook kholiye:** EPFO passbook mein "Pension Contribution" ka column hota hai. Har mahine paisa ja raha hai ya nahi, wahan dikhta hai.
 3. **Service gin-iye:** Kitne saal ho gaye? Purani naukri ka PF transfer hua ya nahi?
 4. **Calculator chalaiye:** Apni salary aur umar daal kar PF aur pension dono ka andaza [free EPF calculator](https://retirementplankaro.com/epf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=eps-pension-kitni-milegi) se lagaiye. Pension ke baad kitna corpus aur chahiye, ye [retirement planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=eps-pension-kitni-milegi) bata dega.
@@ -81,7 +99,7 @@ Pension = Pensionable salary x Pensionable service / 70. Pensionable salary aakh
 
 ### 10 saal naukri par kitni pension?
 
-₹25,000 pensionable salary par 10 saal ki pension lagbhag ₹3,571 mahina banti hai. Purani ₹15,000 ceiling par ye ₹2,143 thi. 10 saal se kam service par pension nahi, sirf withdrawal benefit ya Scheme Certificate milta hai.
+Poore 10 saal ₹25,000 pensionable salary par hon to lagbhag ₹3,571 mahina. Poore 10 saal purani ₹15,000 ceiling par hon to ₹2,143. 10 saal se kam service par pension nahi, sirf withdrawal benefit ya Scheme Certificate milta hai.
 
 ### EPS minimum pension kitni hai?
 
@@ -89,7 +107,11 @@ Abhi minimum pension ₹1,000 mahina hai, jo 2014 se badli nahi. Ise ₹3,000 ya
 
 ### 33 saal naukri par EPS pension kitni milegi?
 
-₹25,000 pensionable salary par 33 saal (bonus ke saath 35 saal gine) ki pension lagbhag ₹12,500 mahina banti hai. Purani ceiling wali service alag gini gayi to ye kam ho sakti hai.
+₹25,000 pensionable salary par 33 saal (bonus ke saath 35 saal gine) ki pension lagbhag ₹12,500 mahina banti hai. Purani ceiling wali service alag ginti hai: 12 saal ₹15,000 par hon, to lagbhag ₹10,682.
+
+### EPS pension 58 se pehle mil sakti hai?
+
+Haan, 50 ki umar se. Par 58 se har saal pehle lene par 4% kat-ti hai, yaani 55 par 12% kam, zindagi bhar. 58 ke baad 60 tak rokein to har poore saal par 4% zyada milti hai.
 
 ### Kya EPS pension mehngai ke saath badhti hai?
 

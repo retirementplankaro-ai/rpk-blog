@@ -1,11 +1,13 @@
 ---
-title: "NPS Tax Benefits: 80CCD(1B) se ₹50,000 extra, ₹15,600 tak bachat"
+title: "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat"
 description: "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104."
 date: 2026-12-04
 slug: nps-tax-benefit-80ccd-1b
 tool_name: Free NPS Calculator
 tool_url: https://retirementplankaro.com/nps-calculator/
 linkedin_text: "New regime le liya, to NPS ka koi tax fayda nahi?\n\nYe sabse aam galatfehmi hai. Seedha hisaab dekhiye.\n\nOld regime mein NPS mein khud ke ₹50,000 daalne par alag se deduction milta hai, 80C ke ₹1.5 lakh ke upar. 30% slab par isse ₹15,600 ka tax bachta hai, 20% slab par ₹10,400.\n\nNew regime mein ye ₹50,000 wala fayda nahi milta. Par ek raasta khula hai: employer ki taraf se NPS. Basic salary ka 14% tak tax-free.\n\nMaan lijiye CTC ₹15 lakh hai, basic ₹6 lakh. Company basic ka 14% yaani ₹84,000 saal ka NPS mein daale (CTC wahi rehta hai, bas structure badalta hai). New regime mein tax ₹97,500 se ghatkar ₹84,396 ho jaata hai. Bachat ₹13,104 har saal. ₹25 lakh CTC par ye bachat ₹37,700 tak jaati hai.\n\nTwist ye hai ki ye paisa 60 tak NPS mein lock rehta hai. Isliye in-hand thoda kam hoga, par retirement ka paisa banega.\n\nTakeaway: HR se poochiye ki kya company corporate NPS deti hai. Ek email se har saal ka tax kam ho sakta hai.\n\nAapki company mein corporate NPS ka option hai?"
+updated: 2026-12-17
+audited: 2026-12-17
 ---
 
 **Seedha jawab:** **NPS tax benefits** do raaston se milte hain. Old regime mein NPS mein khud ke ₹50,000 extra daalne par (80CCD(1B)) 30% slab mein **₹15,600** aur 20% slab mein **₹10,400** tax bachta hai. New regime mein ye ₹50,000 wala fayda nahi hai, par **employer ka NPS (basic ka 14% tak)** tax-free hai. ₹15 lakh CTC par isse har saal lagbhag **₹13,104** bachte hain.
@@ -45,13 +47,15 @@ Hisaab ke liye maana hai: basic = CTC ka 40%, employer NPS = basic ka 14%, ₹75
 | ₹20 lakh | ₹8 lakh | ₹1,12,000 | ₹1,92,400 | ₹1,69,104 | ₹23,296 |
 | ₹25 lakh | ₹10 lakh | ₹1,40,000 | ₹3,19,800 | ₹2,82,100 | ₹37,700 |
 
+**Basic CTC ka 50% ho to?** ₹15 lakh CTC par employer NPS ₹1,05,000 ho jaata hai aur bachat **₹16,380**. Basic jitni zyada, fayda utna zyada. ₹15 lakh salary ka poora hisaab [15 lakh salary par kitna tax](/15-lakh-salary-par-kitna-tax/) mein hai.
+
 ₹12 lakh CTC par pehle se hi tax zero hai (₹12 lakh taxable income tak rebate), isliye wahan NPS ka tax fayda nahi dikhta. Par jaise hi salary upar jaati hai, bachat tezi se badhti hai.
 
 ## Asli twist: in-hand kam, par retirement ka paisa zyada
 
 Employer NPS ka paisa aapke haath mein nahi aata, NPS account mein jaata hai aur 60 ki umar tak zyaadatar lock rehta hai. Isliye ₹15 lakh CTC wale ka in-hand ₹84,000 saal kam hoga, par tax ₹13,104 kam katega. Yaani jeb se asal mein ₹70,896 kam hue, aur NPS mein ₹84,000 gaye.
 
-Ab ye ₹84,000 har saal 25 saal tak NPS mein jaayein aur 10% saalana return maan lein (ye guarantee nahi hai, market par depend karta hai), to lagbhag **₹90.9 lakh** ban sakte hain. 8% par bhi lagbhag **₹66.3 lakh**. 60 par is corpus ka 40% annuity mein lagana padta hai, jisse pension aati hai. Kitni pension banegi, ye [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/) mein detail mein hai. Apna number [Free NPS Calculator](https://retirementplankaro.com/nps-calculator/?utm_source=blog&utm_medium=article&utm_campaign=nps-tax-benefit-80ccd-1b) par 1 minute mein nikaal sakte hain.
+Ab ye ₹84,000 har saal 25 saal tak NPS mein jaayein aur 10% saalana return maan lein (ye guarantee nahi hai, market par depend karta hai), to lagbhag **₹90.9 lakh** ban sakte hain. 8% par bhi lagbhag **₹66.3 lakh**. 60 par is corpus ka kam se kam **20%** annuity mein lagana padta hai (December 2025 se pehle ye 40% tha), jisse pension aati hai. Baaki 80% tak ek saath nikaal sakte hain, par tax ki saaf chhoot corpus ke 60% tak hi hai. Uske upar ka hissa taxable ho sakta hai. Kitni pension banegi, ye [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/) mein detail mein hai. NPS lein ya PPF, iska faisla [NPS vs PPF](/nps-vs-ppf-kaun-behtar/) mein dekhiye. Apna number [Free NPS Calculator](https://retirementplankaro.com/nps-calculator/?utm_source=blog&utm_medium=article&utm_campaign=nps-tax-benefit-80ccd-1b) par 1 minute mein nikaal sakte hain.
 
 ## Claim kaise karein: 3 kaam
 
@@ -81,4 +85,4 @@ Nahi. 80CCD(1B) ka ₹50,000 80C ke ₹1.5 lakh ke upar alag se milta hai. Yaani
 
 ### NPS ka paisa kab nikaal sakte hain?
 
-Zyaadatar paisa 60 ki umar par milta hai. Tab kam se kam 40% annuity mein lagana hota hai aur baaki ek saath nikaal sakte hain. Beech mein kuch khaas kaamon (bimari, ghar, padhai) ke liye partial withdrawal ke niyam hain. Isliye NPS sirf tax bachane ke liye nahi, retirement ke paise ke liye chuniye.
+Zyaadatar paisa 60 ki umar par milta hai. Private naukri walon ke liye corpus ₹12 lakh se zyada ho to 80% tak ek saath nikaal sakte hain, aur kam se kam 20% annuity mein lagana hota hai. ₹8 lakh tak ka corpus poora nikaal sakte hain. Beech mein kuch khaas kaamon (bimari, ghar, padhai) ke liye partial withdrawal ke niyam hain. Isliye NPS sirf tax bachane ke liye nahi, retirement ke paise ke liye chuniye.
