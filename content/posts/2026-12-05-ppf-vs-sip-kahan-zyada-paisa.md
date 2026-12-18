@@ -1,10 +1,12 @@
 ---
-title: "PPF vs SIP: ₹10,000 mahina, 15 saal mein kahan zyada paisa?"
+title: "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh"
 description: "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab."
 date: 2026-12-05
 slug: ppf-vs-sip-kahan-zyada-paisa
 tool_name: Free PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
+updated: 2026-12-18
+audited: 2026-12-18
 linkedin_text: "₹10,000 mahina. 15 saal. PPF ya SIP?\n\nZyadatar log turant bolte hain: SIP, kyunki market zyada deta hai.\n\nHisaab dekhiye. Kul daala ₹18 lakh.\n\nPPF 7.1% par: lagbhag ₹32.5 lakh. Poora tax-free, poora pakka.\n\nSIP 12% saalana return par: lagbhag ₹47.6 lakh. Yaani ₹15 lakh zyada. Ek saath nikaalein to 12.5% LTCG tax ke baad bhi lagbhag ₹44 lakh.\n\nPar twist yahan hai. Agar 15 saal mein market sirf 8% de, to SIP ₹34 lakh banata hai. Tax ke baad ₹32.1 lakh. PPF ke ₹32.5 lakh se thoda kam.\n\nMatlab SIP ka faayda tabhi hai jab equity lambe samay mein achha return de, aur aap girawat mein SIP band na karein. PPF ka return chhota hai par pakka hai.\n\nTakeaway: ye ya-wo ka sawaal nahi. Jo paisa pakka chahiye, woh PPF mein. Jo 15 saal tak bilkul nahi chhedna, uska bada hissa SIP mein.\n\nAap ka paisa abhi kis mein zyada hai, PPF mein ya SIP mein?"
 ---
 
@@ -20,7 +22,7 @@ Par yahi SIP agar sirf 8% de, to tax ke baad PPF thoda aage nikal jaata hai. To 
 - **Tax:** PPF mein daalna, byaaj aur maturity, teeno tax-free (EEE). Equity fund mein 1 saal baad ke munafe par ₹1.25 lakh tak tax nahi, uske upar 12.5% LTCG.
 - **Risk:** PPF ka paisa sarkar ki guarantee mein. SIP ka paisa 1-2 saal mein 20-30% gir bhi sakta hai.
 
-PPF ka 7.1% rate October-December 2026 ke liye hai, sarkar har quarter rate review karti hai. SIP ke liye humne 8%, 10% aur 12% teen return maan kar dekha hai. Ye sirf anumaan hain, koi bhi pakka nahi hai.
+PPF ka 7.1% rate October-December 2026 ke liye hai (sarkar ne ise lagataar badla nahi), aur sarkar har quarter rate review karti hai. January-March 2027 ka rate December ke aakhir tak aayega. SIP ke liye humne 8%, 10% aur 12% teen return maan kar dekha hai. Ye sirf anumaan hain, koi bhi pakka nahi hai.
 
 ## ₹10,000 mahina: saal dar saal hisaab
 
@@ -55,7 +57,7 @@ Ek chhoti tarkeeb: SIP ka paisa ek saath nikaalne ki jagah 2-3 saal mein thoda-t
 3. **Old tax regime mein ho:** PPF 80C ki ₹1.5 lakh limit mein deduction deta hai. 30% slab mein ₹1.2 lakh PPF lagbhag ₹37,440 tax bachata hai. Normal SIP par koi deduction nahi (ELSS par 80C milta hai). New regime mein ye faayda nahi hai.
 4. **Sabse samajhdaar raasta:** dono. Jaise ₹10,000 ko ₹4,000 PPF aur ₹6,000 SIP mein baantiye. Safe hissa pakka, growth hissa market mein.
 
-Kitne saal ki SIP se ₹1 crore banta hai, ye [1 crore ke liye kitna SIP](/1-crore-ke-liye-kitna-sip/) mein dekhiye, aur PPF ka saal dar saal chart [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) mein hai. Aaj subah humne [NPS vs PPF](/nps-vs-ppf-kaun-behtar/) ka hisaab bhi kiya tha.
+Kitne saal ki SIP se ₹1 crore banta hai, ye [1 crore ke liye kitna SIP](/1-crore-ke-liye-kitna-sip/) mein dekhiye, aur PPF ka saal dar saal chart [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) mein hai. Retirement ke liye [NPS vs PPF](/nps-vs-ppf-kaun-behtar/) ka hisaab alag hai, aur saal ka poora ₹1.5 lakh PPF mein daalne par kitna banta hai, ye [PPF 1.5 lakh 15 saal maturity](/ppf-mein-1-5-lakh-15-saal-maturity/) mein dekhiye.
 
 Apna number nikaalne ke liye [Free PPF Calculator](https://retirementplankaro.com/ppf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ppf-vs-sip-kahan-zyada-paisa) aur [SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ppf-vs-sip-kahan-zyada-paisa) use kijiye. Retirement ke liye EPF, PPF aur NPS ko saath mein tolna ho to main site par [EPF vs PPF vs NPS](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) ki guide hai.
 

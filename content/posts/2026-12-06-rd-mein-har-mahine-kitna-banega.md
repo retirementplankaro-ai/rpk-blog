@@ -1,10 +1,12 @@
 ---
-title: "RD Calculator: Har mahine ₹5000 RD se kitna banega?"
+title: "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)"
 description: "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax."
 date: 2026-12-06
 slug: rd-mein-har-mahine-kitna-banega
 tool_name: Free RD Calculator
 tool_url: https://retirementplankaro.com/rd-calculator/
+updated: 2026-12-18
+audited: 2026-12-18
 linkedin_text: "₹5,000 har mahine. 5 saal. Kitna banega?\n\nPost Office RD abhi 6.7% de raha hai (October-December 2026 quarter). 60 kishton mein aap ₹3 lakh daalte hain aur maturity par lagbhag ₹3.57 lakh milta hai. Yaani ₹56,800 byaaj.\n\nAchha lagta hai. Par ek baat zyadatar log miss karte hain.\n\nRD ka byaaj poori tarah taxable hai. 30% slab mein us ₹56,800 mein se lagbhag ₹17,700 tax mein chala jaata hai. Haath mein byaaj bachta hai sirf ₹39,100.\n\nDoosri baat: RD ko 5 saal aur badha dein, to wahi ₹5,000 mahina 10 saal mein ₹8.54 lakh ban jaata hai. Daala ₹6 lakh, byaaj ₹2.54 lakh. Samay double, byaaj lagbhag 4.5 guna.\n\nTakeaway: 1-5 saal ka pakka lakshya (fees, shaadi, gaadi) ho to RD achha hai. 10 saal se lamba paisa ho to mehngai aur tax dono ka hisaab zaroor lagaiye.\n\nAap har mahine kitna RD ya SIP karte hain?"
 ---
 
@@ -17,8 +19,8 @@ Par ye byaaj tax-free nahi hai. 30% slab mein haath mein byaaj sirf lagbhag ₹3
 RD (recurring deposit) mein aap har mahine ek fixed rakam jama karte hain, aur bank ya post office us par pakka byaaj deta hai. Ye FD ka "mahine wala" roop hai.
 
 - **Post Office RD:** 6.7% saalana, har quarter compounding, 5 saal (60 kisht). Kam se kam ₹100 mahina. Sarkar ne October-December 2026 quarter ke liye ye rate nahi badla. Agle quarter (January-March 2027) ka rate December ke aakhri dino mein aata hai.
-- **Bank RD:** Zyadatar bade bank lagbhag 6% se 6.6% tak de rahe hain, tenure ke hisaab se. Senior citizen ko aksar 0.5% zyada.
-- **Taza khabar:** RBI ne December 2026 ki policy mein repo rate 0.5% badha kar 6% kiya hai, lagataar doosri baar. Iske baad bank deposit rates thode badha sakte hain, isliye RD kholne se pehle 2-3 bank aur post office ka rate milaayein.
+- **Bank RD:** SBI ke deposit rates 15 December 2026 se 6.05% se 6.65% hain (1-2 saal 6.50%, 2-3 saal 6.65%, 5 saal 6.05%). Doosre bade bank bhi lagbhag isi range mein hain. Senior citizen ko aksar 0.5% zyada.
+- **Taza khabar:** RBI ne December 2026 ki policy mein repo rate 0.5% badha kar 6% kiya hai, lagataar doosri baar. Iske baad SBI ne 15 December se 1 se 3 saal ke deposit rates 0.25% tak badhaye ([SBI FD rates December 2026](/sbi-fd-rates-december-2026/)), aur doosre bank bhi badha rahe hain. Isliye RD kholne se pehle 2-3 bank aur post office ka rate milaayein.
 
 Ek baar RD khul gayi, to uska rate poore tenure ke liye lock ho jaata hai. Baad mein rate badhe ya ghate, aapki RD par asar nahi.
 
@@ -71,7 +73,7 @@ Apni rakam, rate aur samay daal kar maturity khud nikaaliye [Free RD Calculator]
 ## FAQ
 
 ### RD par kitna interest milta hai?
-Post Office RD abhi 6.7% saalana deta hai, har quarter compounding ke saath (October-December 2026). Bade bank lagbhag 6% se 6.6% tak de rahe hain. Senior citizen ko bank RD par aksar 0.5% zyada milta hai. RD kholte waqt jo rate mila, woh poore tenure tak lock rehta hai.
+Post Office RD abhi 6.7% saalana deta hai, har quarter compounding ke saath (October-December 2026). Bade bank lagbhag 6% se 6.65% tak de rahe hain. Senior citizen ko bank RD par aksar 0.5% zyada milta hai. RD kholte waqt jo rate mila, woh poore tenure tak lock rehta hai.
 
 ### RD vs SIP kya behtar?
 Dono alag kaam ke liye hain. RD mein return pakka hai, 1-5 saal ke lakshya ke liye achha. SIP mein return market par hai, 7 saal se lambe lakshya ke liye zyada ban sakta hai. ₹5,000 mahina 10 saal mein RD ₹8.54 lakh deta hai, SIP 10% par lagbhag ₹10.33 lakh, par SIP ka number pakka nahi.

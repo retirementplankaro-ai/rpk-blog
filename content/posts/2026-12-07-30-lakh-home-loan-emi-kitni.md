@@ -1,10 +1,12 @@
 ---
-title: "Home Loan EMI Calculator: 30 Lakh loan ki EMI kitni hogi?"
-description: "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15, 20, 25 saal ki table, repo 6% ka asar aur ₹11.7 lakh bachane ka tarika."
+title: "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)"
+description: "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat."
 date: 2026-12-07
 slug: 30-lakh-home-loan-emi-kitni
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
+updated: 2026-12-18
+audited: 2026-12-18
 linkedin_text: "₹30 lakh ka home loan. 20 saal. EMI kitni?\n\n8.5% byaaj par EMI aati hai ₹26,035 mahina. 20 saal mein aap bank ko kul ₹62.5 lakh dete hain. Yaani ₹30 lakh ke ghar par ₹32.5 lakh sirf byaaj.\n\nAur ab ek nayi baat. RBI ne December 2026 mein repo rate 0.5% badha kar 6% kar diya. Floating loan par rate 8% se 8.5% hua, to bank aksar EMI wahi rakhta hai aur loan lamba kar deta hai. 20 saal ka loan lagbhag 22 saal ka ho jaata hai, aur byaaj ₹4.2 lakh zyada.\n\nAb do log dekhiye. Rahul aur Amit, dono ka ₹30 lakh loan, 8.5%, 20 saal.\nRahul har mahine sirf EMI bharta hai. Byaaj: ₹32.5 lakh.\nAmit har saal salary badhne par EMI 5% badha deta hai. Loan 12 saal 3 mahine mein khatam. Byaaj: ₹20.8 lakh.\n\nFark: ₹11.7 lakh aur lagbhag 8 saal.\n\nTakeaway: loan lete waqt EMI dekhte hain, par asli kharcha byaaj hai. Salary badhe to EMI bhi thodi badhaiye.\n\nAapka home loan kitne saal ka hai?"
 ---
 
@@ -14,14 +16,16 @@ Par asli jhatka byaaj mein hai: 20 saal mein aap kul **₹62.5 lakh** chukaate h
 
 ## Abhi home loan rate kitna hai? (December 2026)
 
-RBI ne **December 2026** ki policy mein repo rate **0.5% badha kar 6%** kar diya hai. October mein bhi 0.25% badha tha. Zyadatar naye home loan repo rate se jude hote hain (floating rate), isliye agle kuch hafton mein bank apne rate badhaenge.
+RBI ne **4 December 2026** ki policy mein repo rate **0.5% badha kar 6%** kar diya. October mein bhi 0.25% badha tha. Zyadatar home loan repo rate se jude hote hain (floating rate), aur bank rate badha bhi chuke hain:
 
-- Hike se pehle bade sarkari bank lagbhag **7.5% se 8.8%** par home loan de rahe the, aur private bank isse thoda upar.
-- Full pass-through hua to naye loan lagbhag **8% se 9.3%** ke beech aa sakte hain. Aapka rate CIBIL score, salary aur loan amount par depend karta hai.
+- **SBI** ne 15 December se EBLR 8.15% se 8.65% aur repo se juda rate (RLLR) 7.75% se 8.25% kar diya. Bank of Baroda, PNB, Canara Bank, Union Bank aur Indian Bank bhi 0.5% badha chuke hain.
+- SBI ke regular home loan ab lagbhag **8% se 9.3%** ke beech hain (October mein 7.5% se 8.8%). Private bank aksar isse thoda upar. Aapka rate CIBIL score, salary aur loan amount par depend karta hai.
+
+Poora SBI ka hisaab [SBI home loan rate December 2026](/sbi-home-loan-rate-december-2026/) mein hai.
 
 Isliye is article mein **8%, 8.5% aur 9%** teeno rate ki table di hai. Loan lene se pehle 2-3 bank se apna asli rate zaroor poochiye.
 
-## 30 lakh home loan EMI table: 15, 20, 25 saal
+## Home loan EMI calculator table: 30 lakh, 15, 20, 25 saal
 
 Loan amount ₹30 lakh, har mahine EMI, reducing balance (bank wala tarika).
 
@@ -102,4 +106,4 @@ Agar 20 saal ki EMI aaram se bhar sakte hain to 20 saal behtar hai. 8.5% par 25 
 
 ### Kya home loan prepay karna chahiye ya SIP karni chahiye?
 
-Ye aapke loan rate, tax regime aur risk lene ki kshamta par depend karta hai. Loan ka byaaj pakka bachta hai, SIP ka return pakka nahi hota. Bahut log beech ka raasta lete hain: thoda prepay, thoda SIP. Lambi SIP ka hisaab [₹5000 SIP 20 saal mein kitna banega](/5000-sip-20-saal-mein-kitna-banega/) mein dekhiye.
+Ye aapke loan rate, tax regime aur risk lene ki kshamta par depend karta hai. Loan ka byaaj pakka bachta hai, SIP ka return pakka nahi hota. 8.5% ke loan par SIP ko kitna return chahiye, ye [home loan prepayment vs SIP](/home-loan-prepayment-vs-sip-50-lakh/) mein poore hisaab ke saath hai. Bahut log beech ka raasta lete hain: thoda prepay, thoda SIP. Lambi SIP ka hisaab [₹5000 SIP 20 saal mein kitna banega](/5000-sip-20-saal-mein-kitna-banega/) mein dekhiye.

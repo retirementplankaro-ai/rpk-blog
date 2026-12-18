@@ -1,10 +1,12 @@
 ---
-title: "Home Loan Eligibility Calculator: Salary par kitna loan milega?"
-description: "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan. ₹30,000 se ₹1 lakh salary tak table, 8.5% aur 20 saal par."
+title: "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh"
+description: "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026."
 date: 2026-12-07
 slug: salary-par-kitna-home-loan-milega
 tool_name: Free Home Loan Eligibility Calculator
 tool_url: https://retirementplankaro.com/home-loan-eligibility-calculator/
+updated: 2026-12-18
+audited: 2026-12-18
 linkedin_text: "₹50,000 in-hand salary. Bank kitna home loan dega?\n\nJawab: lagbhag ₹28.8 lakh. 8.5% byaaj, 20 saal, aur bank aam taur par in-hand salary ka 50% tak EMI allow karta hai, yaani ₹25,000 mahina.\n\nAb twist. Isi insaan ki ek ₹10,000 ki car EMI chal rahi hai. Ab home loan ke liye sirf ₹15,000 bachte hain. Loan ho jaata hai ₹17.3 lakh.\n\nYaani ₹10,000 ki car EMI ne ₹11.5 lakh ka home loan kha liya.\n\nAur ulta bhi hota hai. Pati ₹50,000, patni ₹40,000. Joint loan mein ₹90,000 ki income gini jaati hai aur eligibility ho jaati hai lagbhag ₹51.9 lakh.\n\nRBI ne December 2026 mein repo 0.5% badha kar 6% kiya hai. Rate 8.5% se 9% hua to ₹50,000 salary par loan ₹28.8 lakh se ₹27.8 lakh reh jaata hai.\n\nTakeaway: ghar dekhne se pehle apni eligibility nikaalo, aur chhote loan pehle band karo.\n\nAapki salary par aapko kitna loan mila tha, ya kitna chahiye?"
 ---
 
@@ -50,7 +52,7 @@ Sirf ek car loan se eligibility **₹11.5 lakh kam**. Credit card ka bakaya aur 
 
 ## Repo rate 6%: eligibility par asar
 
-RBI ne **December 2026** mein repo rate **0.5% badha kar 6%** kar diya hai. Floating home loan rate isse jude hote hain, isliye naye loan mehnge ho rahe hain. Rate badhe to wahi EMI kam loan khareedti hai. ₹50,000 salary, ₹25,000 EMI, 20 saal:
+RBI ne **December 2026** mein repo rate **0.5% badha kar 6%** kar diya hai. Floating home loan rate isse jude hote hain, isliye naye loan mehnge ho gaye hain. SBI ne 15 December se apna repo se juda rate 0.5% badhaya, aur uske regular home loan ab lagbhag 8% se 9.3% par hain ([SBI home loan rate December 2026](/sbi-home-loan-rate-december-2026/)). Rate badhe to wahi EMI kam loan khareedti hai. ₹50,000 salary, ₹25,000 EMI, 20 saal:
 
 - **8% par:** lagbhag ₹29.9 lakh
 - **8.5% par:** lagbhag ₹28.8 lakh
@@ -65,7 +67,7 @@ Yaani 1% rate badhne se lagbhag **₹2 lakh** eligibility kam. Aapka asli rate C
 3. **CIBIL 750+ rakhiye:** achhe score par bank kam rate aur zyada FOIR dete hain.
 4. **Tenure dhyan se:** 45 saal ki umar mein loan lein to tenure aksar 15 saal tak hi milta hai. ₹50,000 salary par 15 saal ka loan sirf **₹25.4 lakh** banta hai. Jitni jaldi, utna aasaan.
 
-Zyada loan milna achhi baat nahi, agar EMI ke baad ghar chalaana mushkil ho jaaye. ₹50,000 salary par ₹28.8 lakh ka loan 20 saal mein kul ₹60 lakh chukaata hai, jismein **₹31.2 lakh byaaj** hai. Prepayment se byaaj kaise bachta hai, ye [30 lakh home loan EMI](/30-lakh-home-loan-emi-kitni/) wale hisaab mein dekhiye. Aur EMI shuru karne se pehle [emergency fund](/emergency-fund-kitna-hona-chahiye/) alag rakhiye. CTC se in-hand nikaalni ho to [CTC se in-hand salary](/ctc-se-in-hand-salary-kitni/) dekhiye. EMI ke liye alag se [Loan EMI Calculator](https://retirementplankaro.com/loan-emi-calculator/?utm_source=blog&utm_medium=article&utm_campaign=salary-par-kitna-home-loan-milega) bhi hai.
+Zyada loan milna achhi baat nahi, agar EMI ke baad ghar chalaana mushkil ho jaaye. ₹50,000 salary par ₹28.8 lakh ka loan 20 saal mein kul ₹60 lakh chukaata hai, jismein **₹31.2 lakh byaaj** hai. Prepayment se byaaj kaise bachta hai, ye [30 lakh home loan EMI](/30-lakh-home-loan-emi-kitni/) wale hisaab mein dekhiye, aur bada loan ho to [50 lakh home loan EMI](/50-lakh-home-loan-emi-kitni/) ki table. Aur EMI shuru karne se pehle [emergency fund](/emergency-fund-kitna-hona-chahiye/) alag rakhiye. CTC se in-hand nikaalni ho to [CTC se in-hand salary](/ctc-se-in-hand-salary-kitni/) dekhiye. EMI ke liye alag se [Loan EMI Calculator](https://retirementplankaro.com/loan-emi-calculator/?utm_source=blog&utm_medium=article&utm_campaign=salary-par-kitna-home-loan-milega) bhi hai.
 
 ## FAQ
 

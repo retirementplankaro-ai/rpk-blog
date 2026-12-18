@@ -1,10 +1,12 @@
 ---
-title: "FD vs SIP: ₹1 lakh ke liye kya chunein? 5 aur 10 saal ka hisaab"
+title: "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?"
 description: "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar."
 date: 2026-12-06
 slug: fd-vs-sip-kya-chunein
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
+updated: 2026-12-18
+audited: 2026-12-18
 linkedin_text: "₹1 lakh. 10 saal. FD ya SIP?\n\nZyadatar log FD chunte hain, kyunki paisa pakka hai. Par hisaab dekhiye.\n\nFD 6.5% par 10 saal mein ₹1 lakh lagbhag ₹1.91 lakh banta hai. Achha lagta hai.\n\nPar FD ka byaaj aapki salary ke saath judta hai. 30% slab mein tax ke baad haath mein sirf ₹1.57 lakh aata hai.\n\nAur 5% mehngai par 10 saal baad wahi saamaan khareedne ke liye ₹1.63 lakh chahiye. Matlab FD ne paisa badhaya, par kharid-shakti ghata di.\n\nWahi ₹1 lakh equity mutual fund mein 10% saalana return par tax ke baad lagbhag ₹2.55 lakh ho sakta hai. Par ye pakka nahi, aur 1-2 saal mein 20-30% girawat bhi aa sakti hai.\n\nTakeaway: 3 saal ke andar chahiye to FD. 7-10 saal ya usse zyada ka paisa sirf FD mein rakhna mehngai ke haath chhupa nuksaan hai.\n\nAapka zyada paisa abhi FD mein hai ya SIP mein?"
 ---
 
@@ -14,13 +16,13 @@ Par paisa 3 saal ke andar chahiye, to FD hi behtar hai, kyunki mutual fund itne 
 
 ## FD vs SIP: pehle 5 seedhe fark
 
-- **Return:** FD ka rate bank tay karta hai aur poore samay pakka rehta hai. SBI abhi 6.05% se 6.45% (senior citizen ko 0.5% zyada) de raha hai, kai bank 6.5-7%. Mutual fund ka return market par hai, koi guarantee nahi.
+- **Return:** FD ka rate bank tay karta hai aur poore samay pakka rehta hai. SBI 15 December 2026 se 6.05% se 6.65% de raha hai (1 saal ki FD 6.50%, 2 saal ki 6.65%; senior citizen ko 0.5% se 1% zyada), kai bank 6.5-7%. Mutual fund ka return market par hai, koi guarantee nahi.
 - **Tax:** FD ka byaaj har saal aapki income mein judta hai aur slab ke hisaab se tax lagta hai. Equity fund mein 1 saal baad ka munafa ₹1.25 lakh saal tak tax-free, uske upar 12.5% LTCG.
 - **Risk:** FD mein ₹5 lakh tak DICGC insurance. Equity fund 1-2 saal mein 20-30% gir sakta hai.
 - **Paisa nikaalna:** FD todne par aksar 0.5-1% penalty. Equity fund (ELSS chhod kar) kabhi bhi bech sakte hain, paisa 2-3 din mein.
 - **Mehngai:** Yahi asli fark hai. 30% slab mein 6.5% FD tax ke baad lagbhag 4.6% deti hai, jo 5% mehngai se kam hai.
 
-Taza khabar: RBI ne 4 December 2026 ki policy mein repo rate badhaya hai. Iske baad bank FD rates thode badha sakte hain, isliye nayi FD karne se pehle 2-3 bank ke rate zaroor milaayein.
+Taza khabar: RBI ne 4 December 2026 ki policy mein repo rate 0.5% badha kar 6% kiya. Iske baad SBI ne 15 December se 1 se 3 saal ki FD par rate 0.25% tak badhaye, par 3 saal se lambi FD ke rate nahi badhe. Poori table [SBI FD rates December 2026](/sbi-fd-rates-december-2026/) mein hai. Nayi FD karne se pehle 2-3 bank ke rate zaroor milaayein.
 
 ## ₹1 lakh ka hisaab: 3 se 15 saal
 
@@ -62,7 +64,7 @@ Ek saath paisa ho to SIP mein daalein ya ek baar mein, ye [lumpsum vs SIP](/lump
 1. **Paisa 3 saal ke andar chahiye** (shaadi, ghar ka down payment, fees): FD. Itne chhote samay mein market ka risk lena theek nahi.
 2. **Emergency fund:** FD ya liquid fund. Kitna rakhna hai, [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein dekhiye.
 3. **Paisa 7 saal ya usse zyada baad chahiye:** bada hissa equity SIP mein. Lamba samay girawat ko barabar kar deta hai.
-4. **Senior citizen:** FD par 0.5% zyada byaaj milta hai. Old regime mein 80TTB ke tahat ₹50,000 tak byaaj par deduction. Bank har saal ₹1 lakh se zyada byaaj par hi TDS kaatta hai (baaki logon ke liye ₹50,000). Zyadatar seniors ke liye pakki income ka bada hissa FD jaise surakshit vikalpon mein, aur thoda equity mein, theek rehta hai.
+4. **Senior citizen:** FD par 0.5% zyada byaaj milta hai. Old regime mein 80TTB ke tahat ₹50,000 tak byaaj par deduction. Bank har saal ₹1 lakh se zyada byaaj par hi TDS kaatta hai (baaki logon ke liye ₹50,000). Zyadatar seniors ke liye pakki income ka bada hissa FD jaise surakshit vikalpon mein, aur thoda equity mein, theek rehta hai. Bade amount par har mahine kitna byaaj aata hai, ye [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) mein dekhiye.
 
 Apni FD ka maturity amount [Free FD Calculator](https://retirementplankaro.com/fd-calculator/?utm_source=blog&utm_medium=article&utm_campaign=fd-vs-sip-kya-chunein) se aur SIP ka [SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=fd-vs-sip-kya-chunein) se nikaal kar dono milaayein.
 

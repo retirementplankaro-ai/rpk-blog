@@ -178,5 +178,50 @@
   "old_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Par NPS ka 20% annuity mein lock. Poora hisaab.",
   "new_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar.",
   "changes": "Niyam poore kiye: NPS (All Citizen) mein ab 15 saal ya 60 ki umar, jo pehle ho, par normal exit; 60 se pehle 4 withdrawal ke beech 4 saal ka gap. 80% nikaalne par 20% hissa taxable ho sakta hai, uska rupaye mein asar (₹31.1 lakh par 30% slab mein lagbhag ₹9.7 lakh) aur 60:40 ka vikalp joda. 2 naye internal links. PPF 7.1% (Oct-Dec 2026) aur poori table verify, sahi hai."
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "ppf-vs-sip-kahan-zyada-paisa",
+  "old_title": "PPF vs SIP: ₹10,000 mahina, 15 saal mein kahan zyada paisa?",
+  "new_title": "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh",
+  "old_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
+  "new_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
+  "changes": "Title mein dono answer number (₹32.5 lakh vs ₹47.6 lakh). PPF 7.1% (Oct-Dec 2026) verify, sahi; agle quarter ki review ki line joda. Purani \"aaj subah\" wali line hata kar 2 internal links (NPS vs PPF, PPF 1.5 lakh 15 saal maturity). Description, FAQ, UTM links pehle se theek."
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "fd-vs-sip-kya-chunein",
+  "old_title": "FD vs SIP: ₹1 lakh ke liye kya chunein? 5 aur 10 saal ka hisaab",
+  "new_title": "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?",
+  "old_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
+  "new_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
+  "changes": "Title mein answer numbers (₹1.57 lakh ya ₹2.55 lakh). Purana SBI FD rate (6.05-6.45%) badal kar 15 Dec 2026 wala (6.05-6.65%, 1 saal 6.50%); \"rates badha sakte hain\" ki jagah asli SBI hike. 2 naye internal links (SBI FD rates December 2026, 10 lakh FD interest). TDS, LTCG, DICGC verify, sahi."
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "rd-mein-har-mahine-kitna-banega",
+  "old_title": "RD Calculator: Har mahine ₹5000 RD se kitna banega?",
+  "new_title": "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)",
+  "old_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
+  "new_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
+  "changes": "Title mein answer number (₹3.57 lakh) aur saal. Bank RD rate December 2026 ke SBI hike ke hisaab se update (6.05-6.65%), \"badha sakte hain\" ki jagah asli hike, FAQ mein bhi. Post Office RD 6.7% (Oct-Dec 2026) verify, sahi; maturity Python se dobara check. Naya internal link: SBI FD rates December 2026."
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "30-lakh-home-loan-emi-kitni",
+  "old_title": "Home Loan EMI Calculator: 30 Lakh loan ki EMI kitni hogi?",
+  "new_title": "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)",
+  "old_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15, 20, 25 saal ki table, repo 6% ka asar aur ₹11.7 lakh bachane ka tarika.",
+  "new_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat.",
+  "changes": "Title mein answer number (₹26,035) aur saal. Rate section update: \"bank badhaenge\" ki jagah asli 15 Dec 2026 SBI hike (EBLR 8.65%, RLLR 8.25%, home loan 8-9.3%). Keyword wala ## heading. Description naye rate ke saath. 2 naye internal links (SBI home loan rate December 2026, prepayment vs SIP). EMI table Python se verify."
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "salary-par-kitna-home-loan-milega",
+  "old_title": "Home Loan Eligibility Calculator: Salary par kitna loan milega?",
+  "new_title": "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh",
+  "old_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan. ₹30,000 se ₹1 lakh salary tak table, 8.5% aur 20 saal par.",
+  "new_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
+  "changes": "Title mein answer number (₹50,000 salary par ₹28.8 lakh). Repo section mein 15 Dec 2026 ka SBI hike aur naya rate (8-9.3%). Description mein rate aur tenure. 2 naye internal links (SBI home loan rate December 2026, 50 lakh home loan EMI). RBI LTV (90/80/75%) aur eligibility numbers Python se verify."
  }
 ]
