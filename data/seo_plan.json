@@ -481,6 +481,18 @@
     "Rule of 72 kya hai?",
     "Post office mein paisa kitne saal mein double hota hai?"
    ]
+  },
+  {
+   "keyword": "1000 SIP for 20 years",
+   "slug": "1000-sip-20-saal-mein-kitna-banega",
+   "title": "1000 SIP for 20 years: ₹2.4 lakh se ₹9.99 lakh kaise?",
+   "tool": "/sip-calculator/",
+   "tool_name": "Free SIP Calculator",
+   "faq": [
+    "1000 ki SIP 20 saal mein kitna banega?",
+    "1000 SIP se 1 crore kitne saal mein banega?",
+    "1000 rupaye mahine ki SIP 10 saal mein kitna banega?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

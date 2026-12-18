@@ -1,0 +1,18 @@
+{
+ "slug": "1000-sip-20-saal-mein-kitna-banega",
+ "layout": "versus",
+ "theme": "auto",
+ "tag": "SIP karte ho?",
+ "l1": "₹1,000 ki SIP",
+ "l2": "20 saal mein kitna?",
+ "a": [
+  "Aapne lagaye",
+  "₹2.4 lakh"
+ ],
+ "b": [
+  "Bana (12% par)",
+  "₹9.99 lakh"
+ ],
+ "chart": true,
+ "_theme_used": "royal_blue"
+}

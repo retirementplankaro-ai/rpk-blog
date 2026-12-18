@@ -1,0 +1,62 @@
+{
+ "queries": [
+  "vidIQ balance checked: 100 credits, resets 2027-01-16 (28 days). Evening rule 100-5 >= 5x28 is false, so no paid search; WebSearch fallback",
+  "WebSearch: 1000 SIP for 20 years reel hindi viral",
+  "WebSearch: \"1000 rupees\" SIP shorts crore viral finance india instagram",
+  "WebSearch: ₹1000 SIP kitna banega warikoo / Invest Aaj For Kal / Finance With Sharan / Rachana Ranade",
+  "WebSearch: youtube shorts \"1000 SIP\" 20 years views",
+  "Earlier vidIQ outlier data saved in data/viral_research (10000-sip-10-saal, 2000-sip-10-saal, fd-vs-sip)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median, vidIQ, saved earlier)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "Sirf X rupaye se: small monthly amount, shock maturity number",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dfo2qAgS9AC",
+   "views": "5.3M (545x median, vidIQ, saved earlier)",
+   "hook": "SIP vs LIC split header",
+   "format": "X vs Y",
+   "thumb_layout": "versus split"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc-fajEJmCu",
+   "views": "4.5M (262.7x median, vidIQ, saved earlier)",
+   "hook": "SIP vs FD",
+   "format": "X vs Y table, rows fill one by one",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfPXVTlEuup",
+   "views": "2.7M (vidIQ, saved earlier)",
+   "hook": "SIP karte ho?",
+   "format": "question tag to the saver",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ, saved earlier)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal",
+   "thumb_layout": "versus"
+  }
+ ],
+ "web_articles_ranking": [
+  "https://www.zeebiz.com/personal-finance/photo-gallery-power-of-compounding-sip-how-your-rs-1000-monthly-investment-can-grow-more-than-rs-3-crore-sip-calculator-mutual-fund-investment-compound-interest-best-returns-322798",
+  "https://www.zeebiz.com/hindi/personal-finance/investment/mutual-fund-investment-monthly-sip-of-rs-1000-how-much-return-will-you-get-in-5-10-15-and-20-years-sip-calculator-118938",
+  "https://www.indiatv.in/web-stories/paisa/start-sip-with-rs-1000-and-increase-it-by-10-annually-you-will-be-thrilled-to-see-the-money-after-20-years-2024-11-14-1090596"
+ ],
+ "chosen_pattern": "Sirf X rupaye se: ₹1,000 mahina, question hook 'SIP karte ho? 20 saal mein kitna?', answer shown as lagaye vs bana (versus), then Rahul vs Amit delay twist and step-up",
+ "why": "The exact same question ('₹1,000 ki monthly SIP 20 saal mein kitni') got 3.4M views (1359x median). Its question layout was used in the last 2 posts, so the cover uses the second-best pattern (versus split, 5.3M) to show lagaye vs bana.",
+ "cover_check": {
+  "who": "SIP karne wale / chhoti SIP sochne wale (red tag 'SIP karte ho?')",
+  "rupees": "₹1,000 mahina: lagaye ₹2.4 lakh, bana ₹9.99 lakh (12% par)",
+  "numbers_labelled": "yes: 'Aapne lagaye' and 'Bana (12% par)'",
+  "phone_grid_readable": "yes, ~14 words, two big numbers, high contrast",
+  "colour": "royal_blue, not in the previous 7 posts (maroon_gold, navy_cyan, charcoal_lime, emerald, deep_teal, royal_purple, sunset_orange)",
+  "video_mid_frame": "checked at 12 s: Rahul vs Amit slide readable; reel 22 s, opens on cover"
+ }
+}

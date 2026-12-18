@@ -1,0 +1,13 @@
+{
+ "angle": "Sirf X rupaye se: ₹1,000 mahina (roz ₹33) se 20 saal mein ₹9.99 lakh",
+ "slides": [
+  {"type": "hook", "kicker": "SIP karte ho?", "title": "₹1,000 ki SIP 20 saal mein kitna?", "highlight": "20 saal mein kitna?", "number": "₹9.99 lakh", "number_label": "12% par, lagaye ₹2.4 lakh"},
+  {"type": "stat", "label": "₹1,000 mahina x 20 saal", "value": "₹9.99 lakh", "caption": "Roz sirf ₹33. Par ye paisa kab bana? Agla slide...", "bars": [["Aapka paisa", 2.4], ["Kamaai", 7.59]]},
+  {"type": "bars", "title": "Saal dar saal (12% par)", "unit": "₹", "items": [["5 saal", 82486], ["10 saal", 232339], ["15 saal", 504576], ["20 saal", 999148]], "caption": "Aakhri 5 saal ne kitna joda? Dekhiye..."},
+  {"type": "compare", "title": "Aakhri 5 saal ka jaadu", "left": {"name": "15 saal", "value": "₹5.05 L", "points": ["₹1.8 lakh lagaye"]}, "right": {"name": "20 saal", "value": "₹9.99 L", "points": ["Sirf ₹60,000 aur"]}, "winner": "right", "note": "5 saal mein ₹4.95 lakh jude. To der karne ka nuksaan?"},
+  {"type": "compare", "title": "Rahul aaj, Amit 5 saal baad", "left": {"name": "Rahul", "value": "₹9.99 L", "points": ["20 saal SIP"]}, "right": {"name": "Amit", "value": "₹5.05 L", "points": ["15 saal SIP"]}, "winner": "left", "note": "Sirf ₹60,000 kam lagaye, ₹4.95 lakh kho diye. Ab ek trick..."},
+  {"type": "stat", "label": "Har saal SIP 10% badhao", "value": "₹19.9 lakh", "caption": "Lagaye ₹6.87 lakh. Seedhi SIP se lagbhag dugna. Par ek sach bhi suno...", "bars": [["Seedhi SIP", 9.99], ["Step-up SIP", 19.89]]},
+  {"type": "list", "title": "Twist jo log miss karte hain", "items": ["Ek saal mein nikaala to tax lagbhag ₹79,000", "6% mehangai par ₹9.99 lakh = aaj ke ₹3.1 lakh", "Isliye ₹1,000 shuruaat hai, manzil nahi"]},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jo kehta hai ₹1,000 se kya hoga", "tool": "Free SIP Calculator", "url": "retirementplankaro.com"}
+ ]
+}
