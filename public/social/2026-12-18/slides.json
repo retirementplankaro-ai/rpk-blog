@@ -1,0 +1,110 @@
+{
+ "angle": "Myth vs Sach: kisme paisa sabse jaldi double (ranking list + tax twist)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "FD ya PPF wale?",
+   "title": "₹1 lakh se ₹2 lakh kitne saal mein?",
+   "highlight": "kitne saal mein?",
+   "number": "11.5 saal",
+   "number_label": "SBI FD 6.05% par"
+  },
+  {
+   "type": "bars",
+   "title": "Double hone mein kitne mahine",
+   "unit": "",
+   "items": [
+    [
+     "Savings 4% (17.7 saal)",
+     212
+    ],
+    [
+     "FD 6.05% (11.5 saal)",
+     138
+    ],
+    [
+     "PPF 7.1% (10.1 saal)",
+     121
+    ],
+    [
+     "KVP 7.5% (9.6 saal)",
+     115
+    ],
+    [
+     "Equity 12%* (6.1 saal)",
+     73
+    ]
+   ],
+   "caption": "*Equity ka 12% andaaza hai. Par ye formula yaad rakho..."
+  },
+  {
+   "type": "stat",
+   "label": "Rule of 72",
+   "value": "72 / rate",
+   "caption": "72 / 6 = 12 saal. 72 / 12 = 6 saal. Ab FD ka asli sach...",
+   "bars": []
+  },
+  {
+   "type": "compare",
+   "title": "FD 6.05%, tax ke baad",
+   "left": {
+    "name": "Tax se pehle",
+    "value": "11.5 saal",
+    "points": [
+     "Bank ka rate"
+    ]
+   },
+   "right": {
+    "name": "30% slab",
+    "value": "16.6 saal",
+    "points": [
+     "Asli return 4.26%"
+    ]
+   },
+   "winner": "none",
+   "note": "PPF tax-free hai, wahan 10.1 hi rehta hai. Aur ek twist..."
+  },
+  {
+   "type": "stat",
+   "label": "6% mehngai par daam bhi double",
+   "value": "11.9 saal",
+   "caption": "Aaj ₹50,000 ka kharcha, 12 saal baad ₹1 lakh",
+   "bars": []
+  },
+  {
+   "type": "compare",
+   "title": "30 ki umar, ₹5 lakh, 60 tak",
+   "left": {
+    "name": "FD 6.05%",
+    "value": "₹30 L",
+    "points": [
+     "2.6 baar double"
+    ]
+   },
+   "right": {
+    "name": "12% maan kar",
+    "value": "₹1.5 Cr",
+    "points": [
+     "5 baar double"
+    ]
+   },
+   "winner": "right",
+   "note": "Equity ka return pakka nahi. Andaaza hai."
+  },
+  {
+   "type": "list",
+   "title": "Kisi bhi scheme par 3 sawaal",
+   "items": [
+    "72 / rate: kitne saal?",
+    "Tax ke baad kitna bacha?",
+    "Mehngai se tez badh raha hai?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska saara paisa FD mein hai",
+   "tool": "Free Lumpsum Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

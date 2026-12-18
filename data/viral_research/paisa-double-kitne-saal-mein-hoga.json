@@ -1,0 +1,46 @@
+{
+ "slug": "paisa-double-kitne-saal-mein-hoga",
+ "source": "vidIQ outlier search 2026-12-18",
+ "queries": [
+  "vidIQ instagram outlier search: paisa double kitne saal mein hoga, rule of 72, money doubling FD vs PPF vs SIP (India, en/hi, since 2026-06-18, sort outlier_score)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DftZ0h_zXZ0",
+   "views": "4M (287x median)",
+   "hook": "apko mai ek option (monthly compounding vs yearly doubling)",
+   "format": "compounding puzzle, A vs B dialogue",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.1M (200x median)",
+   "hook": "Retire with 5 crore, aap kitni SIP karte ho?",
+   "format": "umar ke hisaab se",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgCcT-GT8bs",
+   "views": "1M (341x median)",
+   "hook": "FD vs Gold vs Nifty: kisme paisa sabse jaldi double hota hai",
+   "format": "ranking list, table fills row by row",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df1yJDKNZlv",
+   "views": "469K (446x median)",
+   "hook": "₹10 lakh invest karke ₹44 lakh?",
+   "format": "shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgIUI7cgkvX",
+   "views": "414K (676x median)",
+   "hook": "How to get ₹10 crore as per your age",
+   "format": "umar ke hisaab se chart",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Ranking list: 'kisme paisa sabse jaldi double hota hai', rows revealed one by one, then the tax/inflation twist (Myth vs Sach)",
+ "why": "Exact same question as our keyword got 1M views (341x median) with a row-by-row list; list layout not used in the previous 2 posts (versus, big_number)."
+}

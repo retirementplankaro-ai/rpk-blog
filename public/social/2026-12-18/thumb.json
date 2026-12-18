@@ -1,0 +1,27 @@
+{
+ "slug": "paisa-double-kitne-saal-mein-hoga",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "FD ya PPF wale?",
+ "l1": "₹1 lakh se ₹2 lakh",
+ "l2": "kitne saal mein?",
+ "items": [
+  [
+   "Savings 4%",
+   "17.7 saal"
+  ],
+  [
+   "FD 6.05%",
+   "11.5 saal"
+  ],
+  [
+   "PPF 7.1%",
+   "10.1 saal"
+  ],
+  [
+   "Equity 12%*",
+   "6 saal"
+  ]
+ ],
+ "_theme_used": "maroon_gold"
+}

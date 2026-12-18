@@ -469,6 +469,18 @@
     "10 saal baad SIP band kar dein to kya hoga?",
     "10 saal ki SIP mein nuksaan ho sakta hai?"
    ]
+  },
+  {
+   "keyword": "paisa double kitne saal mein",
+   "slug": "paisa-double-kitne-saal-mein-hoga",
+   "title": "Paisa double kitne saal mein hoga? FD 11.5, PPF 10.1 saal",
+   "tool": "/lumpsum-calculator/",
+   "tool_name": "Free Lumpsum Calculator",
+   "faq": [
+    "FD mein paisa kitne saal mein double hota hai?",
+    "Rule of 72 kya hai?",
+    "Post office mein paisa kitne saal mein double hota hai?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
