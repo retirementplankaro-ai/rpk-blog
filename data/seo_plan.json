@@ -507,6 +507,20 @@
     "SCSS interest par TDS kab katta hai?"
    ],
    "added": "2026-12-19"
+  },
+  {
+   "keyword": "Atal Pension Yojana 5000 pension",
+   "slug": "atal-pension-yojana-5000-pension-kitna-jama",
+   "title": "Atal Pension Yojana 5000 pension: ₹210 se ₹1,454 mahina",
+   "tool": "/retirement-planner/",
+   "tool_name": "Free Retirement Planner",
+   "faq": [
+    "Atal Pension Yojana mein 5000 pension ke liye kitna jama karna padta hai?",
+    "30 saal ki umar mein APY mein kitna dena hoga?",
+    "Kya income tax bharne wale APY mein jud sakte hain?",
+    "APY mein subscriber ki maut ke baad kya milta hai?"
+   ],
+   "added": "2026-12-19"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

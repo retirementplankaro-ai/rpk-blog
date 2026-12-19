@@ -1,0 +1,106 @@
+{
+ "angle": "Umar ke hisaab se: APY ₹5,000 pension ka age chart (₹210 se ₹1,454)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "40 se kam umar?",
+   "title": "₹5,000 pension ke liye mahina kitna?",
+   "highlight": "mahina kitna?",
+   "number": "₹210",
+   "number_label": "18 ki umar se, har mahina"
+  },
+  {
+   "type": "stat",
+   "label": "18 aur 40, dono ko ₹5,000 pension",
+   "value": "₹2.43 lakh",
+   "caption": "Sirf deri ki keemat. Kaise? Agli slide.",
+   "bars": [
+    [
+     "18 se: kul jama",
+     1.06
+    ],
+    [
+     "40 se: kul jama",
+     3.49
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Kul kitna jama hoga?",
+   "unit": "₹",
+   "items": [
+    [
+     "18 se",
+     105840
+    ],
+    [
+     "25 se",
+     157920
+    ],
+    [
+     "30 se",
+     207720
+    ],
+    [
+     "35 se",
+     270600
+    ],
+    [
+     "40 se",
+     348960
+    ]
+   ],
+   "caption": "Aapki row kaunsi hai? Badle mein kya milta hai..."
+  },
+  {
+   "type": "list",
+   "title": "Badle mein 3 cheezein",
+   "items": [
+    "Aapko: 60 ke baad ₹5,000 mahina",
+    "Pati/patni ko: wahi ₹5,000",
+    "Nominee ko: ₹8.5 lakh wapas"
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Asli return, 80 tak pension maan kar",
+   "value": "7.8% se 8%",
+   "caption": "Guarantee ke saath. Par ek twist hai..."
+  },
+  {
+   "type": "compare",
+   "title": "₹5,000 kabhi nahi badhta",
+   "left": {
+    "name": "Aaj",
+    "value": "₹5,000",
+    "points": [
+     "Aaj ka kharcha"
+    ]
+   },
+   "right": {
+    "name": "30 saal baad",
+    "value": "₹871",
+    "points": [
+     "Aaj ki value, 6% mehangai"
+    ]
+   },
+   "note": "30 ki umar wale ke liye"
+  },
+  {
+   "type": "list",
+   "title": "Kaun nahi jud sakta?",
+   "items": [
+    "Income tax payer (Oct 2022 se)",
+    "40 se zyada umar",
+    "Unke liye: NPS"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiske ghar mein koi pension nahi",
+   "tool": "Free Retirement Planner",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

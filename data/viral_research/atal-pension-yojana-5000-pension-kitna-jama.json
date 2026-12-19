@@ -1,0 +1,48 @@
+{
+ "queries": [
+  "vidIQ skipped: 16 credits, evening rule (16-5 < 5 x 15 days to 3 Jan reset)",
+  "WebSearch: atal pension yojana 5000 pension reel hindi viral",
+  "WebSearch: atal pension yojana shorts 5000 pension monthly views",
+  "WebSearch: atal pension yojana viral finance shorts india age wise contribution",
+  "WebSearch: atal pension yojana youtube shorts views 210 rupees 5000 pension"
+ ],
+ "top": [
+  {
+   "url": "https://www.businesstoday.in/personal-finance/retirement-planning/story/rs210-at-18-rs1454-at-40-the-cost-of-delaying-your-retirement-planning-under-atal-pension-yojana-569714-2026-11-27",
+   "views": "not shown",
+   "hook": "Rs210 at 18, Rs1,454 at 40: the cost of delaying",
+   "format": "umar ke hisaab se (age chart)",
+   "thumb_layout": "list / number-first"
+  },
+  {
+   "url": "https://www.dnaindia.com/hindi/business/utility/photo-gallery-atal-pension-yojana-apy-how-to-get-5000-pension-after-retirement-4250604",
+   "views": "not shown",
+   "hook": "Din ka ₹7 banega budhape ki dhaal, ₹5,000 pakki pension",
+   "format": "sirf X rupaye se",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oddq_KWyOcE",
+   "views": "not readable (fetch blocked)",
+   "hook": "Kewal itne nivesh se har mahine 5000 rupaye",
+   "format": "question + number",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.1M (201x median, from this morning's vidIQ search)",
+   "hook": "Retire with 5 crore",
+   "format": "umar ke hisaab se",
+   "thumb_layout": "big number"
+  },
+  {
+   "url": "https://www.aajtak.in/business/utility/story/atal-pension-yojana-surpasses-10-crore-mark-records-female-participation-tuta-dskc-2725101-2026-12-18",
+   "views": "news",
+   "hook": "10 crore log jude, 5000 rupaye mahine pension ki guarantee",
+   "format": "news hook",
+   "thumb_layout": "news"
+  }
+ ],
+ "chosen_pattern": "Umar ke hisaab se: 18 / 30 / 40 age rows with monthly amount (list layout), twist = ₹5,000 fixed, worth ₹871 after 30 years; tax payers cannot join",
+ "why": "The age-chart framing (₹210 at 18 vs ₹1,454 at 40) is the angle repeated by the top APY pages and matches the 1.1M-view 'umar ke hisaab se' reel; readers find their row and send it to friends/family of that age. Morning post used 'galti' + big_number, so this run uses a different angle and layout."
+}
