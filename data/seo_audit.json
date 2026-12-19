@@ -223,5 +223,50 @@
   "old_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan. ₹30,000 se ₹1 lakh salary tak table, 8.5% aur 20 saal par.",
   "new_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
   "changes": "Title mein answer number (₹50,000 salary par ₹28.8 lakh). Repo section mein 15 Dec 2026 ka SBI hike aur naya rate (8-9.3%). Description mein rate aur tenure. 2 naye internal links (SBI home loan rate December 2026, 50 lakh home loan EMI). RBI LTV (90/80/75%) aur eligibility numbers Python se verify."
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "aaj-ke-1-lakh-ki-value-20-saal-baad",
+  "old_title": "Inflation Calculator India: Aaj ke ₹1 lakh ki value 20 saal baad?",
+  "new_title": "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180",
+  "old_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. 4% se 8% tak table, FD ka sach aur bachne ke tarike.",
+  "new_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach.",
+  "changes": "Title mein answer number (₹31,180). Mehngai ka data October (6.09%) se November 2026 (6.17%, food 9.04%) par update, repo 6% verify. Description mein naya data. 2 naye internal links (retail inflation November 2026, paisa double kitne saal mein). FAQ update."
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "umar-ke-hisaab-se-asset-allocation",
+  "old_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
+  "new_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
+  "old_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
+  "new_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
+  "changes": "Title aur description pehle se sahi (keyword shuru mein, answer number). Return assumptions aur ₹43.7 lakh ka fark Python se dobara verify. 2 naye internal links (retirement ke baad 1 lakh mahina corpus, 40 ki umar mein retirement planning) aur ek nayi galti point."
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "aapka-risk-profile-kya-hai",
+  "old_title": "Risk Profile Test: kitna risk le sakte hain? ₹18 lakh ka sabak",
+  "new_title": "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak",
+  "old_description": "Risk profile test 2 minute mein: 5 sawaal, aapka score aur sahi equity %. Galat risk profile se ₹18 lakh kam bana, poora hisaab dekhiye.",
+  "new_description": "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye.",
+  "changes": "Title mein \"5 sawaal\" aur sahi equity % (search intent), description 150 characters. Riskometer wali line ko verify hone wale SEBI niyam (monthly review) se badla. Naya internal link (retirement ke baad 1 lakh mahina), FAQ mein current mehngai 6.17%. ₹45.2 lakh vs ₹63.1 lakh Python se verify."
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "apni-net-worth-kaise-nikalein",
+  "old_title": "Net Worth Calculator: Umar ke hisaab se kitni net worth chahiye?",
+  "new_title": "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh",
+  "old_description": "Net worth calculator formula: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gina to galti, asli number nikaalein.",
+  "new_description": "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein.",
+  "changes": "Title mein answer number (35 saal, ₹12 lakh income par ₹42 lakh). Description 147 characters. 2 naye internal links (40 ki umar mein retirement planning, ghar khareedein ya kiraya). Vikas ke saare numbers Python se verify."
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "10000-sip-se-1-crore-kitne-saal-mein",
+  "old_title": "1 Crore kitne saal mein? ₹10,000 SIP ka seedha hisaab",
+  "new_title": "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina",
+  "old_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
+  "new_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
+  "changes": "Title mein answer number (20 saal 1 mahina). LTCG 12.5% aur ₹1.25 lakh chhoot Budget 2026 ke baad bhi current, ye line jodi; tax ₹9.46 lakh Python se verify. 2 naye internal links (10000 SIP 10 saal, paisa double kitne saal mein)."
  }
 ]

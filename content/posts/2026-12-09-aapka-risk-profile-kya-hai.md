@@ -1,10 +1,12 @@
 ---
-title: "Risk Profile Test: kitna risk le sakte hain? ₹18 lakh ka sabak"
-description: "Risk profile test 2 minute mein: 5 sawaal, aapka score aur sahi equity %. Galat risk profile se ₹18 lakh kam bana, poora hisaab dekhiye."
+title: "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak"
+description: "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye."
 date: 2026-12-09
 slug: aapka-risk-profile-kya-hai
 tool_name: Free Risk Profile Test
 tool_url: https://retirementplankaro.com/risk-profile-test/
+updated: 2026-12-19
+audited: 2026-12-19
 linkedin_text: "Do dost. Dono ₹10,000 har mahine, 20 saal tak.\n\nRahul ne 80% equity li, kyunki sabne kaha tha zyada risk, zyada return. Amit ne 50% equity li.\n\n10ve saal market 35% gira. Rahul ka ₹18 lakh ka portfolio ₹14.2 lakh reh gaya. Neend udd gayi, usne saari equity bech di aur baaki saal FD jaisi jagah mein daalta raha.\n\nAmit tika raha.\n\n20 saal baad: Amit ke paas lagbhag ₹63.1 lakh. Rahul ke paas lagbhag ₹45.2 lakh. Zyada risk lene wala ₹18 lakh peeche.\n\nIs kahani ka sabak ye nahi ki equity buri hai. Sabak ye hai ki portfolio utna hi risky ho jitna aap girawat mein jhel sako. Isi ko risk profile kehte hain.\n\nKhud se ek sawaal poochiye: ₹10 lakh ka portfolio ek saal mein ₹7.2 lakh ho jaaye, to aap kya karenge? Ruk jaayenge, ya bech denge?\n\nIska imaandaar jawab hi aapka sahi equity % tay karta hai. Ye numbers andaaza hain, guarantee nahi.\n\nAap girawat mein kya karte ho: SIP chalu rakhte ho ya rok dete ho?"
 ---
 
@@ -62,13 +64,13 @@ Twist ye hai: agar Rahul bhi tika rehta, to wo ₹70.2 lakh tak pahunchta, sabse
 
 ## Risk profile umar ke saath kaise badalta hai?
 
-Umar badhne par capacity kam hoti hai, kyunki girawat se ubharne ke saal kam bachte hain. Isliye har 5 saal par, ya shaadi, bachche, naukri badalne jaise bade badlav par, test dobara kijiye. Umar ke hisaab se equity kitna ho, iska poora table hamari post [Asset Allocation by Age](/umar-ke-hisaab-se-asset-allocation/) mein hai. Aur agar aap abhi FD aur SIP ke beech atke hain, to [FD vs SIP](/fd-vs-sip-kya-chunein/) padhiye.
+Umar badhne par capacity kam hoti hai, kyunki girawat se ubharne ke saal kam bachte hain. Isliye har 5 saal par, ya shaadi, bachche, naukri badalne jaise bade badlav par, test dobara kijiye. Umar ke hisaab se equity kitna ho, iska poora table hamari post [Asset Allocation by Age](/umar-ke-hisaab-se-asset-allocation/) mein hai. Aur agar aap abhi FD aur SIP ke beech atke hain, to [FD vs SIP](/fd-vs-sip-kya-chunein/) padhiye. Retirement ke kareeb aakar risk kaise ghataayein aur corpus kahan rakhein, ye [retirement ke baad 1 lakh mahina](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) mein hai.
 
 Apne profile ke hisaab se equity, debt aur gold ka exact baantwara [Asset Allocation Planner](https://retirementplankaro.com/asset-allocation-planner/?utm_source=blog&utm_medium=article&utm_campaign=aapka-risk-profile-kya-hai) mein nikaal sakte hain.
 
 ## Ek baat riskometer ki
 
-Mutual fund ka riskometer (6 level, low se very high) **fund** ka risk batata hai, **aapka** nahi. November 2026 mein kai fund houses ne kuch schemes ke riskometer level badle bhi. Isliye pehle apna risk profile jaaniye, phir wahi fund dekhiye jiska level aapke profile se mel khaata ho.
+Mutual fund ka riskometer (6 level, low se very high) **fund** ka risk batata hai, **aapka** nahi. SEBI ke niyam se fund houses har mahine riskometer dobara check karte hain, isliye kisi scheme ka level badal bhi sakta hai. Isliye pehle apna risk profile jaaniye, phir wahi fund dekhiye jiska level aapke profile se mel khaata ho.
 
 ## Aaj kya karein
 
@@ -97,4 +99,4 @@ Nahi. Riskometer fund ka risk level batata hai. Aapka risk profile aapke baare m
 
 ### Conservative investor ko bilkul equity nahi leni chahiye?
 
-Zaroori nahi. Lambe goal ke liye 20-30% equity bhi mehngai se aage rehne mein madad karti hai. Hamari misaal mein 20% equity par bhi ₹10,000 ki SIP 20 saal mein ₹57.3 lakh tak pahunchi.
+Zaroori nahi. Lambe goal ke liye 20-30% equity bhi mehngai se aage rehne mein madad karti hai, khaaskar jab November 2026 mein retail inflation 6.17% rahi. Hamari misaal mein 20% equity par bhi ₹10,000 ki SIP 20 saal mein ₹57.3 lakh tak pahunchi.

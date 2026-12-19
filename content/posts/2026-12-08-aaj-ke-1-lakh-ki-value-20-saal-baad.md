@@ -1,10 +1,12 @@
 ---
-title: "Inflation Calculator India: Aaj ke ₹1 lakh ki value 20 saal baad?"
-description: "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. 4% se 8% tak table, FD ka sach aur bachne ke tarike."
+title: "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180"
+description: "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach."
 date: 2026-12-08
 slug: aaj-ke-1-lakh-ki-value-20-saal-baad
 tool_name: Free Inflation Calculator
 tool_url: https://retirementplankaro.com/inflation-calculator/
+updated: 2026-12-19
+audited: 2026-12-19
 linkedin_text: "Aaj ke ₹1 lakh ki value 20 saal baad kitni hogi?\n\nJawab: sirf ₹31,180. Agar mehngai 6% saal chalti rahe.\n\nYaani note wahi ₹1 lakh ka rahega, par usse aaj ki keemat ka sirf ₹31,180 ka saaman aayega. 12 saal mein hi aadhi taakat khatam.\n\nAb twist. Papa ne ₹1 lakh FD mein 7% par daala, 20 saal ke liye. 30% tax slab mein haath mein lagbhag 4.9% bachta hai. 20 saal baad account mein ₹2.6 lakh dikhte hain. Khushi hoti hai.\n\nPar aaj ki keemat mein ye ₹2.6 lakh sirf ₹81,000 jitne hain. Paisa badha, taakat ghati.\n\nAur ye door ki baat nahi. October 2026 mein retail inflation 6.09% rahi aur RBI ne December mein repo rate 6% kar diya.\n\nTakeaway: kisi bhi lambe goal ke liye 'kitna chahiye' aaj ke rupaye mein nahi, mehngai jod kar nikaalo, aur dekho aapka paisa mehngai se tez badh raha hai ya nahi.\n\nAapka paisa abhi kahan pada hai: savings account, FD, ya kahin aur?"
 ---
 
@@ -18,7 +20,7 @@ Mehngai (inflation) ka matlab hai har saal cheezon ka daam badhna. 6% mehngai ma
 
 Isi ko ulta padhiye: agar daam 6% badhe aur aapka paisa wahin pada raha, to aapke paise ki **khareedne ki taakat** (purchasing power) ghat gayi. Ye har saal compound hota hai, isliye nuksaan dheere nahi, tez badhta hai.
 
-- 6% mehngai par paise ki value lagbhag **12 saal mein aadhi** ho jaati hai (72 ÷ 6 = 12).
+- 6% mehngai par paise ki value lagbhag **12 saal mein aadhi** ho jaati hai (72 ÷ 6 = 12). Yahi 72 ka rule paisa double hone par bhi lagta hai, poora hisaab [paisa double kitne saal mein hoga](/paisa-double-kitne-saal-mein-hoga/) mein hai.
 - 12 saal baad aaj ke ₹1 lakh ki value: lagbhag **₹49,700**.
 - 20 saal baad: **₹31,180**. 30 saal baad: sirf **₹17,411**.
 
@@ -40,7 +42,7 @@ Sirf 1-2% ka fark 20-30 saal mein bahut bada ho jaata hai. 4% par 20 saal baad �
 
 ## Abhi mehngai kitni chal rahi hai?
 
-Ye sirf theory nahi hai. Sarkari data ke mutabik **October 2026 mein retail (CPI) inflation 6.09%** rahi, jo RBI ki 6% ki upper limit se upar hai. Isi wajah se RBI ne **4 December 2026** ki policy mein repo rate **0.5% badha kar 6%** kar diya.
+Ye sirf theory nahi hai. Sarkari data (MoSPI, 14 December 2026) ke mutabik **November 2026 mein retail (CPI) inflation 6.17%** rahi, October ke 6.09% se bhi zyada. Khane ki mehngai **9.04%** tak pahunch gayi. Ye lagataar doosra mahina hai jab mehngai RBI ki 6% ki upper limit se upar rahi. Isi wajah se RBI ne **4 December 2026** ki policy mein repo rate **0.5% badha kar 6%** kar diya. Aapke ghar ke kharche par iska seedha asar [retail inflation November 2026](/retail-inflation-november-2026/) wale post mein hai.
 
 RBI ka apna andaaza hai ki 2026-27 mein CPI inflation lagbhag **5.3%** rahegi, aur October-December quarter mein lagbhag **6.3%**. RBI ka lambe samay ka target 4% hai (2% se 6% ki range ke andar).
 
@@ -82,7 +84,7 @@ Isliye bachche ki padhaai ka goal aaj ke daam par mat banaiye. Pehle future cost
 
 ### India mein inflation kitni maan kar chalein?
 
-Lambe plan (10 saal se zyada) ke liye 6% ek theek andaaza hai. October 2026 mein retail inflation 6.09% rahi aur RBI ka 2026-27 ka andaaza 5.3% hai. Education aur medical goal ke liye 8-10% maaniye.
+Lambe plan (10 saal se zyada) ke liye 6% ek theek andaaza hai. November 2026 mein retail inflation 6.17% rahi (October mein 6.09%) aur RBI ka 2026-27 ka andaaza 5.3% hai. Education aur medical goal ke liye 8-10% maaniye.
 
 ### Inflation se paisa kaise bachayein?
 

@@ -5,6 +5,8 @@ date: 2026-12-08
 slug: umar-ke-hisaab-se-asset-allocation
 tool_name: Free Asset Allocation Planner
 tool_url: https://retirementplankaro.com/asset-allocation-planner/
+updated: 2026-12-19
+audited: 2026-12-19
 linkedin_text: "35 saal, ₹15,000 har mahine, 25 saal tak. Sab FD mein daala to 60 par lagbhag ₹1.17 crore. Umar ke hisaab se equity, debt aur gold mein baanta to lagbhag ₹1.61 crore.\n\nFark: ₹43.7 lakh. Same salary, same bachat, sirf baantne ka tarika alag.\n\nSabse simple rule hai 100 minus umar. 25 saal par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Baaki debt, aur 5-10% gold.\n\nPar twist ulta bhi hai. 58 saal ki umar mein ₹50 lakh ka corpus 80% equity mein ho aur market 30% gire, to ₹12 lakh ek jhatke mein kam. 45% equity par yahi nuksaan ₹6.75 lakh hota.\n\nYaani jawani mein zyada FD bhi galti hai, aur retirement ke paas zyada equity bhi.\n\nTakeaway: saal mein ek baar apna mix check karo aur umar ke hisaab se thoda-thoda equity kam karte jao. Return ka andaaza hai, guarantee nahi.\n\nAapka abhi ka mix kya hai: zyada FD, zyada equity, ya balanced?"
 ---
 
@@ -59,7 +61,7 @@ Ab ulti kahaani. Sunita 58 saal ki hain, ₹50 lakh ka corpus hai, aur pichhle s
 - 80% equity par nuksaan: **₹12 lakh**.
 - 45% equity (100 minus 55 wala mix) par nuksaan: **₹6.75 lakh**.
 
-Retirement ke din ye paisa chahiye, aur market ke wapas aane ka intezaar karne ka samay nahi hai. Isliye har saal equity thoda-thoda kam karna (glide path) zaroori hai. Retirement ke liye kitna corpus chahiye, ye [yahan](/retirement-ke-liye-kitna-corpus-chahiye/) nikaal sakte hain, aur umar ke hisaab se poori retirement planning ki guide main site par [Retirement articles](https://www.retirementplankaro.com/articles/retirement/) mein hai.
+Retirement ke din ye paisa chahiye, aur market ke wapas aane ka intezaar karne ka samay nahi hai. Isliye har saal equity thoda-thoda kam karna (glide path) zaroori hai. Retirement ke liye kitna corpus chahiye, ye [yahan](/retirement-ke-liye-kitna-corpus-chahiye/) nikaal sakte hain (₹1 lakh mahine ke kharche ka hisaab [retirement ke baad 1 lakh mahina](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) mein hai), aur umar ke hisaab se poori retirement planning ki guide main site par [Retirement articles](https://www.retirementplankaro.com/articles/retirement/) mein hai.
 
 ## Rebalancing: saal mein ek baar 10 minute
 
@@ -81,6 +83,7 @@ Aasaan tarika:
 - **PF ko bhoolna:** bahut log PF ko ginte hi nahi, aur sochte hain ki unka sab equity mein hai. Asal mein unka debt pehle se kaafi hota hai.
 - **Ghar ko allocation mein ginna:** jis ghar mein rehte hain wo bechne ke liye nahi hai, use is hisaab se bahar rakhein.
 - **Emergency fund ko investment samajhna:** 6 mahine ka kharcha alag rakhein, uske baad ka paisa hi baantein.
+- **Der se shuru karke sab equity mein daal dena:** 40 ki umar mein zero saving ho to bhi 100% equity jawab nahi. Us umar ka sahi plan [40 ki umar mein retirement planning](/40-ki-umar-mein-retirement-planning-zero-saving/) mein dekhiye.
 - **Sirf pichhle saal ka return dekh kar mix badalna:** isi se log upar khareedte aur neeche bechte hain.
 
 ## FAQ

@@ -1,10 +1,12 @@
 ---
-title: "Net Worth Calculator: Umar ke hisaab se kitni net worth chahiye?"
-description: "Net worth calculator formula: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gina to galti, asli number nikaalein."
+title: "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh"
+description: "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein."
 date: 2026-12-09
 slug: apni-net-worth-kaise-nikalein
 tool_name: Free Net Worth Tracker
 tool_url: https://retirementplankaro.com/net-worth-tracker/
+updated: 2026-12-19
+audited: 2026-12-19
 linkedin_text: "35 saal, ₹1 lakh mahina salary. Vikas ne apni net worth nikaali: ₹50.5 lakh. Khush ho gaya, kyunki umar ke hisaab se target ₹42 lakh tha.\n\nPar usne ₹80 lakh ka flat poora gin liya tha, jismein wo khud rehta hai. Aur ₹6 lakh ki car bhi, jo har saal sasti hoti hai.\n\nFlat aur uska home loan alag rakho, car ko zero gino. Bachta hai sirf PF, mutual fund, FD, bank aur gold, minus car loan aur credit card. Asli net worth: ₹19.5 lakh.\n\nTarget ka aadha bhi nahi. ₹22.5 lakh peeche.\n\nSimple rule: umar x saalana income / 10. Retirement mein ghar bechkar kharcha nahi chalta, isliye wo number alag likho.\n\nAgar Vikas ab har mahine ₹25,000 jode aur 9% saalana maan lein (guarantee nahi), to 40 ki umar tak lagbhag ₹49.4 lakh, target ₹48 lakh ke upar.\n\nAapne apni net worth mein ghar gina tha ya nahi?"
 ---
 
@@ -87,6 +89,8 @@ Teen kaam jo farak laate hain:
 - **Mehnge loan pehle khatam karo.** Credit card aur personal loan net worth ko sabse tez khaate hain.
 - **Salary badhe to SIP bhi badhao.** Kharcha utna mat badhao jitni salary.
 - **Equity, debt, gold ka mix umar ke hisaab se rakho.** Iska poora hisaab [umar ke hisaab se asset allocation](/umar-ke-hisaab-se-asset-allocation/) wale post mein hai.
+
+40 ke baad bhi net worth lagbhag zero hai, to bhi der nahi hui. Step by step plan [40 ki umar mein retirement planning](/40-ki-umar-mein-retirement-planning-zero-saving/) mein hai. Aur ghar khareedna net worth ke liye sahi hai ya kiraya, ye [ghar khareedein ya kiraye par rahein](/ghar-khareedein-ya-kiraye-par-rahein-80-lakh/) mein dekhiye.
 
 Mehngai ko mat bhoolo: aaj ke ₹20 lakh 20 saal baad kitne reh jaate hain, ye [aaj ke ₹1 lakh ki value 20 saal baad](/aaj-ke-1-lakh-ki-value-20-saal-baad/) mein dekhiye. Retirement ke liye kitna corpus chahiye, ye [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=apni-net-worth-kaise-nikalein) batayega.
 

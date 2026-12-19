@@ -1,10 +1,12 @@
 ---
-title: "1 Crore kitne saal mein? ₹10,000 SIP ka seedha hisaab"
+title: "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina"
 description: "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye."
 date: 2026-12-10
 slug: 10000-sip-se-1-crore-kitne-saal-mein
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
+updated: 2026-12-19
+audited: 2026-12-19
 linkedin_text: "₹10,000 ki SIP. 1 crore kitne saal mein?\n\nSeedha jawab: 12% saalana return maan kar lagbhag 20 saal 1 mahina. Aapka apna paisa sirf ₹24.1 lakh lagta hai, baaki compounding banati hai.\n\nPar asli baat ye hai. 15 saal baad portfolio sirf ₹50.5 lakh hota hai. Aakhri 5 saal mein lagbhag ₹49 lakh judte hain. Yaani aadha crore sirf aakhri 5 saal mein banta hai. Isiliye log jo 10-12 saal mein SIP rok dete hain, wo asli kamaai se theek pehle bahar nikal jaate hain.\n\nDusri baat: agar wahi SIP har saal 10% badha di jaaye (pehle saal sirf ₹1,000 extra), to 1 crore 15 saal 10 mahine mein ho jaata hai. Lagbhag 4 saal pehle.\n\nTakeaway simple hai: SIP shuru karna aadha kaam hai. Use rokna nahi, aur har salary hike ke saath thoda badhana, ye baaki aadha.\n\nAur ek imaandaar baat: 20 saal baad ka 1 crore, 6% mehangai maan kar, aaj ke lagbhag ₹31 lakh jitna hoga. Isliye 1 crore pehla padaav hai, aakhri nahi.\n\nYe numbers andaaza hain, market return guaranteed nahi hota.\n\nAapki SIP kitne saal se chal rahi hai?"
 ---
 
@@ -30,7 +32,7 @@ Ye hissa sabse zaroori hai. ₹10,000 SIP, 12% return par saal-dar-saal dekhiye:
 - **15 saal baad:** ₹50.5 lakh (aapne daale ₹18 lakh)
 - **20 saal baad:** ₹99.9 lakh (aapne daale ₹24 lakh)
 
-15 se 20 saal ke beech, sirf 5 saal mein, lagbhag **₹49 lakh** jud jaate hain. Pehle 15 saal mein jitna bana, lagbhag utna hi aakhri 5 saal mein. Isko compounding kehte hain: paisa jitna bada hota hai, utni tezi se badhta hai.
+15 se 20 saal ke beech, sirf 5 saal mein, lagbhag **₹49 lakh** jud jaate hain. Pehle 15 saal mein jitna bana, lagbhag utna hi aakhri 5 saal mein. Isko compounding kehte hain: paisa jitna bada hota hai, utni tezi se badhta hai. 12% par paisa lagbhag har 6 saal mein double hota hai ([paisa double kitne saal mein hoga](/paisa-double-kitne-saal-mein-hoga/)).
 
 Galti yahan hoti hai. Bahut log 8-10 saal SIP karte hain, portfolio ₹15-20 lakh dikhta hai, lagta hai "itna hi bana?", aur ghar, gaadi ya kisi aur kharche ke liye SIP rok dete hain. Wo asli kamaai se theek pehle bahar nikal jaate hain. Agar aap 1 crore ka goal rakhte hain, to sabse bada kaam hai **SIP ko 20 saal tak bina roke chalana**.
 
@@ -42,7 +44,7 @@ Step up SIP ka matlab hai har saal SIP thodi badhana, jaise salary badhti hai. �
 - **10% step up:** 15 saal 10 mahine (pehle saal sirf ₹1,000 extra)
 - **15% step up:** 14 saal 2 mahine
 
-10% step up mein aapka total paisa zyada lagta hai (lagbhag ₹42.3 lakh), par goal 4 saal pehle poora ho jaata hai. Agar aap wahi step up 20 saal tak chalaate rahein, to lagbhag ₹1.99 crore ban sakta hai. Iska poora hisaab hamare [step up SIP wale article](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+10% step up mein aapka total paisa zyada lagta hai (lagbhag ₹42.3 lakh), par goal 4 saal pehle poora ho jaata hai. Agar aap wahi step up 20 saal tak chalaate rahein, to lagbhag ₹1.99 crore ban sakta hai. Iska poora hisaab hamare [step up SIP wale article](/step-up-sip-se-kitna-zyada-banega/) mein hai. Pehle 10 saal mein kya hota hai, ye [₹10,000 SIP 10 saal mein kitna banega](/10000-sip-10-saal-mein-kitna-banega/) mein dekhiye.
 
 ## Kitni SIP par kitne saal: poori table
 
@@ -65,7 +67,7 @@ Apne amount, return aur step up ke saath khud check karna ho to hamara [Free SIP
 
 Ek imaandaar baat. 20 saal baad ka 1 crore aaj ke 1 crore jaisa nahi hoga. 6% mehangai maan kar, 20 saal baad ke 1 crore ki keemat aaj ke hisaab se lagbhag ₹31 lakh jitni hogi. Iska matlab ye nahi ki goal bekaar hai. Matlab ye hai ki 1 crore pehla padaav hai, aakhri nahi. Mehangai ka asar apne numbers par dekhna ho to [Inflation Calculator](https://retirementplankaro.com/inflation-calculator/?utm_source=blog&utm_medium=article&utm_campaign=10000-sip-se-1-crore-kitne-saal-mein) use kariye.
 
-Tax bhi yaad rakhiye. Equity mutual fund par 12 mahine se zyada rakhne ke baad **12.5% LTCG tax** lagta hai, har financial year mein ₹1.25 lakh tak ke gain par tax nahi. Agar ₹10,000 SIP ka poora ₹1.01 crore ek hi saal mein nikaalein, to mote taur par ₹9.5 lakh tak tax ban sakta hai. Isiliye bada corpus kai saalon mein dheere-dheere nikaalna behtar rehta hai.
+Tax bhi yaad rakhiye. Equity mutual fund par 12 mahine se zyada rakhne ke baad **12.5% LTCG tax** lagta hai, har financial year mein ₹1.25 lakh tak ke gain par tax nahi. Budget 2026 mein ye niyam nahi badle, FY 2026-27 mein bhi yahi lagu hain. Agar ₹10,000 SIP ka poora ₹1.01 crore ek hi saal mein nikaalein, to mote taur par ₹9.5 lakh tak tax ban sakta hai (₹76 lakh gain mein se ₹1.25 lakh chhod kar 12.5%, cess alag). Isiliye bada corpus kai saalon mein dheere-dheere nikaalna behtar rehta hai.
 
 ## 3 aasaan kadam
 
