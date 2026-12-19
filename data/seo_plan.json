@@ -493,6 +493,20 @@
     "1000 SIP se 1 crore kitne saal mein banega?",
     "1000 rupaye mahine ki SIP 10 saal mein kitna banega?"
    ]
+  },
+  {
+   "keyword": "SCSS 30 lakh interest per month",
+   "slug": "scss-30-lakh-interest-per-month",
+   "title": "SCSS 30 lakh interest per month: ₹20,500, par har mahine nahi",
+   "tool": "/fd-calculator/",
+   "tool_name": "Free FD Calculator",
+   "faq": [
+    "SCSS mein 30 lakh par har mahine kitna interest milega?",
+    "SCSS mein 15 lakh par kitna interest milega?",
+    "Kya SCSS ka interest monthly le sakte hain?",
+    "SCSS interest par TDS kab katta hai?"
+   ],
+   "added": "2026-12-19"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

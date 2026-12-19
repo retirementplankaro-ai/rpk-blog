@@ -1,0 +1,109 @@
+{
+ "angle": "Galti jo 90% log karte hain: SCSS ko monthly aur tax-free samajhna (₹30 lakh se ₹20,500)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Retired ho ya hone wale?",
+   "title": "₹30 lakh SCSS mein, mahine ka kitna?",
+   "highlight": "mahine ka kitna?",
+   "number": "₹20,500",
+   "number_label": "har mahine ke barabar, 8.2% par"
+  },
+  {
+   "type": "stat",
+   "label": "₹30 lakh x 8.2% saalana",
+   "value": "₹2.46 lakh",
+   "caption": "Saal ka interest. 5 saal mein ₹12.3 lakh.\nPar ye aata kaise hai? Yahin galti hoti hai..."
+  },
+  {
+   "type": "list",
+   "title": "Galti 1: monthly samajhna",
+   "items": [
+    "Paisa har 3 mahine aata hai",
+    "₹61,500: 1 Jan, 1 Apr, 1 Jul, 1 Oct",
+    "₹20,500 sirf average hai",
+    "Doosri galti aur mehngi hai..."
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Galti 2: tax-free samajhna",
+   "left": {
+    "name": "Form 15H diya",
+    "value": "₹0 TDS",
+    "points": [
+     "Tax zero ho to"
+    ]
+   },
+   "right": {
+    "name": "15H bhool gaye",
+    "value": "₹24,600",
+    "points": [
+     "10% TDS kat gaya"
+    ]
+   },
+   "winner": "left",
+   "note": "₹2.46 lakh interest par, tax zero wale case mein"
+  },
+  {
+   "type": "bars",
+   "title": "Galti 3: ₹20,500 ki asli value",
+   "unit": "₹",
+   "items": [
+    [
+     "Aaj",
+     20500
+    ],
+    [
+     "5 saal baad",
+     15319
+    ],
+    [
+     "10 saal baad",
+     11447
+    ]
+   ],
+   "caption": "6% mehangai maan kar. To kya karein?"
+  },
+  {
+   "type": "bars",
+   "title": "Kitna daaloge, kitna milega",
+   "unit": "₹",
+   "items": [
+    [
+     "₹10 lakh",
+     6833
+    ],
+    [
+     "₹15 lakh",
+     10250
+    ],
+    [
+     "₹30 lakh",
+     20500
+    ],
+    [
+     "₹60 lakh (pati+patni)",
+     41000
+    ]
+   ],
+   "caption": "Mahine ke barabar, 8.2% par"
+  },
+  {
+   "type": "list",
+   "title": "Sahi tarika",
+   "items": [
+    "Quarterly paisa alag account mein",
+    "Har mahine ₹20,500 auto-transfer",
+    "April mein Form 15H",
+    "Baaki corpus mehangai se aage"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post apne mummy-papa ko bhejo jo SCSS kholne wale hain",
+   "tool": "Free FD Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

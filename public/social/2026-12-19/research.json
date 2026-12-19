@@ -1,0 +1,53 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: senior citizen savings scheme monthly income retirement interest per month (India, en/hi, since 2026-06-19, sort outlier_score)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DghzlKfxvxB",
+   "views": "1.3M (464x median)",
+   "hook": "₹1.8 crore FD at 7% = ₹1.05 lakh a month",
+   "format": "shock number: lumpsum se monthly income",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df1yJDKNZlv",
+   "views": "468.9K (446x median)",
+   "hook": "₹10 lakh, ₹6,000 every month, value ₹44 lakh",
+   "format": "shock number + table",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdmcNPQB6vU",
+   "views": "361.5K (239x median)",
+   "hook": "₹1 Cr investment, ₹90,000 monthly income",
+   "format": "shock number: corpus se monthly income",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DeBEQEmItvF",
+   "views": "216.5K (153x median)",
+   "hook": "15 lakh se 9250 every month (POMIS)",
+   "format": "shock number, safe scheme explainer",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.1M (201x median)",
+   "hook": "Retire with 5 crore",
+   "format": "umar ke hisaab se",
+   "thumb_layout": "big number"
+  }
+ ],
+ "chosen_pattern": "X lakh se Y har mahine (number-first, big_number), with the galti twist: payout quarterly hai, monthly nahi",
+ "why": "4 of top 5 retirement-income outliers open on 'lumpsum se monthly income' number; our twist (har mahine nahi aata, tax lagta hai) makes it shareable to parents.",
+ "cover_check": {
+  "who": "Retired ho ya hone wale (tag) - retirees aur unke bachche",
+  "rupees": "₹30 lakh se ₹20,500 mahine ke barabar",
+  "numbers_labelled": "yes: ₹30 lakh = SCSS deposit, ₹20,500 = har mahine ke barabar 8.2% par",
+  "phone_grid": "yes, giant yellow number on black, 3 short lines",
+  "colour": "jet_black, not in last 7 posts (thumbs.py auto)",
+  "video_mid_frame": "checked, readable",
+  "result": "pass"
+ }
+}
