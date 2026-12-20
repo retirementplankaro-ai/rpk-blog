@@ -1,0 +1,52 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: HRA exemption kaise calculate kare, rent receipt tax saving salaried, house rent allowance (India, en/hi, since 2026-06-20, sort outlier_score, 8 results)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DgsDYMEvUVU",
+   "views": "1.4M (838x median)",
+   "hook": "10% HIKE AND IN-HAND",
+   "format": "salary scenario + tax table, comment keyword CTA",
+   "thumb_layout": "number-first with table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dex76HOyEJZ",
+   "views": "737.4K (458x median)",
+   "hook": "Your CTC is 12 Lakh rupees, actual in-hand?",
+   "format": "specific salary, before vs after (CTC vs in-hand)",
+   "thumb_layout": "versus / number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdrEOYUPXSi",
+   "views": "4.2M (1317x median)",
+   "hook": "People think ₹2 lakh a month means you've made it",
+   "format": "myth vs sach, budget breakdown list",
+   "thumb_layout": "text question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfFJ7qDuDmV",
+   "views": "618.6K (241x median)",
+   "hook": "Salary Breakdown",
+   "format": "salary breakdown list",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De1q-r0Bx_5",
+   "views": "217.6K (282x median)",
+   "hook": "Salary Breakdown",
+   "format": "salary breakdown list",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Specific salary scenario, same salary two outcomes (versus): ₹25,000 kiraya, HRA claim nahi = ₹0 vs claim kiya = ₹74,880 saal bachat",
+ "why": "Top salary outliers (10% hike in-hand 1.4M, 12 LPA in-hand 737K) open on one exact salary number and show the hidden rupee difference; no direct HRA reel broke out, so we take the salary-scenario versus pattern. Angle 'Do log, ek salary' was not used in the last 2 posts (Galti, Umar ke hisaab se); versus layout not used in last 2 (big_number, list).",
+ "cover_check": {
+  "who": "Kiraye par rehne wale salaried (red tag 'Kiraye par rehte ho?')",
+  "rupees": "₹0 vs ₹74,880 saal ka tax bachat",
+  "numbers_labelled": "Yes: ₹25,000 kiraya, 'saal ka tax bachat', 'Claim nahi kiya' / 'HRA claim kiya'",
+  "phone_grid_readable": "Yes, after fixing VS badge overlap on ₹74,880 (value now fits clear of badge)",
+  "colour_new": "sunset_orange, not in last 7 (maroon_gold, navy_cyan, royal_blue, emerald, crimson, royal_purple, jet_black)",
+  "video": "22 s, opens on cover, middle frame checked (₹2.4 lakh slide)"
+ }
+}

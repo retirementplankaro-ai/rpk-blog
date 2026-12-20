@@ -1,0 +1,13 @@
+{
+ "angle": "Do log, ek salary: Rahul aur Amit, dono ₹25,000 kiraya, ek ne HRA claim kiya (₹74,880 saal ka fark)",
+ "slides": [
+  {"type":"hook","kicker":"Kiraye par rehte ho?","title":"₹25,000 kiraya, saal ka tax bachat?","highlight":"tax bachat?","number":"₹74,880","number_label":"HRA claim karne par, 30% slab"},
+  {"type":"compare","title":"Do log, ek jaisi salary","left":{"name":"Rahul","value":"₹74,880","points":["HRA claim kiya","Old regime"]},"right":{"name":"Amit","value":"₹0","points":["Receipt hi nahi di"]},"winner":"left","note":"Basic ₹40,000, HRA ₹20,000, kiraya ₹25,000. Fark kahan se aaya?"},
+  {"type":"list","title":"HRA ke 3 hisaab, sabse chhota tax-free","items":["Mila hua HRA: ₹20,000","Kiraya minus 10% basic: ₹21,000","Basic ka 50%: ₹20,000","Rahul ka exempt: ₹20,000 mahina"]},
+  {"type":"stat","label":"₹20,000 x 12 mahine","value":"₹2.4 lakh","caption":"Saal ka tax-free HRA.\n30% slab par bachat ₹74,880. Par ek twist hai..."},
+  {"type":"bars","title":"Basic badha, exemption ghata","unit":"₹","items":[["Basic ₹40,000",20000],["Basic ₹60,000",19000],["Basic ₹80,000",17000]],"caption":"Mahine ka exempt, ₹25,000 kiraye par. Aur naya rule..."},
+  {"type":"compare","title":"Pune: naya rule, 1 April 2026","left":{"name":"Ab (50%)","value":"₹20,000","points":["Mahina exempt"]},"right":{"name":"Pehle (40%)","value":"₹16,000","points":["Mahina exempt"]},"winner":"left","note":"Bengaluru, Hyderabad, Pune, Ahmedabad ab 50% list mein. Saal ka ₹14,976 extra bachat."},
+  {"type":"list","title":"Claim se pehle check karo","items":["Old regime mein ho? New mein HRA nahi","Kiraya bank se do, receipt rakho","Landlord ka PAN pehle le lo","Mata-pita ko kiraya: unki income mein dikhe"]},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo kiraya deta hai par HRA claim nahi karta","tool":"Free HRA Calculator","url":"retirementplankaro.com"}
+ ]
+}

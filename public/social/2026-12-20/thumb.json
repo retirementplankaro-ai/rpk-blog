@@ -1,0 +1,17 @@
+{
+ "slug": "25000-rent-par-hra-exemption-kitna",
+ "layout": "versus",
+ "theme": "auto",
+ "tag": "Kiraye par rehte ho?",
+ "l1": "₹25,000 kiraya",
+ "l2": "saal ka tax bachat?",
+ "a": [
+  "Claim nahi kiya",
+  "₹0"
+ ],
+ "b": [
+  "HRA claim kiya",
+  "₹74,880"
+ ],
+ "_theme_used": "sunset_orange"
+}

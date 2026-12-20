@@ -141,7 +141,7 @@ def versus_block(a, b, w, s, T):
         d.rounded_rectangle((x0, 0, x0 + bw, bh), int(26 * s), fill=(0, 0, 0, 165), outline=col, width=max(3, int(6 * s)))
         lf = F(fit(lab, bw - 40 * s, 46 * s, "800ExtraBold"), "800ExtraBold")
         d.text((x0 + bw / 2, bh * 0.24), lab, font=lf, fill=col, anchor="mm")
-        vf = F(fit(val, bw - 40 * s, 130 * s))
+        vf = F(fit(val, bw - 110 * s, 130 * s))  # keep clear of the VS badge
         d.text((x0 + bw / 2, bh * 0.63), val, font=vf, fill=col, anchor="mm", stroke_width=max(3, int(6 * s)), stroke_fill=INK)
     vs = sticker("VS", int(56 * s), T["tag"], T["tagf"], 0, int(20 * s), int(4 * s), int(14 * s))
     L.alpha_composite(vs, (int(w / 2 - vs.width / 2 + 4), int(bh / 2 - vs.height / 2)))

@@ -521,6 +521,20 @@
     "APY mein subscriber ki maut ke baad kya milta hai?"
    ],
    "added": "2026-12-19"
+  },
+  {
+   "keyword": "25000 rent par HRA exemption",
+   "slug": "25000-rent-par-hra-exemption-kitna",
+   "title": "25000 rent par HRA exemption: ₹20,000 mahina, ₹74,880 bachat",
+   "tool": "/hra-calculator/",
+   "tool_name": "Free HRA Calculator",
+   "faq": [
+    "25000 rent par HRA exemption kitna milega?",
+    "HRA exemption kaise calculate karein?",
+    "Kya new tax regime mein HRA exemption milta hai?",
+    "Kaun se shehar 50% HRA wali list mein hain?"
+   ],
+   "added": "2026-12-20"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
