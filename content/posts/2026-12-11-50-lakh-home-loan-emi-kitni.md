@@ -1,8 +1,10 @@
 ---
-title: "50 Lakh Home Loan EMI kitni hogi? 20 aur 30 saal ka table"
-description: "50 lakh home loan EMI: 8.5% par 20 saal ₹43,391, 30 saal ₹38,446. Par 30 saal mein ₹34.3 lakh zyada byaaj. Poori table, salary aur bachat ka tarika."
+title: "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446"
+description: "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika."
 date: 2026-12-11
 slug: 50-lakh-home-loan-emi-kitni
+updated: 2026-12-20
+audited: 2026-12-20
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin_text: "₹50 lakh ka home loan. EMI kitni?\n\n8.5% byaaj par 20 saal ki EMI ₹43,391 aati hai. 30 saal lein to ₹38,446. Sirf ₹4,945 ka fark, isliye zyadatar log 30 saal chun lete hain.\n\nPar hisaab dekhiye. 20 saal mein kul byaaj ₹54.1 lakh. 30 saal mein ₹88.4 lakh. Har mahine ₹4,945 bachaane ki keemat: ₹34.3 lakh extra byaaj.\n\nAur ek baat jo kam log jaante hain. 30 saal ke loan mein pehle saal aap ₹4.61 lakh EMI bharte hain, par loan sirf ₹37,798 kam hota hai. Baaki 92% byaaj hai.\n\nRBI ne 4 December 2026 ko repo rate 6% kar diya hai. Floating loan par rate badhega, aur 30 saal ke loan par ye sabse zyada chubhta hai.\n\nAasaan upaay: loan 30 saal ka hi lijiye agar EMI ka bojh kam rakhna hai, par har saal salary badhne par EMI 5% badhaaiye. Loan lagbhag 14 saal 3 mahine mein khatam, aur ₹45.9 lakh byaaj bachta hai.\n\nTakeaway: EMI nahi, kul byaaj dekhiye.\n\nAapne apna home loan kitne saal ka liya hai?"
@@ -14,10 +16,11 @@ Par yahan ek galti hai jo zyadatar log karte hain. 30 saal chun kar EMI sirf **�
 
 ## Abhi home loan rate kitna hai? (December 2026)
 
-RBI ne **4 December 2026** ko repo rate **0.5% badha kar 6%** kar diya. October mein bhi 0.25% ki badhottari hui thi. Zyadatar naye home loan repo rate se jude hote hain (floating rate), isliye bank apne rate badhaenge.
+RBI ne **4 December 2026** ko repo rate **0.5% badha kar 6%** kar diya. October mein bhi 0.25% ki badhottari hui thi. Zyadatar naye home loan repo rate se jude hote hain (floating rate), aur banks ne ye hike aage badha diya hai.
 
-- October 2026 ki rate list mein SBI ka home loan **7.50% se 8.80%** ke beech tha. Ye hike se pehle ka hai.
-- Hike poora pass hua to aage rate lagbhag **8% se 9.3%** ke aas-paas aa sakte hain. Aapka rate CIBIL score, salary aur loan amount par depend karta hai.
+- **15 December 2026** se SBI ka EBLR **8.15% se 8.65%** aur RLLR **7.75% se 8.25%** ho gaya. Bank of Baroda, PNB, Canara Bank aur Union Bank ne bhi repo se juda rate 0.50% badhaya.
+- SBI ke regular home loan ab lagbhag **8.00% se 9.30%** ke beech hain (October mein 7.50% se 8.80% the). Aapka rate CIBIL score, salary aur loan amount par depend karta hai. Poori jaankari: [SBI home loan rate December 2026](/sbi-home-loan-rate-december-2026/).
+- RBI ki 18 December ki minutes ke mutabik rate cut abhi door hai, isliye 8.5% maan kar plan karna samajhdaari hai.
 
 Isliye is article mein **8%, 8.5% aur 9%** teeno ki table di hai. Loan lene se pehle 2-3 bank se apna asli rate zaroor poochiye.
 
@@ -81,7 +84,7 @@ Loan 30 saal ka, 8.5%, EMI ₹38,446. Sirf EMI bharte rahe to byaaj ₹88.4 lakh
 - **EMI har saal 10% badhaayein:** loan 10 saal 10 mahine mein khatam, bachat ₹55.8 lakh.
 - **Har saal ek extra EMI** (bonus se): loan 22 saal 9 mahine mein khatam, bachat ₹25.3 lakh.
 
-Yaani 30 saal ki halki EMI se shuru kijiye, par 30 saal tak mat chalne dijiye. Floating rate home loan par individual borrower se prepayment ki penalty nahi li jaati. Bank ko likh kar bataiye ki extra paisa **tenure kam karne** mein lagaayein.
+Yaani 30 saal ki halki EMI se shuru kijiye, par 30 saal tak mat chalne dijiye. Extra paisa prepay karein ya SIP mein daalein, iska hisaab [home loan prepayment vs SIP](/home-loan-prepayment-vs-sip-50-lakh/) mein hai. Floating rate home loan par individual borrower se prepayment ki penalty nahi li jaati. Bank ko likh kar bataiye ki extra paisa **tenure kam karne** mein lagaayein.
 
 ## Tax ka fayda (sirf old regime mein)
 
@@ -107,4 +110,4 @@ Agar 20 saal ki EMI aaraam se bhar sakte hain to 20 saal, kyunki byaaj ₹34.3 l
 
 ### Repo rate badhne par EMI badhegi ya tenure?
 
-Floating loan par bank aksar pehle tenure badhata hai aur EMI wahi rakhta hai. Tenure umar ki limit se aage jaane lage to EMI badhti hai. Aap bank se khud EMI badhaane ko keh sakte hain, isse byaaj kam lagta hai.
+December 2026 mein SBI samet kai banks ne rate 0.50% badhaye hain. Floating loan par bank aksar pehle tenure badhata hai aur EMI wahi rakhta hai. Tenure umar ki limit se aage jaane lage to EMI badhti hai. Aap bank se khud EMI badhaane ko keh sakte hain, isse byaaj kam lagta hai.

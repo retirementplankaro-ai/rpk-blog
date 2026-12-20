@@ -1,8 +1,10 @@
 ---
-title: "25000 SIP for 15 years: ₹1.26 crore ya ₹2.17 crore?"
+title: "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?"
 description: "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table."
 date: 2026-12-12
 slug: 25000-sip-15-saal-mein-kitna-banega
+updated: 2026-12-20
+audited: 2026-12-20
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin_text: "Do dost. Dono ki SIP ₹25,000 mahina. Dono 15 saal tak chalaate hain.\n\nRahul ka corpus: lagbhag ₹1.26 crore.\nAmit ka corpus: lagbhag ₹2.17 crore.\n\nFark lagbhag ₹91 lakh. Same shuruaat, same fund category, same 12% return maan kar.\n\nTo Amit ne alag kya kiya? Har saal salary hike aane par apni SIP 10% badha di. Pehle saal ₹25,000, doosre saal ₹27,500, teesre saal ₹30,250. Bas itna.\n\nRahul ne 15 saal mein ₹45 lakh daale. Amit ne lagbhag ₹95 lakh. Amit ka paisa zyada laga, ye sach hai. Par ₹2 crore ka number Amit ko lagbhag 14 saal 7 mahine mein mil gaya. Rahul ko wahi ₹2 crore ke liye lagbhag 18 saal 4 mahine chahiye.\n\nTakeaway: SIP ki raqam se zyada zaroori hai ki wo salary ke saath badhti rahe. Har appraisal ke din SIP bhi badhaiye.\n\nYe numbers andaaza hain, market return guaranteed nahi hota.\n\nAapne pichhli baar apni SIP kab badhaayi thi?"
@@ -54,7 +56,7 @@ Matlab step up se ₹2 crore lagbhag 4 saal pehle. Step up ka poora hisaab aur a
 
 ## 5 saal der se shuru karne ki keemat
 
-Agar koi soche "abhi nahi, 5 saal baad shuru karunga", aur fir 10 saal hi SIP kar paaye, to 12% par uske paas lagbhag ₹58 lakh hoga. 15 saal wale ke ₹1.26 crore se lagbhag **₹68 lakh kam**. Aur paisa sirf ₹15 lakh kam daala tha. Pehle 5 saal ki der aakhri 5 saal ki sabse badi kamaai cheen leti hai. Kam amount se crore tak pahunchne ka hisaab [₹10000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) mein bhi dekh sakte hain.
+Agar koi soche "abhi nahi, 5 saal baad shuru karunga", aur fir 10 saal hi SIP kar paaye, to 12% par uske paas lagbhag ₹58 lakh hoga. 15 saal wale ke ₹1.26 crore se lagbhag **₹68 lakh kam**. Aur paisa sirf ₹15 lakh kam daala tha. Pehle 5 saal ki der aakhri 5 saal ki sabse badi kamaai cheen leti hai. Kam amount se crore tak pahunchne ka hisaab [₹10000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) mein bhi dekh sakte hain. Lambe time ka asar [5000 SIP 30 saal mein kitna banega](/5000-sip-30-saal-mein-kitna-banega/) mein saaf dikhta hai.
 
 ## RD se tulna, mehangai aur tax
 
@@ -62,7 +64,7 @@ Agar koi soche "abhi nahi, 5 saal baad shuru karunga", aur fir 10 saal hi SIP ka
 
 **Mehangai ka sach:** 6% mehangai maan kar, 15 saal baad ke ₹1.26 crore ki keemat aaj ke lagbhag **₹52.6 lakh** jitni hogi. Crore bada lagta hai, par goal hamesha aaj ke kharche ko mehangai se badha kar banaaiye.
 
-**Tax:** equity mutual fund mein 1 saal se zyada rakhne par long term gain par 12.5% tax lagta hai (cess alag), aur har financial year ₹1.25 lakh tak ka gain tax free hai. Budget 2026 mein ye niyam nahi badle. Agar 15 saal baad ₹81 lakh ka poora gain ek hi saal mein nikaalein, to tax lagbhag ₹10 lakh (cess ke bina) banta hai. Isliye goal ke paas aakar paisa kuch saalon mein dheere-dheere nikaalna ya debt mein shift karna samajhdaari hai.
+**Tax:** equity mutual fund mein 1 saal se zyada rakhne par long term gain par 12.5% tax lagta hai (cess alag), aur har financial year ₹1.25 lakh tak ka gain tax free hai. Budget 2026 mein ye niyam nahi badle. Agar 15 saal baad ₹81 lakh ka poora gain ek hi saal mein nikaalein, to tax lagbhag ₹10 lakh (cess ke bina) banta hai. Isliye goal ke paas aakar paisa kuch saalon mein dheere-dheere nikaalna ya debt mein shift karna samajhdaari hai. Tax ka poora tareeka [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) mein samjhaaya hai.
 
 ## Apna number khud nikaalein
 

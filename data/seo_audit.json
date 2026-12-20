@@ -268,5 +268,50 @@
   "old_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
   "new_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
   "changes": "Title mein answer number (20 saal 1 mahina). LTCG 12.5% aur ₹1.25 lakh chhoot Budget 2026 ke baad bhi current, ye line jodi; tax ₹9.46 lakh Python se verify. 2 naye internal links (10000 SIP 10 saal, paisa double kitne saal mein)."
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "15-lakh-salary-par-kitna-tax",
+  "old_title": "15 Lakh Salary Tax: New vs Old regime ka seedha hisaab",
+  "new_title": "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500",
+  "old_description": "15 lakh salary tax new regime mein ₹97,500, old regime mein 80C, 80D, NPS ke baad bhi ₹1.87 lakh. FY 2026-27 ka hisaab, in-hand aur table.",
+  "new_description": "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table.",
+  "changes": "Title mein saal (FY 2026-27) aur answer number ₹97,500. Description mein monthly TDS ₹8,125. Slabs, ₹75,000 standard deduction aur ₹12 lakh rebate Budget 2026 ke baad bhi current (verify); saare tax numbers Python se dobara check. 2 naye internal links (25000 rent par HRA exemption, 20 lakh salary par kitna tax)."
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "20-lakh-salary-par-kitna-tax",
+  "old_title": "20 Lakh Salary Tax: ₹6 lakh nahi, asli tax ₹1.92 lakh",
+  "new_title": "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh",
+  "old_description": "20 lakh salary tax new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. FY 2026-27 ka slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
+  "new_description": "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
+  "changes": "Title mein saal FY 2026-27 joda (answer number pehle se tha). Slabs aur standard deduction Budget 2026 ke baad current (verify), saare numbers Python se dobara check. 2 naye internal links (25000 rent par HRA exemption, ITR 31 December 2026 deadline)."
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "50-lakh-home-loan-emi-kitni",
+  "old_title": "50 Lakh Home Loan EMI kitni hogi? 20 aur 30 saal ka table",
+  "new_title": "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446",
+  "old_description": "50 lakh home loan EMI: 8.5% par 20 saal ₹43,391, 30 saal ₹38,446. Par 30 saal mein ₹34.3 lakh zyada byaaj. Poori table, salary aur bachat ka tarika.",
+  "new_description": "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika.",
+  "changes": "Title mein dono answer number (₹43,391 aur ₹38,446). Rate section update: \"bank badhaenge\" ki jagah asli 15 Dec 2026 SBI hike (EBLR 8.65%, RLLR 8.25%, home loan 8-9.3%) aur 18 Dec MPC minutes; FAQ mein bhi. Description mein current rate. 2 naye internal links (SBI home loan rate December 2026, home loan prepayment vs SIP). EMI numbers Python se verify."
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "2000-sip-10-saal-mein-kitna-banega",
+  "old_title": "₹2000 SIP 10 saal mein kitna banega? 5, 10, 15 saal ka table",
+  "new_title": "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh",
+  "old_description": "2000 SIP for 10 years: 12% return par ₹2,000 mahina ki SIP 10 saal mein lagbhag ₹4.65 lakh banti hai. 5 se 25 saal tak ka poora table dekhiye.",
+  "new_description": "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table.",
+  "changes": "Title mein answer number (₹2.4 lakh se ₹4.65 lakh), keyword shuru mein. Description mein Hinglish keyword aur 20 saal ka number. LTCG 12.5% aur ₹1.25 lakh chhoot current (verify), tax ₹12,460 Python se check. 2 naye internal links (mutual fund par tax, 10000 SIP 10 saal)."
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "25000-sip-15-saal-mein-kitna-banega",
+  "old_title": "25000 SIP for 15 years: ₹1.26 crore ya ₹2.17 crore?",
+  "new_title": "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?",
+  "old_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
+  "new_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
+  "changes": "Title mein \"step up\" joda taaki ₹2.17 crore ka matlab saaf ho (keyword aur answer number pehle se). Description sahi tha. LTCG niyam current (verify), ₹1.26 crore Python se check. 2 naye internal links (mutual fund par tax, 5000 SIP 30 saal)."
  }
 ]

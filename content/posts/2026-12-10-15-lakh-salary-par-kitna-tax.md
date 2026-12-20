@@ -1,8 +1,10 @@
 ---
-title: "15 Lakh Salary Tax: New vs Old regime ka seedha hisaab"
-description: "15 lakh salary tax new regime mein ₹97,500, old regime mein 80C, 80D, NPS ke baad bhi ₹1.87 lakh. FY 2026-27 ka hisaab, in-hand aur table."
+title: "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500"
+description: "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table."
 date: 2026-12-10
 slug: 15-lakh-salary-par-kitna-tax
+updated: 2026-12-20
+audited: 2026-12-20
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin_text: "Do dost. Dono ki salary ₹15 lakh. Ek ka tax ₹97,500, doosre ka ₹1,87,200.\n\nRahul ne new tax regime chuna. ₹75,000 standard deduction ke baad koi aur claim nahi. Tax cess ke saath ₹97,500, yaani mahine ka lagbhag ₹8,125.\n\nAmit ne old regime chuna, kyunki usne socha 80C, 80D aur NPS se bahut bachega. ₹2.25 lakh ke deductions claim kiye. Phir bhi tax aaya ₹1,87,200. Rahul se ₹89,700 zyada, yaani har mahine lagbhag ₹7,475 kam haath mein.\n\nTwist ye hai: ₹15 lakh salary par old regime tabhi jeetta hai jab standard deduction ke alawa deductions ₹5.44 lakh se zyada hon. Iske liye aam taur par badi HRA aur home loan interest dono chahiye. Kiraye par rehte ho, ₹20,000 se upar rent dete ho aur home loan bhi chal raha hai, tab old regime ka hisaab zaroor karo.\n\nTakeaway: regime aadat se nahi, hisaab se chuno. Har saal ITR se pehle dono ka tax nikaal lo. Jo bachat ho, use kharch karne ki jagah retirement ki SIP ya VPF mein daal do.\n\nAapne is saal kaunsa regime chuna hai?"
@@ -47,7 +49,7 @@ Hisaab se, ₹15 lakh salary par dono regime ka tax tab barabar hota hai jab sta
 
 Example: Amit kiraye par rehta hai aur use ₹2.4 lakh HRA exemption milta hai, saath mein home loan interest ₹2 lakh bhi hai (jaise doosre sheher mein liya ghar). Ab deductions = ₹2.25 lakh + ₹2 lakh + ₹2.4 lakh = ₹6.65 lakh. Old regime tax = **₹72,280**. Ab old regime **₹25,220 sasta** hai.
 
-Matlab: badi HRA aur home loan dono ek saath hon, tabhi old regime ka hisaab zaroor karein. Sirf 80C aur 80D wale ke liye new regime aage hai. Dono regime ka detail comparison main site par padhein: [New vs Old Tax Regime: kaunsa behtar](https://www.retirementplankaro.com/articles/new-vs-old-tax-regime/).
+Matlab: badi HRA aur home loan dono ek saath hon, tabhi old regime ka hisaab zaroor karein. Kiraye par HRA kitni chhoot deti hai, ye [25000 rent par HRA exemption](/25000-rent-par-hra-exemption-kitna/) mein step by step dekhiye. Sirf 80C aur 80D wale ke liye new regime aage hai. Dono regime ka detail comparison main site par padhein: [New vs Old Tax Regime: kaunsa behtar](https://www.retirementplankaro.com/articles/new-vs-old-tax-regime/).
 
 ## 13 se 20 lakh salary: tax table
 
@@ -63,7 +65,7 @@ Neeche old regime ke do case hain: (A) 80C + 80D + NPS = ₹2.25 lakh deduction,
 | ₹18 lakh | ₹1,50,800 | ₹2,80,800 | ₹2,18,400 |
 | ₹20 lakh | ₹1,92,400 | ₹3,43,200 | ₹2,80,800 |
 
-Table ka saar: ₹4.25 lakh deductions ke saath bhi har row mein new regime sasta hai. ₹12 lakh salary ka poora hisaab yahan hai: [12 lakh salary par kitna tax](/12-lakh-salary-par-kitna-tax/).
+Table ka saar: ₹4.25 lakh deductions ke saath bhi har row mein new regime sasta hai. ₹12 lakh salary ka poora hisaab yahan hai: [12 lakh salary par kitna tax](/12-lakh-salary-par-kitna-tax/). Salary ₹20 lakh ke aas-paas hai to [20 lakh salary par kitna tax](/20-lakh-salary-par-kitna-tax/) dekhiye.
 
 ## 15 lakh salary ki in-hand kitni?
 

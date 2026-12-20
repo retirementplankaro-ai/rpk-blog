@@ -1,8 +1,10 @@
 ---
-title: "20 Lakh Salary Tax: ₹6 lakh nahi, asli tax ₹1.92 lakh"
-description: "20 lakh salary tax new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. FY 2026-27 ka slab-wise hisaab, in-hand, NPS aur zero tax ka sach."
+title: "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh"
+description: "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach."
 date: 2026-12-11
 slug: 20-lakh-salary-par-kitna-tax
+updated: 2026-12-20
+audited: 2026-12-20
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin_text: "₹20 lakh salary. Log sochte hain 30% slab hai, to tax ₹6 lakh. Asli tax hai ₹1,92,400.\n\nNew tax regime mein ₹75,000 standard deduction ke baad taxable income ₹19.25 lakh bachti hai. Is par sabse ooncha rate 20% lagta hai, 30% nahi. Cess ke saath tax ₹1,92,400, yaani mahine ka lagbhag ₹16,033. Poori salary par effective tax sirf 9.6%.\n\nDoosra myth: 'Old regime mein deductions se bachega.' 80C, 80D aur NPS milakar ₹2.25 lakh claim karo, phir bhi old regime mein tax ₹3,43,200 aata hai. ₹1.5 lakh zyada. ₹20 lakh par old regime tabhi jeetta hai jab deductions lagbhag ₹7.08 lakh se upar hon.\n\nTeesra myth: '20 lakh par zero tax.' Ye tabhi mumkin hai jab company car lease, meal card, employer PF aur employer NPS sab ek saath de. Zyaadatar logon ke liye asli kaam ki cheez employer NPS hai: basic ₹8 lakh par 14% NPS se tax ₹23,296 kam ho sakta hai.\n\nTakeaway: darr se nahi, hisaab se plan karo. Aur jo tax bache, use retirement mein daalo.\n\nAapka effective tax rate kitna hai, kabhi nikaala hai?"
@@ -44,7 +46,7 @@ Maan lijiye aap old regime chunte ho aur 80C mein ₹1.5 lakh (PF, PPF, ELSS), 8
 
 Yaani new regime se **₹1,50,800 zyada**. Old regime mein ₹10 lakh ke upar seedha 30% lagta hai. Bina kisi deduction ke to old regime ka tax ₹4,13,400 tak jaata hai.
 
-Hisaab se, ₹20 lakh par old regime tabhi sasta padta hai jab standard deduction ke alawa deductions lagbhag **₹7.08 lakh** se zyada hon. Iske liye badi HRA exemption, ₹2 lakh home loan interest aur poora 80C, 80D, NPS, sab ek saath chahiye. Example: ₹7.5 lakh deductions par old regime tax ₹1,79,400 aata hai, jo new se sirf ₹13,000 kam hai. Dono regime ka detail comparison main site par: [New vs Old Tax Regime: kaunsa behtar](https://www.retirementplankaro.com/articles/new-vs-old-tax-regime/). ₹15 lakh salary ka poora case yahan: [15 lakh salary par kitna tax](/15-lakh-salary-par-kitna-tax/).
+Hisaab se, ₹20 lakh par old regime tabhi sasta padta hai jab standard deduction ke alawa deductions lagbhag **₹7.08 lakh** se zyada hon. Iske liye badi HRA exemption, ₹2 lakh home loan interest aur poora 80C, 80D, NPS, sab ek saath chahiye. Example: ₹7.5 lakh deductions par old regime tax ₹1,79,400 aata hai, jo new se sirf ₹13,000 kam hai. Kiraye wale apni HRA chhoot pehle nikaal lein: [25000 rent par HRA exemption](/25000-rent-par-hra-exemption-kitna/). Dono regime ka detail comparison main site par: [New vs Old Tax Regime: kaunsa behtar](https://www.retirementplankaro.com/articles/new-vs-old-tax-regime/). ₹15 lakh salary ka poora case yahan: [15 lakh salary par kitna tax](/15-lakh-salary-par-kitna-tax/).
 
 ## 18 se 30 lakh salary: tax table
 
@@ -59,7 +61,7 @@ Old regime ke do case: (A) 80C + 80D + NPS = ₹2.25 lakh deduction, (B) upar se
 | ₹25 lakh | ₹3,19,800 | 12.8% | ₹4,99,200 | ₹4,36,800 |
 | ₹30 lakh | ₹4,75,800 | 15.9% | ₹6,55,200 | ₹5,92,800 |
 
-Ek twist jo kam log notice karte hain: ₹15 lakh se ₹20 lakh tak salary badhne par tax ₹97,500 se ₹1,92,400 ho jaata hai. Yaani ₹5 lakh ke increment par **₹94,900 extra tax**, lagbhag 19%. Increment negotiate karte waqt ye yaad rakhein.
+Ek twist jo kam log notice karte hain: ₹15 lakh se ₹20 lakh tak salary badhne par tax ₹97,500 se ₹1,92,400 ho jaata hai. Yaani ₹5 lakh ke increment par **₹94,900 extra tax**, lagbhag 19%. Increment negotiate karte waqt ye yaad rakhein. Aur pichhle saal ka return abhi tak file nahi kiya, to [ITR 31 December 2026 deadline](/itr-31-december-2026-deadline/) zaroor padhiye.
 
 ## 20 lakh salary ki in-hand kitni?
 

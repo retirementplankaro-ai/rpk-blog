@@ -1,8 +1,10 @@
 ---
-title: "₹2000 SIP 10 saal mein kitna banega? 5, 10, 15 saal ka table"
-description: "2000 SIP for 10 years: 12% return par ₹2,000 mahina ki SIP 10 saal mein lagbhag ₹4.65 lakh banti hai. 5 se 25 saal tak ka poora table dekhiye."
+title: "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh"
+description: "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table."
 date: 2026-12-12
 slug: 2000-sip-10-saal-mein-kitna-banega
+updated: 2026-12-20
+audited: 2026-12-20
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin_text: "₹2,000 mahina. Din ke sirf ₹67. 10 saal mein kitna banega?\n\nSeedha jawab: 12% saalana return maan kar lagbhag ₹4.65 lakh. Aapka apna paisa ₹2.4 lakh, kamaai ₹2.25 lakh.\n\nYahan zyadatar log ruk jaate hain. 'Bas 4.65 lakh? Itne se kya hoga?' Aur SIP band kar dete hain.\n\nPar asli kahani agle 10 saal mein hai. Wahi ₹2,000 agar 20 saal chale, to lagbhag ₹20 lakh banta hai. Paisa sirf dugna lagaaya, corpus 4 guna se zyada. 25 saal mein lagbhag ₹38 lakh.\n\nDusra tareeka: har saal SIP 10% badhaao, jaise salary badhti hai. Tab 10 saal mein ₹4.65 lakh ki jagah lagbhag ₹6.75 lakh.\n\nTakeaway: chhoti SIP chhoti nahi hoti, agar use time diya jaaye. ₹2,000 se shuru karna bilkul theek hai. Galti sirf use jaldi rokna hai.\n\nYe numbers andaaza hain, market return guaranteed nahi hota.\n\nAapne apni pehli SIP kitne rupaye se shuru ki thi?"
@@ -55,7 +57,7 @@ Agar aap har saal SIP 10% badhaate hain (pehle saal ₹2,000, doosre saal ₹2,2
 - **15 saal mein:** lagbhag ₹17.37 lakh (aapka paisa ₹7.63 lakh)
 - **20 saal mein:** lagbhag ₹39.78 lakh (aapka paisa ₹13.75 lakh)
 
-20 saal mein seedhi SIP ₹20 lakh, step up wali lagbhag ₹40 lakh. Lagbhag dugna. Aur har saal sirf ₹200-₹400 ka izaafa, jo salary hike ke saamne bahut chhota hai. Iska poora hisaab [step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+20 saal mein seedhi SIP ₹20 lakh, step up wali lagbhag ₹40 lakh. Lagbhag dugna. Aur har saal sirf ₹200-₹400 ka izaafa, jo salary hike ke saamne bahut chhota hai. Iska poora hisaab [step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai. Thoda zyada laga sakte hain to [10000 SIP 10 saal mein kitna banega](/10000-sip-10-saal-mein-kitna-banega/) bhi dekhiye.
 
 ## RD se tulna aur mehangai ka sach
 
@@ -63,7 +65,7 @@ Agar yahi ₹2,000 har mahine 7% wali RD jaisi safe jagah mein jaaye, to 10 saal
 
 Ek imaandaar baat bhi. 6% mehangai maan kar, 10 saal baad ke ₹4.65 lakh ki keemat aaj ke lagbhag **₹2.59 lakh** jitni hogi. Isliye ₹2,000 ko shuruaat samjhiye, manzil nahi.
 
-**Tax:** equity mutual fund mein 1 saal se zyada rakhne par long term gain par 12.5% tax lagta hai, par har financial year ₹1.25 lakh tak ka gain tax free hai. 10 saal baad agar ₹2.25 lakh ka poora gain ek hi saal mein nikaalein, to tax lagbhag ₹12,460 banta hai. Do financial year mein baant kar nikaalne se ye kaafi kam ho sakta hai.
+**Tax:** equity mutual fund mein 1 saal se zyada rakhne par long term gain par 12.5% tax lagta hai, par har financial year ₹1.25 lakh tak ka gain tax free hai. 10 saal baad agar ₹2.25 lakh ka poora gain ek hi saal mein nikaalein, to tax lagbhag ₹12,460 banta hai. Do financial year mein baant kar nikaalne se ye kaafi kam ho sakta hai. Budget 2026 ke baad bhi ye niyam wahi hain; poora tax ka hisaab [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) mein hai.
 
 ## Apna number khud nikaalein
 
