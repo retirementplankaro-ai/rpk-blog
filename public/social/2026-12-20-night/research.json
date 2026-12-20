@@ -1,0 +1,58 @@
+{
+ "keyword": "5000 SIP 30 saal",
+ "slug": "5000-sip-30-saal-mein-kitna-banega",
+ "date": "2026-12-20",
+ "source": "vidIQ balance 31 credits (all add-on), resets 2027-01-03 (14 days). Evening rule 31-5 >= 5x14 is false, so no paid call. WebSearch fallback; view-backed vidIQ outliers saved earlier in data/viral_research used as pattern reference. All SEO plan topics were used, so this topic was added to the plan.",
+ "queries": [
+  "5000 SIP 30 years kitna banega reel hindi",
+  "\"5000 SIP\" 30 years shorts crore viral finance india",
+  "5000 SIP 25 saal vs 35 saal se shuru reel warikoo / Finance With Sharan / Invest Aaj For Kal views"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dc_mcF9xlci",
+   "views": "3.4M (1359x median, vidIQ earlier)",
+   "hook": "₹1,000 ki monthly SIP 20 saal mein kitni ho sakti hai?",
+   "format": "Sirf X rupaye se: monthly amount, shock maturity number",
+   "thumb_layout": "big_number / question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghhLXtgHgX",
+   "views": "1.4M (11262x median, vidIQ 8 Dec)",
+   "hook": "2 people invested 50 lakh 15 years ago",
+   "format": "Do log, X vs Y reveal",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfPXVTlEuup",
+   "views": "2.7M (vidIQ earlier)",
+   "hook": "SIP karte ho?",
+   "format": "question tag to the saver",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/Ua4acKr-hvw",
+   "views": "not shown in search",
+   "hook": "Rs. 5000 SIP returns 5 years to 30 years",
+   "format": "umar/saal ke hisaab se table",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.angelone.in/news/mutual-funds/rs-5000-sip-at-25-vs-35-see-the-difference-by-age-55",
+   "views": "article",
+   "hook": "₹5,000 SIP at 25 vs 35",
+   "format": "umar ke hisaab se / delay cost",
+   "thumb_layout": "versus"
+  }
+ ],
+ "chosen_pattern": "Cover: amount-to-maturity big number (₹5,000 mahina, 30 saal baad? ₹1.76 Cr). Inside: Umar ke hisaab se (25/30/35/40/45 se 60 tak), then 25 vs 35 reveal, inflation twist, step-up fix.",
+ "why": "The amount-to-maturity hook (3.4M) matches the search keyword exactly. Last two covers were versus (morning) and list, so big_number is used. Morning angle was 'Do log, ek salary', so this post uses 'Umar ke hisaab se' (readers find their own row and tag friends their age).",
+ "cover_check": {
+  "who_is_it_for": "SIP karne wale (tag: SIP karte ho?)",
+  "rupee_gain_or_loss": "Yes: ₹5,000 mahina, 30 saal baad ₹1.76 Cr, lagaye sirf ₹18 lakh",
+  "every_number_labelled": "Yes: ₹5,000 = mahina; 30 saal; ₹1.76 Cr = 12% par; ₹18 lakh = lagaye",
+  "readable_at_phone_grid": "Yes: one giant number, about 14 words",
+  "colour_not_in_last_7": "Yes: navy_cyan (last 7: sunset_orange, deep_teal, maroon_gold, jet_black, royal_purple, crimson, emerald), picked by thumbs.py auto"
+ },
+ "video_check": "short.mp4 22.0s, 1080x1920, H.264 High yuv420p 30fps, AAC 48kHz; opens on cover.jpg; middle frame (umar table) checked"
+}

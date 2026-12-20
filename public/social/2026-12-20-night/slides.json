@@ -1,0 +1,13 @@
+{
+ "angle": "Umar ke hisaab se: ₹5,000 SIP 60 tak, 25/30/35/40/45 se shuru karne par fund (12% maan kar)",
+ "slides": [
+  {"type":"hook","kicker":"SIP karte ho?","title":"₹5,000 mahina, 30 saal baad?","highlight":"30 saal baad?","number":"₹1.76 Cr","number_label":"12% par, lagaye sirf ₹18 lakh"},
+  {"type":"stat","label":"₹5,000 mahina x 30 saal","value":"₹1.76 crore","caption":"Aapne daale sirf ₹18 lakh.\nBaaki paisa kab bana? Agla slide dekho...","bars":[["Aapka paisa",18],["Kamaai",158]]},
+  {"type":"bars","title":"Aakhri 5 saal: ₹81.6 lakh","unit":"₹","items":[["15 saal",2522880],["20 saal",4995740],["25 saal",9488175],["30 saal",17649569]],"caption":"Kul fund ka lagbhag aadha. Ab apni umar dekho..."},
+  {"type":"list","title":"Umar ke hisaab se: 60 tak kitna?","items":["25 se shuru: ₹3.25 crore","30 se shuru: ₹1.76 crore","35 se shuru: ₹94.9 lakh","40 se shuru: ₹50 lakh","45 se shuru: ₹25.2 lakh"]},
+  {"type":"compare","title":"25 vs 35 se shuru","left":{"name":"25 se","value":"₹3.25 Cr","points":["Lagaye ₹21 lakh"]},"right":{"name":"35 se","value":"₹94.9 L","points":["Lagaye ₹15 lakh"]},"winner":"left","note":"Jeb se fark sirf ₹6 lakh. Fund mein ₹2.3 crore. Par ek twist hai..."},
+  {"type":"stat","label":"₹1.76 crore ki asli value","value":"₹30.7 lakh","caption":"6% mehangai par, aaj ke paison mein.\nTo kya karein?"},
+  {"type":"compare","title":"Har saal SIP 10% badhao","left":{"name":"Step-up","value":"₹4.42 Cr","points":["30 saal, 12% par"]},"right":{"name":"Seedhi SIP","value":"₹1.76 Cr","points":["Hamesha ₹5,000"]},"winner":"left","note":"Salary badhe to SIP bhi badhao. Market gire to band mat karo."},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo kehta hai SIP baad mein shuru karunga","tool":"Free SIP Calculator","url":"retirementplankaro.com"}
+ ]
+}
