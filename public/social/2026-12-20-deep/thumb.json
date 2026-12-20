@@ -1,0 +1,27 @@
+{
+ "slug": "mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "Mutual fund wale",
+ "l1": "Bechne par tax",
+ "l2": "kitna lagega?",
+ "items": [
+  [
+   "Equity, 1 saal tak",
+   "20%"
+  ],
+  [
+   "Equity, 1 saal baad",
+   "12.5%"
+  ],
+  [
+   "Tax-free LTCG",
+   "₹1.25 lakh"
+  ],
+  [
+   "Debt fund",
+   "Slab rate"
+  ]
+ ],
+ "_theme_used": "maroon_gold"
+}
