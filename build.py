@@ -241,7 +241,7 @@ def build():
                 f'<meta property="og:url" content="{url}"><meta property="og:image" content="{cover_url}">'
                 f'<meta name="twitter:card" content="summary_large_image">\n'
                 f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>')
-        faq = re.findall(r"^### (.+\?)\s*\n+(.+?)(?=\n### |\n## |\Z)", p["body_md"], re.M | re.S)
+        faq = re.findall(r"^### ([^\n]+\?)[ \t]*\n+(.+?)(?=\n### |\n## |\Z)", p["body_md"], re.M | re.S)
         if faq:
             faq_schema = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q.strip(),
