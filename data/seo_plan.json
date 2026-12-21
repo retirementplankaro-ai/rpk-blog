@@ -549,6 +549,20 @@
     "Kya 5000 ki SIP retirement ke liye kaafi hai?"
    ],
    "added": "2026-12-20"
+  },
+  {
+   "keyword": "10 lakh salary par kitna tax",
+   "slug": "10-lakh-salary-par-kitna-tax",
+   "title": "10 lakh salary par kitna tax? New regime ₹0, old ₹70,200",
+   "tool": "/income-tax-calculator/",
+   "tool_name": "Free Income Tax Calculator",
+   "faq": [
+    "10 lakh salary par kitna tax lagta hai?",
+    "10 lakh salary par old regime mein tax zero kaise hoga?",
+    "10 lakh salary mein in-hand kitna aata hai?",
+    "Kya HR ko old regime batane ke baad ITR mein new regime chun sakte hain?"
+   ],
+   "added": "2026-12-21"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

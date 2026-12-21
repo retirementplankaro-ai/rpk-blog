@@ -1,0 +1,55 @@
+{
+ "keyword": "10 lakh salary par kitna tax",
+ "slug": "10-lakh-salary-par-kitna-tax",
+ "date": "2026-12-21",
+ "source": "vidIQ Instagram outlier search (5 credits, 31 to 26 left). All SEO plan topics were used, so this topic was added to the plan.",
+ "queries": [
+  "10 lakh salary par kitna income tax, zero tax new regime vs old regime salaried India"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DdrEOYUPXSi",
+   "views": "4.2M (1317x median)",
+   "hook": "People think ₹2 lakh a month means you've made it",
+   "format": "contrarian: common maanyata, phir number se todna",
+   "thumb_layout": "text statement + big number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgsDYMEvUVU",
+   "views": "1.5M (861x median)",
+   "hook": "10% HIKE AND IN-HAND",
+   "format": "salary vs tax ke baad haath mein kitna, table",
+   "thumb_layout": "list/table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghzlKfxvxB",
+   "views": "1.3M (480x median)",
+   "hook": "₹1.8 crore FD at 7%: ₹12.60 lakh a year, completely tax-free",
+   "format": "exact income amount, phir zero tax shock",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dex76HOyEJZ",
+   "views": "737.4K (458x median)",
+   "hook": "Your CTC is 12 Lakh rupees",
+   "format": "exact salary, asli number reveal",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgwivjHqUYe",
+   "views": "349.2K (131x median)",
+   "hook": "CTC vs in-hand salary",
+   "format": "X vs Y table, new tax regime",
+   "thumb_layout": "versus"
+  }
+ ],
+ "chosen_pattern": "Exact salary amount + tax table with a zero-tax shock number, phir purani aadat (old regime) ko number se todna. Cover: list (new ₹0, old ₹70,200, old bina claim ₹1,06,600).",
+ "why": "Exact salary hooks and the 'completely tax-free' number got 0.7M to 4.2M views; salary/tax tables got 1.5M and 349K. Last two covers were versus and big_number, last two angles Do log and Umar, so list + Galti is fresh. Strike was tried first but the struck number was hard to read.",
+ "cover_check": {
+  "who_is_it_for": "Salary wale, ₹10 lakh salary",
+  "rupee_gain_or_loss": "Yes: new regime ₹0, old regime ₹70,200 ya ₹1,06,600",
+  "every_number_labelled": "Yes: har row par regime ka naam",
+  "readable_at_phone_grid": "Yes",
+  "colour_not_in_last_7": "Yes: charcoal_lime, last used 18 Dec deep post, more than 7 posts ago; picked by auto"
+ }
+}

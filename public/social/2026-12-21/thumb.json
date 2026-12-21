@@ -1,0 +1,23 @@
+{
+ "slug": "10-lakh-salary-par-kitna-tax",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "Salary wale dhyan do",
+ "l1": "₹10 lakh salary par",
+ "l2": "tax kitna?",
+ "items": [
+  [
+   "New regime",
+   "₹0"
+  ],
+  [
+   "Old + claim",
+   "₹70,200"
+  ],
+  [
+   "Old regime",
+   "₹1,06,600"
+  ]
+ ],
+ "_theme_used": "charcoal_lime"
+}

@@ -1,0 +1,105 @@
+{
+ "angle": "Galti jo log karte hain: ₹10 lakh salary par aadat se old regime (₹70,200 ka nuksaan)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Salary wale dhyan do",
+   "title": "₹10 lakh salary par tax kitna?",
+   "highlight": "tax kitna?",
+   "number": "₹0",
+   "number_label": "new regime, FY 2026-27"
+  },
+  {
+   "type": "compare",
+   "title": "₹10 lakh salary, saal ka tax",
+   "left": {
+    "name": "New regime",
+    "value": "₹0",
+    "points": [
+     "Koi proof nahi chahiye"
+    ]
+   },
+   "right": {
+    "name": "Old regime",
+    "value": "₹70,200",
+    "points": [
+     "80C aur 80D ke baad bhi"
+    ]
+   },
+   "winner": "left",
+   "note": "Par itna fark kyon? Hisaab dekho..."
+  },
+  {
+   "type": "list",
+   "title": "Zero kaise hua?",
+   "items": [
+    "Salary ₹10 lakh",
+    "Standard deduction ₹75,000 hata",
+    "Taxable bacha ₹9.25 lakh",
+    "₹12 lakh tak rebate: tax ₹0"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Old regime mein kitna tax?",
+   "unit": "₹",
+   "items": [
+    [
+     "Koi claim nahi",
+     106600
+    ],
+    [
+     "80C",
+     75400
+    ],
+    [
+     "80C + 80D",
+     70200
+    ],
+    [
+     "+ NPS 50,000",
+     59800
+    ]
+   ],
+   "caption": "Zero ke liye ₹4.5 lakh ke deductions chahiye.\nPar asli galti kahan hoti hai?"
+  },
+  {
+   "type": "stat",
+   "label": "HR ko aadat se old regime likha",
+   "value": "₹5,850",
+   "caption": "har mahine salary se kat sakta hai.\nKat gaya to kya paisa gaya?"
+  },
+  {
+   "type": "stat",
+   "label": "9 mahine ka kata hua TDS",
+   "value": "₹52,650",
+   "caption": "Dooba nahi. ITR mein new regime chuno,\nrefund aa sakta hai. Par ek twist hai..."
+  },
+  {
+   "type": "compare",
+   "title": "Tax zero, par sab par nahi",
+   "left": {
+    "name": "FD byaaj ₹2 lakh",
+    "value": "₹0",
+    "points": [
+     "Rebate milta hai"
+    ]
+   },
+   "right": {
+    "name": "Share munaafa ₹1 lakh",
+    "value": "₹20,800",
+    "points": [
+     "Short term, rebate nahi"
+    ]
+   },
+   "winner": "left",
+   "note": "New regime, ₹10 lakh salary ke saath."
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jisne HR ko old regime likha hai",
+   "tool": "Free Income Tax Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
