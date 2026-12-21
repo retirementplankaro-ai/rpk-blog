@@ -1,0 +1,64 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "दस लाख की सैलरी पर टैक्स कितना? न्यू रिजीम में, ज़ीरो।",
+   "cap": "₹10 lakh salary par tax kitna? New regime mein ₹0."
+  },
+  {
+   "type": "bars",
+   "title": "Saal ka tax",
+   "items": [
+    [
+     "New regime",
+     0,
+     "₹0"
+    ],
+    [
+     "Old regime",
+     70200,
+     "₹70,200"
+    ]
+   ],
+   "say": "ओल्ड रिजीम में, एटी सी और एटी डी के बाद भी, सत्तर हज़ार दो सौ रुपये।",
+   "cap": "Old regime mein 80C aur 80D ke baad bhi ₹70,200."
+  },
+  {
+   "type": "count",
+   "title": "Har mahine salary se",
+   "value": 5850,
+   "prefix": "₹",
+   "note": "kat sakte hain",
+   "say": "यानी हर महीने, पाँच हज़ार आठ सौ पचास रुपये कट सकते हैं।",
+   "cap": "Yaani har mahine ₹5,850 kat sakte hain."
+  },
+  {
+   "type": "rows",
+   "title": "Galti kahan hai?",
+   "items": [
+    "HR poochhta hai: regime?",
+    "Hum aadat se: old regime"
+   ],
+   "say": "ग़लती कहाँ है? एच आर को आदत से ओल्ड रिजीम लिख देना।",
+   "cap": "Galti kahan hai? HR ko aadat se old regime likh dena."
+  },
+  {
+   "type": "count",
+   "title": "9 mahine mein kata TDS",
+   "value": 52650,
+   "prefix": "₹",
+   "note": "dooba nahi, refund aa sakta hai",
+   "say": "कट गया, तो डूबा नहीं। आई टी आर में न्यू रिजीम चुनो, रिफंड आ सकता है।",
+   "cap": "Kat gaya to dooba nahi. ITR mein new regime chuno, refund aa sakta hai."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo ab bhi old regime mein hai",
+   "tool": "Free Income Tax Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो अब भी ओल्ड रिजीम में है।",
+   "cap": "Ye reel us dost ko bhejo jo ab bhi old regime mein hai."
+  }
+ ]
+}

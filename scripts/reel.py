@@ -1,4 +1,5 @@
-"""Make the 1080x1920 Reel/Short from the carousel (higher retention version).
+"""Make the 1080x1920 Reel/Short. If <folder>/reel.json exists it runs scripts/voice_reel.py (Hindi voice, required for every post).
+The text below describes the old slideshow version, now only a fallback (--slides).
 
 Usage: python3 scripts/reel.py public/social/<folder> "<top line>" "<big number>" "<unit>" "<green pill>" "<bottom line>" "<header>"
 Example: python3 scripts/reel.py public/social/2026-11-30 "₹10,000 SIP" "₹1.99" "CRORE" "₹99 lakh ZYADA" "Step Up SIP" "₹10k SIP se ₹1.99 Cr kaise?"
@@ -171,7 +172,18 @@ def music(path, dur):
 
 
 def main():
+    # Owner's choice (21 Dec 2026): every Reel has a Hindi voice-over and moving numbers (scripts/voice_reel.py).
+    # The old slideshow is only a fallback: add --slides at the end if the voice version cannot be made.
+    slides = "--slides" in sys.argv
+    if slides:
+        sys.argv.remove("--slides")
     folder = Path(sys.argv[1]); args = sys.argv[2:8]
+    if not slides:
+        if not (folder / "reel.json").exists():
+            sys.exit(f"Write {folder}/reel.json first (format: docstring of scripts/voice_reel.py), then run this again. "
+                     "Fallback without voice: add --slides")
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "voice_reel.py"), str(folder)], check=True)
+        return
     tmp = Path(tempfile.mkdtemp())
     n = frames(folder, *args, tmp)
     durs = [3.0] + [4.2] * n; X = 0.4
