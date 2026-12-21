@@ -1,0 +1,106 @@
+{
+ "angle": "Do log, ek loan: Rahul 5 saal vs Amit 3 saal",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Loan lene wale ruko",
+   "title": "₹5 lakh ka loan, byaaj kitna?",
+   "highlight": "byaaj kitna?",
+   "number": "₹1.52 lakh",
+   "number_label": "5 saal mein, 11% par"
+  },
+  {
+   "type": "compare",
+   "title": "Do dost, ek jaisa ₹5 lakh loan",
+   "left": {
+    "name": "Rahul, 5 saal",
+    "value": "₹10,871",
+    "points": [
+     "EMI chhoti lagi"
+    ]
+   },
+   "right": {
+    "name": "Amit, 3 saal",
+    "value": "₹16,369",
+    "points": [
+     "EMI bhaari lagi"
+    ]
+   },
+   "winner": "right",
+   "note": "Rate dono ka 11%. Sahi kaun nikla?"
+  },
+  {
+   "type": "bars",
+   "title": "Kul byaaj kitna gaya?",
+   "unit": "₹",
+   "items": [
+    [
+     "Amit, 3 saal",
+     89297
+    ],
+    [
+     "Rahul, 5 saal",
+     152273
+    ]
+   ],
+   "caption": "Chhoti EMI ki keemat: ₹62,976.\nPar ye hua kaise?"
+  },
+  {
+   "type": "stat",
+   "label": "Rahul ki pehli EMI ₹10,871",
+   "value": "₹4,583",
+   "caption": "sirf byaaj mein gaye.\n3 saal baad ka haal dekho...",
+   "bars": [
+    [
+     "Loan ghata",
+     6288
+    ],
+    [
+     "Byaaj",
+     4583
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "36 mahine baad kitna baaki?",
+   "left": {
+    "name": "Amit",
+    "value": "₹0",
+    "points": [
+     "Loan khatam"
+    ]
+   },
+   "right": {
+    "name": "Rahul",
+    "value": "₹2.33 lakh",
+    "points": [
+     "24 EMI abhi baaki"
+    ]
+   },
+   "winner": "left",
+   "note": "5 saal wala loan le liya ho to?"
+  },
+  {
+   "type": "stat",
+   "label": "Har mahine ₹2,000 extra dein",
+   "value": "49 mahine",
+   "caption": "60 ki jagah. Byaaj ₹31,336 kam.\nPehle ek charge zaroor check karein..."
+  },
+  {
+   "type": "list",
+   "title": "Loan se pehle 3 sawaal",
+   "items": [
+    "Kul kitna wapas karna hai?",
+    "Rate reducing hai ya flat?",
+    "Jaldi band karne par charge kitna?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo loan lene wala hai",
+   "tool": "Free Loan EMI Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

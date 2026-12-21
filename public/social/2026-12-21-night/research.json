@@ -1,0 +1,50 @@
+{
+ "keyword": "5 lakh personal loan emi",
+ "slug": "5-lakh-personal-loan-emi-kitni",
+ "date": "2026-12-21",
+ "source": "WebSearch fallback (vidIQ 36 credits kept for morning runs: 31 < 5 x 13 days). Web search gave no reliable view counts, so the ranking uses our own saved vidIQ results on loan/EMI reels from 7 and 17 Dec 2026.",
+ "queries": [
+  "5 lakh personal loan emi shorts viral views hindi reel",
+  "personal loan trap reel hindi instagram finance creator million views EMI galti",
+  "loan EMI trap viral finance shorts india warikoo CA Rachana Ranade Labour Law Advisor personal loan youtube views"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dewb2-rv3z9",
+   "views": "17.2M (421x median, on 7 Dec)",
+   "hook": "Amir log EMI kaise bharte hai",
+   "format": "do tarah ke log, same loan, smart EMI strategy",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgmAIfiCNN5",
+   "views": "7.5M (293x median, on 17 Dec)",
+   "hook": "Ameer log EMI kaise bharte hain",
+   "format": "step by step hisaab",
+   "thumb_layout": "question headline"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgr8m5Ozzy1",
+   "views": "3.7M (738x median, on 17 Dec)",
+   "hook": "Car Loan lete samay ye galti mat karna",
+   "format": "galti, X vs Y",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DeCXjzXTFtj",
+   "views": "2.1M (725x median, on 7 Dec)",
+   "hook": "Banks won't tell you: 25 years se 10 years",
+   "format": "tenure ghatana",
+   "thumb_layout": "strike"
+  }
+ ],
+ "chosen_pattern": "Question headline + shock interest number, phir do log ek loan (5 saal vs 3 saal)",
+ "why": "EMI strategy reels with a question headline got 7.5M and 17.2M views; tenure is the lever in the 2.1M reel. Morning post was Galti + list, so Do log + question is fresh; versus was used in the last 2 posts.",
+ "cover_check": {
+  "who_is_it_for": "Loan lene wale (red/black tag)",
+  "rupee_gain_or_loss": "Yes: ₹1.52 lakh byaaj 5 saal mein, ₹89,297 3 saal mein",
+  "every_number_labelled": "Yes",
+  "readable_at_phone_grid": "Yes",
+  "colour_not_in_last_7": "Yes: picked by auto rule"
+ }
+}

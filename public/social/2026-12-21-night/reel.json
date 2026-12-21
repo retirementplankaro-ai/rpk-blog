@@ -1,0 +1,73 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "पाँच लाख का लोन, पाँच साल। ब्याज? एक लाख बावन हज़ार रुपये।",
+   "cap": "₹5 lakh ka loan, 5 saal. Byaaj? ₹1.52 lakh."
+  },
+  {
+   "type": "bars",
+   "title": "Har mahine ki EMI",
+   "items": [
+    [
+     "Rahul, 5 saal",
+     10871,
+     "₹10,871"
+    ],
+    [
+     "Amit, 3 saal",
+     16369,
+     "₹16,369"
+    ]
+   ],
+   "say": "राहुल ने पाँच साल चुने, ई एम आई छोटी लगी। अमित ने तीन साल चुने।",
+   "cap": "Rahul ne 5 saal chune, EMI chhoti lagi. Amit ne 3 saal chune."
+  },
+  {
+   "type": "count",
+   "title": "Rahul ne zyada byaaj diya",
+   "value": 62976,
+   "prefix": "₹",
+   "note": "rate dono ka 11%",
+   "say": "रेट एक ही था। पर राहुल ने करीब तिरसठ हज़ार रुपये ज़्यादा ब्याज दिया।",
+   "cap": "Rate ek hi tha. Par Rahul ne ₹62,976 zyada byaaj diya."
+  },
+  {
+   "type": "bars",
+   "title": "36 mahine baad baaki loan",
+   "items": [
+    [
+     "Amit",
+     0,
+     "₹0"
+    ],
+    [
+     "Rahul",
+     233249,
+     "₹2,33,249"
+    ]
+   ],
+   "say": "तीन साल बाद, अमित का लोन ख़त्म। राहुल के दो लाख तैंतीस हज़ार बाकी।",
+   "cap": "3 saal baad Amit ka loan khatam. Rahul ke ₹2.33 lakh baaki."
+  },
+  {
+   "type": "rows",
+   "title": "Bank se kya poochein?",
+   "items": [
+    "EMI kitni hai? Adhoora sawaal",
+    "Kul kitna wapas karna hai?"
+   ],
+   "say": "बैंक से ये पूछो, कुल कितना वापस करना है?",
+   "cap": "Bank se ye poochho: kul kitna wapas karna hai?"
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo loan lene wala hai",
+   "tool": "Free Loan EMI Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो लोन लेने वाला है।",
+   "cap": "Ye reel us dost ko bhejo jo loan lene wala hai."
+  }
+ ]
+}
