@@ -313,5 +313,50 @@
   "old_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
   "new_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
   "changes": "Title mein \"step up\" joda taaki ₹2.17 crore ka matlab saaf ho (keyword aur answer number pehle se). Description sahi tha. LTCG niyam current (verify), ₹1.26 crore Python se check. 2 naye internal links (mutual fund par tax, 5000 SIP 30 saal)."
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "1-crore-se-har-mahine-kitni-income",
+  "old_title": "1 crore retirement mein kitna milega? FD, SWP, annuity",
+  "new_title": "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333",
+  "old_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. Par 30 saal badhti income chahiye to SWP se sirf ₹42,000.",
+  "new_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000.",
+  "changes": "Title mein answer range (₹42,000 se ₹58,333). FD rates December 2026 ke hisaab se update (SBI senior 7.05%, HDFC/ICICI senior 7.25%, general rate alag), saaf kiya ki 7% senior rate hai. Mehngaai 6.17% (November) jodi. 2 naye internal links (50 lakh FD, 1 lakh mahina corpus)."
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "10-lakh-fd-par-mahine-ka-interest",
+  "old_title": "10 lakh FD interest per month kitna? Bank-wise rate 2026",
+  "new_title": "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833",
+  "old_description": "10 lakh FD interest per month: 6.25% par ₹5,208, senior ko 7.05% par ₹5,875. Par 30% slab mein tax ke baad haath mein sirf ₹3,583.",
+  "new_description": "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye.",
+  "changes": "Purane rates badle: SBI 1-2 saal 6.25% se 6.50%, 444 din 6.60%, HDFC/ICICI/Axis best 6.90%, senior 7.00% se 7.65%. Table, tax ke baad, TDS, mehngaai aur 5 saal ke saare numbers Python se dobara nikaale. Title/description mein naya answer number. 2 naye internal links (SBI FD rates, SCSS). Sources jode."
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "25000-basic-par-pf-kitna-banega",
+  "old_title": "EPF 25000 basic salary: PF kitna banega 10, 20, 30 saal mein",
+  "new_title": "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega",
+  "old_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal ₹7.2 lakh, 20 saal ₹23.1 lakh, 30 saal ₹58.2 lakh.",
+  "new_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh.",
+  "changes": "Title mein answer number (30 saal mein ₹58 lakh), keyword heading mein. Ceiling ki sahi tareekh (17 September 2026) aur purane members ki pro rata pension ka niyam saaf kiya. EPS ₹2,083 cap aur 8.25% rate verify; PF table Python se check. 2 naye internal links aur EPFO FAQ source."
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "40-ki-umar-mein-retirement-planning-zero-saving",
+  "old_title": "40 ki umar mein retirement planning: zero saving ho to kya karein",
+  "new_title": "40 ki umar mein retirement planning: zero saving se ₹3.6 crore",
+  "old_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,400 ki step-up SIP se 60 tak ₹3.6 crore ka target pura ho sakta hai.",
+  "new_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai.",
+  "changes": "Purana niyam badla: EPS hissa ₹1,250 ki jagah ₹2,083 (ceiling ₹25,000, 17 September 2026 se). Amit aur Ravi ke PF, gap aur SIP numbers Python se dobara; EPS pension ₹4,286 se ₹6,429 (58 tak service). Mehngaai November ki 6.17%. Title mein ₹3.6 crore. 2 naye internal links."
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "50000-salary-par-retirement-plan",
+  "old_title": "50000 salary retirement planning: 30 ki umar se poora plan",
+  "new_title": "50000 salary retirement planning: ₹4.6 crore ka poora plan",
+  "old_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.67 crore, baaki ₹4,000 ki step-up SIP se. Umar ke hisaab se hisaab.",
+  "new_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
+  "changes": "EPF ka hisaab EPFO ke tareeke (byaaj saal ke ant mein) se theek kiya: ₹1.67 crore se ₹1.60 crore; gap, SIP aur deri ke saare numbers Python se dobara. Budget ab in-hand ₹47,000 ke hisaab se. Mehngaai November ki 6.17%. Title mein ₹4.6 crore. 2 naye internal links."
  }
 ]

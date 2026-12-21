@@ -1,14 +1,16 @@
 ---
-title: "50000 salary retirement planning: 30 ki umar se poora plan"
-description: "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.67 crore, baaki ₹4,000 ki step-up SIP se. Umar ke hisaab se hisaab."
+title: "50000 salary retirement planning: ₹4.6 crore ka poora plan"
+description: "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab."
 date: 2026-12-14
 slug: 50000-salary-par-retirement-plan
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
 linkedin: skip
+updated: 2026-12-21
+audited: 2026-12-21
 ---
 
-**Seedha jawab:** **50000 salary retirement planning** ka hisaab ye hai: aaj ka ₹30,000 mahina kharcha 60 ki umar tak lagbhag **₹1.72 lakh mahina** ho jaayega, aur 30 saal ka retirement chalaane ke liye 60 par lagbhag **₹4.6 crore** chahiye. Achhi baat ye hai ki aapka PF (EPF) akele lagbhag **₹1.67 crore** bana sakta hai. Baaki ke liye 30 ki umar se sirf **₹4,000 mahina ki SIP**, jo har saal 10% badhe, kaafi ho sakti hai.
+**Seedha jawab:** **50000 salary retirement planning** ka hisaab ye hai: aaj ka ₹30,000 mahina kharcha 60 ki umar tak lagbhag **₹1.72 lakh mahina** ho jaayega, aur 30 saal ka retirement chalaane ke liye 60 par lagbhag **₹4.6 crore** chahiye. Achhi baat ye hai ki aapka PF (EPF) akele lagbhag **₹1.60 crore** bana sakta hai. Baaki ke liye 30 ki umar se sirf **₹4,100 mahina ki SIP**, jo har saal 10% badhe, kaafi ho sakti hai.
 
 Ye number pehli baar mein bade lagte hain. Par is article mein dekhenge ki ₹50,000 salary wale ke liye ye kaam asal mein kitna aasaan hai, agar shuruaat jaldi ho. Teen alag log (30, 35 aur 40 saal ke) ka poora hisaab, ek budget, galtiyan aur step-by-step plan, sab yahan hai. Saare numbers Python mein nikaale gaye hain. Market ka return guaranteed nahi hota, isliye har jagah assumption saaf likha hai.
 
@@ -18,7 +20,7 @@ Koi bhi retirement number assumptions ke bina bekaar hai. Humne ye maana hai:
 
 - **Salary:** ₹50,000 mahina, jismein basic ₹25,000. Salary har saal 7% badhti hai.
 - **Aaj ka ghar ka kharcha:** ₹30,000 mahina (rent ya EMI ko chhod kar, kyunki retirement tak ghar apna maana hai).
-- **Mehngaai:** 6% saalana. October 2026 mein retail inflation 6.09% rahi, jo RBI ki 6% upper limit se upar thi. Isi wajah se RBI ne 4 December 2026 ko repo rate 0.50% badha kar 6% kiya.
+- **Mehngaai:** 6% saalana. [November 2026 mein retail inflation 6.17%](/retail-inflation-november-2026/) rahi (October mein 6.09%), jo RBI ki 6% upper limit se upar hai. RBI ne 4 December 2026 ko repo rate 0.50% badha kar 6% kiya.
 - **Retirement:** 60 par, aur paisa 90 ki umar tak (30 saal) chalna chahiye.
 - **Retirement ke baad return:** 8% saalana (debt aur thoda equity mila kar).
 - **EPF byaaj:** 8.25%, jo EPFO ne 2025-26 ke liye tay kiya aur sarkar ne manzoor kiya.
@@ -45,11 +47,11 @@ Retirement ke baad bhi kharcha har saal 6% badhta rahega. Isliye corpus aisa cha
 - Company ka 12% = ₹3,000, jismein se ₹2,083 (8.33%) EPS pension mein aur ₹917 EPF mein
 - Yani EPF mein kul **₹3,917 mahina**
 
-September 2026 se EPFO ki wage ceiling ₹15,000 se badh kar **₹25,000** ho gayi hai. Isliye EPS mein ab ₹1,250 ki jagah ₹2,083 jaata hai.
+17 September 2026 se EPFO ki wage ceiling ₹15,000 se badh kar **₹25,000** ho gayi hai. Isliye EPS mein ab ₹1,250 ki jagah ₹2,083 jaata hai.
 
-**EPS pension:** formula hai (pensionable salary x naukri ke saal) / 70. 30 se 58 tak, 28 saal naukri aur ₹25,000 pensionable salary par pension lagbhag **₹10,000 mahina** banti hai. Par ye pension mehngaai ke saath nahi badhti. 60 ke 20 saal baad iski kharid-shakti aaj ke paise mein sirf lagbhag ₹3,118 jitni reh jaati hai. Detail yahan: [EPS pension kitni milegi](/eps-pension-kitni-milegi/).
+**EPS pension:** formula hai (pensionable salary x naukri ke saal) / 70. 30 se 58 tak, 28 saal naukri aur ₹25,000 pensionable salary par pension lagbhag **₹10,000 mahina** banti hai (2 saal ka bonus jode bina). Par ye pension mehngaai ke saath nahi badhti. 60 ke 20 saal baad iski kharid-shakti aaj ke paise mein sirf lagbhag ₹3,118 jitni reh jaati hai. Detail yahan: [EPS pension kitni milegi](/eps-pension-kitni-milegi/).
 
-**EPF corpus:** basic har saal 7% badhe aur 8.25% byaaj mile, to 30 ki umar se shuru karne wale ka EPF 60 par lagbhag **₹1.67 crore** banta hai. Shart ek hi hai: job badalte waqt PF nikaalna nahi, transfer karna hai.
+**EPF corpus:** basic har saal 7% badhe aur 8.25% byaaj mile, to 30 ki umar se shuru karne wale ka EPF 60 par lagbhag **₹1.60 crore** banta hai (byaaj saal ke ant mein judta hai, jaise EPFO karta hai). Shart ek hi hai: job badalte waqt PF nikaalna nahi, transfer karna hai.
 
 ## 50000 salary retirement planning: teen logon ka hisaab
 
@@ -57,49 +59,49 @@ Ab teen logon ko dekhte hain. Teenon ki salary ₹50,000 hai, basic ₹25,000, a
 
 | Kaun | Umar | 60 par corpus chahiye | EPF se banega | Kami (gap) | SIP fixed (11%) | SIP 10% step-up (11%) |
 |---|---|---|---|---|---|---|
-| Rohit | 30, PF zero | ₹4.65 crore | ₹1.67 crore | ₹2.98 crore | ₹10,532 | ₹3,972 |
-| Neha | 35, PF ₹4 lakh | ₹3.44 crore | ₹1.25 crore | ₹2.19 crore | ₹13,757 | ₹5,852 |
-| Sanjay | 40, PF ₹6 lakh | ₹2.53 crore | ₹0.81 crore | ₹1.72 crore | ₹19,658 | ₹9,599 |
+| Rohit | 30, PF zero | ₹4.65 crore | ₹1.60 crore | ₹3.05 crore | ₹10,864 | ₹4,098 |
+| Neha | 35, PF ₹4 lakh | ₹3.44 crore | ₹1.19 crore | ₹2.24 crore | ₹14,230 | ₹6,054 |
+| Sanjay | 40, PF ₹6 lakh | ₹2.53 crore | ₹0.78 crore | ₹1.75 crore | ₹20,231 | ₹9,878 |
 
-Corpus mein EPS ki ₹10,000 pension ghata kar hisaab lagaaya gaya hai. Saari SIP raqam shuruaati mahine ki hai.
+Corpus mein EPS ki ₹10,000 pension ghata kar hisaab lagaaya gaya hai (teeno ke liye ek jaisi maani hai; kam service par pension thodi kam hogi). Saari SIP raqam shuruaati mahine ki hai.
 
 Ek baat dhyan dijiye: 40 wale Sanjay ka corpus number chhota dikhta hai, kyunki uske paas mehngaai ke kam saal hain. Par uski SIP Rohit se lagbhag 2.4 guna hai, kyunki paisa badhne ke liye sirf 20 saal hain.
 
 ### Example 1: Rohit, 30 saal, abhi shuru kar raha hai
 
-Rohit ke paas 30 saal hain. Uske liye **₹3,972 ki SIP**, jo har saal 10% badhe, kaafi hai. Ye uski salary ka sirf 8% hai.
+Rohit ke paas 30 saal hain. Uske liye **₹4,098 ki SIP**, jo har saal 10% badhe, kaafi hai. Ye uski salary ka sirf 8% hai.
 
-Agar return 11% ki jagah 9% hi mila, to ye raqam badh kar **₹5,388** ho jaati hai. Isliye Rohit ke liye ₹5,000 se shuru karna ek safe raasta hai. Step-up SIP kaise kaam karti hai, yahan dekhein: [Step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/).
+Agar return 11% ki jagah 9% hi mila, to ye raqam badh kar **₹5,549** ho jaati hai. Isliye Rohit ke liye ₹5,500 se shuru karna ek safe raasta hai. Step-up SIP kaise kaam karti hai, yahan dekhein: [Step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/).
 
 ### Example 2: Neha, 35 saal, shaadi ke baad shuru
 
-Neha ne pehli naukri mein do baar PF nikaal liya, isliye balance sirf ₹4 lakh hai. Usko ab **₹5,852 ki step-up SIP** chahiye. Agar wo step-up nahi kar sakti, to fixed ₹13,757 lagenge, jo ₹50,000 salary mein bhaari hai. Neha ke liye step-up hi asli hal hai.
+Neha ne pehli naukri mein do baar PF nikaal liya, isliye balance sirf ₹4 lakh hai. Usko ab **₹6,054 ki step-up SIP** chahiye. Agar wo step-up nahi kar sakti, to fixed ₹14,230 lagenge, jo ₹50,000 salary mein bhaari hai. Neha ke liye step-up hi asli hal hai.
 
 ### Example 3: Sanjay, 40 saal, abhi tak sirf PF
 
-Sanjay ko **₹9,599 ki step-up SIP** chahiye, yani salary ka lagbhag 19%. Ye mushkil hai par namumkin nahi. Uske liye teen aur raaste hain: VPF se PF mein extra daalna, bonus ka aadha hissa retirement mein lagaana, aur 60 ki jagah 62 tak kaam karna.
+Sanjay ko **₹9,878 ki step-up SIP** chahiye, yani salary ka lagbhag 20%. Ye mushkil hai par namumkin nahi. (PF bhi zero ho, to [40 ki umar ka alag plan](/40-ki-umar-mein-retirement-planning-zero-saving/) dekhiye.) Sanjay ke liye teen aur raaste hain: VPF se PF mein extra daalna, bonus ka aadha hissa retirement mein lagaana, aur 60 ki jagah 62 tak kaam karna.
 
 ## Delay ki keemat: 5 saal ka fark kitna mehnga?
 
-Rohit ka hi gap (₹2.98 crore) lijiye aur dekhiye ki shuruaat taalne par SIP kitni badhti hai (11% return, 10% step-up):
+Rohit ka hi gap (₹3.05 crore) lijiye aur dekhiye ki shuruaat taalne par SIP kitni badhti hai (11% return, 10% step-up):
 
-- 30 par shuru: **₹3,972** mahina
-- 35 par shuru: **₹7,972** mahina
-- 40 par shuru: **₹16,660** mahina
+- 30 par shuru: **₹4,098** mahina
+- 35 par shuru: **₹8,224** mahina
+- 40 par shuru: **₹17,186** mahina
 
-Sirf 5 saal ki deri se SIP lagbhag double ho jaati hai. 10 saal ki deri par lagbhag 4 guna. ₹50,000 salary mein ₹16,660 nikaalna lagbhag namumkin hai, jabki ₹4,000 aaraam se ho jaata hai. Yahi is poore article ka sabse zaroori number hai.
+Sirf 5 saal ki deri se SIP lagbhag double ho jaati hai. 10 saal ki deri par lagbhag 4 guna. ₹50,000 salary mein ₹17,186 nikaalna lagbhag namumkin hai, jabki ₹4,100 aaraam se ho jaata hai. Yahi is poore article ka sabse zaroori number hai.
 
 ## ₹50,000 salary ka budget kaisa ho?
 
 ₹50,000 mein sab kuch fit karna mushkil lagta hai. Ek simple dhaancha:
 
 - **Ghar ke zaroori kharche:** ₹30,000
-- **Retirement SIP (step-up ke saath):** ₹5,000
+- **Retirement SIP (step-up ke saath):** ₹5,500
 - **Emergency fund aur chhote goals (RD ya liquid fund):** ₹5,000
 - **Term aur health insurance premium:** lagbhag ₹2,000
-- **Baaki (ghoomna, kapde, tyohaar):** ₹8,000
+- **Baaki (ghoomna, kapde, tyohaar):** ₹4,500
 
-EPF ka ₹3,000 salary se pehle hi kat jaata hai, isliye wo is budget ke upar hai. Pehle 6 mahine ka emergency fund banaiye, taaki kisi musibat mein SIP band na karni pade: [Emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
+EPF ka ₹3,000 salary se pehle hi kat jaata hai, isliye budget haath mein aane wale lagbhag ₹47,000 ka hai. Pehle 6 mahine ka emergency fund banaiye, taaki kisi musibat mein SIP band na karni pade: [Emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
 
 ## Tax ka sach: ₹50,000 salary par NPS ka tax fayda kaam nahi aata
 
@@ -122,7 +124,7 @@ Umar ke saath equity aur debt ka balance badalna hota hai. Iska simple hisaab ya
 
 1. **Job badalte waqt PF nikaal lena.** Neha jaise log yahi karte hain. ₹1 lakh PF 30 saal mein 8.25% par lagbhag ₹10.8 lakh ban sakta tha.
 2. **"Salary badhegi tab shuru karunga."** Upar dekha, 5 saal ki deri SIP ko double kar deti hai.
-3. **SIP ko step-up na karna.** Har increment par SIP badhaana sabse aasaan aadat hai, aur isi se ₹10,532 ki fixed SIP ₹3,972 ki step-up SIP ban jaati hai.
+3. **SIP ko step-up na karna.** Har increment par SIP badhaana sabse aasaan aadat hai, aur isi se ₹10,864 ki fixed SIP ₹4,098 ki step-up SIP ban jaati hai.
 4. **EPS pension ko poora plan samajhna.** ₹10,000 ki pension ka 60 ke 20 saal baad asli mol sirf ₹3,118 jitna rehta hai.
 5. **Insurance ke bina invest karna.** Ek hospital bill poori SIP tod sakta hai. Pehle health aur term cover.
 
@@ -140,19 +142,19 @@ Umar ke saath equity aur debt ka balance badalna hota hai. Iska simple hisaab ya
 
 ### 50000 salary par retirement ke liye kitni SIP karni chahiye?
 
-Agar aapki umar 30 hai aur basic ₹25,000 hai, to EPF ke saath ₹3,972 ki SIP jo har saal 10% badhe (11% return maan kar) kaafi ho sakti hai. Safety ke liye ₹5,000 se shuru karna behtar hai. 35 par ye ₹5,852 aur 40 par ₹9,599 ho jaati hai.
+Agar aapki umar 30 hai aur basic ₹25,000 hai, to EPF ke saath ₹4,098 ki SIP jo har saal 10% badhe (11% return maan kar) kaafi ho sakti hai. Safety ke liye ₹5,500 se shuru karna behtar hai. 35 par ye ₹6,054 aur 40 par ₹9,878 ho jaati hai.
 
 ### 50000 salary par 60 ki umar tak kitna corpus chahiye?
 
-Aaj ₹30,000 kharcha aur 30 ki umar par lagbhag ₹4.6 crore. Isme se lagbhag ₹1.67 crore EPF se aa sakta hai. Aapka number aapke kharche aur umar par depend karta hai.
+Aaj ₹30,000 kharcha aur 30 ki umar par lagbhag ₹4.6 crore. Isme se lagbhag ₹1.60 crore EPF se aa sakta hai. Aapka number aapke kharche aur umar par depend karta hai.
 
 ### Kya sirf EPF se retirement ho jaayega?
 
-Zyaadatar logon ke liye nahi. Upar ke example mein EPF zaroorat ka lagbhag 36% hi poora karta hai. EPS pension bhi fixed hai aur mehngaai ke saath nahi badhti.
+Zyaadatar logon ke liye nahi. Upar ke example mein EPF zaroorat ka lagbhag 34% hi poora karta hai. EPS pension bhi fixed hai aur mehngaai ke saath nahi badhti.
 
 ### 40 ki umar mein shuru karein to kya der ho gayi?
 
-Der hui hai, par khel khatam nahi. ₹9,599 ki step-up SIP, VPF, bonus ka hissa aur 2 saal zyada kaam, in sabko mila kar gap bhar sakta hai. Jitna jaldi shuru karenge, utna halka bojh.
+Der hui hai, par khel khatam nahi. ₹9,878 ki step-up SIP, VPF, bonus ka hissa aur 2 saal zyada kaam, in sabko mila kar gap bhar sakta hai. Jitna jaldi shuru karenge, utna halka bojh.
 
 ### ₹50,000 salary par NPS lena chahiye kya?
 

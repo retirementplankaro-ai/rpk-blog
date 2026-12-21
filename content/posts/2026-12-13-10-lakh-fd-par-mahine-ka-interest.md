@@ -1,31 +1,36 @@
 ---
-title: "10 lakh FD interest per month kitna? Bank-wise rate 2026"
-description: "10 lakh FD interest per month: 6.25% par ₹5,208, senior ko 7.05% par ₹5,875. Par 30% slab mein tax ke baad haath mein sirf ₹3,583."
+title: "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833"
+description: "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye."
 date: 2026-12-13
 slug: 10-lakh-fd-par-mahine-ka-interest
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
 linkedin_text: "₹10 lakh ki FD. Har mahine kitna milega?\n\nSBI ki 1-2 saal wali FD 6.25% par: ₹5,208 mahina.\nSenior citizen ko 5 saal par 7.05%: ₹5,875 mahina.\n\nZyaadatar log yahin ruk jaate hain. Par ye number tax se pehle ka hai.\n\nFD ka byaaj aapki salary ke saath jud kar aapke slab par tax hota hai. 30% slab mein (cess milaa kar 31.2%) ₹5,208 ka haath mein sirf ₹3,583 bachta hai. 20% slab mein ₹4,125.\n\nAur ek baat. Ye ₹3,583 saalon tak wahi rehta hai. 6% mehngaai par 10 saal baad ₹5,208 ki kharid-shakti aaj ke sirf ₹2,908 jitni bachti hai.\n\nIsliye FD ka faisla sirf rate dekh kar nahi, 'tax ke baad, mehngaai ke baad kitna' dekh kar kariye. Jinki income tax slab se neeche hai ya jo senior citizen hain, unke liye FD ka hisaab kaafi behtar baithta hai.\n\nRates December 2026 ke hain aur badal sakte hain.\n\nAap FD ka byaaj har mahine lete ho ya maturity par?"
+updated: 2026-12-21
+audited: 2026-12-21
 ---
 
-**Seedha jawab:** **10 lakh FD interest per month** lagbhag **₹5,208** banta hai, agar rate 6.25% hai (SBI ki 1 se 2 saal wali FD). Senior citizen ko SBI ki 5 saal wali FD par 7.05% milta hai, yani **₹5,875 mahina**. Bade private banks ke best rate par ye ₹5,500 (general) se ₹6,000 (senior) tak jaata hai.
+**Seedha jawab:** **10 lakh FD interest per month** lagbhag **₹5,417** banta hai, SBI ki 1 se 2 saal wali FD ke naye 6.50% rate par. Senior citizen ko isi FD par 7% milta hai, yani **₹5,833 mahina**. Bade private banks ke best rate par ye ₹5,750 (general) se ₹6,375 (senior) tak jaata hai.
 
-Par ye tax se pehle ka number hai. 30% slab mein haath mein sirf **₹3,583** aata hai. Is article mein bank-wise hisaab, tax ke baad ka asli number, TDS kab katta hai, aur wo galti jo FD wale aksar karte hain, sab dekhenge. Saare numbers Python mein nikaale gaye hain.
+Par ye tax se pehle ka number hai. 30% slab mein haath mein sirf **₹3,727** aata hai. Is article mein bank-wise hisaab, tax ke baad ka asli number, TDS kab katta hai, aur wo galti jo FD wale aksar karte hain, sab dekhenge. Saare numbers Python mein nikaale gaye hain.
 
 ## 10 lakh FD interest per month: bank-wise table
 
-RBI ne 4 December 2026 ko repo rate 0.50% badha kar 6% kiya hai. SBI ne apne retail FD rates abhi nahi badle, kuch private banks ne November mein badhaaye the. Neeche December 2026 ke rates hain (₹3 crore se kam ki FD). Har bank ka rate tenure ke hisaab se alag hota hai, isliye FD karne se pehle bank ki website par rate zaroor check karein.
+RBI ne 4 December 2026 ko repo rate 0.50% badha kar 6% kiya. Uske baad bade banks ne FD rates badha diye: Axis ne 12 December, SBI ne 15 December, HDFC Bank ne 16 December aur ICICI ne 17 December se. Neeche 21 December 2026 tak ke naye rates hain (₹3 crore se kam ki FD). SBI ke saare tenure [SBI FD rates December 2026](/sbi-fd-rates-december-2026/) mein hain. Har bank ka rate tenure ke hisaab se alag hota hai, isliye FD karne se pehle bank ki website par rate zaroor check karein.
 
 | Bank aur FD | Rate | Saal ka byaaj | Har mahine |
 |---|---|---|---|
-| SBI 1-2 saal (general) | 6.25% | ₹62,500 | ₹5,208 |
-| SBI 444 din (general) | 6.45% | ₹64,500 | ₹5,375 |
-| HDFC / ICICI best rate (general) | 6.60% | ₹66,000 | ₹5,500 |
-| SBI 5-10 saal (senior citizen) | 7.05% | ₹70,500 | ₹5,875 |
-| HDFC / ICICI best rate (senior) | 7.20% | ₹72,000 | ₹6,000 |
-| Axis best rate (senior) | 7.25% | ₹72,500 | ₹6,042 |
+| SBI 1 se 2 saal se kam (general) | 6.50% | ₹65,000 | ₹5,417 |
+| SBI 444 din (general) | 6.60% | ₹66,000 | ₹5,500 |
+| SBI 777 din (general) | 6.75% | ₹67,500 | ₹5,625 |
+| HDFC / ICICI 2 saal 1 din se 3 saal (general) | 6.90% | ₹69,000 | ₹5,750 |
+| Axis 2 se 10 saal (general) | 6.90% | ₹69,000 | ₹5,750 |
+| SBI 1 se 2 saal se kam (senior) | 7.00% | ₹70,000 | ₹5,833 |
+| SBI 5 se 10 saal (senior) | 7.05% | ₹70,500 | ₹5,875 |
+| HDFC / ICICI 2 saal 1 din se 3 saal (senior) | 7.50% | ₹75,000 | ₹6,250 |
+| Axis 2 se 10 saal (senior) | 7.65% | ₹76,500 | ₹6,375 |
 
-Ek chhoti baat: agar aap **monthly payout** option lete hain, to bank thoda discounted byaaj deta hai, kyunki paisa aapko jaldi mil raha hai. Isliye 6.25% par ₹5,208 ki jagah lagbhag **₹5,181** aata hai, aur 7.05% par ₹5,875 ki jagah lagbhag **₹5,841**. Fark chhota hai, par umeed sahi rakhiye.
+Ek chhoti baat: agar aap **monthly payout** option lete hain, to bank thoda discounted byaaj deta hai, kyunki paisa aapko jaldi mil raha hai. Isliye 6.50% par ₹5,417 ki jagah lagbhag **₹5,388** aata hai, aur 7.05% par ₹5,875 ki jagah lagbhag **₹5,841**. Fark chhota hai, par umeed sahi rakhiye.
 
 Apne amount aur rate se exact number nikaalne ke liye [FD Calculator](https://retirementplankaro.com/fd-calculator/?utm_source=blog&utm_medium=article&utm_campaign=10-lakh-fd-par-mahine-ka-interest) use karein.
 
@@ -35,30 +40,30 @@ Zyaadatar bank senior citizens (60 saal se upar) ko 0.50% zyada dete hain. SBI k
 
 ₹10 lakh par iska matlab:
 
-- Same 1-2 saal ki SBI FD: general ₹5,208, senior (6.75%) ₹5,625. Yani **₹417 mahina zyada**.
+- Same 1-2 saal ki SBI FD: general (6.50%) ₹5,417, senior (7.00%) ₹5,833. Yani **₹417 mahina zyada**.
 - 5 saal ki SBI FD: general (6.05%) ₹5,042, senior (7.05%) ₹5,875. Yani **₹833 mahina zyada**.
 
 Isliye ghar mein agar mummy-papa 60 se upar hain, to family ka FD unke naam par karna aksar zyada byaaj deta hai. Bas ye dhyan rahe ki paisa unka hi maana jaayega.
 
 ## Twist: haath mein asli kitna aata hai?
 
-Yahi wo galti hai jo 90% log karte hain. Wo ₹5,208 ko apni monthly income maan lete hain. Par FD ka byaaj "Income from other sources" mein judta hai aur aapke tax slab par tax lagta hai.
+Yahi wo galti hai jo 90% log karte hain. Wo ₹5,417 ko apni monthly income maan lete hain. Par FD ka byaaj "Income from other sources" mein judta hai aur aapke tax slab par tax lagta hai.
 
-6.25% par ₹10 lakh ka byaaj ₹62,500 saal. Tax ke baad (4% cess milaa kar):
+6.50% par ₹10 lakh ka byaaj ₹65,000 saal. Tax ke baad (4% cess milaa kar):
 
-- 5% slab: **₹4,938 mahina**
-- 20% slab: **₹4,125 mahina**
-- 30% slab: **₹3,583 mahina**
+- 5% slab: **₹5,135 mahina**
+- 20% slab: **₹4,290 mahina**
+- 30% slab: **₹3,727 mahina**
 
-Yani 30% slab wale ke ₹5,208 mein se lagbhag ₹1,625 har mahine tax mein chale jaate hain. Apna slab check karne ke liye [Income Tax Calculator](https://retirementplankaro.com/income-tax-calculator/?utm_source=blog&utm_medium=article&utm_campaign=10-lakh-fd-par-mahine-ka-interest) dekhein.
+Yani 30% slab wale ke ₹5,417 mein se lagbhag ₹1,690 har mahine tax mein chale jaate hain. Apna slab check karne ke liye [Income Tax Calculator](https://retirementplankaro.com/income-tax-calculator/?utm_source=blog&utm_medium=article&utm_campaign=10-lakh-fd-par-mahine-ka-interest) dekhein.
 
-Doosra twist mehngaai ka hai. FD ka ₹5,208 saalon tak ₹5,208 hi rehta hai. 6% mehngaai maan kar iski kharid-shakti:
+Doosra twist mehngaai ka hai. FD ka ₹5,417 saalon tak ₹5,417 hi rehta hai. 6% mehngaai maan kar iski kharid-shakti:
 
-- 5 saal baad: aaj ke **₹3,892** jitni
-- 10 saal baad: aaj ke **₹2,908** jitni
-- 20 saal baad: aaj ke **₹1,624** jitni
+- 5 saal baad: aaj ke **₹4,048** jitni
+- 10 saal baad: aaj ke **₹3,025** jitni
+- 20 saal baad: aaj ke **₹1,689** jitni
 
-Isliye FD safe hai, par lambe samay ki income ke liye akeli kaafi nahi. FD aur SIP ka poora muqabla yahan padhein: [FD vs SIP kya chunein](/fd-vs-sip-kya-chunein/). Aur bada corpus ho to har mahine kitna milega, wo yahan: [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/).
+Isliye FD safe hai, par lambe samay ki income ke liye akeli kaafi nahi. FD aur SIP ka poora muqabla yahan padhein: [FD vs SIP kya chunein](/fd-vs-sip-kya-chunein/). 60 se upar hain to FD ke saath [SCSS ka hisaab](/scss-30-lakh-interest-per-month/) bhi dekhiye. Aur bada corpus ho to har mahine kitna milega, wo yahan: [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/).
 
 ## FD interest par TDS kab katta hai?
 
@@ -68,7 +73,7 @@ Isliye FD safe hai, par lambe samay ki income ke liye akeli kaafi nahi. FD aur S
 - **Senior citizen:** limit ₹1,00,000 hai.
 - PAN diya hai to TDS 10% katta hai, PAN nahi diya to 20%.
 
-₹10 lakh par 6.25% ka byaaj ₹62,500 hai, jo ₹50,000 se zyada hai. To general depositor ka saal mein ₹6,250 TDS katega, aur monthly payout lagbhag ₹4,688 aayega. Senior citizen ka 7.05% par byaaj ₹70,500 hai, jo ₹1 lakh se kam hai, isliye TDS nahi katega.
+₹10 lakh par 6.50% ka byaaj ₹65,000 hai, jo ₹50,000 se zyada hai. To general depositor ka saal mein ₹6,500 TDS katega, aur monthly payout lagbhag ₹4,875 aayega. Senior citizen ka 7% par byaaj ₹70,000 hai, jo ₹1 lakh se kam hai, isliye TDS nahi katega.
 
 Dhyan rahe: TDS na katna ka matlab tax maaf nahi. Agar aapki total income taxable hai to ITR mein byaaj dikhaana aur tax bharna hoga. Agar total income tax-free limit se neeche hai, to bank ko **Form 121** dein (pehle ye Form 15G/15H tha), taaki TDS na kate.
 
@@ -76,18 +81,18 @@ Dhyan rahe: TDS na katna ka matlab tax maaf nahi. Agar aapki total income taxabl
 
 Agar aapko har mahine kharche ke liye paisa chahiye (jaise retirement ke baad), to monthly payout theek hai. Agar nahi chahiye, to cumulative FD mein byaaj par byaaj milta hai:
 
-- ₹10 lakh, 6.25%, 5 saal cumulative: lagbhag **₹13.64 lakh**
-- ₹10 lakh, 7.05% (senior), 5 saal cumulative: lagbhag **₹14.18 lakh**
+- ₹10 lakh, SBI 6.05% (general), 5 saal cumulative: lagbhag **₹13.50 lakh**
+- ₹10 lakh, SBI 7.05% (senior), 5 saal cumulative: lagbhag **₹14.18 lakh**
 
 Monthly payout mein 7.05% par 5 saal ka kul byaaj ₹3.53 lakh hota hai, cumulative mein ₹4.18 lakh. Jo paisa kharch nahi karna, use monthly nikaal kar savings account mein rakhna sabse badi chhoti galti hai.
 
-**Ek kaam ka hisaab:** har mahine ₹10,000 byaaj chahiye to 6.25% par lagbhag ₹19.2 lakh ki FD chahiye. Senior rate 7.05% par lagbhag ₹17 lakh.
+**Ek kaam ka hisaab:** har mahine ₹10,000 byaaj chahiye to 6.50% par lagbhag ₹18.5 lakh ki FD chahiye. Senior rate 7.05% par lagbhag ₹17 lakh.
 
 ## FAQ
 
 ### 10 lakh FD par monthly interest kitna?
 
-6.25% par lagbhag ₹5,208 mahina, 6.60% par ₹5,500, aur senior citizen ko 7.05% par ₹5,875. Monthly payout option mein bank thoda discounted rate deta hai, isliye amount ₹25-35 kam aa sakta hai.
+SBI ke 6.50% par lagbhag ₹5,417 mahina, 6.90% (HDFC, ICICI, Axis) par ₹5,750, aur senior citizen ko SBI ke 7% par ₹5,833. Monthly payout option mein bank thoda discounted rate deta hai, isliye amount ₹30-40 kam aa sakta hai.
 
 ### Senior citizen ko kitna zyada?
 
@@ -99,8 +104,16 @@ Ek bank se saal ka byaaj ₹50,000 (senior ke liye ₹1,00,000) se zyada ho to. 
 
 ### Tax ke baad 10 lakh FD se kitna milega?
 
-6.25% par: 5% slab mein ₹4,938, 20% slab mein ₹4,125, aur 30% slab mein ₹3,583 mahina (cess milaa kar).
+6.50% par: 5% slab mein ₹5,135, 20% slab mein ₹4,290, aur 30% slab mein ₹3,727 mahina (cess milaa kar).
 
 ### Kya FD ka rate abhi aur badhega?
 
-RBI ne October aur December 2026 mein repo rate badhaaya hai, isliye kuch banks rate badha sakte hain. Par ye pakka nahi hai. FD lock karne se pehle 2-3 banks ke current rate compare karein.
+RBI ke 4 December ke repo rate hike ke baad SBI, HDFC, ICICI aur Axis rate badha chuke hain. Aage aur badh sakta hai. Par ye pakka nahi hai. FD lock karne se pehle 2-3 banks ke current rate compare karein.
+
+## Sources
+
+- [SBI: retail domestic term deposit rates](https://sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits)
+- [HDFC Bank ke naye FD rates, 16 December 2026 (Upstox)](https://upstox.com/news/personal-finance/investing/hdfc-bank-hikes-fd-rates-by-up-to-45-bps-check-revised-fixed-deposit-interest-rates-for-general-and-senior-citizens-effective-december-16/article-205141/)
+- [Senior citizen FD rates: SBI, HDFC, ICICI (Outlook Money)](https://www.outlookmoney.com/retirement/sbi-pnb-hdfc-idbi-dcb-and-12-more-banks-revise-fd-rates-check-details-for-senior-citizens)
+- [ICICI Bank FD rates, 17 December 2026 (Hello Banker)](https://hellobanker.in/icici-bank-new-fd-rates-from-17-december-highest-6-90/)
+- [Axis Bank FD rates, December 2026 (RateScan)](https://ratescan.in/bank/axis/fixed-deposit-interest-rates/)

@@ -1,11 +1,13 @@
 ---
-title: "1 crore retirement mein kitna milega? FD, SWP, annuity"
-description: "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. Par 30 saal badhti income chahiye to SWP se sirf ₹42,000."
+title: "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333"
+description: "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000."
 date: 2026-12-13
 slug: 1-crore-se-har-mahine-kitni-income
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
 linkedin_text: "Retirement par ₹1 crore. Har mahine kitna milega?\n\nFD 7% par: ₹58,333 mahina.\nAnnuity lagbhag 6.5% par: ₹54,167 mahina.\n\nSunne mein kaafi lagta hai. Par ek baat log bhool jaate hain.\n\nFD ka byaaj 30 saal tak ₹58,333 hi rehta hai. 6% mehngaai par 20 saal baad iski kharid-shakti aaj ke sirf ₹18,189 jitni bachti hai. Doodh, dawai, bijli sab double se zyada ho chuke honge, income wahi.\n\nAgar aapko aisi income chahiye jo har saal mehngaai ke saath 6% badhe aur 30 saal chale, to ₹1 crore se shuruaat sirf lagbhag ₹42,000 mahina ki hoti hai (portfolio par 9% saalana return maan kar, jo guaranteed nahi).\n\nReturn 8% hi mila, to ye shuruaat aur ghat kar lagbhag ₹37,235 reh jaati hai.\n\nYani asli jawab ₹58,333 nahi, lagbhag ₹42,000 hai.\n\nTakeaway: retirement corpus ko 'kitna byaaj milega' se nahi, 'kitne saal tak badhti income degi' se naapiye.\n\nYe numbers andaaza hain, return guaranteed nahi hota.\n\nAapke hisaab se retirement mein mahine ka kitna kharcha kaafi hoga?"
+updated: 2026-12-21
+audited: 2026-12-21
 ---
 
 **Seedha jawab:** **1 crore retirement mein kitna milega?** FD mein 7% byaaj par **₹58,333 mahina**. Annuity (pension plan) mein lagbhag 6.5% par **₹54,167 mahina**. Par agar aapko aisi income chahiye jo har saal mehngaai ke saath badhe aur 30 saal chale, to SWP se shuruaat sirf lagbhag **₹42,000 mahina** ki hoti hai.
@@ -14,7 +16,7 @@ Ye teeno number sach hain, par teeno alag cheez naapte hain. Is article mein dek
 
 ## 1 crore retirement mein kitna milega: teen raaste
 
-**1. FD (fixed deposit):** Bade banks abhi senior citizens ko 5 saal ki FD par lagbhag 7% de rahe hain. RBI ne 4 December 2026 ko repo rate badha kar 6% kiya hai, isliye rates thode upar-neeche ho sakte hain. ₹1 crore par 7% = ₹7 lakh saal, yani **₹58,333 mahina**. Mool paisa ₹1 crore bacha rehta hai.
+**1. FD (fixed deposit):** December 2026 mein senior citizens ko 5 saal ki FD par SBI 7.05% aur HDFC / ICICI 7.25% de rahe hain. General rate kam hai: SBI 6.05%, HDFC / ICICI 6.75%. Isliye 7% yahan senior citizen ka andaaza hai. ₹1 crore par 7% = ₹7 lakh saal, yani **₹58,333 mahina**. Mool paisa ₹1 crore bacha rehta hai. Chhoti rakam ka bank-wise hisaab [50 lakh FD interest per month](/50-lakh-fd-interest-per-month/) mein hai.
 
 **2. Annuity (pension plan):** Insurance company ko ₹1 crore dete hain, wo zindagi bhar pension deti hai. 60 ki umar mein "purchase price wapas" wale option par rate lagbhag 6.5% maan kar **₹54,167 mahina** banta hai. Exact rate har insurer ke quote par depend karta hai. Pension zindagi bhar fixed rehti hai.
 
@@ -30,7 +32,7 @@ SWP ka poora hisaab humne pehle bhi samjhaaya hai: [SWP se har mahine kitna nika
 
 Yahi wo galti hai jo 90% log karte hain. FD ka byaaj aur annuity ki pension 30 saal tak wahi rehti hai. Par kharcha har saal badhta hai.
 
-6% mehngaai maan kar ₹58,333 ki kharid-shakti:
+November 2026 mein retail mehngaai 6.17% thi. Lambe samay ke liye 6% maan kar ₹58,333 ki kharid-shakti:
 
 - 10 saal baad: aaj ke **₹32,573** jitni
 - 20 saal baad: aaj ke **₹18,189** jitni
@@ -72,13 +74,13 @@ Bahut se parivaar teeno ko milaate hain: kuch saal ka kharcha FD mein, ek base p
 
 ## Takeaway
 
-₹1 crore bada number lagta hai, aur 60 ki umar mein ye sach mein kaam aata hai. Par 30 saal ki retirement ke liye, mehngaai ke saath badhti income ke hisaab se, ye lagbhag ₹42,000 mahina hi deta hai. Agar aapka aaj ka kharcha isse zyada hai, to ya to corpus bada karna hoga, ya retirement thoda der se. Kitna corpus chahiye, ye [Retirement corpus calculator wala article](/retirement-ke-liye-kitna-corpus-chahiye/) bata dega.
+₹1 crore bada number lagta hai, aur 60 ki umar mein ye sach mein kaam aata hai. Par 30 saal ki retirement ke liye, mehngaai ke saath badhti income ke hisaab se, ye lagbhag ₹42,000 mahina hi deta hai. Agar aapka aaj ka kharcha isse zyada hai, to ya to corpus bada karna hoga, ya retirement thoda der se. Kitna corpus chahiye, ye [Retirement corpus calculator wala article](/retirement-ke-liye-kitna-corpus-chahiye/) bata dega. Aur ₹1 lakh mahina chahiye to [uska corpus yahan](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) dekhiye.
 
 ## FAQ
 
 ### 1 crore se monthly kitna nikal sakte hain?
 
-FD mein 7% par ₹58,333 mahina byaaj milta hai. SWP mein 9% return maan kar fixed ₹77,391 mahina 30 saal tak nikaal sakte hain. Par agar nikaasi har saal 6% badhaani hai, to 30 saal ke liye shuruaat lagbhag ₹42,060 mahina se karni chahiye.
+FD mein 7% (senior citizen rate ka andaaza) par ₹58,333 mahina byaaj milta hai. SWP mein 9% return maan kar fixed ₹77,391 mahina 30 saal tak nikaal sakte hain. Par agar nikaasi har saal 6% badhaani hai, to 30 saal ke liye shuruaat lagbhag ₹42,060 mahina se karni chahiye.
 
 ### 1 crore kitne saal chalega?
 
