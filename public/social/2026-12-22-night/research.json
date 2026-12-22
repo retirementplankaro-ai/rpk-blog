@@ -1,0 +1,59 @@
+{
+ "keyword": "50 lakh corpus kitne saal chalega",
+ "slug": "50-lakh-corpus-kitne-saal-chalega",
+ "date": "2026-12-22",
+ "source": "WebSearch fallback (vidIQ balance only 1 credit, needs 5 per search; resets 3 Jan 2027). Fresh searches gave no view counts, so the ranking also uses our saved vidIQ outlier results on corpus-to-monthly-income reels (Dec 2026).",
+ "queries": [
+  "50 lakh retirement corpus kitne saal chalega reel hindi",
+  "\"50 lakh\" retirement corpus how long will it last shorts india",
+  "retirement corpus run out viral finance shorts india warikoo / rachana ranade / labour law advisor / finance with sharan",
+  "instagram reel retirement 50 lakh / 1 crore kitne saal chalega views"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DghzlKfxvxB",
+   "views": "1.3M (464x median, saved vidIQ)",
+   "hook": "₹1.8 crore FD at 7% = ₹1.05 lakh a month",
+   "format": "shock number: corpus se monthly income",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.1M (201x median, saved vidIQ)",
+   "hook": "Retire with 5 crore",
+   "format": "umar ke hisaab se",
+   "thumb_layout": "big number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdZ5lpAR2WE",
+   "views": "440.2K (249x median, saved vidIQ)",
+   "hook": "If you have Rs 1.5 crore in FD at 7%, you can earn",
+   "format": "corpus to monthly income shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdmcNPQB6vU",
+   "views": "361.5K (239x median, saved vidIQ)",
+   "hook": "₹1 Cr investment, ₹90,000 monthly income",
+   "format": "shock number",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.threads.com/@paniyameet/post/DbkH_IKiEJ7",
+   "views": "not visible",
+   "hook": "The ₹50 Lakh Illusion: sounds like a lot until retirement",
+   "format": "myth vs sach (inflation breaks the big number)",
+   "thumb_layout": "strike (big number made small)"
+  }
+ ],
+ "chosen_pattern": "Myth vs Sach shock number: '₹50 lakh 42 saal chalega' (myth, struck out) vs '15 saal' (sach, mehngai jod kar). Strike thumbnail, number-first hook.",
+ "why": "Corpus-se-kitna reels are the biggest outliers in our niche (1.3M, 1.1M views). Most say 'X crore = Y income' without inflation; the myth-breaking twist (inflation) is send-worthy to parents and spouses. Morning used 'Sirf X rupaye se' + big_number; last night question layout, so strike is fresh.",
+ "cover_check": {
+  "who": "Retire hone wale / retired log (red tag 'Retire hone wale dhyan do')",
+  "rupees": "₹50 lakh corpus, ₹30,000 mahina: 42 saal nahi, sirf 15 saal chalega",
+  "every_number_labelled": "yes: ₹50 lakh (corpus line), 15 saal with label '₹30,000 mahina, mehngai jod kar', 42 saal struck out as the wrong guess",
+  "phone_grid_readable": "yes, 15 saal giant yellow, 9 words on cover",
+  "colour_new": "yes, deep_teal picked by thumbs.py auto (not in last 7 posts)",
+  "video_middle_frame": "checked: bars scene clean after switching to 2 bars"
+ }
+}

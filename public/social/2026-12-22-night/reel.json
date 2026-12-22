@@ -1,0 +1,64 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.3,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "पचास लाख, और तीस हज़ार महीने का खर्च? पैसा सिर्फ़ पंद्रह साल चलेगा।",
+   "cap": "₹50 lakh, ₹30,000 mahina kharch? Sirf 15 saal chalega."
+  },
+  {
+   "type": "count",
+   "title": "Log sochte hain",
+   "value": 42,
+   "prefix": "",
+   "suffix": " saal",
+   "note": "mehngai bhool kar",
+   "say": "लोग सोचते हैं बयालीस साल। महंगाई भूल जाते हैं।",
+   "cap": "Log sochte hain 42 saal. Mehngai bhool jaate hain."
+  },
+  {
+   "type": "count",
+   "title": "10 saal baad kharcha",
+   "value": 50684,
+   "prefix": "₹",
+   "note": "6% mehngai par",
+   "say": "दस साल बाद तीस हज़ार का खर्च, पचास हज़ार छह सौ चौरासी।",
+   "cap": "10 saal baad ₹30,000 ka kharcha ₹50,684."
+  },
+  {
+   "type": "bars",
+   "title": "Corpus kaise ghatta hai",
+   "items": [
+    [
+     "5 saal baad",
+     4623628,
+     "₹46.2 L"
+    ],
+    [
+     "15 saal baad",
+     332574,
+     "₹3.3 L"
+    ]
+   ],
+   "say": "पंद्रह साल बाद बचते हैं सिर्फ़ तीन लाख।",
+   "cap": "15 saal baad bachte hain sirf ₹3.3 lakh."
+  },
+  {
+   "type": "count",
+   "title": "30 saal chalana hai?",
+   "value": 16490,
+   "prefix": "₹",
+   "note": "shuru mein mahina, phir 6% badhao",
+   "say": "तीस साल चलाना है, तो शुरू में सोलह हज़ार चार सौ नब्बे महीना।",
+   "cap": "30 saal ke liye shuru mein ₹16,490 mahina."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo kehta hai 50 lakh bahut hai",
+   "tool": "Free SWP Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो कहता है पचास लाख बहुत है।",
+   "cap": "Ye reel us dost ko bhejo jo kehta hai 50 lakh bahut hai."
+  }
+ ]
+}

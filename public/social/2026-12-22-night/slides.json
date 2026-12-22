@@ -1,0 +1,105 @@
+{
+ "angle": "Myth vs Sach: '₹50 lakh 42 saal chalega' vs mehngai jod kar sirf 15 saal (₹30,000 mahina, 7% return, 6% mehngai)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Retire hone wale dhyan do",
+   "title": "₹50 lakh kitne saal chalega?",
+   "highlight": "saal chalega?",
+   "number": "15 saal",
+   "number_label": "₹30,000 mahina, mehngai jod kar"
+  },
+  {
+   "type": "stat",
+   "label": "Myth: ₹30,000 mahina, 7% return",
+   "value": "42 saal",
+   "caption": "Zyaadatar log aise hi hisaab lagate hain. Par ek line chhoot gayi..."
+  },
+  {
+   "type": "stat",
+   "label": "Sach: kharcha har saal 6% badhe",
+   "value": "15.4 saal",
+   "caption": "60 mein retire, to 75 tak khaata khaali. Kaise?"
+  },
+  {
+   "type": "bars",
+   "title": "Corpus kaise ghatta hai",
+   "unit": "₹",
+   "items": [
+    [
+     "Shuru",
+     5000000
+    ],
+    [
+     "5 saal baad",
+     4623628
+    ],
+    [
+     "10 saal baad",
+     3287682
+    ],
+    [
+     "15 saal baad",
+     332574
+    ]
+   ],
+   "caption": "Pehle 5 saal sab theek lagta hai. Asli girawat baad mein."
+  },
+  {
+   "type": "stat",
+   "label": "₹30,000 ka kharcha, 10 saal baad",
+   "value": "₹50,684",
+   "caption": "Doodh, dawai, bijli. Isliye paisa tez khatam hota hai."
+  },
+  {
+   "type": "bars",
+   "title": "Aapka kharcha, paisa kitne saal",
+   "unit": "",
+   "items": [
+    [
+     "₹20,000",
+     24.1
+    ],
+    [
+     "₹25,000",
+     18.8
+    ],
+    [
+     "₹30,000",
+     15.4
+    ],
+    [
+     "₹40,000",
+     11.3
+    ],
+    [
+     "₹50,000",
+     9.0
+    ]
+   ],
+   "caption": "Saal mein. 7% return, 6% mehngai"
+  },
+  {
+   "type": "stat",
+   "label": "30 saal chalana hai? ₹50 lakh se shuru mein",
+   "value": "₹16,490",
+   "caption": "mahina, phir har saal 6% badhao. ₹30,000 chahiye to corpus lagbhag ₹91 lakh."
+  },
+  {
+   "type": "list",
+   "title": "Paisa lamba kaise chalaayein",
+   "items": [
+    "Kuch kharcha pension ya kiraaye se",
+    "Sab FD mein nahi, sahi mix",
+    "3 baalti: 3 saal, 7 saal, lamba",
+    "Har saal ek baar corpus check"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post mummy-papa ya us dost ko bhejo jo kehta hai 50 lakh bahut hai",
+   "tool": "Free SWP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

@@ -591,6 +591,20 @@
     "Kya 3000 SIP se 1 crore ban sakta hai?"
    ],
    "added": "2026-12-22"
+  },
+  {
+   "keyword": "50 lakh corpus kitne saal chalega",
+   "slug": "50-lakh-corpus-kitne-saal-chalega",
+   "title": "50 lakh corpus kitne saal chalega? ₹30,000 par sirf 15 saal",
+   "tool": "/swp-calculator/",
+   "tool_name": "Free SWP Calculator",
+   "faq": [
+    "50 lakh corpus kitne saal chalega?",
+    "50 lakh se har mahine kitna nikaal sakte hain?",
+    "Kya 50 lakh retirement ke liye kaafi hai?",
+    "50 lakh FD mein rakhein to har mahine kitna byaaj milega?"
+   ],
+   "added": "2026-12-22"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
