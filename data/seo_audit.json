@@ -358,5 +358,50 @@
   "old_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.67 crore, baaki ₹4,000 ki step-up SIP se. Umar ke hisaab se hisaab.",
   "new_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
   "changes": "EPF ka hisaab EPFO ke tareeke (byaaj saal ke ant mein) se theek kiya: ₹1.67 crore se ₹1.60 crore; gap, SIP aur deri ke saare numbers Python se dobara. Budget ab in-hand ₹47,000 ke hisaab se. Mehngaai November ki 6.17%. Title mein ₹4.6 crore. 2 naye internal links."
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "ppf-mein-1-5-lakh-15-saal-maturity",
+  "old_title": "PPF 1.5 lakh 15 years maturity: ₹40.7 lakh ya ₹1.03 crore?",
+  "new_title": "PPF 1.5 lakh 15 years maturity: ₹40.68 lakh, 25 saal ₹1.03 crore",
+  "old_description": "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209. Wahi account 25 saal chalaao to ₹1.03 crore. Pura hisaab, extension aur tax.",
+  "new_description": "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209, jisme ₹18.18 lakh byaaj tax-free. 25 saal chalaao to ₹1.03 crore. Extension, tax aur monthly vs ek saath.",
+  "changes": "Title mein exact ₹40.68 lakh. Description 160 ke andar, byaaj ka number joda. Jan-Mar 2027 PPF rate abhi ghoshit nahi (7.1% current, verified). 2 naye internal links (SCSS, paisa double)."
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "1-crore-term-insurance-premium-kitna",
+  "old_title": "Term insurance premium for 1 crore: 30 par ₹12,300 saal",
+  "new_title": "Term insurance premium for 1 crore: 30 ki umar mein ₹12,267 saal",
+  "old_description": "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,300 saal (₹34 roz). 25, 30, 35, 40 ki umar ka table, smoker aur GST ka asar.",
+  "new_description": "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,267 saal (₹34 roz). 25, 30, 35, 40 ka table, smoker ka premium aur GST zero ka asar.",
+  "changes": "Title aur description mein exact ₹12,267. FD byaaj ka example 7% se current 6.5% (SBI Dec 2026) par: ₹58,333 se ₹54,167 mahina. 1 naya internal link (25000 salary money plan)."
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "1-lakh-lumpsum-20-saal-mein-kitna-banega",
+  "old_title": "1 lakh lumpsum 20 saal mein kitna banega? ₹9.65 lakh ka sach",
+  "new_title": "1 lakh lumpsum 20 saal mein kitna banega? 12% par ₹9.65 lakh",
+  "old_description": "1 lakh lumpsum 20 saal mein kitna banega: 12% par ₹9.65 lakh, 10% par ₹6.73 lakh, 6.5% FD mein ₹3.63 lakh. Tax aur mehngai ke baad ka hisaab.",
+  "new_description": "1 lakh lumpsum 20 saal mein kitna banega: 12% par ₹9.65 lakh, 10% par ₹6.73 lakh, 6.5% FD mein ₹3.63 lakh. Tax aur mehngai ke baad ka hisaab.",
+  "changes": "Title mein rate ke saath answer (12% par ₹9.65 lakh). SBI 6.50% FD rate aur 6.17% mehngai current (verified). 2 naye internal links (MF tax, paisa double). Description pehle se theek."
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "home-loan-prepayment-vs-sip-50-lakh",
+  "old_title": "Home loan prepayment vs SIP: 50 lakh loan par pura hisaab",
+  "new_title": "Home loan prepayment vs SIP: ₹50 lakh loan par 9.06% wala rule",
+  "old_description": "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹50 lakh loan, ₹10,000 extra mahina ka poora hisaab aur table.",
+  "new_description": "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹10,000 extra se ₹21.8 lakh byaaj bachta hai. Pura hisaab aur table.",
+  "changes": "Title mein faisle ka number 9.06%. Description mein ₹21.8 lakh bachat. SBI EBLR 8.65% (15 Dec se, verified) joda. 2 naye internal links (SBI home loan rate, ghar vs kiraya)."
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "sbi-fd-rates-december-2026",
+  "old_title": "SBI FD rates December 2026: ₹5 lakh par kitna zyada milega?",
+  "new_title": "SBI FD rates December 2026: 1 saal 6.50%, ₹5 lakh par kitna?",
+  "old_description": "SBI FD rates December 2026: 1 saal ki FD ab 6.50%, 2 saal ki 6.65%. ₹5 lakh par 1 saal mein ₹1,311 zyada. Nayi table, senior rate aur purani FD ka hisaab.",
+  "new_description": "SBI FD rates December 2026: 1 saal ki FD 6.50%, 2 saal 6.65%, senior 7.15% tak. ₹5 lakh par ₹1,311 zyada byaaj. Nayi table aur purani FD ka hisaab.",
+  "changes": "Rates 22 Dec ko dobara check (15 Dec wale hi current). Title mein 6.50%. \"Aaj/Kal\" jaise purane shabd hataaye. FAQ mein ₹1 crore ki jagah sahi ₹3 crore limit. Sapta Nidhi senior/super senior rate joda. 2 naye internal links (50 lakh FD, SCSS)."
  }
 ]

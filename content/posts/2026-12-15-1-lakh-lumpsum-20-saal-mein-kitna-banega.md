@@ -1,8 +1,10 @@
 ---
-title: "1 lakh lumpsum 20 saal mein kitna banega? ₹9.65 lakh ka sach"
+title: "1 lakh lumpsum 20 saal mein kitna banega? 12% par ₹9.65 lakh"
 description: "1 lakh lumpsum 20 saal mein kitna banega: 12% par ₹9.65 lakh, 10% par ₹6.73 lakh, 6.5% FD mein ₹3.63 lakh. Tax aur mehngai ke baad ka hisaab."
 date: 2026-12-15
 slug: 1-lakh-lumpsum-20-saal-mein-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Lumpsum Calculator
 tool_url: https://retirementplankaro.com/lumpsum-calculator/
 ---
@@ -58,7 +60,7 @@ November 2026 mein retail mehngai 6.17% rahi. Agar 20 saal 6% mehngai maanein, t
 - **FD, zero tax:** lagbhag ₹1.13 lakh.
 - **Equity 12%, tax ke baad:** lagbhag ₹2.71 lakh.
 
-Isliye lambe goal mein sirf "kitna banega" mat poochiye. Poochiye ki us paise se tab kya kharida ja sakega. Iska alag hisaab yahan hai: [aaj ke 1 lakh ki value 20 saal baad](/aaj-ke-1-lakh-ki-value-20-saal-baad/).
+Isliye lambe goal mein sirf "kitna banega" mat poochiye. Poochiye ki us paise se tab kya kharida ja sakega. Iska alag hisaab yahan hai: [aaj ke 1 lakh ki value 20 saal baad](/aaj-ke-1-lakh-ki-value-20-saal-baad/). Equity par tax ka poora niyam [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) mein hai.
 
 ## Asli kamaai aakhri 5 saal mein hoti hai
 
@@ -99,7 +101,7 @@ Ye paisa retirement ke liye hai to akela ₹1 lakh kaafi nahi hoga. Kul kitna ch
 
 ### 1 lakh 10 saal mein kitna hoga?
 
-12% par lagbhag ₹3.11 lakh, 10% par ₹2.59 lakh aur 8% par ₹2.16 lakh. 12% par paisa lagbhag har 6 saal mein dugna hota hai.
+12% par lagbhag ₹3.11 lakh, 10% par ₹2.59 lakh aur 8% par ₹2.16 lakh. 12% par paisa lagbhag har 6 saal mein dugna hota hai. Alag rate par dugna hone ka samay [paisa double kitne saal mein hoga](/paisa-double-kitne-saal-mein-hoga/) mein dekhiye.
 
 ### 1 lakh FD mein 20 saal rakhein to kitna milega?
 

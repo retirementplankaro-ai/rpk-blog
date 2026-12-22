@@ -1,8 +1,10 @@
 ---
-title: "PPF 1.5 lakh 15 years maturity: ₹40.7 lakh ya ₹1.03 crore?"
-description: "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209. Wahi account 25 saal chalaao to ₹1.03 crore. Pura hisaab, extension aur tax."
+title: "PPF 1.5 lakh 15 years maturity: ₹40.68 lakh, 25 saal ₹1.03 crore"
+description: "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209, jisme ₹18.18 lakh byaaj tax-free. 25 saal chalaao to ₹1.03 crore. Extension, tax aur monthly vs ek saath."
 date: 2026-12-14
 slug: ppf-mein-1-5-lakh-15-saal-maturity
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
 linkedin_text: "PPF mein har saal ₹1.5 lakh. 15 saal baad kitna milega?\n\n7.1% par: ₹40.68 lakh. Aapne daale ₹22.5 lakh, byaaj mila ₹18.18 lakh. Sab tax-free.\n\nAb do dost sochiye, dono ne same ₹1.5 lakh saal daala.\n\nRahul ne 15 saal par account band kiya aur ₹40.68 lakh nikaal liye.\nAmit ne 5-5 saal ke do extension liye aur paisa daalta raha. 25 saal par uske paas ₹1.03 crore.\n\nFark ₹62 lakh ka hai. Amit ne sirf ₹15 lakh zyada daala.\n\nAur agar Amit 25 saal baad sirf byaaj nikaale, to 7.1% par lagbhag ₹61,000 mahina, tax-free.\n\nSabse mehnga kaam jo PPF wale karte hain: maturity aate hi poora paisa nikaal lena, bina ye soche ki aakhri 10 saal mein hi sabse zyada byaaj banta hai.\n\nRate 7.1% maan kar hai, Sarkar har teen mahine review karti hai. Ye guarantee nahi hai.\n\nAapka PPF account kitne saal purana hai?"
@@ -14,7 +16,7 @@ Par asli kahani 15 saal ke baad shuru hoti hai. Wahi account 5-5 saal badha kar 
 
 ## PPF 1.5 lakh 15 years maturity: saal-dar-saal table
 
-PPF ka rate October-December 2026 quarter ke liye **7.1%** hai (Sarkar ne 30 September 2026 ko ise unchanged rakha). January-March 2027 ka rate December ke aakhir tak aayega. Neeche ka hisaab is assumption par hai ki rate 7.1% hi bana rahe aur aap har saal 5 April tak poora ₹1.5 lakh daal dein.
+PPF ka rate October-December 2026 quarter ke liye **7.1%** hai (Sarkar ne 30 September 2026 ko ise unchanged rakha). January-March 2027 ka rate abhi (22 December 2026 tak) ghoshit nahi hua hai, ye aam taur par 31 December ke aas-paas aata hai. Neeche ka hisaab is assumption par hai ki rate 7.1% hi bana rahe aur aap har saal 5 April tak poora ₹1.5 lakh daal dein.
 
 | Kitne saal | Aapka kul jama | Maturity amount | Sirf byaaj |
 |---|---|---|---|
@@ -69,7 +71,7 @@ Agar ₹1.03 crore PPF mein hi pada rahe aur aap sirf byaaj nikaalein, to 7.1% p
 
 Tulna ke liye, 15 saal par band karne wale Rahul ke ₹40.68 lakh par isi hisaab se sirf **₹24,070 mahina** banta.
 
-Ek dhyan ki baat: extension mein paisa saal mein ek hi baar nikaal sakte hain, aur "with contribution" wale extension mein ek 5 saal ke block mein block ki shuruaat ke balance ka zyada se zyada 60% hi. Isliye ise pension jaisa plan karein, ATM jaisa nahi. Retirement ke baad har mahine ki income ke aur tareeke humare post [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/) mein hain.
+Ek dhyan ki baat: extension mein paisa saal mein ek hi baar nikaal sakte hain, aur "with contribution" wale extension mein ek 5 saal ke block mein block ki shuruaat ke balance ka zyada se zyada 60% hi. Isliye ise pension jaisa plan karein, ATM jaisa nahi. Retirement ke baad har mahine ki income ke aur tareeke humare post [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/) mein hain. 60 ke baad ek aur sarkari option SCSS hai, jiska hisaab [SCSS 30 lakh interest per month](/scss-30-lakh-interest-per-month/) mein hai. PPF kitne saal mein dugna hota hai, ye [paisa double kitne saal mein hoga](/paisa-double-kitne-saal-mein-hoga/) mein dekhiye.
 
 ## Tax: kahan fayda milta hai, kahan nahi
 

@@ -1,14 +1,16 @@
 ---
-title: "SBI FD rates December 2026: ₹5 lakh par kitna zyada milega?"
-description: "SBI FD rates December 2026: 1 saal ki FD ab 6.50%, 2 saal ki 6.65%. ₹5 lakh par 1 saal mein ₹1,311 zyada. Nayi table, senior rate aur purani FD ka hisaab."
+title: "SBI FD rates December 2026: 1 saal 6.50%, ₹5 lakh par kitna?"
+description: "SBI FD rates December 2026: 1 saal ki FD 6.50%, 2 saal 6.65%, senior 7.15% tak. ₹5 lakh par ₹1,311 zyada byaaj. Nayi table aur purani FD ka hisaab."
 date: 2026-12-15
 slug: sbi-fd-rates-december-2026
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
 linkedin: skip
 ---
 
-**Seedha jawab:** **SBI FD rates December 2026** mein badh gaye hain. Aaj, 15 December se 1 saal se 2 saal se kam ki FD par **6.50%** (pehle 6.25%) aur 2 saal se 3 saal se kam ki FD par **6.65%** (pehle 6.40%) milega. Senior citizen ko 7.00% aur 7.15%. ₹5 lakh ki 1 saal ki FD par ye lagbhag **₹1,311 zyada** byaaj hai.
+**Seedha jawab:** **SBI FD rates December 2026** mein badh gaye hain. 15 December 2026 se 1 saal se 2 saal se kam ki FD par **6.50%** (pehle 6.25%) aur 2 saal se 3 saal se kam ki FD par **6.65%** (pehle 6.40%) milega. Senior citizen ko 7.00% aur 7.15%. ₹5 lakh ki 1 saal ki FD par ye lagbhag **₹1,311 zyada** byaaj hai.
 
 Naye rates ₹3 crore se kam ki retail FD par hain. Neeche poori table, aur ye hisaab ki purani FD todni chahiye ya nahi.
 
@@ -29,7 +31,7 @@ Naye rates ₹3 crore se kam ki retail FD par hain. Neeche poori table, aur ye h
 Do special FD bhi hain:
 
 - **Amrit Vrishti (444 din):** 6.45% se badh kar 6.60%.
-- **Sapta Nidhi-777 (777 din, nayi scheme):** 6.75%.
+- **Sapta Nidhi-777 (777 din, nayi scheme):** 6.75% (senior 7.25%, 80+ super senior 7.35%).
 
 Dono mein senior citizens ko extra byaaj milta hai.
 
@@ -51,7 +53,7 @@ Apni rakam ka number [FD Calculator](https://retirementplankaro.com/fd-calculato
 
 ## Twist: mehngai abhi 6.17% hai
 
-Kal, 14 December ko sarkar ne November ka data diya. Retail mehngai **6.17%** rahi, aur khaane-peene ki mehngai 9.04%.
+14 December ko sarkar ne November ka data diya. Retail mehngai **6.17%** rahi, aur khaane-peene ki mehngai 9.04%.
 
 Yaani jo saaman aaj ₹5 lakh ka hai, isi raftaar se 1 saal baad ₹5,30,850 ka hoga. Ab dekhiye ₹5 lakh ki 6.50% wali FD tax ke baad kitni banti hai (cess ke saath):
 
@@ -86,7 +88,7 @@ Todne par **₹2,643 ka nuksaan**. Wajah: todne par poora 6.40% nahi milta. Jitn
 
 1. Sirf 0.25% ke liye purani FD bina hisaab ke na todein.
 2. "Rate aur badhega" soch kar paisa mahino savings account mein na chhodein. RBI ki agli policy 3 se 5 February 2027 ko hai, faisla abhi pata nahi.
-3. Byaaj ko tax-free na samjhein. Iska hisaab [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) wale post mein hai. Us post ki table mein SBI ke 15 December se pehle ke rates hain.
+3. Byaaj ko tax-free na samjhein. Iska hisaab [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) wale post mein hai. Us post ki table mein SBI ke 15 December se pehle ke rates hain. Badi rakam ki FD ka mahine ka hisaab [50 lakh FD interest per month](/50-lakh-fd-interest-per-month/) mein hai, aur 60+ ke liye [SCSS 30 lakh interest per month](/scss-30-lakh-interest-per-month/) ek aur option hai.
 
 ## FAQ
 
@@ -100,7 +102,7 @@ Nahi. Purani FD usi rate par chalti hai jis par book hui thi. Naya rate nayi FD 
 
 ### SBI ki sabse zyada byaaj wali FD kaunsi hai?
 
-₹1 crore se kam ki aam retail FD mein general customer ke liye 777 din wali Sapta Nidhi-777 par 6.75% hai. Regular FD mein 2 saal se 3 saal se kam par 6.65%.
+₹3 crore se kam ki aam retail FD mein general customer ke liye 777 din wali Sapta Nidhi-777 par 6.75% hai. Regular FD mein 2 saal se 3 saal se kam par 6.65%.
 
 ### Senior citizen ko SBI FD par kitna milta hai?
 

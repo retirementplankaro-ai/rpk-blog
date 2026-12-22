@@ -1,8 +1,10 @@
 ---
-title: "Term insurance premium for 1 crore: 30 par ₹12,300 saal"
-description: "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,300 saal (₹34 roz). 25, 30, 35, 40 ki umar ka table, smoker aur GST ka asar."
+title: "Term insurance premium for 1 crore: 30 ki umar mein ₹12,267 saal"
+description: "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,267 saal (₹34 roz). 25, 30, 35, 40 ka table, smoker ka premium aur GST zero ka asar."
 date: 2026-12-15
 slug: 1-crore-term-insurance-premium-kitna
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Term Insurance Calculator
 tool_url: https://retirementplankaro.com/term-insurance-calculator/
 linkedin_text: "₹1 crore ka term insurance. 30 ki umar mein premium kitna?\n\nLagbhag ₹12,300 saal. Yani ₹1,022 mahina, ya ₹34 roz. Ek chai aur samosa jitna.\n\nPar asli baat umar ki hai.\n\n25 ki umar: lagbhag ₹9,900 saal\n30 ki umar: lagbhag ₹12,300 saal\n35 ki umar: lagbhag ₹15,500 saal\n40 ki umar: lagbhag ₹20,100 saal\n\n25 se 40 tak rukne par wahi ₹1 crore ka cover do guna mehnga ho jaata hai. Aur ye premium poori policy mein fix rehta hai, isliye aaj ki umar ka rate 30-35 saal tak lock ho jaata hai.\n\nDo cheezein aur dhyan rakhiye. Smoker ko 60% se 100% tak zyada premium dena padta hai. Aur September 2025 se individual term plan par GST zero hai, isliye premium pehle se sasta hai.\n\nTakeaway simple hai: term plan ka sabse sasta din aaj hai.\n\nAapne term plan kis umar mein liya tha?"
@@ -68,7 +70,7 @@ Tax ki baat: old tax regime mein term premium par Section 80C ke andar chhoot mi
 
 Ek simple thumb rule hai: cover kam se kam aap ki saalana income ka 10 se 15 guna ho, plus bacha hua loan.
 
-₹1 crore ko agar family 7% par FD mein rakhe, to lagbhag **₹58,333 mahina** byaaj milega. Par mehngaai har saal ise kamzor karegi. Isliye:
+₹1 crore ko agar family 6.5% par FD mein rakhe (SBI ki 1 saal ki FD ka December 2026 rate), to lagbhag **₹54,167 mahina** byaaj milega. Par mehngaai har saal ise kamzor karegi. Isliye:
 
 - ₹6-8 lakh saalana income, chhota ya koi loan nahi: ₹1 crore theek shuruaat hai
 - Home loan ₹40 lakh ka hai: ₹1.4-1.5 crore sochiye
@@ -76,7 +78,7 @@ Ek simple thumb rule hai: cover kam se kam aap ki saalana income ka 10 se 15 gun
 
 Apna exact cover nikaalne ke liye hamara [Free Term Insurance Calculator](https://retirementplankaro.com/term-insurance-calculator/?utm_source=blog&utm_medium=article&utm_campaign=1-crore-term-insurance-premium-kitna) use kijiye. Ye income, loan aur family ke kharche se number batata hai.
 
-Term plan retirement planning ka pehla kadam hai, kyunki ye family ko surakshit rakhta hai jab tak aap corpus bana rahe hain. Poora plan yahan dekhiye: [50000 salary par retirement plan](/50000-salary-par-retirement-plan/) aur [40 ki umar mein retirement planning, zero saving se](/40-ki-umar-mein-retirement-planning-zero-saving/). Insurance ke baaki guides hamari main site par hain: [Insurance guides](https://www.retirementplankaro.com/articles/insurance/).
+Term plan retirement planning ka pehla kadam hai, kyunki ye family ko surakshit rakhta hai jab tak aap corpus bana rahe hain. Poora plan yahan dekhiye: [50000 salary par retirement plan](/50000-salary-par-retirement-plan/) aur [40 ki umar mein retirement planning, zero saving se](/40-ki-umar-mein-retirement-planning-zero-saving/). Pehli naukri mein hain to [25000 salary money plan](/25000-salary-money-plan-pehli-naukri/) mein term plan ki sahi jagah dekhiye. Insurance ke baaki guides hamari main site par hain: [Insurance guides](https://www.retirementplankaro.com/articles/insurance/).
 
 ## Premium kam rakhne ke 4 seedhe tareeke
 

@@ -1,8 +1,10 @@
 ---
-title: "Home loan prepayment vs SIP: 50 lakh loan par pura hisaab"
-description: "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹50 lakh loan, ₹10,000 extra mahina ka poora hisaab aur table."
+title: "Home loan prepayment vs SIP: ₹50 lakh loan par 9.06% wala rule"
+description: "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹10,000 extra se ₹21.8 lakh byaaj bachta hai. Pura hisaab aur table."
 date: 2026-12-15
 slug: home-loan-prepayment-vs-sip-50-lakh
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin: skip
@@ -14,7 +16,7 @@ Internet par is sawaal ka aam jawab hai: "Loan 8.5% ka, SIP 12% ki, to SIP karo.
 
 ## Pehle assumptions aur aaj ki situation
 
-RBI ne 4 December 2026 ko repo rate 0.50% badha kar **6%** kiya. October mein bhi 0.25% badha tha. Iske baad kai bank apni benchmark dar badha chuke hain. Jaise Bank of Baroda ki dar 8.15% se 8.65% aur Union Bank ki 8.25% se 8.75% hui. Aapki asli loan dar benchmark, spread aur credit score se banti hai.
+RBI ne 4 December 2026 ko repo rate 0.50% badha kar **6%** kiya. October mein bhi 0.25% badha tha. Iske baad kai bank apni benchmark dar badha chuke hain. Jaise SBI ka EBLR 15 December se 8.15% se 8.65%, Bank of Baroda ki dar 8.15% se 8.65% aur Union Bank ki 8.25% se 8.75% hui. SBI ka poora hisaab [SBI home loan rate December 2026](/sbi-home-loan-rate-december-2026/) mein hai. Aapki asli loan dar benchmark, spread aur credit score se banti hai.
 
 Is article mein humne ye maana hai:
 
@@ -115,7 +117,7 @@ Sunil ka ₹25 lakh loan bacha hai, 12 saal, 8.5%, EMI ₹27,751. Use ₹5 lakh 
 
 - Loan naya hai, 15 saal ya zyada baaki hain, aur aap utne saal paisa nahi chhuenge.
 - Old regime mein hain aur saal ka byaaj ₹2 lakh ke aas-paas ya kam hai.
-- Retirement ke liye abhi tak kuch jama nahi. Sirf ghar ke bharose budhape ka mahine ka kharcha nahi chalta.
+- Retirement ke liye abhi tak kuch jama nahi. Sirf ghar ke bharose budhape ka mahine ka kharcha nahi chalta. Ghar lena hi sahi hai ya nahi, ye [ghar khareedein ya kiraye par rahein](/ghar-khareedein-ya-kiraye-par-rahein-80-lakh/) mein dekhiye.
 
 ### Beech ka raasta: aadha-aadha
 
