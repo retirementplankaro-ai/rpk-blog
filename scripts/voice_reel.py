@@ -183,7 +183,7 @@ class Scene:
         x = t / speech
         for a, b, L in self.caps:
             if a <= x < b or (b > 0.999 and x >= b):
-                paste(im, L, W / 2, 1450, 0.85 + 0.15 * pop((x - a) * speech / 0.18))
+                paste(im, L, W / 2, 1740 if self.kind == "cover" else 1450, 0.85 + 0.15 * pop((x - a) * speech / 0.18))
         return im
 
 

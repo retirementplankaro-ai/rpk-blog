@@ -1,0 +1,13 @@
+{
+ "angle": "Sirf X rupaye se: ₹3,000 mahina (₹100 roz) SIP, 15 saal mein ₹15.14 lakh (12% maan kar)",
+ "slides": [
+  {"type":"hook","kicker":"Naye SIP wale","title":"₹3,000 SIP 15 saal baad?","highlight":"15 saal baad?","number":"₹15.14 L","number_label":"12% par, lagaye sirf ₹5.4 lakh"},
+  {"type":"stat","label":"₹3,000 mahina x 15 saal","value":"₹15.14 lakh","caption":"Aapne daale sirf ₹5.4 lakh.\nBaaki ₹9.74 lakh kahan se aaye?","bars":[["Aapka paisa",5.4],["Kamaai",9.74]]},
+  {"type":"bars","title":"Fund har 5 saal mein","unit":"₹","items":[["5 saal",247459],["10 saal",697017],["15 saal",1513728]],"caption":"Paisa har baar ₹1.8 lakh hi juda.\nTo fund itna tez kyon badha?"},
+  {"type":"stat","label":"Sirf aakhri 5 saal mein","value":"₹8.17 lakh","caption":"Aadhe se zyada fund aakhir mein bana.\nPar der se shuru kiya to kitna lagega?"},
+  {"type":"compare","title":"Aaj vs 5 saal baad shuru","left":{"name":"Aaj se, 15 saal","value":"₹3,000","points":["Kul paisa ₹5.4 lakh"]},"right":{"name":"5 saal der, 10 saal","value":"₹6,515","points":["Kul paisa ₹7.82 lakh"]},"winner":"left","note":"Dono ka fund ₹15.14 lakh. Par ek twist..."},
+  {"type":"list","title":"₹15.14 lakh ka sach","items":["6% mehangai: aaj ke ~₹6.3 lakh","Ek saath nikala: ~₹1.06 lakh tax","Har saal ₹1.25 lakh LTCG tax free","To fund aur bada kaise ho?"]},
+  {"type":"compare","title":"Seedhi SIP vs 10% step-up","left":{"name":"Seedhi ₹3,000","value":"₹15.14 L","points":["Paisa ₹5.4 lakh"]},"right":{"name":"Har saal +10%","value":"₹26.05 L","points":["Paisa ₹11.44 lakh"]},"winner":"right","note":"12% maan kar. Return guarantee nahi."},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo kehta hai ₹3,000 se kya hoga","tool":"Free SIP Calculator","url":"retirementplankaro.com"}
+ ]
+}

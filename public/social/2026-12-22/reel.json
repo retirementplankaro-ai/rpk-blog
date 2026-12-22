@@ -1,0 +1,54 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "सिर्फ़ तीन हज़ार रुपये की एस आई पी, पंद्रह साल में? लगभग पंद्रह लाख चौदह हज़ार।",
+   "cap": "Sirf ₹3,000 ki SIP, 15 saal mein? Lagbhag ₹15.14 lakh."
+  },
+  {
+   "type": "count",
+   "title": "Aapka apna paisa",
+   "value": 540000,
+   "prefix": "₹",
+   "note": "baaki ₹9.74 lakh compounding",
+   "say": "आपका अपना पैसा सिर्फ़ पाँच लाख चालीस हज़ार।",
+   "cap": "Apna paisa sirf ₹5.4 lakh."
+  },
+  {
+   "type": "bars",
+   "title": "Aakhri 5 saal ka kamaal",
+   "items": [
+    [
+     "10 saal",
+     697017,
+     "₹6.97 L"
+    ],
+    [
+     "15 saal",
+     1513728,
+     "₹15.14 L"
+    ]
+   ],
+   "say": "और आठ लाख सत्रह हज़ार, सिर्फ़ आख़िरी पाँच साल में जुड़ते हैं।",
+   "cap": "Aur ₹8.17 lakh sirf aakhri 5 saal mein judte hain."
+  },
+  {
+   "type": "count",
+   "title": "5 saal der se shuru kiya?",
+   "value": 6515,
+   "prefix": "₹",
+   "note": "har mahine, 10 saal",
+   "say": "पाँच साल देर की, तो हर महीने छह हज़ार पाँच सौ पंद्रह लगाने पड़ेंगे।",
+   "cap": "5 saal der ki, to har mahine ₹6,515 lagane padenge."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo kehta hai ₹3,000 se kya hoga",
+   "tool": "Free SIP Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो कहता है तीन हज़ार से क्या होगा।",
+   "cap": "Ye reel us dost ko bhejo jo kehta hai ₹3,000 se kya hoga."
+  }
+ ]
+}

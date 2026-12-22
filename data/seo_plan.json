@@ -577,6 +577,20 @@
     "Personal loan jaldi band karne par charge lagta hai kya?"
    ],
    "added": "2026-12-21"
+  },
+  {
+   "keyword": "3000 sip 15 saal mein kitna banega",
+   "slug": "3000-sip-15-saal-mein-kitna-banega",
+   "title": "3000 SIP 15 saal mein kitna banega? ₹5.4 lakh se ₹15.1 lakh",
+   "tool": "/sip-calculator/",
+   "tool_name": "Free SIP Calculator",
+   "faq": [
+    "3000 SIP 15 saal mein kitna banega?",
+    "3000 SIP 10 saal mein kitna banega?",
+    "3000 SIP 20 saal mein kitna banega?",
+    "Kya 3000 SIP se 1 crore ban sakta hai?"
+   ],
+   "added": "2026-12-22"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
