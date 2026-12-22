@@ -3,10 +3,10 @@ title: "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak"
 description: "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye."
 date: 2026-12-09
 slug: aapka-risk-profile-kya-hai
+audited: 2026-12-22
 tool_name: Free Risk Profile Test
 tool_url: https://retirementplankaro.com/risk-profile-test/
 updated: 2026-12-19
-audited: 2026-12-19
 linkedin_text: "Do dost. Dono ₹10,000 har mahine, 20 saal tak.\n\nRahul ne 80% equity li, kyunki sabne kaha tha zyada risk, zyada return. Amit ne 50% equity li.\n\n10ve saal market 35% gira. Rahul ka ₹18 lakh ka portfolio ₹14.2 lakh reh gaya. Neend udd gayi, usne saari equity bech di aur baaki saal FD jaisi jagah mein daalta raha.\n\nAmit tika raha.\n\n20 saal baad: Amit ke paas lagbhag ₹63.1 lakh. Rahul ke paas lagbhag ₹45.2 lakh. Zyada risk lene wala ₹18 lakh peeche.\n\nIs kahani ka sabak ye nahi ki equity buri hai. Sabak ye hai ki portfolio utna hi risky ho jitna aap girawat mein jhel sako. Isi ko risk profile kehte hain.\n\nKhud se ek sawaal poochiye: ₹10 lakh ka portfolio ek saal mein ₹7.2 lakh ho jaaye, to aap kya karenge? Ruk jaayenge, ya bech denge?\n\nIska imaandaar jawab hi aapka sahi equity % tay karta hai. Ye numbers andaaza hain, guarantee nahi.\n\nAap girawat mein kya karte ho: SIP chalu rakhte ho ya rok dete ho?"
 ---
 

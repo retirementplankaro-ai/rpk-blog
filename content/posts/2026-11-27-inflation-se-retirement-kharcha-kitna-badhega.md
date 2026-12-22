@@ -3,10 +3,10 @@ title: "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh"
 description: "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab."
 date: 2026-11-27
 slug: inflation-se-retirement-kharcha-kitna-badhega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Inflation Calculator
 tool_url: https://retirementplankaro.com/inflation-calculator/
-updated: 2026-12-14
-audited: 2026-12-14
 ---
 
 **Seedha jawab:** Inflation se retirement kharcha kitna badhega? 6% mehngai par aaj ka **₹50,000 mahina kharcha 25 saal baad ₹2.15 lakh** mahina ho jaata hai, aur 30 saal baad ₹2.87 lakh. Isi wajah se 35 saal ke Amit ko 60 ki umar par lagbhag ₹5.76 crore corpus chahiye.
@@ -33,7 +33,7 @@ Maan lijiye aaj aapke ghar ka mahine ka kharcha ₹50,000 hai. Alag-alag mehngai
 | 6% | ₹89,542 | ₹1,60,357 | ₹2,14,594 | ₹2,87,175 |
 | 7% | ₹98,358 | ₹1,93,484 | ₹2,71,372 | ₹3,80,613 |
 
-Table ka matlab samjhiye. Agar aap aaj 35 saal ke hain aur 60 par retire honge, to 25 saal baad sirf utna hi lifestyle chalane ke liye aapko **₹2.15 lakh mahina** chahiye hoga (6% par). Koi naya shauk nahi, bas wahi khana, bijli, dawai aur ghoomna.
+Table ka matlab samjhiye. Agar aap aaj 35 saal ke hain aur 60 par retire honge, to 25 saal baad sirf utna hi lifestyle chalane ke liye aapko **₹2.15 lakh mahina** chahiye hoga (6% par). Koi naya shauk nahi, bas wahi khana, bijli, dawai aur ghoomna. ₹50,000 salary wale ke liye ye poora hisaab EPF aur SIP ke saath [50000 salary retirement planning](/50000-salary-par-retirement-plan/) mein hai.
 
 Aur dekhiye, sirf 1% ka fark kitna bada hai. 30 saal ke liye 6% aur 7% ke beech lagbhag **₹93,000 mahine** ka fark aa jaata hai.
 
@@ -62,7 +62,7 @@ Step-up wala raasta salaried logon ke liye zyaada practical hai, kyunki salary b
 
 ## Sirf FD mein paisa rakhna kyun kaafi nahi
 
-Maan lijiye FD par 7% interest mil raha hai aur aap 30% tax slab mein hain. Tax ke baad haath mein lagbhag **4.9%** aata hai. Agar mehngai 6% hai, to asal mein aapka paisa har saal **thoda ghat** raha hai.
+SBI abhi 1 saal ki FD par 6.50% de raha hai ([nayi FD rate table](/sbi-fd-rates-december-2026/)). Aap 30% tax slab mein hain, to cess jod kar tax ke baad haath mein lagbhag **4.5%** aata hai. Aur [November 2026 mein retail inflation 6.17%](/retail-inflation-november-2026/) rahi. Yaani asal mein aapka paisa har saal **thoda ghat** raha hai.
 
 Iska matlab ye nahi ki FD bekaar hai. Emergency fund aur short-term goals ke liye FD achhi hai. Lekin 20-25 saal ke goal ke liye sirf FD par depend rehna mehngai se haarna hai. Lambe goal ke liye alag-alag asset classes ka sahi mix (equity, debt, EPF/PPF) zaroori hai, apne risk ke hisaab se.
 

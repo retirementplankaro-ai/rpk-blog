@@ -3,10 +3,10 @@ title: "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina"
 description: "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye."
 date: 2026-12-10
 slug: 10000-sip-se-1-crore-kitne-saal-mein
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 updated: 2026-12-19
-audited: 2026-12-19
 linkedin_text: "₹10,000 ki SIP. 1 crore kitne saal mein?\n\nSeedha jawab: 12% saalana return maan kar lagbhag 20 saal 1 mahina. Aapka apna paisa sirf ₹24.1 lakh lagta hai, baaki compounding banati hai.\n\nPar asli baat ye hai. 15 saal baad portfolio sirf ₹50.5 lakh hota hai. Aakhri 5 saal mein lagbhag ₹49 lakh judte hain. Yaani aadha crore sirf aakhri 5 saal mein banta hai. Isiliye log jo 10-12 saal mein SIP rok dete hain, wo asli kamaai se theek pehle bahar nikal jaate hain.\n\nDusri baat: agar wahi SIP har saal 10% badha di jaaye (pehle saal sirf ₹1,000 extra), to 1 crore 15 saal 10 mahine mein ho jaata hai. Lagbhag 4 saal pehle.\n\nTakeaway simple hai: SIP shuru karna aadha kaam hai. Use rokna nahi, aur har salary hike ke saath thoda badhana, ye baaki aadha.\n\nAur ek imaandaar baat: 20 saal baad ka 1 crore, 6% mehangai maan kar, aaj ke lagbhag ₹31 lakh jitna hoga. Isliye 1 crore pehla padaav hai, aakhri nahi.\n\nYe numbers andaaza hain, market return guaranteed nahi hota.\n\nAapki SIP kitne saal se chal rahi hai?"
 ---
 

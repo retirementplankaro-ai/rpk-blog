@@ -3,10 +3,10 @@ title: "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh"
 description: "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table."
 date: 2026-12-01
 slug: 12-lakh-salary-par-kitna-tax
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
-updated: 2026-12-16
-audited: 2026-12-16
 ---
 
 **Seedha jawab (12 lakh salary tax):** ₹12 lakh saalana salary par **new tax regime mein tax ₹0** hai (FY 2026-27). Standard deduction ₹75,000 ke baad taxable income ₹11.25 lakh bachti hai, aur ₹12 lakh tak ki income par rebate poora tax khatam kar deta hai.
@@ -68,7 +68,7 @@ Neeche ki table mein old regime ke do case hain: (A) sirf 80C ₹1.5 lakh + 80D 
 | ₹20 lakh | ₹1,92,400 | ₹3,58,800 | ₹2,96,400 |
 | ₹25 lakh | ₹3,19,800 | ₹5,14,800 | ₹4,52,400 |
 
-Table ka saar: ₹25 lakh salary tak, ₹3.75 lakh ke deductions ke saath bhi new regime sasta pad raha hai. Badi salary ka alag hisaab yahan hai: [15 lakh salary par kitna tax](/15-lakh-salary-par-kitna-tax/) aur [20 lakh salary par kitna tax](/20-lakh-salary-par-kitna-tax/).
+Table ka saar: ₹25 lakh salary tak, ₹3.75 lakh ke deductions ke saath bhi new regime sasta pad raha hai. Thodi kam salary ka hisaab [10 lakh salary par kitna tax](/10-lakh-salary-par-kitna-tax/) mein hai, aur badi salary ka yahan: [15 lakh salary par kitna tax](/15-lakh-salary-par-kitna-tax/) aur [20 lakh salary par kitna tax](/20-lakh-salary-par-kitna-tax/).
 
 ## Old regime kab behtar ho sakta hai?
 

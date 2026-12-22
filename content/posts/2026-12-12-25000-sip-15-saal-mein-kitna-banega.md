@@ -3,8 +3,8 @@ title: "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?"
 description: "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table."
 date: 2026-12-12
 slug: 25000-sip-15-saal-mein-kitna-banega
+audited: 2026-12-22
 updated: 2026-12-20
-audited: 2026-12-20
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin_text: "Do dost. Dono ki SIP ₹25,000 mahina. Dono 15 saal tak chalaate hain.\n\nRahul ka corpus: lagbhag ₹1.26 crore.\nAmit ka corpus: lagbhag ₹2.17 crore.\n\nFark lagbhag ₹91 lakh. Same shuruaat, same fund category, same 12% return maan kar.\n\nTo Amit ne alag kya kiya? Har saal salary hike aane par apni SIP 10% badha di. Pehle saal ₹25,000, doosre saal ₹27,500, teesre saal ₹30,250. Bas itna.\n\nRahul ne 15 saal mein ₹45 lakh daale. Amit ne lagbhag ₹95 lakh. Amit ka paisa zyada laga, ye sach hai. Par ₹2 crore ka number Amit ko lagbhag 14 saal 7 mahine mein mil gaya. Rahul ko wahi ₹2 crore ke liye lagbhag 18 saal 4 mahine chahiye.\n\nTakeaway: SIP ki raqam se zyada zaroori hai ki wo salary ke saath badhti rahe. Har appraisal ke din SIP bhi badhaiye.\n\nYe numbers andaaza hain, market return guaranteed nahi hota.\n\nAapne pichhli baar apni SIP kab badhaayi thi?"

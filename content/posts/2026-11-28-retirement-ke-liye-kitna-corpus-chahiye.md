@@ -3,10 +3,10 @@ title: "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?"
 description: "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP."
 date: 2026-11-28
 slug: retirement-ke-liye-kitna-corpus-chahiye
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
-updated: 2026-12-15
-audited: 2026-12-15
 ---
 
 **Seedha jawab (retirement corpus calculator ke hisaab se):** Agar aaj aapka ghar ka kharcha **₹50,000 mahina** hai aur aapki umar **35 saal** hai, to 60 par retire hone ke liye lagbhag **₹5.19 crore** ka corpus chahiye. Agar aap aaj hi 60 ke hain, to yahi kharcha chalane ke liye lagbhag **₹1.21 crore** chahiye.
@@ -60,7 +60,7 @@ Aapne suna hoga: "Saal ke kharche ka 25 guna jod lo, retirement ho jayegi." ₹5
 
 Problem ye hai ki ye rule **aaj ke paison** mein hai. Agar aap 35 ke hain, to 25 saal baad ke kharche ke hisaab se chahiye ₹5.19 crore. Sirf ₹1.5 crore ka target rakhenge to 60 par bahut kam padega.
 
-Doosri baat: 25 guna rule US market ke data par bana hai, jahan mehngai kam hoti hai. India mein mehngai aur safe return (FD, SCSS) ke beech ka gap chhota hai, isliye zyaada corpus chahiye.
+Doosri baat: 25 guna rule US market ke data par bana hai, jahan mehngai kam hoti hai. India mein mehngai aur safe return (FD, SCSS) ke beech ka gap chhota hai, isliye zyaada corpus chahiye. Ye rule India mein kitna chalta hai, iska 30 saal ka hisaab yahan hai: [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/)
 
 ## Kya 1 crore retirement ke liye kaafi hai?
 
@@ -69,7 +69,7 @@ Ye sabse common sawaal hai. Hisaab dekhiye (8% return, 6% mehngai):
 - **₹50,000 mahina kharcha** ho to ₹1 crore lagbhag **19-20 saal** chalega, yaani 79-80 ki umar tak. Uske baad paisa khatam.
 - **₹30,000 mahina kharcha** ho to ₹1 crore 85 ki umar ke baad tak chal sakta hai.
 
-Matlab: aaj 60 ke hain aur kharcha kam hai, to 1 crore theek-thaak hai. Lekin agar aap abhi 30-40 ke hain, to 20-25 saal baad ka 1 crore aaj ke lagbhag ₹23-31 lakh jaisa hoga. Is umar mein 1 crore ka target chhota hai.
+Matlab: aaj 60 ke hain aur kharcha kam hai, to 1 crore theek-thaak hai. Lekin agar aap abhi 30-40 ke hain, to 20-25 saal baad ka 1 crore aaj ke lagbhag ₹23-31 lakh jaisa hoga. Is umar mein 1 crore ka target chhota hai. Chhote corpus ka saal-dar-saal hisaab dekhna ho to [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) padhiye.
 
 1 crore tak pahunchne ka SIP hisaab yahan hai: [1 crore ke liye kitni SIP chahiye](/1-crore-ke-liye-kitna-sip/).
 

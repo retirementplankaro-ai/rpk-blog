@@ -1,8 +1,10 @@
 ---
 title: "SCSS 30 lakh interest per month: ₹20,500, par har mahine nahi"
-description: "SCSS 30 lakh interest per month: 8.2% par ₹20,500 ka hisaab, par paisa har 3 mahine ₹61,500 aata hai. Tax, TDS, Form 15H aur 3 galtiyan."
+description: "SCSS 30 lakh interest per month: 8.2% par ₹20,500 ka hisaab, par paisa har 3 mahine ₹61,500 aata hai. Tax, TDS, Form 121 aur 3 galtiyan."
 date: 2026-12-19
 slug: scss-30-lakh-interest-per-month
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
 linkedin_text: "₹30 lakh SCSS mein daale. Har mahine kitna milega?\n\nJawab: ₹20,500 ke barabar. Par yahin sabse badi galti hoti hai.\n\nSCSS mein interest har mahine nahi aata. Har 3 mahine ek baar aata hai: ₹61,500 (1 Jan, 1 April, 1 July, 1 October).\n\nJo retiree ghar ka kharcha monthly chalata hai, use pehle din se ye plan karna padta hai ki ₹61,500 ko 3 mahine mein kaise baantein.\n\nDoosri galti: ise tax-free samajhna. Saal ka ₹2.46 lakh interest poora taxable hai. Aur ₹1 lakh se upar hone par 10% TDS, yani ₹24,600, kat sakta hai. Agar total income par tax zero banta hai to Form 15H de kar ye TDS ruk sakta hai.\n\nTeesri baat: aaj ka ₹20,500, 6% mehangai par 10 saal baad lagbhag ₹11,450 jitna hi kaam karega. Interest badhta nahi, kharcha badhta hai.\n\nSCSS safe hai aur 8.2% rate 5 saal ke liye lock ho jaata hai. Par ise poora retirement plan maan lena galti hai.\n\nAapke ghar mein retirement ke baad ka kharcha monthly income se chalega ya ek bade corpus se?"
@@ -47,11 +49,11 @@ Agar sach mein har mahine paisa chahiye, to Post Office Monthly Income Scheme (P
 
 ## Galti 2: SCSS interest ko tax-free maan lena
 
-SCSS mein daala gaya paisa purane tax regime mein 80C ke under ₹1.5 lakh tak deduction de sakta hai. Par **interest poora taxable hai**, aapke slab ke hisaab se.
+SCSS mein daala gaya paisa purane tax regime mein ₹1.5 lakh tak deduction de sakta hai (pehle 80C, 1 April 2026 se naye Income-tax Act mein section 123). Par **interest poora taxable hai**, aapke slab ke hisaab se.
 
 Ek example: Sharma ji ki pension ₹4 lakh saal hai aur SCSS interest ₹2.46 lakh. New regime mein pension par ₹75,000 standard deduction ke baad taxable income lagbhag ₹5.71 lakh banti hai. Ye ₹12 lakh ki rebate limit se neeche hai, to tax zero.
 
-Lekin **TDS** alag baat hai. Senior citizen ke liye ek bank ya post office se saal ka interest ₹1 lakh se upar ho to 10% TDS kat sakta hai. ₹2.46 lakh par ye **₹24,600** hai. Agar aapki total income par tax zero banta hai, to har financial year ki shuruaat mein **Form 15H** jama kar dijiye. Bhool gaye to ye paisa ITR file karke hi wapas milega.
+Lekin **TDS** alag baat hai. Senior citizen ke liye ek bank ya post office se saal ka interest ₹1 lakh se upar ho to 10% TDS kat sakta hai. ₹2.46 lakh par ye **₹24,600** hai. Agar aapki total income par tax zero banta hai, to har financial year ki shuruaat mein **Form 121** jama kar dijiye. 1 April 2026 se naye Income-tax Rules mein purane Form 15H ki jagah yahi form hai. Bhool gaye to ye paisa ITR file karke hi wapas milega.
 
 Tax ke regimes ka poora fark samajhna ho to hamari main site ka guide padhiye: [New vs Old Tax Regime](https://www.retirementplankaro.com/articles/new-vs-old-tax-regime/).
 
@@ -62,7 +64,7 @@ SCSS ka interest 5 saal tak fix rehta hai. Par kharcha har saal badhta hai. 6% m
 - Aaj ke ₹20,500 ki value 5 saal baad lagbhag **₹15,319** jitni
 - 10 saal baad lagbhag **₹11,447** jitni
 
-Yani SCSS aapke retirement ka safe base hai, poora plan nahi. Isiliye retirement corpus ka ek hissa aise jagah bhi rehna chahiye jo lambe samay mein mehangai se aage badh sake. Ye hisaab hamare post [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) mein detail mein hai.
+Yani SCSS aapke retirement ka safe base hai, poora plan nahi. Isiliye retirement corpus ka ek hissa aise jagah bhi rehna chahiye jo lambe samay mein mehangai se aage badh sake. Ye hisaab hamare post [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) mein detail mein hai. Badhte kharche ke saath ek corpus kitne saal chalta hai, ye [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) mein dekhiye.
 
 ## SCSS vs FD: ₹30 lakh par fark
 
@@ -80,7 +82,7 @@ Maan lijiye kisi bank FD mein senior citizen ko 7% mil raha hai. ₹30 lakh par 
 
 1. Pehle 6-12 mahine ka kharcha emergency fund mein alag rakhiye, SCSS mein nahi.
 2. SCSS ka quarterly ₹61,500 ek alag savings account mein lijiye aur wahan se har mahine ₹20,500 kharche ke account mein auto-transfer set kijiye.
-3. Tax zero banta ho to April mein Form 15H jama kijiye.
+3. Tax zero banta ho to April mein Form 121 (pehle Form 15H) jama kijiye.
 4. Baaki corpus ka plan mehangai dekh kar banaiye. Kitna corpus chahiye, ye [retirement planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=scss-30-lakh-interest-per-month) se check kar sakte hain, aur [retirement ke baad 1 lakh mahina ke liye kitna corpus](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) wala post bhi padhiye.
 
 Safe savings options ka poora overview main site par hai: [Safe Savings guides](https://www.retirementplankaro.com/articles/safe-savings/).
@@ -101,7 +103,7 @@ Nahi. SCSS ka interest quarterly hi milta hai (1 Jan, 1 April, 1 July, 1 October
 
 ### SCSS interest par TDS kab katta hai?
 
-Senior citizen ke liye ek bank ya post office se saal ka interest ₹1 lakh se upar ho to 10% TDS kat sakta hai. Total income par tax zero ho to Form 15H de kar TDS rukwa sakte hain.
+Senior citizen ke liye ek bank ya post office se saal ka interest ₹1 lakh se upar ho to 10% TDS kat sakta hai. Total income par tax zero ho to Form 121 (April 2026 se pehle Form 15H) de kar TDS rukwa sakte hain.
 
 ### Kya pati-patni dono SCSS mein 30-30 lakh daal sakte hain?
 

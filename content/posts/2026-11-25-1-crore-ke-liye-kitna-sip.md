@@ -3,10 +3,10 @@ title: "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table"
 description: "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table."
 date: 2026-11-25
 slug: 1-crore-ke-liye-kitna-sip
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
-updated: 2026-12-14
-audited: 2026-12-14
 ---
 
 **Seedha jawab:** 1 crore ke liye kitna SIP chahiye, ye time par depend karta hai. 12% saalana return maan kar **20 saal mein ₹10,000 mahina**, 15 saal mein ₹19,800 aur 10 saal mein ₹43,000 mahina ki SIP 1 crore bana deti hai.
@@ -47,7 +47,7 @@ Dono ke paas end mein lagbhag 1 crore hai, lekin Amit ko apni jeb se **3 guna se
 
 ## Step-up SIP: chhoti shuruaat, bada result
 
-Agar abhi badi SIP possible nahi hai, to **step-up SIP** sabse practical tareeka hai: har saal salary badhne ke saath SIP ko 10% badha dein. Isse shuruaati SIP kaafi kam rakh kar bhi goal tak pahuncha ja sakta hai, aur jeb pe zyada bojh nahi padta. Step-up se kitna fark padta hai, ye [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein numbers ke saath dekhein. Apne numbers ke saath try karne ke liye [free SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=1-crore-ke-liye-kitna-sip) use karein.
+Agar abhi badi SIP possible nahi hai, to **step-up SIP** sabse practical tareeka hai: har saal salary badhne ke saath SIP ko 10% badha dein. Isse shuruaati SIP kaafi kam rakh kar bhi goal tak pahuncha ja sakta hai, aur jeb pe zyada bojh nahi padta. Sirf ₹1,000 se shuru karna ho to [1000 SIP 20 saal mein kitna banega](/1000-sip-20-saal-mein-kitna-banega/) dekhiye. Step-up se kitna fark padta hai, ye [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein numbers ke saath dekhein. Apne numbers ke saath try karne ke liye [free SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=1-crore-ke-liye-kitna-sip) use karein.
 
 ## Inflation ko mat bhooliye
 
@@ -68,7 +68,7 @@ Aaj ka 1 crore, 20 saal baad aaj jitna nahi lagega. 6% mehngai maanein to 20 saa
 
 ### Kya ₹5,000 ki SIP se 1 crore ban sakta hai?
 
-Haan, agar aap ise lagbhag 25–26 saal tak 12% average return par continuously chalate hain. Step-up SIP se ye time aur kam ho sakta hai.
+Haan, agar aap ise lagbhag 25–26 saal tak 12% average return par continuously chalate hain. 30 saal chalayein to ye lagbhag ₹1.76 crore tak ja sakta hai: [5000 SIP 30 saal mein kitna banega](/5000-sip-30-saal-mein-kitna-banega/). Step-up SIP se ye time aur kam ho sakta hai.
 
 ### ₹10,000 SIP se 1 crore kitne saal mein banega?
 

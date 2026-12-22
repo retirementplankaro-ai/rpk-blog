@@ -1,8 +1,10 @@
 ---
-title: "Bachche ki padhai ke liye kitna save karein: 25 lakh ka plan"
+title: "Bachche ki padhai ke liye kitna save karein: ₹16,700 SIP plan"
 description: "Bachche ki padhai ke liye kitna save karein? Aaj ka ₹25 lakh course 15 saal baad ₹79 lakh ka hoga: ₹16,700 SIP ya ₹9,600 step-up SIP se plan."
 date: 2026-12-18
 slug: bachche-ki-padhai-ke-liye-25-lakh-plan
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Life Goal Planner
 tool_url: https://retirementplankaro.com/life-goal-planner/
 linkedin: skip
@@ -58,7 +60,7 @@ Rohit 32 saal ke hain, salary ₹85,000 mahina. Beta 3 saal ka hai. Target: aaj 
 
 **Agar Rohit 5 saal ruk gaye?** Beta 8 saal ka, sirf 10 saal bache. Wahi ₹79.3 lakh ke liye ab 11% par **₹37,332 mahina** chahiye. Paanch saal ki deri ne SIP 2.2 guna kar di.
 
-**Tax ka hisaab.** Equity mutual fund ko 12 mahine se zyada rakhne par munafe par 12.5% LTCG tax lagta hai, saal ke pehle ₹1.25 lakh munafe par tax nahi. Agar Rohit saara paisa ek hi saal mein nikaalein, to lagbhag ₹49.3 lakh munafe par tax lagbhag **₹6 lakh** banta hai (cess alag). Agar wo aakhri 3 saal mein dheere dheere nikaalein, to teen baar ₹1.25 lakh ki chhoot milti hai aur lagbhag ₹31,000 bachte hain. Isliye target mein 5-8% tax ka gadda pehle se jod kar chalein.
+**Tax ka hisaab.** Equity mutual fund ko 12 mahine se zyada rakhne par munafe par 12.5% LTCG tax lagta hai, saal ke pehle ₹1.25 lakh munafe par tax nahi. Agar Rohit saara paisa ek hi saal mein nikaalein, to lagbhag ₹49.3 lakh munafe par tax lagbhag **₹6 lakh** banta hai (cess alag). Agar wo aakhri 3 saal mein dheere dheere nikaalein, to teen baar ₹1.25 lakh ki chhoot milti hai aur lagbhag ₹31,000 bachte hain. Isliye target mein 5-8% tax ka gadda pehle se jod kar chalein. Equity aur debt fund par tax ka poora niyam [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) mein hai.
 
 ## Example 2: Priya, beti 8 saal ki, 10 saal bache
 

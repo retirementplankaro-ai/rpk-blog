@@ -1,8 +1,10 @@
 ---
-title: "SBI home loan rate December 2026: EMI kitni badhegi?"
+title: "SBI home loan rate December 2026: ₹40 lakh par EMI ₹1,255 zyada"
 description: "SBI home loan rate December 2026: EBLR 8.15% se 8.65%. ₹40 lakh loan, 20 saal par EMI ₹1,255 zyada. Table, reset ka niyam aur ₹5.63 lakh bachane ka tarika."
 date: 2026-12-16
 slug: sbi-home-loan-rate-december-2026
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin: skip
@@ -20,7 +22,7 @@ RBI ne 4 December ko repo rate 5.50% se 6% kiya. Uske baad 15 December se SBI ne
 - **RLLR (repo se juda rate):** 7.75% se 8.25%
 - **1 saal ka MCLR (purane loan ka benchmark):** 8.85% se 8.95%
 
-SBI akela nahi hai. Bank of Baroda, PNB, Canara Bank, Union Bank aur Indian Bank bhi apna repo se juda rate 0.50% badha chuke hain.
+SBI akela nahi hai. Bank of Baroda, PNB, Canara Bank, Union Bank aur Indian Bank bhi apna repo se juda rate 0.50% badha chuke hain. 18 December ko aaye MPC minutes mein RBI ne saaf kaha ki rate cut abhi nahi hoga, aur agli meeting 3-5 February 2027 ko hai ([RBI MPC minutes December 2026](/rbi-mpc-minutes-december-2026/)).
 
 Paisabazaar ke mutabik SBI ke regular home loan ab lagbhag **8.00% se 9.30%** ke beech hain. October mein ye 7.50% se 8.80% the. Aapka asli rate CIBIL score aur loan ki sharton par depend karta hai.
 
@@ -64,7 +66,7 @@ Agar aapka loan purana hai aur MCLR par hai, to asar abhi chhota hai. 1 saal ka 
 3. **Ho sake to EMI badhwayein,** saal nahi.
 4. **Ya thoda prepayment karein.** Rajesh ji lagbhag **₹1.45 lakh** ek baar mein bhar dein, to EMI bhi ₹33,458 rahegi aur loan bhi 20 saal mein khatam hoga.
 
-Prepayment aur SIP mein confuse hain to [home loan prepayment vs SIP ka hisaab](/home-loan-prepayment-vs-sip-50-lakh/) padhein.
+Prepayment aur SIP mein confuse hain to [home loan prepayment vs SIP ka hisaab](/home-loan-prepayment-vs-sip-50-lakh/) padhein. Naya loan lene wale hain to dekhiye ki badhe rate par aapki salary par kitna loan milega: [salary par kitna home loan milega](/salary-par-kitna-home-loan-milega/).
 
 ## Kya na karein
 

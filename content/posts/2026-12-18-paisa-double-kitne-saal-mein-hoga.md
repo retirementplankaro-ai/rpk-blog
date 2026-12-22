@@ -3,6 +3,8 @@ title: "Paisa double kitne saal mein hoga? FD 11.5, PPF 10.1 saal"
 description: "Paisa double kitne saal mein hoga: SBI FD 6.05% par 11.5 saal, PPF 7.1% par 10.1, KVP 115 mahine, 12% equity par lagbhag 6 saal. Rule of 72 aur tax ka sach."
 date: 2026-12-18
 slug: paisa-double-kitne-saal-mein-hoga
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Lumpsum Calculator
 tool_url: https://retirementplankaro.com/lumpsum-calculator/
 linkedin_text: "₹1 lakh ko ₹2 lakh banne mein kitna time lagta hai?\n\nPost office savings (4%): 17.7 saal.\nSBI FD 5 saal wali (6.05%): 11.5 saal.\nPPF (7.1%): 10.1 saal.\nKisan Vikas Patra (7.5%): 115 mahine.\nEquity, agar lambe samay mein 12% mile: lagbhag 6 saal.\n\nYe nikaalne ka ek aasaan tareeka hai, Rule of 72. 72 ko rate se bhaag do. 72 / 6 = 12 saal. Calculator ki zaroorat nahi.\n\nPar yahan ek baat zyaadatar log miss karte hain.\n\nFD ka byaaj taxable hai. 30% slab mein ho to 6.05% ka FD asal mein lagbhag 4.3% deta hai. Ab paisa 11.5 nahi, 16.6 saal mein double hota hai.\n\nAur doosri baat. 6% mehngai par cheezon ke daam bhi 12 saal mein double ho jaate hain. To 12 saal mein paisa double hua, aur kharcha bhi double hua. Asal mein aap wahin khade hain.\n\nIsliye sawaal sirf 'kitne saal mein double' nahi hai. Sawaal hai: tax aur mehngai ke baad kitne saal mein double.\n\nAapka paisa abhi kahan rakha hai, aur wo tax ke baad kitne saal mein double hota hai?"
@@ -12,7 +14,7 @@ linkedin_text: "₹1 lakh ko ₹2 lakh banne mein kitna time lagta hai?\n\nPost 
 
 Aasaan formula: **72 ko saalana rate se bhaag do.** 72 / 6 = 12 saal. Isko Rule of 72 kehte hain. Par ek twist hai jo zyaadatar log miss karte hain: tax aur mehngai ke baad ye number bahut badal jaata hai. Neeche poora hisaab hai.
 
-## Paisa double kitne saal mein: aaj ke rate par table
+## Paisa double kitne saal mein: December 2026 ke rate par table
 
 Ye rate December 2026 ke hain. Small savings (PPF, KVP, NSC, post office) ke rate October-December 2026 quarter ke hain, jo pichhle quarter se badle nahi. SBI FD ke rate 15 December 2026 se lagu hain.
 
@@ -61,6 +63,8 @@ Ye sabse badi galti hai. Log paisa double hone ka intezaar karte hain, par bhool
 
 - 5% mehngai par cheezon ke daam **14.2 saal** mein double
 - 6% mehngai par **11.9 saal** mein double
+
+Aur ye door ki baat nahi hai. November 2026 mein retail inflation 6.17% rahi, khaane ki cheezon ki 9.04%. Detail [retail inflation November 2026](/retail-inflation-november-2026/) mein hai.
 
 Aaj ₹50,000 mahine ka ghar ka kharcha 6% mehngai par 12 saal baad lagbhag **₹1 lakh** ho jaayega. Agar aapki FD bhi 12 saal mein double hui, to aap asal mein wahin khade hain. Aaj ke paise ki future value [aaj ke 1 lakh ki value 20 saal baad](/aaj-ke-1-lakh-ki-value-20-saal-baad/) wale post mein samjhaayi hai.
 

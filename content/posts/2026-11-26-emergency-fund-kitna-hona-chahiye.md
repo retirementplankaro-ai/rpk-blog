@@ -1,12 +1,12 @@
 ---
-title: "Emergency Fund kitna hona chahiye? Kharche ka 6 guna, hisaab"
+title: "Emergency fund kitna hona chahiye? ₹51,000 kharcha = ₹3.06 lakh"
 description: "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein."
 date: 2026-11-26
 slug: emergency-fund-kitna-hona-chahiye
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
-updated: 2026-12-14
-audited: 2026-12-14
 ---
 
 **Seedha jawab:** Emergency fund kitna hona chahiye? Apne **zaroori monthly kharche ka 6 guna**. Jaise ₹51,000 mahine ke kharche par **₹3.06 lakh**. Akele kamaane wale ya private job wale 9-12 mahine ka rakhein.
@@ -71,7 +71,7 @@ Agar woh 9 mahine ka cushion rakhna chahein to ye **₹4,59,000** banega.
 
 ## Kaise banayein? RD se step-by-step plan
 
-₹3 lakh ek saath nikaalna mushkil hai. Isliye har mahine thoda-thoda jodein. Maan lijiye Sharma ji Recurring Deposit (RD) karte hain aur use **6.5% saalana interest** milta hai (ye sirf example ke liye assumption hai, bank ke hisaab se rate alag ho sakta hai). ₹3,06,000 tak pahunchne ke liye:
+₹3 lakh ek saath nikaalna mushkil hai. Isliye har mahine thoda-thoda jodein. Maan lijiye Sharma ji Recurring Deposit (RD) karte hain aur use **6.5% saalana interest** milta hai (December 2026 mein SBI ki 1 se 2 saal ki RD bhi 6.50% par hai, par bank ke hisaab se rate alag ho sakta hai). ₹3,06,000 tak pahunchne ke liye:
 
 - **12 mahine mein:** lagbhag **₹24,600/month**
 - **18 mahine mein:** lagbhag **₹16,100/month**
@@ -89,6 +89,8 @@ Teen cheezein dekhni hain: paisa **surakshit** ho, **jaldi** nikle, aur thoda ba
 1. **Savings account (alag wala):** 1 mahine ka kharcha yahan rakhein, taaki usi din nikal sake. Salary wale account se alag rakhein, warna kharch ho jaayega.
 2. **Fixed Deposit (FD):** baaki ka bada hissa. Chhoti-chhoti kai FD banayein (jaise 3–4 alag FD), taaki zaroorat ho to sirf ek todni pade. FD par har mahine kitna byaaj milta hai, ye [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) mein dekhein.
 3. **Liquid ya overnight debt fund:** kuch log yahan bhi rakhte hain. Paisa aam taur par 1 working day mein aa jaata hai, lekin return fixed nahi hota.
+
+Online fraud bhi ek tarah ki emergency hai. 1 January 2027 se RBI ke naye niyam mein chhote fraud par kuch paisa wapas mil sakta hai, par sirf ek baar aur zyada se zyada ₹25,000: [RBI fraud compensation ke niyam](/rbi-fraud-compensation-25000-rules/).
 
 **Kahan na rakhein:** shares, equity mutual funds, gold jewellery ya property. Emergency ke time market gira hua ho sakta hai, aur aapko nuksaan mein bechna padega.
 
@@ -117,7 +119,7 @@ Zyaadatar salaried families ke liye 6 mahine ke zaroori kharche ke barabar. Akel
 
 ### Kya pehle emergency fund banayein ya SIP shuru karein?
 
-Behtar hai ki kam se kam 3 mahine ka fund pehle ban jaaye. Uske baad SIP aur fund dono saath mein chala sakte hain.
+Behtar hai ki kam se kam 3 mahine ka fund pehle ban jaaye. Uske baad SIP aur fund dono saath mein chala sakte hain. Pehli naukri mein ye kram kaise chalayein, ye [25000 salary money plan](/25000-salary-money-plan-pehli-naukri/) mein hai.
 
 ### Kya emergency fund FD mein rakhna sahi hai?
 

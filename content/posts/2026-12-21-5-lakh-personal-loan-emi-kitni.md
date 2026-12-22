@@ -3,6 +3,7 @@ title: "5 lakh personal loan EMI: 5 saal ₹10,871, 3 saal ₹16,369"
 description: "5 lakh personal loan EMI kitni? 11% rate par 5 saal ke liye ₹10,871, 3 saal ke liye ₹16,369. Par 5 saal mein byaaj ₹62,976 zyada. Table aur check."
 date: 2026-12-21
 slug: 5-lakh-personal-loan-emi-kitni
+audited: 2026-12-22
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin_text: "₹5 lakh ka personal loan. Bank ne kaha: \"5 saal ka le lijiye, EMI sirf ₹10,871.\"\n\nSunne mein aasan lagta hai. Par is \"sirf\" ki keemat ₹62,976 hai.\n\nDo dost sochiye, Rahul aur Amit. Dono ne ₹5 lakh liya, dono ka rate 11%.\n\nRahul ne 5 saal chune. EMI ₹10,871. Kul byaaj ₹1.52 lakh.\n\nAmit ne 3 saal chune. EMI ₹16,369. Kul byaaj ₹89,297.\n\n36 mahine baad Amit ka loan khatam hai. Rahul ke sir par abhi bhi ₹2.33 lakh baaki hai aur 24 EMI bachi hain.\n\nRate same tha. Rakam same thi. Fark sirf ek sawaal ka tha: \"EMI kitni hai?\" ya \"kul byaaj kitna hai?\"\n\nIska matlab ye nahi ki har kisi ko 3 saal hi lena chahiye. EMI itni ho ki mahine ka kharcha aur emergency fund na toote. Par jitna chhota tenure aap aaram se utha sakein, wahi sabse sasta loan hai.\n\nLoan lene se pehle bank se bas ek number maangiye: kul kitna wapas karna hai.\n\nAap loan lete waqt pehle kya dekhte hain, EMI ya kul byaaj?"

@@ -1,8 +1,10 @@
 ---
-title: "Mutual fund par tax kaise lagta hai: LTCG, STCG ka pura hisaab"
+title: "Mutual fund par tax kaise lagta hai? 20% STCG, 12.5% LTCG (2026)"
 description: "Mutual fund par tax kaise lagta hai? Equity fund 12 mahine se pehle beche to 20%, baad mein ₹1.25 lakh se upar 12.5%. Debt fund slab rate par. Pura hisaab."
 date: 2026-12-20
 slug: mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin: skip
@@ -96,7 +98,7 @@ New tax regime mein ₹12 lakh tak ki income par rebate se tax zero ho jaata hai
 
 Example: Ankit ki salary ₹10 lakh hai. Standard deduction ₹75,000 ke baad taxable ₹9.25 lakh. Slab tax ₹32,500 banta hai, jo rebate se poora maaf. Ab usne 8 mahine purane equity fund units bech kar ₹1 lakh STCG kamaya. Is ₹1 lakh par **₹20,800 tax dena hoga**, salary par zero hone ke bawajood.
 
-Wahi units 12 mahine baad bechta, to ₹1 lakh LTCG ₹1.25 lakh ki chhoot mein aa jaata aur **tax zero** hota. Sirf 4 mahine rukne ki keemat ₹20,800. Apni salary par poora tax [12 lakh salary par kitna tax](/12-lakh-salary-par-kitna-tax/) mein samajh sakte hain.
+Wahi units 12 mahine baad bechta, to ₹1 lakh LTCG ₹1.25 lakh ki chhoot mein aa jaata aur **tax zero** hota. Sirf 4 mahine rukne ki keemat ₹20,800. Apni salary par poora tax [10 lakh salary par kitna tax](/10-lakh-salary-par-kitna-tax/) aur [12 lakh salary par kitna tax](/12-lakh-salary-par-kitna-tax/) mein samajh sakte hain.
 
 ## Ek nazar mein: kab bechne se kitna fark
 
@@ -114,7 +116,7 @@ Sirf samay ka fark, tax mein ₹35,750 ka fark.
 3. **₹1.25 lakh ki chhoot bekaar jaane dena.** Ye har saal ki hai, agle saal nahi judti.
 4. **Fund switch ko tax-free samajhna.** Ek scheme se doosri mein switch, ya regular se direct plan mein switch, bechna hi maana jaata hai. Tax lagega.
 5. **Dividend plan ko "free income" samajhna.** IDCW poora slab par taxable hai. Lambi bachat ke liye growth option zyada tax-friendly hai.
-6. **Nuksaan ko ITR mein na dikhana.** Capital loss ITR mein dikhaya to agle 8 saal tak future gains se set off ho sakta hai. ITR late bhara to ye fayda kho sakta hai.
+6. **Nuksaan ko ITR mein na dikhana.** Capital loss ITR mein dikhaya to agle 8 saal tak future gains se set off ho sakta hai. ITR late bhara to ye fayda kho sakta hai. FY 2025-26 ki belated ITR ki aakhri tareekh ke liye [ITR 31 December 2026 deadline](/itr-31-december-2026-deadline/) dekhiye.
 7. **Har nivesh ke liye equity fund ka niyam maan lena.** Gold fund, international fund aur hybrid fund ke niyam alag hain (upar table dekhiye).
 
 ## Step-by-step plan: is saal ka mutual fund tax kaise sambhalein

@@ -3,11 +3,11 @@ title: "50000 salary retirement planning: ₹4.6 crore ka poora plan"
 description: "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab."
 date: 2026-12-14
 slug: 50000-salary-par-retirement-plan
+audited: 2026-12-22
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
 linkedin: skip
 updated: 2026-12-21
-audited: 2026-12-21
 ---
 
 **Seedha jawab:** **50000 salary retirement planning** ka hisaab ye hai: aaj ka ₹30,000 mahina kharcha 60 ki umar tak lagbhag **₹1.72 lakh mahina** ho jaayega, aur 30 saal ka retirement chalaane ke liye 60 par lagbhag **₹4.6 crore** chahiye. Achhi baat ye hai ki aapka PF (EPF) akele lagbhag **₹1.60 crore** bana sakta hai. Baaki ke liye 30 ki umar se sirf **₹4,100 mahina ki SIP**, jo har saal 10% badhe, kaafi ho sakti hai.

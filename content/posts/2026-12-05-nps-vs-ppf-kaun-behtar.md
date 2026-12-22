@@ -3,11 +3,11 @@ title: "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore"
 description: "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar."
 date: 2026-12-05
 slug: nps-vs-ppf-kaun-behtar
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free NPS Calculator
 tool_url: https://retirementplankaro.com/nps-calculator/
 linkedin_text: "Do dost. Dono ki salary same. Dono har mahine ₹12,500 bachate hain.\n\nRahul PPF mein daalta hai. Amit NPS mein.\n\n25 saal baad Rahul ke paas ₹1.03 crore hain. Poore tax-free, poore uske haath mein.\n\nAmit ka NPS 10% saalana return par ₹1.55 crore ban sakta hai. Yaani ₹52 lakh zyada.\n\nPar twist yahan hai. NPS mein 60 ki umar par kam se kam 20% paisa annuity mein jaata hai. Amit ke haath mein lump sum aata hai ₹1.24 crore, baaki ₹31 lakh se lagbhag ₹15,500 mahine ki pension.\n\nAur agar NPS sirf 8% de, to corpus ₹1.14 crore banta hai, aur haath mein lump sum ₹91.5 lakh. Rahul ke ₹1.03 crore se kam.\n\nMatlab NPS ka fayda market ke return par tika hai. PPF ka 7.1% sarkar tay karti hai aur poora paisa tax-free milta hai.\n\nTakeaway: ye ya-wo ka sawaal nahi hai. Safe hissa PPF mein, growth wala hissa NPS mein. Aur old regime mein NPS ke extra ₹50,000 par alag se tax bachat bhi milti hai.\n\nAap retirement ke liye abhi kis mein paisa daal rahe hain, PPF, NPS ya dono?"
-updated: 2026-12-17
-audited: 2026-12-17
 ---
 
 **Seedha jawab:** **NPS vs PPF** mein har mahine **₹12,500** (saal ka ₹1.5 lakh) **25 saal** tak daalein, to PPF 7.1% par lagbhag **₹1.03 crore** banata hai, jo poora tax-free aur poora aapka hai. NPS agar 10% saalana return de, to lagbhag **₹1.55 crore** ban sakta hai, yaani **₹52 lakh zyada**. Par NPS mein 60 par kam se kam 20% annuity mein jaata hai, aur 8% return par NPS ka faayda sirf ₹11 lakh reh jaata hai.
@@ -69,7 +69,7 @@ Yahan PPF aage hai:
 - **PPF:** 7ve financial year se har saal ek partial withdrawal. 3re se 6the saal tak loan. Khaas wajah (bimari, padhai) par 5 saal baad account band bhi kar sakte hain, thode kam byaaj par.
 - **NPS:** 3 saal baad, apne contribution ka sirf 25% tak, khaas kaam ke liye (bachchon ki padhai, shaadi, ghar, ilaaj). 60 se pehle zyada se zyada 4 baar, har baar 4 saal ka gap. Normal exit se pehle account band karein to ₹5 lakh se bade corpus ka 80% annuity mein jaata hai.
 
-Matlab NPS ko sirf retirement ka paisa maaniye. Jo paisa 10-15 saal mein chahiye ho sakta hai, woh PPF mein behtar hai.
+Matlab NPS ko sirf retirement ka paisa maaniye. Jo paisa 10-15 saal mein chahiye ho sakta hai, woh PPF mein behtar hai. Private job mein EPF, EPS aur NPS milkar kitni pension banate hain, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai.
 
 ## Kiske liye kya behtar?
 

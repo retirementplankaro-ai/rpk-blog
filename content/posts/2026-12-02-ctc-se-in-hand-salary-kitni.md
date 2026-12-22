@@ -3,11 +3,11 @@ title: "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina"
 description: "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table."
 date: 2026-12-02
 slug: ctc-se-in-hand-salary-kitni
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin_text: ₹10 lakh CTC. Offer letter mein ₹83,333 mahina dikhta hai.\n\nPar pehli salary aati hai lagbhag ₹71,100. Kai logon ki ₹75,100. Same CTC, haath mein ₹4,000 ka fark. Kyun?\n\nCTC company ka poora kharcha hai, aapki salary nahi. Isme employer ka PF aur gratuity bhi jude hote hain, jo har mahine haath mein nahi aate. Phir aapka apna PF aur professional tax katta hai.\n\nAsli fark PF ke hisaab se aata hai. Kuch companies PF ₹25,000 ki nayi limit par kaat-ti hain (₹3,000 mahina). Kuch poore basic par (₹10 lakh CTC par ₹5,000 mahina). Naye labour codes mein wages kam se kam 50% gine jaate hain, isliye ye fark aur dikhta hai.\n\nTwist ye hai ki kam in hand ka matlab nuksaan nahi. Wo ₹4,000 mahina aapke aur employer ke hisse se PF mein jaata hai. 8.25% par 25 saal mein ye lagbhag ₹37.8 lakh ban sakta hai.\n\nTo offer compare karte waqt sirf CTC mat dekhiye. In hand aur PF dono dekhiye.\n\nAapki company PF ₹25,000 limit par kaat-ti hai ya poore basic par?
-updated: 2026-12-16
-audited: 2026-12-16
 ---
 
 **Seedha jawab (in hand salary calculator):** ₹10 lakh CTC par in hand salary lagbhag **₹71,121 se ₹75,121 mahina** banti hai (FY 2026-27, new tax regime). Fark sirf is baat ka hai ki company PF poore basic par kaat-ti hai ya ₹25,000 ki nayi limit par. Tax is CTC par ₹0 hai.
@@ -61,7 +61,7 @@ Maan lete hain: basic = CTC ka 50% = ₹5 lakh saal (₹41,667 mahina), gratuity
 - Aapka PF: minus ₹3,000, professional tax minus ₹208, tax ₹0
 - **In hand: ₹75,121 mahina**
 
-Tax zero kyun? Gross ₹9.16 se ₹9.40 lakh saal hai. ₹75,000 standard deduction ke baad taxable income ₹12 lakh se kam rehti hai, aur rebate poora tax khatam kar deta hai. Iska poora hisaab yahan hai: [12 lakh salary par kitna tax](/12-lakh-salary-par-kitna-tax/). Salary zyada hai to ye dekhein: [15 lakh salary par kitna tax](/15-lakh-salary-par-kitna-tax/).
+Tax zero kyun? Gross ₹9.16 se ₹9.40 lakh saal hai. ₹75,000 standard deduction ke baad taxable income ₹12 lakh se kam rehti hai, aur rebate poora tax khatam kar deta hai. Iska poora hisaab yahan hai: [12 lakh salary par kitna tax](/12-lakh-salary-par-kitna-tax/). ₹10 lakh salary par old aur new regime ka muqabla: [10 lakh salary par kitna tax](/10-lakh-salary-par-kitna-tax/). Salary zyada hai to ye dekhein: [15 lakh salary par kitna tax](/15-lakh-salary-par-kitna-tax/).
 
 Apni exact salary aur deductions daal kar dekhne ke liye [free Income Tax Calculator](https://retirementplankaro.com/income-tax-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ctc-se-in-hand-salary-kitni) use karein.
 
@@ -80,7 +80,7 @@ Same assumptions (basic 50%, gratuity CTC mein, professional tax ₹2,500, new r
 | ₹20 lakh | ₹1,41,874 | ₹1,29,330 | ₹1,74,907 / ₹1,57,435 |
 | ₹25 lakh | ₹1,72,656 | ₹1,56,126 | ₹2,93,508 / ₹2,63,868 |
 
-₹6 lakh CTC par basic ₹25,000 hi hai, isliye dono case same hain.
+₹6 lakh CTC par basic ₹25,000 hi hai, isliye dono case same hain. Isse bhi kam salary hai, jaise ₹25,000 mahina, to budget ka hisaab [25000 salary money plan](/25000-salary-money-plan-pehli-naukri/) mein dekhiye.
 
 Ek baat dhyan dijiye: ₹15 lakh aur usse upar CTC par, poore basic par PF katne se tax bhi kam hota hai. Kyunki employer PF gross salary mein nahi gina jaata.
 

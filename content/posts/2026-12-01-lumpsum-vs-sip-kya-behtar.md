@@ -3,10 +3,10 @@ title: "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh"
 description: "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath."
 date: 2026-12-01
 slug: lumpsum-vs-sip-kya-behtar
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Lumpsum Calculator
 tool_url: https://retirementplankaro.com/lumpsum-calculator/
-updated: 2026-12-16
-audited: 2026-12-16
 ---
 
 **Seedha jawab (lumpsum calculator):** ₹5 lakh ek saath (lumpsum) 10 saal ke liye 12% saalana return par lagbhag **₹15.5 lakh** banta hai. Wahi ₹5 lakh agar 12 mahine mein SIP se daalein, to lagbhag **₹14.8 lakh** banta hai. Fark sirf ₹78,000 ka hai.
@@ -78,7 +78,7 @@ Equity mutual fund par tax ka rule dono mein same hai:
 - **12 mahine se zyada rakha:** LTCG 12.5%, saal mein pehle ₹1.25 lakh ka gain tax free.
 - **12 mahine se kam:** STCG 20%.
 
-Fark sirf itna hai ki lumpsum ki saari units ek hi din kharidi jaati hain, to 12 mahine bhi ek saath pure hote hain. SIP mein har kisht ke 12 mahine alag ginte hain. Nikaalte waqt kuch saalon mein thoda-thoda nikaalne se ₹1.25 lakh ki chhoot har saal mil sakti hai. Rules badal sakte hain, bada faisla lene se pehle CA se confirm karein.
+Fark sirf itna hai ki lumpsum ki saari units ek hi din kharidi jaati hain, to 12 mahine bhi ek saath pure hote hain. SIP mein har kisht ke 12 mahine alag ginte hain. Nikaalte waqt kuch saalon mein thoda-thoda nikaalne se ₹1.25 lakh ki chhoot har saal mil sakti hai. Rules badal sakte hain, bada faisla lene se pehle CA se confirm karein. Poora tax hisaab examples ke saath: [Mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/).
 
 ## 3 common galtiyan
 

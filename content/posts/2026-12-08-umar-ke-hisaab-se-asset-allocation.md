@@ -3,10 +3,10 @@ title: "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?"
 description: "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath."
 date: 2026-12-08
 slug: umar-ke-hisaab-se-asset-allocation
+audited: 2026-12-22
 tool_name: Free Asset Allocation Planner
 tool_url: https://retirementplankaro.com/asset-allocation-planner/
 updated: 2026-12-19
-audited: 2026-12-19
 linkedin_text: "35 saal, ₹15,000 har mahine, 25 saal tak. Sab FD mein daala to 60 par lagbhag ₹1.17 crore. Umar ke hisaab se equity, debt aur gold mein baanta to lagbhag ₹1.61 crore.\n\nFark: ₹43.7 lakh. Same salary, same bachat, sirf baantne ka tarika alag.\n\nSabse simple rule hai 100 minus umar. 25 saal par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Baaki debt, aur 5-10% gold.\n\nPar twist ulta bhi hai. 58 saal ki umar mein ₹50 lakh ka corpus 80% equity mein ho aur market 30% gire, to ₹12 lakh ek jhatke mein kam. 45% equity par yahi nuksaan ₹6.75 lakh hota.\n\nYaani jawani mein zyada FD bhi galti hai, aur retirement ke paas zyada equity bhi.\n\nTakeaway: saal mein ek baar apna mix check karo aur umar ke hisaab se thoda-thoda equity kam karte jao. Return ka andaaza hai, guarantee nahi.\n\nAapka abhi ka mix kya hai: zyada FD, zyada equity, ya balanced?"
 ---
 

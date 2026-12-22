@@ -1,8 +1,10 @@
 ---
-title: "Private job pension kaise milegi: EPF, EPS, NPS ka hisaab"
+title: "Private job pension kaise milegi? EPS se ₹11,429 tak, hisaab"
 description: "Private job pension kaise milegi? EPS se 30 saal par ₹11,429 mahina, baaki EPF aur NPS se. 2026 ke naye niyam, teen logon ka hisaab aur plan."
 date: 2026-12-16
 slug: private-job-pension-epf-eps-nps-hisaab
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin: skip
@@ -71,7 +73,7 @@ Zameeni sach bhi dekh lijiye. March 2025 tak 81.5 lakh EPS pensioners the. Inme 
 
 EPF se koi monthly pension nahi aati. Retirement par corpus milta hai, aur usse income aap banate hain.
 
-Ek simple tareeka: pehle saal corpus ka 5% nikaaliye, phir har saal mehngai ke hisaab se badhaiye. ₹1 crore par ye lagbhag **₹41,667 mahina** hai. Paisa lagbhag 30 saal tab chalega jab bacha corpus 9% ke aas-paas kamaye aur mehngai 6% rahe. Return kam raha to 5% bhi zyada ho sakta hai. FD, annuity aur SWP ki tulna [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/) mein dekhiye.
+Ek simple tareeka: pehle saal corpus ka 5% nikaaliye, phir har saal mehngai ke hisaab se badhaiye. ₹1 crore par ye lagbhag **₹41,667 mahina** hai. Paisa lagbhag 30 saal tab chalega jab bacha corpus 9% ke aas-paas kamaye aur mehngai 6% rahe. Return kam raha to 5% bhi zyada ho sakta hai. Indian data par kitni nikaasi surakshit maani jaati hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein dekhiye. FD, annuity aur SWP ki tulna [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/) mein dekhiye.
 
 Aapka PF kitna banega, ye [free EPF Calculator](https://retirementplankaro.com/epf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=private-job-pension-epf-eps-nps-hisaab) mein basic aur umar daal kar nikaaliye.
 

@@ -3,11 +3,11 @@ title: "40 ki umar mein retirement planning: zero saving se ₹3.6 crore"
 description: "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai."
 date: 2026-12-14
 slug: 40-ki-umar-mein-retirement-planning-zero-saving
+audited: 2026-12-22
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
 linkedin: skip
 updated: 2026-12-21
-audited: 2026-12-21
 ---
 
 **Seedha jawab:** **40 ki umar mein retirement planning** abhi bhi ho sakti hai, chahe aaj saving zero ho. Agar aapki salary ₹75,000 hai aur ghar ka kharcha ₹40,000, to 60 par lagbhag **₹3.6 crore** chahiye. PF (EPF) akele lagbhag **₹79 lakh** bana dega, aur baaki ke liye **₹15,700 mahina ki SIP**, jo har saal 10% badhe, kaafi ho sakti hai.

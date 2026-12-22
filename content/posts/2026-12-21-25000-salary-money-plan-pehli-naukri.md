@@ -1,8 +1,9 @@
 ---
-title: "25000 salary money plan: pehli naukri mein kya karein"
+title: "25000 salary money plan: ₹23,200 in hand se ₹5,000 bachat"
 description: "25000 salary money plan: haath mein lagbhag ₹23,200. Kharcha ₹18,200, bachat ₹5,000. Pehle emergency fund, phir SIP. 3 asli budget aur 12 mahine ka plan."
 date: 2026-12-21
 slug: 25000-salary-money-plan-pehli-naukri
+audited: 2026-12-22
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
 linkedin: skip

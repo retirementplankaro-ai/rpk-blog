@@ -3,11 +3,11 @@ title: "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega"
 description: "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh."
 date: 2026-12-14
 slug: 25000-basic-par-pf-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin_text: "₹25,000 basic salary. Har mahine PF mein kitna jaata hai?\n\nZyadatar log kahenge ₹6,000. Aapka 12% (₹3,000) aur company ka 12% (₹3,000).\n\nPar PF khaate mein sirf ₹3,917 jaata hai.\n\nKyun? Company ke ₹3,000 mein se ₹2,083 pension (EPS) mein chale jaate hain. Sitambar 2026 mein wage ceiling ₹15,000 se ₹25,000 hui, to ye pension wala hissa ₹1,250 se badh kar ₹2,083 ho gaya.\n\nAb ₹3,917 mahina, 8.25% par:\n10 saal: lagbhag ₹7.2 lakh\n20 saal: lagbhag ₹23.1 lakh\n30 saal: lagbhag ₹58.2 lakh\n\n30 saal mein aapka jama sirf ₹14.1 lakh hai. Baaki ₹44 lakh byaaj hai.\n\nTwist: purani ceiling par PF khaata 30 saal mein lagbhag ₹12.4 lakh zyada banta. Par badle mein 30 saal ki service par pension ₹6,857 ki jagah lagbhag ₹11,429 mahina, poori zindagi.\n\nTakeaway: passbook mein EPS ka paisa nahi dikhta, par wo gaya nahi. Wo aapki pension ban raha hai.\n\nAapki salary slip mein basic kitna hai, aur PF passbook mein har mahine kitna dikhta hai?"
-updated: 2026-12-21
-audited: 2026-12-21
 ---
 
 **Seedha jawab:** **EPF 25000 basic salary** par aapke PF khaate mein har mahine **₹3,917** jaata hai, ₹6,000 nahi. EPF ke 8.25% rate par ye **10 saal mein ₹7.20 lakh, 20 saal mein ₹23.10 lakh aur 30 saal mein ₹58.24 lakh** banta hai, agar basic ₹25,000 hi rahe. Har saal basic 5% badhe to 30 saal mein lagbhag **₹1.19 crore**.
@@ -66,7 +66,7 @@ Seedha kahein to akele PF se nahi. 30 saal baad ₹58.24 lakh par 8.25% byaaj la
 Isliye PF ko retirement ki neev maaniye, poora ghar nahi. Teen kaam karein:
 
 1. **Salary slip check karein:** basic + DA kitna hai, aur EPS ₹2,083 kat raha hai ya nahi.
-2. **PF kabhi beech mein na nikaalein.** Naukri badlein to UAN se transfer karein.
+2. **PF kabhi beech mein na nikaalein.** Naukri badlein to UAN se transfer karein. Pehli naukri hai aur gross ₹25,000 hi hai, to poora budget [25000 salary money plan](/25000-salary-money-plan-pehli-naukri/) mein dekhiye.
 3. **Upar se alag bachat karein:** VPF, PPF ya SIP. ₹50,000 salary ho to [poora retirement plan yahan](/50000-salary-par-retirement-plan/) hai. VPF ka hisaab [VPF mein extra paisa kitna fayda](/vpf-mein-extra-paisa-kitna-fayda/) mein dekhiye, aur PF ko baaki options se compare karne ke liye main site ka guide [EPF vs PPF vs NPS](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) padhiye. Poori retirement ki zaroorat [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=25000-basic-par-pf-kitna-banega) se nikaal sakte hain.
 
 ## FAQ

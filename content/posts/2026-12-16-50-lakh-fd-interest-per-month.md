@@ -3,6 +3,8 @@ title: "50 lakh FD interest per month: ₹27,083, haath mein ₹18,633"
 description: "50 lakh FD interest per month: SBI 6.50% par ₹27,083, senior citizen ko 7% par ₹29,167. Tax ke baad 30% slab mein ₹18,633. Bank-wise table dekhiye."
 date: 2026-12-16
 slug: 50-lakh-fd-interest-per-month
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
 linkedin: skip
@@ -68,7 +70,7 @@ Darne ki baat nahi hai. Bade bank mein aisa hona bahut kam dekha gaya hai. Par c
 
 60 saal se upar walon ke paas do sarkari scheme bhi hain, jinka rate abhi SBI ki FD se zyada hai (October se December 2026):
 
-1. **Senior Citizen Savings Scheme (SCSS):** 8.2%, ek vyakti ₹30 lakh tak. Mahine ka ausat ₹20,500, par paisa har 3 mahine mein aata hai, ₹61,500.
+1. **Senior Citizen Savings Scheme (SCSS):** 8.2%, ek vyakti ₹30 lakh tak. Mahine ka ausat ₹20,500, par paisa har 3 mahine mein aata hai, ₹61,500. Poora hisaab [SCSS 30 lakh interest per month](/scss-30-lakh-interest-per-month/) mein hai.
 2. **Post Office Monthly Income Scheme:** 7.4%, akele khaate mein ₹9 lakh tak. Har mahine ₹5,550.
 3. **Bacha hua ₹11 lakh, SBI FD 7% par:** ₹6,417 mahina.
 
@@ -84,7 +86,7 @@ FD ka byaaj badhta nahi, kharcha badhta hai. November 2026 mein retail mehngai 6
 - 10 saal baad: aaj ke **₹16,287** jitni
 - 20 saal baad: aaj ke ₹9,094 jitni
 
-Isliye 60 ki umar mein poora byaaj kharch karna theek lagta hai, par 70 mein wahi paisa kam padne lagta hai. Do aasaan kaam hain: thoda byaaj wapas jodte rahiye, aur lambe samay ke paise ke liye doosre raaste bhi samajhiye. [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/) wale post mein FD, annuity aur SWP teeno ka hisaab hai.
+Isliye 60 ki umar mein poora byaaj kharch karna theek lagta hai, par 70 mein wahi paisa kam padne lagta hai. Do aasaan kaam hain: thoda byaaj wapas jodte rahiye, aur lambe samay ke paise ke liye doosre raaste bhi samajhiye. [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/) wale post mein FD, annuity aur SWP teeno ka hisaab hai. Aur agar har mahine mool bhi nikaalna pade, to [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) zaroor dekhiye.
 
 ## FD karne se pehle 2 minute ki checklist
 

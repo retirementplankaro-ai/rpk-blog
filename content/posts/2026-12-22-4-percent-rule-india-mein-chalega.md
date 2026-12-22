@@ -1,8 +1,10 @@
 ---
-title: "4 percent rule India mein chalega? 30 saal ka retirement hisaab"
+title: "4 percent rule India mein chalega? 3.5% zyada surakshit, hisaab"
 description: "4 percent rule India mein seedha nahi chalta. ₹50,000 mahina kharche par ₹1.5 crore kam pad sakta hai; 3-3.5% rate se ₹1.7-2 crore chahiye. Poora hisaab."
 date: 2026-12-22
 slug: 4-percent-rule-india-mein-chalega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
 linkedin: skip
@@ -141,7 +143,7 @@ Isliye plan banate waqt nikasi ko post-tax rakhiye. Tax ki poori jaankari: [Mutu
 5. Corpus ko teen hisson mein baantiye: 2-3 saal ka kharcha surakshit jagah, kuch hissa debt, baaki equity.
 6. Har saal ek tareekh tay kijiye jab nikasi aur portfolio dono check honge.
 
-Kitna corpus chahiye iska detail hisaab yahan bhi hai: [Retirement ke baad 1 lakh mahina: kitna corpus](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) aur [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/).
+Kitna corpus chahiye iska detail hisaab yahan bhi hai: [Retirement ke baad 1 lakh mahina: kitna corpus](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) aur [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/). Corpus chhota hai to [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) dekhiye.
 
 ## FAQ
 

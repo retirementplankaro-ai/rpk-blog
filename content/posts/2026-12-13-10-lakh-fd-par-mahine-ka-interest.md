@@ -3,11 +3,11 @@ title: "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833"
 description: "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye."
 date: 2026-12-13
 slug: 10-lakh-fd-par-mahine-ka-interest
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
 linkedin_text: "₹10 lakh ki FD. Har mahine kitna milega?\n\nSBI ki 1-2 saal wali FD 6.25% par: ₹5,208 mahina.\nSenior citizen ko 5 saal par 7.05%: ₹5,875 mahina.\n\nZyaadatar log yahin ruk jaate hain. Par ye number tax se pehle ka hai.\n\nFD ka byaaj aapki salary ke saath jud kar aapke slab par tax hota hai. 30% slab mein (cess milaa kar 31.2%) ₹5,208 ka haath mein sirf ₹3,583 bachta hai. 20% slab mein ₹4,125.\n\nAur ek baat. Ye ₹3,583 saalon tak wahi rehta hai. 6% mehngaai par 10 saal baad ₹5,208 ki kharid-shakti aaj ke sirf ₹2,908 jitni bachti hai.\n\nIsliye FD ka faisla sirf rate dekh kar nahi, 'tax ke baad, mehngaai ke baad kitna' dekh kar kariye. Jinki income tax slab se neeche hai ya jo senior citizen hain, unke liye FD ka hisaab kaafi behtar baithta hai.\n\nRates December 2026 ke hain aur badal sakte hain.\n\nAap FD ka byaaj har mahine lete ho ya maturity par?"
-updated: 2026-12-21
-audited: 2026-12-21
 ---
 
 **Seedha jawab:** **10 lakh FD interest per month** lagbhag **₹5,417** banta hai, SBI ki 1 se 2 saal wali FD ke naye 6.50% rate par. Senior citizen ko isi FD par 7% milta hai, yani **₹5,833 mahina**. Bade private banks ke best rate par ye ₹5,750 (general) se ₹6,375 (senior) tak jaata hai.
@@ -86,7 +86,7 @@ Agar aapko har mahine kharche ke liye paisa chahiye (jaise retirement ke baad), 
 
 Monthly payout mein 7.05% par 5 saal ka kul byaaj ₹3.53 lakh hota hai, cumulative mein ₹4.18 lakh. Jo paisa kharch nahi karna, use monthly nikaal kar savings account mein rakhna sabse badi chhoti galti hai.
 
-**Ek kaam ka hisaab:** har mahine ₹10,000 byaaj chahiye to 6.50% par lagbhag ₹18.5 lakh ki FD chahiye. Senior rate 7.05% par lagbhag ₹17 lakh.
+**Ek kaam ka hisaab:** har mahine ₹10,000 byaaj chahiye to 6.50% par lagbhag ₹18.5 lakh ki FD chahiye. Senior rate 7.05% par lagbhag ₹17 lakh. Bada amount hai to [50 lakh FD interest per month](/50-lakh-fd-interest-per-month/) ka hisaab dekhiye.
 
 ## FAQ
 
@@ -108,7 +108,7 @@ Ek bank se saal ka byaaj ₹50,000 (senior ke liye ₹1,00,000) se zyada ho to. 
 
 ### Kya FD ka rate abhi aur badhega?
 
-RBI ke 4 December ke repo rate hike ke baad SBI, HDFC, ICICI aur Axis rate badha chuke hain. Aage aur badh sakta hai. Par ye pakka nahi hai. FD lock karne se pehle 2-3 banks ke current rate compare karein.
+RBI ke 4 December ke repo rate hike ke baad SBI, HDFC, ICICI aur Axis rate badha chuke hain. RBI ki agli policy meeting 3-5 February 2027 ko hai, aur December ke minutes mein rate cut ki baat nahi thi ([RBI MPC minutes December 2026](/rbi-mpc-minutes-december-2026/)). Aage rate badh sakta hai. Par ye pakka nahi hai. FD lock karne se pehle 2-3 banks ke current rate compare karein.
 
 ## Sources
 

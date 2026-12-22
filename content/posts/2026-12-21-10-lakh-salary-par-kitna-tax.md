@@ -3,6 +3,8 @@ title: "10 lakh salary par kitna tax? New regime ₹0, old ₹70,200"
 description: "10 lakh salary par kitna tax (FY 2026-27): new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹70,200. In-hand, HRA case aur poori table."
 date: 2026-12-21
 slug: 10-lakh-salary-par-kitna-tax
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin_text: "₹10 lakh salary. Ek regime mein tax ₹0. Doosre mein ₹70,200.\n\nAur doosre wale ne 80C mein ₹1.5 lakh bhi lagaya, ₹25,000 ka health insurance bhi liya.\n\nNew tax regime mein ₹75,000 standard deduction ke baad taxable income ₹9.25 lakh bachti hai. ₹12 lakh tak ki taxable income par rebate poora slab tax khatam kar deta hai. Tax zero.\n\nOld regime mein wahi salary, ₹1.75 lakh ke deductions ke baad bhi ₹70,200 tax deti hai. Yaani har mahine ₹5,850.\n\nDecember aur January mein HR investment proof maangta hai. Bahut log pichhle saal ka jawab hi dohra dete hain: old regime. Bas yahin paisa jaata hai.\n\nPar ek twist hai. Zero tax ka matlab har income par zero nahi. Agar isi saal shares bech kar ₹1 lakh ka short term munaafa hua, to us par ₹20,800 tax lagega, chahe salary par tax zero ho.\n\nOld regime ₹10 lakh par zero tab hota hai jab standard deduction ke alawa ₹4.5 lakh ke deductions hon.\n\nTakeaway: proof dene se pehle dono regime ka tax ek baar nikaal lijiye. 2 minute ka kaam hai.\n\nAapne HR ko is saal kaunsa regime bataya hai?"
@@ -69,7 +71,7 @@ Agar ₹10 lakh aapka CTC hai, gross salary nahi, to in-hand isse kam hoga, kyun
 
 New regime mein 80C ki majboori nahi hai. Par bachat band mat kijiye. PPF, NPS, health aur term insurance ki zaroorat tax ke liye nahi, parivaar ke liye hai.
 
-Agar yahi ₹5,850 har mahine 20 saal lagaya jaaye, to aapka paisa ₹14.04 lakh hota hai. 12% saalana maan kar fund lagbhag **₹58.45 lakh** aur 10% par **₹44.79 lakh** ban sakta hai. Return guarantee nahi hota, ye sirf andaaza hai. Apna number [SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=10-lakh-salary-par-kitna-tax) mein dekhiye.
+Agar yahi ₹5,850 har mahine 20 saal lagaya jaaye, to aapka paisa ₹14.04 lakh hota hai. 12% saalana maan kar fund lagbhag **₹58.45 lakh** aur 10% par **₹44.79 lakh** ban sakta hai. Return guarantee nahi hota, ye sirf andaaza hai. Chhoti SIP ka ek aur example: [3000 SIP 15 saal mein kitna banega](/3000-sip-15-saal-mein-kitna-banega/). Apna number [SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=10-lakh-salary-par-kitna-tax) mein dekhiye.
 
 ## Abhi ke 3 kaam (2 minute)
 

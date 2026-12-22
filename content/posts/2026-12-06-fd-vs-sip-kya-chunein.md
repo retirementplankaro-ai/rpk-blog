@@ -3,10 +3,10 @@ title: "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?"
 description: "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar."
 date: 2026-12-06
 slug: fd-vs-sip-kya-chunein
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
-updated: 2026-12-18
-audited: 2026-12-18
 linkedin_text: "₹1 lakh. 10 saal. FD ya SIP?\n\nZyadatar log FD chunte hain, kyunki paisa pakka hai. Par hisaab dekhiye.\n\nFD 6.5% par 10 saal mein ₹1 lakh lagbhag ₹1.91 lakh banta hai. Achha lagta hai.\n\nPar FD ka byaaj aapki salary ke saath judta hai. 30% slab mein tax ke baad haath mein sirf ₹1.57 lakh aata hai.\n\nAur 5% mehngai par 10 saal baad wahi saamaan khareedne ke liye ₹1.63 lakh chahiye. Matlab FD ne paisa badhaya, par kharid-shakti ghata di.\n\nWahi ₹1 lakh equity mutual fund mein 10% saalana return par tax ke baad lagbhag ₹2.55 lakh ho sakta hai. Par ye pakka nahi, aur 1-2 saal mein 20-30% girawat bhi aa sakti hai.\n\nTakeaway: 3 saal ke andar chahiye to FD. 7-10 saal ya usse zyada ka paisa sirf FD mein rakhna mehngai ke haath chhupa nuksaan hai.\n\nAapka zyada paisa abhi FD mein hai ya SIP mein?"
 ---
 
@@ -20,7 +20,7 @@ Par paisa 3 saal ke andar chahiye, to FD hi behtar hai, kyunki mutual fund itne 
 - **Tax:** FD ka byaaj har saal aapki income mein judta hai aur slab ke hisaab se tax lagta hai. Equity fund mein 1 saal baad ka munafa ₹1.25 lakh saal tak tax-free, uske upar 12.5% LTCG.
 - **Risk:** FD mein ₹5 lakh tak DICGC insurance. Equity fund 1-2 saal mein 20-30% gir sakta hai.
 - **Paisa nikaalna:** FD todne par aksar 0.5-1% penalty. Equity fund (ELSS chhod kar) kabhi bhi bech sakte hain, paisa 2-3 din mein.
-- **Mehngai:** Yahi asli fark hai. 30% slab mein 6.5% FD tax ke baad lagbhag 4.6% deti hai, jo 5% mehngai se kam hai.
+- **Mehngai:** Yahi asli fark hai. 30% slab mein 6.5% FD tax ke baad lagbhag 4.6% deti hai, jo 5% mehngai se kam hai. Aur [November 2026 mein retail inflation 6.17%](/retail-inflation-november-2026/) rahi, yaani abhi ka fark aur bada hai.
 
 Taza khabar: RBI ne 4 December 2026 ki policy mein repo rate 0.5% badha kar 6% kiya. Iske baad SBI ne 15 December se 1 se 3 saal ki FD par rate 0.25% tak badhaye, par 3 saal se lambi FD ke rate nahi badhe. Poori table [SBI FD rates December 2026](/sbi-fd-rates-december-2026/) mein hai. Nayi FD karne se pehle 2-3 bank ke rate zaroor milaayein.
 

@@ -3,10 +3,10 @@ title: "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh"
 description: "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab."
 date: 2026-12-05
 slug: ppf-vs-sip-kahan-zyada-paisa
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
-updated: 2026-12-18
-audited: 2026-12-18
 linkedin_text: "₹10,000 mahina. 15 saal. PPF ya SIP?\n\nZyadatar log turant bolte hain: SIP, kyunki market zyada deta hai.\n\nHisaab dekhiye. Kul daala ₹18 lakh.\n\nPPF 7.1% par: lagbhag ₹32.5 lakh. Poora tax-free, poora pakka.\n\nSIP 12% saalana return par: lagbhag ₹47.6 lakh. Yaani ₹15 lakh zyada. Ek saath nikaalein to 12.5% LTCG tax ke baad bhi lagbhag ₹44 lakh.\n\nPar twist yahan hai. Agar 15 saal mein market sirf 8% de, to SIP ₹34 lakh banata hai. Tax ke baad ₹32.1 lakh. PPF ke ₹32.5 lakh se thoda kam.\n\nMatlab SIP ka faayda tabhi hai jab equity lambe samay mein achha return de, aur aap girawat mein SIP band na karein. PPF ka return chhota hai par pakka hai.\n\nTakeaway: ye ya-wo ka sawaal nahi. Jo paisa pakka chahiye, woh PPF mein. Jo 15 saal tak bilkul nahi chhedna, uska bada hissa SIP mein.\n\nAap ka paisa abhi kis mein zyada hai, PPF mein ya SIP mein?"
 ---
 
@@ -48,7 +48,7 @@ PPF ka ₹32.5 lakh poora haath mein aata hai. SIP ke munafe par tax lagta hai. 
 
 Yahi wo baat hai jo zyadatar log miss karte hain. "SIP hamesha zyada deta hai" sach nahi hai. SIP tabhi jeetta hai jab equity lambe samay mein PPF se kaafi zyada de, aur aap market girne par SIP band na karein.
 
-Ek chhoti tarkeeb: SIP ka paisa ek saath nikaalne ki jagah 2-3 saal mein thoda-thoda nikaalein, to har saal ₹1.25 lakh tak ka munafa tax-free rehta hai aur tax kam ho jaata hai.
+Ek chhoti tarkeeb: SIP ka paisa ek saath nikaalne ki jagah 2-3 saal mein thoda-thoda nikaalein, to har saal ₹1.25 lakh tak ka munafa tax-free rehta hai aur tax kam ho jaata hai. LTCG aur STCG ka poora hisaab [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) mein hai.
 
 ## PPF vs SIP: kiske liye kya behtar?
 

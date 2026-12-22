@@ -1,8 +1,10 @@
 ---
-title: "RBI MPC minutes December 2026: rate cut nahi, EMI ka kya?"
+title: "RBI MPC minutes December 2026: repo 6%, EMI ₹2,344 zyada"
 description: "RBI MPC minutes December 2026: repo 6%, rate cut abhi nahi. ₹50 lakh home loan ki EMI ₹2,344 badhi. FD aur loan wale ab kya karein, simple hisaab."
 date: 2026-12-19
 slug: rbi-mpc-minutes-december-2026
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin: skip
@@ -48,14 +50,14 @@ Apne loan ka hisaab yahan lagayein: [Loan EMI Calculator](https://retirementplan
 ## Ab kya karein
 
 1. **Apna loan statement dekhein.** Rate kab reset hota hai (har 3 mahine tak), aur bank ne EMI badhayi ya tenure. Agar tenure badha hai to bank se EMI badhane ki baat karein, isse kul byaaj bachta hai.
-2. **Bonus ya extra paisa ho to chhota prepayment karein.** Pehle ke saalon mein kiya prepayment sabse zyada byaaj bachata hai. Home loan prepayment vs SIP ka hisaab yahan hai: [/home-loan-prepayment-vs-sip-50-lakh/](/home-loan-prepayment-vs-sip-50-lakh/).
+2. **Bonus ya extra paisa ho to chhota prepayment karein.** Pehle ke saalon mein kiya prepayment sabse zyada byaaj bachata hai. Home loan prepayment vs SIP ka hisaab yahan hai: [home loan prepayment vs SIP](/home-loan-prepayment-vs-sip-50-lakh/). SBI ke naye loan rate aur EMI table: [SBI home loan rate December 2026](/sbi-home-loan-rate-december-2026/).
 3. **FD laga rahe hain to ek hi tenure mein sab na daalein.** 1, 2 aur 3 saal mein baant dein (laddering), taaki rate aur badhe to fayda mile.
 4. **Ghar ka budget 6% mehngai ke hisaab se banayein.** November mein retail mehngai 6.17% thi ([poora hisaab](/retail-inflation-november-2026/)).
 
 ## Kya na karein
 
 - Ghabra kar floating se fixed rate par switch na karein bina charges aur naye rate ki tulna kiye.
-- "Rate jaldi girega" soch kar bada naya loan plan na karein. Minutes kehte hain cut abhi nahi.
+- "Rate jaldi girega" soch kar bada naya loan plan na karein. Minutes kehte hain cut abhi nahi. Personal loan ki soch rahe hain to pehle [5 lakh personal loan EMI](/5-lakh-personal-loan-emi-kitni/) ka hisaab dekh lijiye.
 - Emergency fund tod kar prepayment na karein. 6 mahine ka kharcha alag rakhein.
 
 ## FAQ
@@ -74,7 +76,7 @@ Rates upar hone se FD par byaaj achha mil raha hai, par tax ke baad mehngai se k
 
 ### Agli RBI policy kab hai?
 
-MPC har do mahine mein milti hai, isliye agli meeting February 2027 ki shuruaat mein hone ki ummeed hai (pakki tareekh RBI ki website par dekhein). Tab tak December aur January ke mehngai ke aankde dekhe jayenge.
+Agli MPC meeting 3 se 5 February 2027 ko hai, aur faisla 5 February ko aayega. Usse pehle December 2026 ki retail mehngai ka aankda (January mein aayega) sabse zaroori hoga.
 
 ## Sources
 

@@ -1,8 +1,10 @@
 ---
-title: "Retirement ke baad 1 lakh mahina: kitna corpus, kahan rakhein"
+title: "Retirement ke baad 1 lakh mahina: ₹3 crore corpus kyun chahiye?"
 description: "Retirement ke baad 1 lakh mahina chahiye? 30 saal ke liye lagbhag ₹2.7 se ₹3.4 crore corpus. ₹3 crore kahan rakhein, kitna tax, teen logon ka hisaab."
 date: 2026-12-17
 slug: retirement-ke-baad-1-lakh-mahina-kitna-corpus
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
 linkedin: skip
@@ -51,7 +53,7 @@ Isiliye Rajan Raju aur Ravi Saraogi ki study ne 2000 se 2023 ka Indian data dekh
 - 3.5% nikaasi: **₹3.43 crore**
 - 3% nikaasi: **₹4 crore**
 
-Usi study ki ek aur baat chaunkati hai. Sirf FD wale portfolio ki surakshit nikaasi **2% se bhi kam** nikli. Matlab poora paisa FD mein rakhna "safe" lagta hai, par mehngai ke saamne wahi sabse kamzor nikalta hai. Study mein 60% debt, 30% equity aur 10% gold ka mix 3.5% tak pahuncha. Ye past data hai, aage ki guarantee nahi.
+Usi study ki ek aur baat chaunkati hai. Sirf FD wale portfolio ki surakshit nikaasi **2% se bhi kam** nikli. Matlab poora paisa FD mein rakhna "safe" lagta hai, par mehngai ke saamne wahi sabse kamzor nikalta hai. Study mein 60% debt, 30% equity aur 10% gold ka mix 3.5% tak pahuncha. Ye past data hai, aage ki guarantee nahi. Ye study aur 4% rule ka poora hisaab [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein hai.
 
 **To kaise chunein?** Pension ya kiraya aata hai, kharcha ghatane ki jagah hai, to ₹2.7 crore ke paas chal sakta hai. Corpus hi akela sahara hai, to ₹3.4 crore ki taraf jaaiye.
 
@@ -63,7 +65,7 @@ Par ausat ka matlab hai ki bahut log isse zyada jeete hain. Aur plan pati-patni 
 
 ## ₹3 crore kahan rakhein
 
-Pehle aaj ke rate dekh lijiye (17 December 2026):
+Pehle December 2026 ke rate dekh lijiye (22 December 2026 ko check kiye):
 
 | Jagah | Rate | Limit | Paisa kab milta hai |
 |---|---|---|---|

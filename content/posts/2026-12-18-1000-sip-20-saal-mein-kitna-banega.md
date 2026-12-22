@@ -3,6 +3,8 @@ title: "1000 SIP for 20 years: ₹2.4 lakh se ₹9.99 lakh kaise?"
 description: "1000 SIP for 20 years: 12% return maan kar ₹2.4 lakh se lagbhag ₹9.99 lakh. 8% se 14% tak table, 10% step-up par ₹19.9 lakh, tax aur mehangai ka sach."
 date: 2026-12-18
 slug: 1000-sip-20-saal-mein-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin: skip
@@ -40,7 +42,7 @@ Apne amount aur saal ke liye seedha hisaab yahan dekh sakte hain: [Free SIP Calc
 - ₹3,000 mahina: ₹29.97 lakh
 - ₹5,000 mahina: ₹49.96 lakh
 
-To ₹1,000 se shuru kariye, par wahan rukiye mat.
+To ₹1,000 se shuru kariye, par wahan rukiye mat. ₹3,000 ki SIP ka 15 saal wala hisaab yahan hai: [3000 SIP 15 saal mein kitna banega](/3000-sip-15-saal-mein-kitna-banega/).
 
 **3. Har saal thoda badhaiye (step-up).** Agar ₹1,000 ki SIP ko har saal 10% badhayein (pehle saal ₹1,000, doosre saal ₹1,100, aise hi), to 20 saal mein aapka kul paisa ₹6.87 lakh lagta hai aur 12% par fund lagbhag **₹19.89 lakh** ban sakta hai. Yani seedhi SIP se lagbhag dugna. Step-up ka poora hisaab [Step Up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai.
 
@@ -48,7 +50,7 @@ To ₹1,000 se shuru kariye, par wahan rukiye mat.
 
 ₹9.99 lakh sunne mein accha lagta hai. Par do cheezein is number ko chhota karti hain.
 
-**Tax:** Equity mutual fund mein 1 saal se zyada rakhe units par long term capital gain (LTCG) tax 12.5% lagta hai, aur har financial year mein ₹1.25 lakh tak ka munaafa tax free hai. Ye niyam FY 2026-27 mein bhi wahi hai. 20 saal baad poora paisa ek hi saal mein nikaala to munaafa ₹7.59 lakh, taxable ₹6.34 lakh, tax lagbhag **₹79,268**. Haath mein lagbhag ₹9.2 lakh. Paisa 2-3 financial year mein baant kar nikaalne se har saal ki ₹1.25 lakh ki chhoot milti hai aur tax kam ho jaata hai.
+**Tax:** Equity mutual fund mein 1 saal se zyada rakhe units par long term capital gain (LTCG) tax 12.5% lagta hai, aur har financial year mein ₹1.25 lakh tak ka munaafa tax free hai. Ye niyam FY 2026-27 mein bhi wahi hai. 20 saal baad poora paisa ek hi saal mein nikaala to munaafa ₹7.59 lakh, taxable ₹6.34 lakh, tax lagbhag **₹79,268**. Haath mein lagbhag ₹9.2 lakh. Paisa 2-3 financial year mein baant kar nikaalne se har saal ki ₹1.25 lakh ki chhoot milti hai aur tax kam ho jaata hai. LTCG aur STCG ka poora tareeka: [Mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/).
 
 **Mehangai:** 6% mehangai maan lein to 20 saal baad ke ₹9.99 lakh aaj ke lagbhag **₹3.12 lakh** jaise honge. Matlab paisa badha, par cheezon ke daam bhi badhe. Ye number aapko darane ke liye nahi hai. Ye batata hai ki ₹1,000 shuruaat hai, manzil nahi.
 

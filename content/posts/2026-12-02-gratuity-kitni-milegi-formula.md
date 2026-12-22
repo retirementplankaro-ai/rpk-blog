@@ -3,11 +3,11 @@ title: "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh"
 description: "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table."
 date: 2026-12-02
 slug: gratuity-kitni-milegi-formula
+audited: 2026-12-22
 tool_name: Free Gratuity Calculator
 tool_url: https://retirementplankaro.com/gratuity-calculator/
 linkedin_text: 4 saal 10 mahine naukri. Phir behtar offer aaya aur resign kar diya.\n\nKai log nahi jaante ki is ek faisle ki keemat ₹1 lakh se zyada ho sakti hai.\n\n₹40,000 basic + DA par 5 saal poore karne par gratuity banti hai ₹1,15,385. Formula simple hai: 15/26 x last basic x saal. Par permanent employee ko gratuity tabhi milti hai jab 5 saal ki lagatar naukri poori ho. 4 saal 10 mahine par aam taur par ye ₹0 ho jaati hai.\n\nTwist doosri taraf bhi hai. Aam taur par 6 mahine se zyada ki service poora saal gini jaati hai. 5 saal 7 mahine par wahi employee 6 saal ki gratuity le sakta hai: ₹1,38,462.\n\nNaye labour codes ne do cheezein badli hain. Fixed-term employees ko ab 1 saal par hi gratuity mil sakti hai. Aur wages ab kam se kam 50% gine jaate hain, to gratuity bhi badhti hai. ₹10 lakh CTC par wages 30% se 50% hone par 10 saal ki gratuity ₹1,44,231 se ₹2,40,385 ho jaati hai.\n\nTakeaway: resign karne se pehle HR se apni exact joining date aur gratuity eligibility confirm kar lijiye. Kuch hafton ka fark lakh rupaye ka fark ban sakta hai.\n\nAapki naukri ke 5 saal kab poore ho rahe hain?
 updated: 2026-12-16
-audited: 2026-12-16
 ---
 
 **Seedha jawab (gratuity calculator):** ₹40,000 last basic + DA par 5 saal ki naukri ke baad gratuity **₹1,15,385** banti hai. Formula hai: 15/26 x last basic + DA x naukri ke saal. Har extra saal par isi salary par ₹23,077 aur judte hain.

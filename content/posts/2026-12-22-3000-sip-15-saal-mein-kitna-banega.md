@@ -3,6 +3,7 @@ title: "3000 SIP 15 saal mein kitna banega? ₹5.4 lakh se ₹15.1 lakh"
 description: "3000 SIP 15 saal mein 12% return par lagbhag ₹15.14 lakh banta hai, aapka paisa sirf ₹5.4 lakh. Return table, 5 saal deri ka nuksaan, tax ka sach."
 date: 2026-12-22
 slug: 3000-sip-15-saal-mein-kitna-banega
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin_text: "₹100 roz. Ek chai aur ek samosa jitna.\n\nYahi ₹3,000 mahina agar 15 saal SIP mein jaaye, to 12% return maan kar lagbhag ₹15.14 lakh ban sakta hai. Jeb se gaya sirf ₹5.4 lakh.\n\nPar is kahani ka asli hissa ye hai.\n\nPehle 10 saal mein fund sirf ₹6.97 lakh tak pahunchta hai. Aakhri 5 saal mein ₹8.17 lakh aur judte hain. Matlab aadhe se zyada paisa aakhir mein banta hai, jab zyaadatar log thak kar SIP band kar chuke hote hain.\n\nAur jo 5 saal der se shuru karta hai? Use wahi ₹15 lakh 10 saal mein chahiye to ₹3,000 nahi, lagbhag ₹6,515 mahina lagana padega. Dugne se zyada.\n\nEk aur baat jo log bhool jaate hain: 6% mehangai par 15 saal baad ke ₹15.14 lakh aaj ke lagbhag ₹6.3 lakh jaise honge. Isliye har saal SIP 10% badhaana kaam aata hai. Usse yahi plan lagbhag ₹26 lakh tak ja sakta hai.\n\nChhoti rakam chhoti nahi hoti. Der chhoti nahi hoti.\n\nAapne apni pehli SIP kitne ki shuru ki thi?"

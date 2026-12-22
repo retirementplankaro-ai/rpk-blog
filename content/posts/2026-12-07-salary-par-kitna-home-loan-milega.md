@@ -3,10 +3,10 @@ title: "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh"
 description: "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026."
 date: 2026-12-07
 slug: salary-par-kitna-home-loan-milega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Home Loan Eligibility Calculator
 tool_url: https://retirementplankaro.com/home-loan-eligibility-calculator/
-updated: 2026-12-18
-audited: 2026-12-18
 linkedin_text: "₹50,000 in-hand salary. Bank kitna home loan dega?\n\nJawab: lagbhag ₹28.8 lakh. 8.5% byaaj, 20 saal, aur bank aam taur par in-hand salary ka 50% tak EMI allow karta hai, yaani ₹25,000 mahina.\n\nAb twist. Isi insaan ki ek ₹10,000 ki car EMI chal rahi hai. Ab home loan ke liye sirf ₹15,000 bachte hain. Loan ho jaata hai ₹17.3 lakh.\n\nYaani ₹10,000 ki car EMI ne ₹11.5 lakh ka home loan kha liya.\n\nAur ulta bhi hota hai. Pati ₹50,000, patni ₹40,000. Joint loan mein ₹90,000 ki income gini jaati hai aur eligibility ho jaati hai lagbhag ₹51.9 lakh.\n\nRBI ne December 2026 mein repo 0.5% badha kar 6% kiya hai. Rate 8.5% se 9% hua to ₹50,000 salary par loan ₹28.8 lakh se ₹27.8 lakh reh jaata hai.\n\nTakeaway: ghar dekhne se pehle apni eligibility nikaalo, aur chhote loan pehle band karo.\n\nAapki salary par aapko kitna loan mila tha, ya kitna chahiye?"
 ---
 
@@ -58,7 +58,7 @@ RBI ne **December 2026** mein repo rate **0.5% badha kar 6%** kar diya hai. Floa
 - **8.5% par:** lagbhag ₹28.8 lakh
 - **9% par:** lagbhag ₹27.8 lakh
 
-Yaani 1% rate badhne se lagbhag **₹2 lakh** eligibility kam. Aapka asli rate CIBIL score aur bank par depend karta hai, isliye 2-3 bank se quote zaroor lijiye.
+Yaani 1% rate badhne se lagbhag **₹2 lakh** eligibility kam. Aapka asli rate CIBIL score aur bank par depend karta hai, isliye 2-3 bank se quote zaroor lijiye. RBI ne apni December meeting ke minutes mein kaha hai ki rate cut abhi nahi hoga ([RBI MPC minutes December 2026](/rbi-mpc-minutes-december-2026/)), aur agli meeting 3-5 February 2027 ko hai. Isliye eligibility abhi ke rate se hi nikaaliye.
 
 ## Eligibility kaise badhayein? 4 tarike
 

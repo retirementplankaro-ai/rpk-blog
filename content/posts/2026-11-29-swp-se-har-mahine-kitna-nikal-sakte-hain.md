@@ -3,10 +3,10 @@ title: "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak"
 description: "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules."
 date: 2026-11-29
 slug: swp-se-har-mahine-kitna-nikal-sakte-hain
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
-updated: 2026-12-15
-audited: 2026-12-15
 ---
 
 **Seedha jawab (SWP calculator se):** Agar aapke paas **₹50 lakh** hain aur un par saalana **8% return** maan lein, to aap **₹37,671 mahina** lagatar **25 saal** tak nikaal sakte hain. Agar aap **₹32,170 mahina** tak hi nikaalein, to aapka ₹50 lakh ka mool paisa lagbhag waisa hi bana rehta hai.
@@ -64,7 +64,7 @@ Agar aap har saal SWP **6% badhaate** hain (taaki kharcha mehngai ke saath chal 
 - ₹25,000 se shuru karein: lagbhag **20.8 saal** chalega
 - ₹30,000 se shuru karein: lagbhag **16.8 saal** chalega
 
-Yaani mehngai ko dhyan mein rakhein to ₹50 lakh se safe shuruaat ₹20,000-25,000 mahina ki hai. Mehngai ka poora asar samajhne ke liye padhein: [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/).
+Yaani mehngai ko dhyan mein rakhein to ₹50 lakh se safe shuruaat ₹20,000-25,000 mahina ki hai. Alag return aur kharche par saal-dar-saal hisaab [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) mein hai. Mehngai ka poora asar samajhne ke liye padhein: [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/).
 
 Aur agar aap abhi tay kar rahe hain ki retirement par kitna corpus chahiye, to ye article dekhiye: [Retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/). Corpus ₹1 crore hai to FD, SWP aur annuity ka muqabla yahan hai: [1 crore se har mahine kitni income](/1-crore-se-har-mahine-kitni-income/).
 
@@ -89,7 +89,7 @@ Abhi ke rules (2026-27):
 - **Equity fund, 12 mahine se kam**: STCG 20%.
 - **Debt fund (April 2023 ke baad kharide)**: gain aapke income tax slab ke hisaab se.
 
-Isi wajah se retirement mein SWP aksar FD se zyaada tax-efficient hota hai. Rules badal sakte hain, isliye bada faisla lene se pehle CA se confirm kar lein.
+Equity aur debt fund ke tax ka poora hisaab [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) mein hai. Isi wajah se retirement mein SWP aksar FD se zyaada tax-efficient hota hai. Rules badal sakte hain, isliye bada faisla lene se pehle CA se confirm kar lein.
 
 ## SWP mein 3 common galtiyan
 

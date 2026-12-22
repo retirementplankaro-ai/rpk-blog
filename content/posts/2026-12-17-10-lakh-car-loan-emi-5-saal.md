@@ -3,6 +3,8 @@ title: "10 lakh car loan EMI for 5 years: ₹20,517 ya ₹23,750?"
 description: "10 lakh car loan EMI for 5 years: 8.5% reducing rate par ₹20,517, flat rate par ₹23,750. Rate same, fark ₹1.94 lakh. Bank-wise table aur check."
 date: 2026-12-17
 slug: 10-lakh-car-loan-emi-5-saal
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin_text: "₹10 lakh ka car loan. 5 saal. Rate 8.5%.\n\nEk jagah EMI ₹20,517. Doosri jagah ₹23,750.\n\nRate dono jagah 8.5% hi likha hai. Phir 5 saal mein ₹1.94 lakh ka fark kahan se aaya?\n\nEk chhote shabd se: flat.\n\nReducing rate mein byaaj sirf bache hue loan par lagta hai. Har EMI ke saath loan ghatta hai, to byaaj bhi ghatta hai.\n\nFlat rate mein byaaj poore ₹10 lakh par lagta hai, paanchon saal. Chahe aap ₹8 lakh wapas kar chuke hon.\n\nIsliye 8.5% flat asal mein 14.9% reducing ke barabar hai.\n\nAur ek sawaal. 6% flat ya 10% reducing, kaunsa sasta? Zyaadatar log 6% bolenge. Hisaab ulta hai: 6% flat par byaaj ₹3 lakh, 10% reducing par ₹2.75 lakh.\n\nLoan lene se pehle bas itna karein. EMI ko mahino se guna karein, loan ki rakam ghata dein. Jo bacha, wahi aapka asli byaaj hai. Phir do offer ka yahi number saamne rakhein.\n\nRBI ke niyam ke hisaab se bank ya NBFC ko Key Facts Statement dena hota hai. Usme APR likha hota hai. Sign karne se pehle wahi number dekhiye.\n\nAapne apne car loan mein flat ya reducing poochha tha?"
@@ -73,6 +75,8 @@ Flat rate ka asli matlab, 5 saal ke loan par:
 - 7% flat = lagbhag 12.5% reducing
 - 8% flat = lagbhag 14.1% reducing
 - 10% flat = lagbhag 17.3% reducing
+
+Yahi flat rate wali chaal personal loan mein bhi hoti hai. ₹5 lakh ke loan ka hisaab [5 lakh personal loan EMI](/5-lakh-personal-loan-emi-kitni/) mein dekhiye.
 
 ## 2 minute ka check, sign karne se pehle
 

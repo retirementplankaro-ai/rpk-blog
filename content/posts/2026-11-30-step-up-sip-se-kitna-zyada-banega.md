@@ -3,10 +3,10 @@ title: "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada"
 description: "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein."
 date: 2026-11-30
 slug: step-up-sip-se-kitna-zyada-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
-updated: 2026-12-16
-audited: 2026-12-16
 ---
 
 **Seedha jawab (step up SIP calculator):** ₹10,000 mahina SIP, 20 saal, 12% saalana return maan kar: normal SIP se lagbhag **₹99.9 lakh** banta hai. Wahi SIP agar aap **har saal 10% badha dein** (step up), to lagbhag **₹1.99 crore** banta hai. Yaani **₹99 lakh zyada**, lagbhag dugna.
@@ -79,7 +79,7 @@ Step up SIP ka tax normal SIP jaisa hi hai. Har kisht alag se ginti hai (pehle a
 - **Equity fund, 12 mahine se zyada rakha:** LTCG 12.5%, saal mein pehle ₹1.25 lakh gain tax free.
 - **12 mahine se kam:** STCG 20%.
 
-Rules badal sakte hain, bada faisla lene se pehle CA se confirm karein. Apna asli return kaise dekhein, ye samajhne ke liye padhein: [XIRR vs CAGR kya fark hai](/xirr-vs-cagr-kya-fark-hai/).
+Budget 2026 mein ye rates nahi badle. Poora tareeka [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) mein hai. Rules badal sakte hain, bada faisla lene se pehle CA se confirm karein. Apna asli return kaise dekhein, ye samajhne ke liye padhein: [XIRR vs CAGR kya fark hai](/xirr-vs-cagr-kya-fark-hai/).
 
 ## Step up SIP mein 3 common galtiyan
 

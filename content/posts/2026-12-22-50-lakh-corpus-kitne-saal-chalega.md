@@ -3,6 +3,8 @@ title: "50 lakh corpus kitne saal chalega? ₹30,000 par sirf 15 saal"
 description: "50 lakh corpus kitne saal chalega: ₹30,000 mahina aur 6% mehngai par sirf 15.4 saal. ₹20,000 se ₹50,000 tak table, 30 saal ka sahi hisaab."
 date: 2026-12-22
 slug: 50-lakh-corpus-kitne-saal-chalega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
 linkedin_text: "Retirement par ₹50 lakh. Har mahine ₹30,000 kharcha. Paisa kitne saal chalega?\n\nZyaadatar log seedha hisaab lagate hain: ₹30,000 x 12 = ₹3.6 lakh saal ka. Upar se 7% return. To lagta hai paisa 40 saal se zyada chalega.\n\nPar ek cheez chhoot jaati hai: mehngai.\n\nAaj ka ₹30,000 ka kharcha 6% mehngai par 10 saal baad ₹50,684 ho jaata hai. Doodh, dawai, bijli, sab mehnga.\n\nAsli hisaab (7% return, kharcha har saal 6% badhe):\nPehle 5 saal: corpus ₹46.2 lakh. Sab theek lagta hai.\n10 saal baad: ₹32.9 lakh.\n15 saal baad: sirf ₹3.3 lakh.\nAur 15 saal 5 mahine mein paisa khatam.\n\n60 mein retire kiya, to 75 ki umar mein khaata khaali.\n\nTakeaway: ₹50 lakh se 30 saal tak chalana hai to shuruaat mein lagbhag ₹16,500 mahina hi nikaal sakte hain. ₹30,000 ke liye lagbhag ₹91 lakh chahiye.\n\nAapke ghar mein retirement ka hisaab mehngai jod kar lagaya gaya hai ya bina?"
@@ -54,10 +56,10 @@ Aur agar kharcha ₹30,000 hi hai, to 30 saal ke liye corpus lagbhag **₹91 lak
 
 1. **Kharche ka kuch hissa pension se aaye.** EPS pension, NPS annuity ya kiraaye se ₹10,000 bhi aata ho, to corpus se sirf ₹20,000 nikaalna padta hai. Tab ₹50 lakh 15 ki jagah lagbhag **24 saal** chalta hai.
 2. **Sab FD mein mat rakhiye.** Sirf FD mein return aksar mehngai ke aas paas rehta hai. 7% ki jagah 8% blended return se ₹30,000 wala paisa 15.4 se 16.8 saal chalta hai. Ek hissa equity mein (jaise 20-30%) lambi avadhi ke liye rakhna aam salah hai. Ye apne risk ke hisaab se tay karein.
-3. **Teen baalti (bucket) banaiye.** 2-3 saal ka kharcha savings ya liquid fund mein, agle 5-7 saal ka SCSS/FD/debt mein, baaki lambi avadhi ke liye. SCSS ka rate October-December 2026 quarter ke liye 8.2% hai, aur ₹30 lakh tak ki limit hai.
+3. **Teen baalti (bucket) banaiye.** 2-3 saal ka kharcha savings ya liquid fund mein, agle 5-7 saal ka SCSS/FD/debt mein, baaki lambi avadhi ke liye. SCSS ka rate October-December 2026 quarter ke liye 8.2% hai, aur ₹30 lakh tak ki limit hai. January-March 2027 ka rate abhi announce nahi hua (aam taur par 31 December ke aas-paas aata hai).
 4. **Har saal ek baar check kijiye.** Agar corpus anumaan se tez gir raha hai, to kharcha thoda kam karna 10 saal baad ki pareshani se behtar hai.
 
-SWP kaise set karein aur har mahine kitna nikaalna safe hai, ye [SWP se har mahine kitna nikal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/) mein detail mein hai. Badi rakam ke liye [1 crore retirement mein kitna milega](/1-crore-se-har-mahine-kitni-income/) bhi padhiye. Retirement ki poori guide main site par hai: [Retirement planning guide](https://www.retirementplankaro.com/articles/retirement/).
+SWP kaise set karein aur har mahine kitna nikaalna safe hai, ye [SWP se har mahine kitna nikal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/) mein detail mein hai. Badi rakam ke liye [1 crore retirement mein kitna milega](/1-crore-se-har-mahine-kitni-income/) bhi padhiye. Mashhoor 4% wala rule India mein kitna tikta hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein hai. Retirement ki poori guide main site par hai: [Retirement planning guide](https://www.retirementplankaro.com/articles/retirement/).
 
 ## FAQ
 

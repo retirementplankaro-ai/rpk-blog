@@ -1,8 +1,10 @@
 ---
-title: "Ghar khareedein ya kiraye par rahein: 80 lakh ghar ka hisaab"
+title: "Ghar khareedein ya kiraye par rahein? ₹2.12 vs ₹3.24 crore"
 description: "Ghar khareedein ya kiraye par rahein? ₹80 lakh flat par 20 saal: ghar ₹2.12 crore, kiraya + nivesh ₹3.24 crore. Kab khareedna sahi hai, pura hisaab."
 date: 2026-12-19
 slug: ghar-khareedein-ya-kiraye-par-rahein-80-lakh
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Home Loan Eligibility Calculator
 tool_url: https://retirementplankaro.com/home-loan-eligibility-calculator/
 linkedin: skip
@@ -12,11 +14,11 @@ linkedin: skip
 
 Internet par is sawaal ke do hi jawab milte hain. "Kiraya to barbaadi hai" ya "ghar khareedna sabse badi galti hai". Dono adhoore hain. Yahan teen alag logon ka poora hisaab hai, saare numbers Python mein nikaale gaye hain.
 
-## Aaj ki situation: dar, keemat aur kiraya
+## December 2026 ki situation: dar, keemat aur kiraya
 
-Faisle se pehle aaj ke teen number samajh lijiye.
+Faisle se pehle abhi ke teen number samajh lijiye.
 
-- **Home loan dar:** RBI ne 4 December 2026 ko repo rate 0.50% badha kar **6%** kiya. Iske baad PNB, Canara, IOB jaise banks ne apni repo-linked dar 0.50% badha di hai. Sabse sasti home loan dar ab lagbhag 7.65% se 8.05% ke beech aa rahi hai. Humne hisaab **8%** par kiya hai.
+- **Home loan dar:** RBI ne 4 December 2026 ko repo rate 0.50% badha kar **6%** kiya. Iske baad PNB, Canara, IOB jaise banks ne apni repo-linked dar 0.50% badha di hai. Sabse sasti home loan dar ab lagbhag 7.65% se 8.05% ke beech aa rahi hai. Humne hisaab **8%** par kiya hai. RBI ki agli policy 3-5 February 2027 ko hai; rate kahan ja sakta hai, ye [RBI MPC minutes December 2026](/rbi-mpc-minutes-december-2026/) mein dekhiye.
 - **Ghar ki keemat:** RBI ke All-India House Price Index ke mutabik July-September 2026 tak ghar ki keematein ek saal mein **5.5%** badhi hain. Humne aage ke liye **5% saalana** maana hai.
 - **Kiraya:** Bade shehron mein flat ka saalana kiraya uski keemat ka sirf **2% se 4%** hota hai. Mumbai, Pune, Chennai mein ye aksar 2.5-3.5% ke aas paas hai. Kiraya bhi badhta hai, humne **5% saalana** maana hai.
 
@@ -81,7 +83,7 @@ Mumbai mein ₹80 lakh ka flat ₹16,667 (2.5%) mein kiraye par mil jaata hai. O
 - Fir bhi: ghar **₹2.12 crore**, kiraya + nivesh (10%) **₹3.00 crore**.
 - Barabari ke liye nivesh ko sirf **7.6%** return dena hai.
 
-Tax chhoot ghar ko thoda sasta karti hai, par Mumbai jaise kam kiraye wale shehar mein faisla nahi palatti. Hisaab apni salary par dekhna ho to [Income Tax Calculator](https://retirementplankaro.com/income-tax-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ghar-khareedein-ya-kiraye-par-rahein-80-lakh) chala lijiye.
+Tax chhoot ghar ko thoda sasta karti hai, par Mumbai jaise kam kiraye wale shehar mein faisla nahi palatti. Ulta, old regime mein kiraye wale ko bhi HRA chhoot mil sakti hai: [25000 rent par HRA exemption kitna](/25000-rent-par-hra-exemption-kitna/). Hisaab apni salary par dekhna ho to [Income Tax Calculator](https://retirementplankaro.com/income-tax-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ghar-khareedein-ya-kiraye-par-rahein-80-lakh) chala lijiye.
 
 ### Example 3: Arjun, 29 saal, transfer wali job, 5 saal mein shehar badlega
 

@@ -3,11 +3,11 @@ title: "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500"
 description: "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath."
 date: 2026-12-03
 slug: eps-pension-kitni-milegi
+audited: 2026-12-22
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin_text: ₹12,500 mahina pension. PF se. Sunne mein achha lagta hai na?\n\n25 ki umar mein naukri shuru ki, 58 tak PF katta raha, pensionable salary ₹25,000 (naya EPFO wage ceiling). EPS formula ke hisaab se pension banti hai lagbhag ₹12,500 mahina.\n\nAb twist. EPS pension mein mehngai bhatta nahi judta. Pension jitni shuru hui, utni hi rehti hai.\n\nAur 33 saal baad ke ₹12,500 ki keemat, 6% mehngai maan kar, aaj ke sirf lagbhag ₹1,827 jitni hai.\n\nYaani EPS ek achha safety net hai, poora retirement plan nahi. Company ke 12% mein se jo ₹2,083 har mahine pension mein jaata hai, wo aapke PF balance mein nahi dikhta. Isliye log maan lete hain ki pension apne aap kaafi hogi.\n\nEk aur baat: pension ke liye kam se kam 10 saal ki service chahiye. Job badalte waqt EPS nikaal liya, to ye 10 saal phir se shuru ho sakte hain.\n\nTakeaway: EPS ko base maaniye, aur baaki kharche ke liye alag se retirement corpus banaiye.\n\nAapki PF passbook mein EPS ki line kitni dikh rahi hai?
 updated: 2026-12-17
-audited: 2026-12-17
 ---
 
 **Seedha jawab:** **EPS pension calculator** ke formula se, ₹25,000 pensionable salary aur 33 saal naukri (25 se 58) ke baad pension lagbhag **₹12,500 mahina** banti hai. Sirf 10 saal naukri par ye **₹3,571** hai. Ye us naye member ka hisaab hai jiski poori service ₹25,000 ceiling par ho. Aapke 12 saal purani ₹15,000 ceiling par nikle hain, to 33 saal par pension lagbhag **₹10,682** banegi.

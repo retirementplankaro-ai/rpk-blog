@@ -3,6 +3,8 @@ title: "Retail inflation November 2026: 6.17%, kharcha kitna badha?"
 description: "Retail inflation November 2026 mein 6.17%, khana 9.04% mehnga. ₹50,000 ke ghar kharche par saal ka ₹37,020 extra. FD ka asli return aur kya karein."
 date: 2026-12-18
 slug: retail-inflation-november-2026
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Inflation Calculator
 tool_url: https://retirementplankaro.com/inflation-calculator/
 linkedin: skip
@@ -19,7 +21,7 @@ Ye number sarkar (MoSPI) ne 14 December ko jaari kiya. Aur 17 December ko Axis B
 - Pyaaz saal bhar mein 117.87% mehnga hua, lahsun 65.84% aur cheeni 32.64%. Tamatar aur aloo thode saste hue.
 - Axis Bank ki 17 December ki report kehti hai ki mehngai teen quarter tak 6% ke aas paas reh sakti hai, aur RBI 0.25% se 0.50% tak rate aur badha sakta hai.
 
-RBI ne 4 December 2026 ko hi repo rate 0.50% badha kar 6% kiya tha. Yaani mehngai aur byaaj dar, dono upar ja rahe hain.
+RBI ne 4 December 2026 ko hi repo rate 0.50% badha kar 6% kiya tha. Yaani mehngai aur byaaj dar, dono upar ja rahe hain. RBI ne mehngai par kya kaha, ye [RBI MPC minutes December 2026](/rbi-mpc-minutes-december-2026/) mein hai.
 
 ## Retail inflation November 2026: aapke liye iska matlab
 
@@ -58,7 +60,7 @@ Apne kharche par ye hisaab khud lagana ho to hamara [free Inflation Calculator](
 2. **Salary hike ko mehngai se tolein.** Hike 6% se kam hai, to agle appraisal mein ye number saath le jaiye.
 3. **Emergency fund ka target badhaiye.** 6 mahine ka kharcha ab ₹3 lakh nahi, lagbhag ₹3.19 lakh hai.
 4. **Lambe goals ke liye sirf FD par mat tikiye.** 10-15 saal ke goal ke liye apne risk ke hisaab se asset allocation dekhiye, jisme mehngai se aage nikalne wale saadhan bhi hon.
-5. **Floating loan wale EMI ke liye taiyaar rahein.** Agar RBI rate aur badhata hai, to home loan ki EMI ya tenure badh sakti hai.
+5. **Floating loan wale EMI ke liye taiyaar rahein.** Agar RBI rate aur badhata hai, to home loan ki EMI ya tenure badh sakti hai. SBI ke naye rate par EMI ka hisaab [SBI home loan rate December 2026](/sbi-home-loan-rate-december-2026/) mein hai.
 
 ## Kya na karein
 
@@ -82,7 +84,7 @@ Emergency fund aur 1-3 saal ke goals ke liye FD ab bhi kaam ki hai, kyunki paisa
 
 ### Kya RBI aur rate badhayega?
 
-Ye RBI ki agli policy meeting par nirbhar hai. Axis Bank ki 17 December ki report ne 0.25% se 0.50% aur badhat ki sambhavna batayi hai, par ye ek anumaan hai, pakki baat nahi.
+Ye RBI ki agli policy meeting (3-5 February 2027) par nirbhar hai. Axis Bank ki 17 December ki report ne 0.25% se 0.50% aur badhat ki sambhavna batayi hai, par ye ek anumaan hai, pakki baat nahi.
 
 ### Agla inflation data kab aayega?
 

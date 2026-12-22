@@ -3,10 +3,10 @@ title: "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab"
 description: "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula."
 date: 2026-11-29
 slug: xirr-vs-cagr-kya-fark-hai
+audited: 2026-12-22
 tool_name: Free CAGR Calculator
 tool_url: https://retirementplankaro.com/cagr-calculator/
 updated: 2026-12-15
-audited: 2026-12-15
 ---
 
 **Seedha jawab:** Agar aapne **₹10,000 mahina SIP** 5 saal kiya aur paisa **₹8.11 lakh** ho gaya, to CAGR formula lagaane par return sirf **6.2%** dikhega. Lekin asli return, yaani **XIRR**, **12%** hai. **XIRR vs CAGR** ka yahi fark hai: ek baar ke paise (lumpsum) ke liye CAGR, aur SIP ke liye XIRR.

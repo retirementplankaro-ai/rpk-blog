@@ -3,10 +3,10 @@ title: "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada"
 description: "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules."
 date: 2026-11-27
 slug: vpf-mein-extra-paisa-kitna-fayda
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
-updated: 2026-12-14
-audited: 2026-12-14
 ---
 
 **Seedha jawab:** VPF mein extra paisa kitna fayda deta hai? 8.25% rate par **₹5,000 mahina VPF 30 saal mein ₹74.3 lakh** banta hai, jabki aapka jama sirf ₹18 lakh hota hai. ₹2,000 mahina se ₹29.7 lakh aur ₹10,000 se ₹1.49 crore.
@@ -54,13 +54,13 @@ Ab do raaste dekhiye, 60 saal ki umar tak (8.25% rate maan kar):
 
 Yaani ₹5,000 mahine ki aadat ne corpus mein **₹74 lakh** jod diye. Ye paisa sabse safe category ke instruments mein se ek mein badha, bina market ke utaar-chadhaav ke. Nayi ceiling se PF aur pension ka hissa kaise badla, ye [25000 basic par PF kitna banega](/25000-basic-par-pf-kitna-banega/) mein detail mein hai.
 
-Rahul ko kitna total corpus chahiye, ye jaanne ke liye wo [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=vpf-mein-extra-paisa-kitna-fayda) mein apne kharche aur umar daal sakta hai.
+Rahul ko kitna total corpus chahiye, ye jaanne ke liye wo [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=vpf-mein-extra-paisa-kitna-fayda) mein apne kharche aur umar daal sakta hai. EPF, EPS pension aur NPS milakar retirement par har mahine kitna ban sakta hai, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein dekhiye.
 
 ## Tax ka hisaab: ek limit yaad rakhein
 
 VPF ke saath tax ki teen baatein samajh lijiye:
 
-1. **Old tax regime:** EPF + VPF dono Section 80C mein aate hain (total ₹1.5 lakh tak). New regime mein ye deduction nahi milta.
+1. **Old tax regime:** EPF + VPF dono Section 80C mein aate hain (total ₹1.5 lakh tak). 1 April 2026 se naye Income-tax Act 2025 mein ye section 123 hai, par limit wahi hai. New regime mein ye deduction nahi milta.
 2. **Interest tax-free, ek limit tak:** Agar aapka apna EPF + VPF milakar **saal mein ₹2.5 lakh se zyaada** ho jaata hai, to us extra hisse ke interest par tax lagta hai.
 3. **Maturity:** 5 saal ki continuous service ke baad nikaala gaya paisa tax-free hota hai.
 

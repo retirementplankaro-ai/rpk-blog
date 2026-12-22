@@ -3,10 +3,10 @@ title: "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table"
 description: "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension."
 date: 2026-11-26
 slug: ppf-15-saal-mein-kitna-milega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
-updated: 2026-12-14
-audited: 2026-12-14
 ---
 
 **Seedha jawab:** PPF mein 15 saal mein kitna milega, ye har saal ke jama par depend karta hai. 7.1% rate par **₹1.5 lakh saal se ₹40.68 lakh**, ₹1 lakh saal se ₹27.12 lakh aur ₹12,000 saal (₹1,000 mahina) se ₹3.25 lakh banta hai.
@@ -24,6 +24,8 @@ PPF (Public Provident Fund) Sarkar ki ek **long-term savings scheme** hai. Isme:
 - Abhi interest rate **7.1% saalana** hai (October–December 2026 quarter ke liye; January–March 2027 ka rate December ke aakhir tak aayega)
 - Interest **har saal compound** hota hai, yaani interest par bhi interest milta hai
 - Maturity amount aur interest dono **tax-free** hain
+
+7.1% par PPF ka paisa lagbhag 10.1 saal mein double hota hai. FD, KVP aur equity se iski tulna [paisa double kitne saal mein hoga](/paisa-double-kitne-saal-mein-hoga/) mein dekhiye.
 
 Dhyan rahe: PPF ka rate har teen mahine mein Sarkar review karti hai. Ye fixed ya guaranteed nahi hai. Neeche ke saare numbers is assumption par hain ki rate **7.1% hi bana rahe**. Rate badla to final amount bhi badlega.
 

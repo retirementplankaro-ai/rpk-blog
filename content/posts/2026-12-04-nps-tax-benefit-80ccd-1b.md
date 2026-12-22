@@ -3,11 +3,11 @@ title: "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat"
 description: "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104."
 date: 2026-12-04
 slug: nps-tax-benefit-80ccd-1b
+audited: 2026-12-22
 tool_name: Free NPS Calculator
 tool_url: https://retirementplankaro.com/nps-calculator/
 linkedin_text: "New regime le liya, to NPS ka koi tax fayda nahi?\n\nYe sabse aam galatfehmi hai. Seedha hisaab dekhiye.\n\nOld regime mein NPS mein khud ke ₹50,000 daalne par alag se deduction milta hai, 80C ke ₹1.5 lakh ke upar. 30% slab par isse ₹15,600 ka tax bachta hai, 20% slab par ₹10,400.\n\nNew regime mein ye ₹50,000 wala fayda nahi milta. Par ek raasta khula hai: employer ki taraf se NPS. Basic salary ka 14% tak tax-free.\n\nMaan lijiye CTC ₹15 lakh hai, basic ₹6 lakh. Company basic ka 14% yaani ₹84,000 saal ka NPS mein daale (CTC wahi rehta hai, bas structure badalta hai). New regime mein tax ₹97,500 se ghatkar ₹84,396 ho jaata hai. Bachat ₹13,104 har saal. ₹25 lakh CTC par ye bachat ₹37,700 tak jaati hai.\n\nTwist ye hai ki ye paisa 60 tak NPS mein lock rehta hai. Isliye in-hand thoda kam hoga, par retirement ka paisa banega.\n\nTakeaway: HR se poochiye ki kya company corporate NPS deti hai. Ek email se har saal ka tax kam ho sakta hai.\n\nAapki company mein corporate NPS ka option hai?"
 updated: 2026-12-17
-audited: 2026-12-17
 ---
 
 **Seedha jawab:** **NPS tax benefits** do raaston se milte hain. Old regime mein NPS mein khud ke ₹50,000 extra daalne par (80CCD(1B)) 30% slab mein **₹15,600** aur 20% slab mein **₹10,400** tax bachta hai. New regime mein ye ₹50,000 wala fayda nahi hai, par **employer ka NPS (basic ka 14% tak)** tax-free hai. ₹15 lakh CTC par isse har saal lagbhag **₹13,104** bachte hain.

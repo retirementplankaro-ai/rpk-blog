@@ -1,8 +1,10 @@
 ---
-title: "Sukanya Samriddhi Yojana 5000 per month: 21 saal mein ₹27.73 lakh"
+title: "Sukanya Samriddhi Yojana 5000 per month: ₹27.73 lakh milega"
 description: "Sukanya Samriddhi Yojana 5000 per month par 8.2% se 21 saal mein lagbhag ₹27.73 lakh. Aap daalenge ₹9 lakh. 250 se 12,500 tak ki poori table dekhiye."
 date: 2026-12-16
 slug: sukanya-samriddhi-yojana-5000-per-month-kitna-milega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Sukanya Samriddhi Calculator
 tool_url: https://retirementplankaro.com/sukanya-samriddhi-calculator/
 linkedin_text: "Beti ke naam ₹5,000 mahina. 21 saal baad kitna?\n\nSukanya Samriddhi mein 8.2% maan kar lagbhag ₹27.73 lakh. Aapne daale sirf ₹9 lakh. Poora paisa tax-free.\n\nPar ek baat aksar koi nahi batata.\n\nDo papa sochiye. Dono saal ke ₹60,000 daalte hain.\n\nPehle papa April ki 5 tareekh tak daal dete hain. 21 saal baad ₹28.73 lakh.\nDoosre papa March mein daalte hain, jab tax bachane ki yaad aati hai. 21 saal baad ₹26.73 lakh.\n\nPaisa same. Scheme same. Fark ₹2 lakh.\n\nWajah seedhi hai. April wale paise ko us saal 12 mahine ka byaaj milta hai, March wale ko sirf 1 mahine ka. Ye 15 saal tak hota hai.\n\nEk aur baat: 18 ki umar mein poora paisa nahi milta. Padhai ke liye pichhle saal ke balance ka 50% tak hi nikal sakta hai. Isliye khaata jitni chhoti umar mein khule, utna achha.\n\n8.2% abhi ka rate hai. Sarkar har teen mahine ise dekhti hai, isliye ₹27.73 lakh andaaza hai, waada nahi.\n\nAap beti ka paisa April mein daalte hain ya March mein?"
@@ -74,7 +76,7 @@ Yani 15 saal ke baad aap kuch nahi daalte, phir bhi khaata **₹10.45 lakh** bad
 
 Teesra column ₹5,000 mahina par hai. Padhai ke liye pichhle financial year ke aakhri balance ka **50% tak** nikal sakta hai, beti ke 18 saal hone ya 10th pass karne ke baad, jo pehle ho. Rakam asli fees se zyada nahi ho sakti, aur admission ya fee ka kaagaz dena hota hai.
 
-Isliye beti 8-9 saal ki hai to college ka poora kharcha sirf Sukanya par mat chhodiye. 18 ki umar tak kitna chahiye, ye [Life Goal Planner](https://retirementplankaro.com/life-goal-planner/?utm_source=blog&utm_medium=article&utm_campaign=sukanya-samriddhi-yojana-5000-per-month-kitna-milega) mein alag se dekh lijiye.
+Isliye beti 8-9 saal ki hai to college ka poora kharcha sirf Sukanya par mat chhodiye. Sukanya ke saath SIP jod kar padhai ka poora plan [bachche ki padhai ke liye 25 lakh plan](/bachche-ki-padhai-ke-liye-25-lakh-plan/) mein hai. 18 ki umar tak kitna chahiye, ye [Life Goal Planner](https://retirementplankaro.com/life-goal-planner/?utm_source=blog&utm_medium=article&utm_campaign=sukanya-samriddhi-yojana-5000-per-month-kitna-milega) mein alag se dekh lijiye.
 
 ## ₹27.73 lakh ki asli keemat
 

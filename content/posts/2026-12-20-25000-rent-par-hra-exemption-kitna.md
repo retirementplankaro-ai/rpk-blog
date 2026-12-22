@@ -3,6 +3,8 @@ title: "25000 rent par HRA exemption: ₹20,000 mahina, ₹74,880 bachat"
 description: "25000 rent par HRA exemption kitna? ₹40,000-50,000 basic par ₹20,000 mahina (₹2.4 lakh saal), 30% slab par ₹74,880 tax bachat. 8 cities ka naya rule."
 date: 2026-12-20
 slug: 25000-rent-par-hra-exemption-kitna
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free HRA Calculator
 tool_url: https://retirementplankaro.com/hra-calculator/
 linkedin_text: "Har mahine ₹25,000 kiraya. Kitna tax bach sakta hai?\n\nJawab: ₹74,880 saal tak. Par sirf tab, jab aap 3 cheezein sahi karein.\n\nHRA ka pura hissa tax-free nahi hota. Teen hisaab nikalte hain aur jo sabse chhota ho, wahi exempt hota hai: milne wala HRA, kiraya minus basic ka 10%, aur basic ka 50% (8 bade shehar) ya 40% (baaki).\n\n₹40,000 basic, ₹20,000 HRA aur ₹25,000 kiraye par ₹20,000 mahina, yani ₹2.4 lakh saal exempt hota hai. 30% slab mein ye ₹74,880 ki bachat hai.\n\nTwist ye hai ki basic badhne par exemption ghat sakta hai. ₹80,000 basic par wahi ₹25,000 kiraya sirf ₹17,000 mahina bachata hai, kyunki basic ka 10% kiraye se kat jaata hai.\n\nAur 1 April 2026 se Bengaluru, Hyderabad, Pune aur Ahmedabad bhi 50% wali list mein aa gaye. Pune mein ₹40,000 basic wale ko saal ka ₹48,000 extra exemption mil raha hai.\n\nYaad rakhiye: ye sab sirf old tax regime mein milta hai.\n\nAap kis shehar mein kiraya de rahe hain, aur HRA claim karte hain ya nahi?"
@@ -56,7 +58,7 @@ Teen hisaab: ₹20,000, ₹20,000, ₹20,000. Teeno barabar, exempt ₹20,000 ma
 
 ## HRA claim karte waqt 4 galtiyan
 
-- **New regime chun kar rent receipt dena.** New regime mein HRA exemption hai hi nahi. Pehle dono regime ka tax compare kijiye. Hamara [12 lakh salary tax wala post](/12-lakh-salary-par-kitna-tax/) dikhata hai ki kai logon ke liye new regime hi sasta padta hai.
+- **New regime chun kar rent receipt dena.** New regime mein HRA exemption hai hi nahi. Pehle dono regime ka tax compare kijiye. Hamara [12 lakh salary tax wala post](/12-lakh-salary-par-kitna-tax/) dikhata hai ki kai logon ke liye new regime hi sasta padta hai, aur [10 lakh salary par kitna tax](/10-lakh-salary-par-kitna-tax/) mein dono regime ka seedha muqabla hai.
 - **Mata-pita ko kiraya, par sirf kaagaz par.** Parents ko kiraya de sakte hain, par paisa sach mein bank se jaana chahiye aur unhe ise apni income mein dikhana hoga. Naye rules mein landlord se rishta bhi batana padta hai.
 - **Landlord ka PAN na dena.** Saal ka kiraya badi rakam ho to employer landlord ka PAN maangta hai. Pehle se le kar rakhiye.
 - **Ghar ka apna loan aur HRA ek saath, par galat shehar.** Apne hi shehar mein khud ke ghar mein rehte hue HRA nahi milta. Alag shehar mein naukri ho to dono mil sakte hain.

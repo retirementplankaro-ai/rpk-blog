@@ -1,8 +1,10 @@
 ---
-title: "10000 SIP for 10 years: ₹12 lakh se kitna banega?"
+title: "10000 SIP for 10 years: ₹12 lakh se banega ₹23.2 lakh"
 description: "10000 SIP for 10 years: 12% return maan kar ₹12 lakh se lagbhag ₹23.2 lakh banta hai. 8% se 14% tak ka table, tax, aur 10 saal baad ki sabse badi galti."
 date: 2026-12-17
 slug: 10000-sip-10-saal-mein-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin: skip
@@ -28,7 +30,7 @@ Hisaab mahine ki compounding par hai, SIP har mahine ki shuruaat mein. Ye andaaz
 
 Aapki SIP ki rakam alag hai? 12% par 10 saal mein:
 
-- ₹3,000 mahina: ₹6.97 lakh
+- ₹3,000 mahina: ₹6.97 lakh ([3000 SIP 15 saal ka hisaab](/3000-sip-15-saal-mein-kitna-banega/))
 - ₹5,000 mahina: ₹11.62 lakh
 - ₹15,000 mahina: ₹34.85 lakh
 - ₹20,000 mahina: ₹46.47 lakh
@@ -88,7 +90,7 @@ Agar aapka lakshya 1 crore hai, to ₹10,000 ki SIP ko 10 saal kaafi nahi. 10 sa
 
 ## Tax aur mehangai ke baad haath mein kitna?
 
-**Tax:** equity mutual fund mein 12 mahine se zyada rakhi units ke munaafe par 12.5% tax hai. Har financial year ₹1.25 lakh tak ka munaafa tax free hai. Poora ₹11.23 lakh munaafa ek saath nikaalein to tax lagbhag **₹1.30 lakh** (4% cess jodkar). Haath mein lagbhag ₹21.9 lakh.
+**Tax:** equity mutual fund mein 12 mahine se zyada rakhi units ke munaafe par 12.5% tax hai. Har financial year ₹1.25 lakh tak ka munaafa tax free hai ([LTCG aur STCG ka poora hisaab](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/)). Poora ₹11.23 lakh munaafa ek saath nikaalein to tax lagbhag **₹1.30 lakh** (4% cess jodkar). Haath mein lagbhag ₹21.9 lakh.
 
 Do financial year mein baant kar nikaalein to ₹1.25 lakh ki chhoot do baar milti hai. Bachat lagbhag ₹16,250.
 

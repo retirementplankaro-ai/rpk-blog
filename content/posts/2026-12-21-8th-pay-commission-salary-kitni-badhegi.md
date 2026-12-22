@@ -3,6 +3,8 @@ title: "8th Pay Commission salary kitni badhegi? 1.83 ka asli hisaab"
 description: "8th Pay Commission salary kitni badhegi? JPMorgan ka andaza: fitment 1.83, par asli badhotri 83% nahi, lagbhag 12-14%. Arrears aur pension ka hisaab."
 date: 2026-12-21
 slug: 8th-pay-commission-salary-kitni-badhegi
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin: skip
@@ -62,7 +64,7 @@ Ye mota andaza hai. Isme salary increment, HRA aur aage ka DA nahi joda. Agar sa
 1. **Apna number nikaaliye.** Basic ko 0.20 se guna karein (1.83 minus 1.63). Yahi 1.83 par mahine ka mota fayda hai.
 2. **Budget purani salary par hi rakhein.** Report bhi abhi nahi aayi hai.
 3. **Arrears ka plan pehle se sochein.** Pehle mehnga karz, phir 6 mahine ka emergency fund, phir retirement ki bachat.
-4. **Arrears par tax relief yaad rakhein.** Pichhle saal ka paisa ek saath milne se slab badh sakta hai. Naye Income-tax Act ki section 157 (purani section 89) mein relief hai, jiske liye **Form 39** bharna hota hai (pehle Form 10E tha).
+4. **Arrears par tax relief yaad rakhein.** Pichhle saal ka paisa ek saath milne se slab badh sakta hai. Naye Income-tax Act ki section 157 (purani section 89) mein relief hai, jiske liye **Form 39** bharna hota hai (pehle Form 10E tha). Naye regime mein slab ka hisaab [10 lakh salary par kitna tax](/10-lakh-salary-par-kitna-tax/) mein dekhiye.
 5. **Pensioner hain?** Arrears aane par ek hissa niyamit income ke liye rakh sakte hain. [SCSS mein 30 lakh par kitna byaaj](/scss-30-lakh-interest-per-month/) yahan dekhein.
 
 ## Kya na karein

@@ -3,8 +3,8 @@ title: "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh"
 description: "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table."
 date: 2026-12-12
 slug: 2000-sip-10-saal-mein-kitna-banega
+audited: 2026-12-22
 updated: 2026-12-20
-audited: 2026-12-20
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin_text: "₹2,000 mahina. Din ke sirf ₹67. 10 saal mein kitna banega?\n\nSeedha jawab: 12% saalana return maan kar lagbhag ₹4.65 lakh. Aapka apna paisa ₹2.4 lakh, kamaai ₹2.25 lakh.\n\nYahan zyadatar log ruk jaate hain. 'Bas 4.65 lakh? Itne se kya hoga?' Aur SIP band kar dete hain.\n\nPar asli kahani agle 10 saal mein hai. Wahi ₹2,000 agar 20 saal chale, to lagbhag ₹20 lakh banta hai. Paisa sirf dugna lagaaya, corpus 4 guna se zyada. 25 saal mein lagbhag ₹38 lakh.\n\nDusra tareeka: har saal SIP 10% badhaao, jaise salary badhti hai. Tab 10 saal mein ₹4.65 lakh ki jagah lagbhag ₹6.75 lakh.\n\nTakeaway: chhoti SIP chhoti nahi hoti, agar use time diya jaaye. ₹2,000 se shuru karna bilkul theek hai. Galti sirf use jaldi rokna hai.\n\nYe numbers andaaza hain, market return guaranteed nahi hota.\n\nAapne apni pehli SIP kitne rupaye se shuru ki thi?"

@@ -3,10 +3,10 @@ title: "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh"
 description: "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein."
 date: 2026-12-09
 slug: apni-net-worth-kaise-nikalein
+audited: 2026-12-22
 tool_name: Free Net Worth Tracker
 tool_url: https://retirementplankaro.com/net-worth-tracker/
 updated: 2026-12-19
-audited: 2026-12-19
 linkedin_text: "35 saal, ₹1 lakh mahina salary. Vikas ne apni net worth nikaali: ₹50.5 lakh. Khush ho gaya, kyunki umar ke hisaab se target ₹42 lakh tha.\n\nPar usne ₹80 lakh ka flat poora gin liya tha, jismein wo khud rehta hai. Aur ₹6 lakh ki car bhi, jo har saal sasti hoti hai.\n\nFlat aur uska home loan alag rakho, car ko zero gino. Bachta hai sirf PF, mutual fund, FD, bank aur gold, minus car loan aur credit card. Asli net worth: ₹19.5 lakh.\n\nTarget ka aadha bhi nahi. ₹22.5 lakh peeche.\n\nSimple rule: umar x saalana income / 10. Retirement mein ghar bechkar kharcha nahi chalta, isliye wo number alag likho.\n\nAgar Vikas ab har mahine ₹25,000 jode aur 9% saalana maan lein (guarantee nahi), to 40 ki umar tak lagbhag ₹49.4 lakh, target ₹48 lakh ke upar.\n\nAapne apni net worth mein ghar gina tha ya nahi?"
 ---
 

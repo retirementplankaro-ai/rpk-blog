@@ -3,6 +3,7 @@ title: "RBI fraud compensation 1 Jan 2027 se: ₹25,000 kaise milega?"
 description: "RBI fraud compensation: 1 Jan 2027 se online fraud mein ₹50,000 tak ke nuksan par 85% ya ₹25,000 (jo kam ho) wapas. 5 din ka niyam aur poora hisaab."
 date: 2026-12-22
 slug: rbi-fraud-compensation-25000-rules
+audited: 2026-12-22
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
 linkedin: skip

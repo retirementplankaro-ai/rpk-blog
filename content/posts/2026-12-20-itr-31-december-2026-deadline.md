@@ -1,14 +1,16 @@
 ---
-title: "ITR 31 December 2026 deadline: 11 din bache, refund bachao"
+title: "ITR 31 December 2026 deadline: late fee ₹5,000, refund bachao"
 description: "ITR 31 December 2026 deadline: belated return ki aakhri tareekh. Late fee ₹1,000 ya ₹5,000. Chooke to ₹20,000 ka refund bhi ja sakta hai. Simple hisaab."
 date: 2026-12-20
 slug: itr-31-december-2026-deadline
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin: skip
 ---
 
-**Seedha jawab:** **ITR 31 December 2026 deadline** FY 2025-26 (AY 2026-27) ka **belated return** bharne ki aakhri tareekh hai. Aaj se sirf **11 din** bache hain. Late fee ₹1,000 (income ₹5 lakh tak) ya ₹5,000 (usse upar) lagegi. Is tareekh ke baad sirf updated return (ITR-U) bachta hai, jisme **refund claim nahi hota**.
+**Seedha jawab:** **ITR 31 December 2026 deadline** FY 2025-26 (AY 2026-27) ka **belated return** bharne ki aakhri tareekh hai. Ye tareekh badhaayi nahi gayi hai, isliye ab gine-chune din hi bache hain. Late fee ₹1,000 (income ₹5 lakh tak) ya ₹5,000 (usse upar) lagegi. Is tareekh ke baad sirf updated return (ITR-U) bachta hai, jisme **refund claim nahi hota**.
 
 Achhi khabar ye hai ki **revised return** (galti sudhaarne wala) ab 31 March 2027 tak bhar sakte hain, par 1 January se uspar bhi fee lagegi.
 
@@ -28,6 +30,8 @@ Rohit ki salary ₹10 lakh hai. Uske paas FD se ₹2 lakh ka byaaj aaya, jis par
 - Standard deduction ₹75,000 ke baad uski taxable income ₹11.25 lakh banti hai.
 - ₹12 lakh tak rebate milta hai, to uska asli tax **zero** hai.
 - Matlab bank ka kaata hua ₹20,000 poora **refund** banta hai.
+
+₹10 lakh salary ka poora tax hisaab [10 lakh salary par kitna tax](/10-lakh-salary-par-kitna-tax/) mein hai.
 
 Agar Rohit 31 December se pehle belated return bharta hai, to ₹5,000 late fee katne ke baad bhi use **₹15,000** wapas milte hain. Agar wo chook gaya, to ITR-U mein refund nahi milta, aur poora **₹20,000 doob jaata hai**.
 

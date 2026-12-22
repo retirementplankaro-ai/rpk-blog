@@ -3,8 +3,8 @@ title: "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446"
 description: "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika."
 date: 2026-12-11
 slug: 50-lakh-home-loan-emi-kitni
+audited: 2026-12-22
 updated: 2026-12-20
-audited: 2026-12-20
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin_text: "₹50 lakh ka home loan. EMI kitni?\n\n8.5% byaaj par 20 saal ki EMI ₹43,391 aati hai. 30 saal lein to ₹38,446. Sirf ₹4,945 ka fark, isliye zyadatar log 30 saal chun lete hain.\n\nPar hisaab dekhiye. 20 saal mein kul byaaj ₹54.1 lakh. 30 saal mein ₹88.4 lakh. Har mahine ₹4,945 bachaane ki keemat: ₹34.3 lakh extra byaaj.\n\nAur ek baat jo kam log jaante hain. 30 saal ke loan mein pehle saal aap ₹4.61 lakh EMI bharte hain, par loan sirf ₹37,798 kam hota hai. Baaki 92% byaaj hai.\n\nRBI ne 4 December 2026 ko repo rate 6% kar diya hai. Floating loan par rate badhega, aur 30 saal ke loan par ye sabse zyada chubhta hai.\n\nAasaan upaay: loan 30 saal ka hi lijiye agar EMI ka bojh kam rakhna hai, par har saal salary badhne par EMI 5% badhaaiye. Loan lagbhag 14 saal 3 mahine mein khatam, aur ₹45.9 lakh byaaj bachta hai.\n\nTakeaway: EMI nahi, kul byaaj dekhiye.\n\nAapne apna home loan kitne saal ka liya hai?"

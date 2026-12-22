@@ -3,11 +3,11 @@ title: "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore"
 description: "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam."
 date: 2026-12-03
 slug: epf-retirement-tak-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin_text: ₹30,000 basic salary. 25 saal ki umar. Sirf PF.\n\n58 tak ye PF lagbhag ₹2.01 crore ban sakta hai (8.25% rate aur har saal 5% salary badhne ke hisaab se).\n\nSabse hairaan karne wali baat: is ₹2.01 crore mein aapka aur company ka jama paisa sirf ₹60.9 lakh hai. Baaki lagbhag ₹1.40 crore sirf byaaj hai. Yaani 70% kamaai compounding ki hai.\n\nAb wahi salary, par PF 35 ki umar se shuru hua. 58 tak banega lagbhag ₹70.2 lakh. 10 saal ki der, aur corpus lagbhag teen guna kam.\n\nEk aur baat jo log miss karte hain: company ka 12% poora PF mein nahi jaata. Uska ek hissa EPS (pension) mein jaata hai. ₹25,000 ki naye wage ceiling par ye lagbhag ₹2,083 mahina hai.\n\nAur sabse mehngi galti: job badalte waqt PF nikaal lena. 30 ki umar mein nikaale gaye ₹2 lakh, 58 tak 8.25% par lagbhag ₹18.4 lakh ban sakte the.\n\nTakeaway: PF ko retirement ka paisa maaniye, job change ka bonus nahi. Naukri badlein to PF transfer kijiye.\n\nAapne aakhri baar apna PF passbook kab check kiya tha?
-updated: 2026-12-17
-audited: 2026-12-17
 ---
 
 **Seedha jawab:** ₹30,000 basic + DA par 25 ki umar se 58 tak PF katta rahe, to **EPF calculator** ke hisaab se retirement par lagbhag **₹2.01 crore** ban sakta hai. Ye 8.25% interest aur har saal 5% salary badhne ke hisaab se hai. Salary na badhe to bhi lagbhag **₹98.6 lakh** banta hai.
@@ -95,7 +95,7 @@ Isliye:
 - **Naukri ke beech:** 12 mahine ki membership ke baad balance ka **75% tak**. Baaki 25% account mein rakhna zaroori hai.
 - **Naukri chhodne par:** 75% tak pehle, aur poora paisa **12 mahine** bina PF wali naukri ke baad. Company ne nikaala ho (retrenchment) to ye intezaar nahi.
 
-EPFO board ne 19 November 2026 ko 25% ko 10% aur 12 mahine ko 2 mahine karne ki manzoori di hai. Par 17 December 2026 tak humein iska notification nahi mila, isliye abhi purana niyam hi maaniye. Poori list [PF withdrawal rules](/pf-withdrawal-rules-kab-kitna-nikal-sakte/) mein hai.
+EPFO board ne 19 November 2026 ko 25% ko 10% aur 12 mahine ko 2 mahine karne ki manzoori di hai. Par 22 December 2026 tak iska notification nahi aaya hai, isliye abhi purana niyam hi maaniye. Poori list [PF withdrawal rules](/pf-withdrawal-rules-kab-kitna-nikal-sakte/) mein hai.
 
 **Tax ka dhyan:** 5 saal ki lagataar naukri ke baad nikaala gaya EPF aam taur par tax-free hota hai. 5 saal se pehle nikaalne par tax aur TDS lag sakta hai. Saath hi, aapka apna hissa saal mein ₹2.5 lakh se zyada ho to us extra hisse ke byaaj par tax lagta hai.
 

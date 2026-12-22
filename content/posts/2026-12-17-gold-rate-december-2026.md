@@ -1,20 +1,24 @@
 ---
-title: "Gold rate December 2026: 10 gram ₹18,380 sasta, ab lein?"
-description: "Gold rate December 2026: 24K sona 10 gram ₹1,27,640, 5 November se ₹18,380 kam. 20 gram gehne ka poora bill, making charge ka asar aur kya karein."
+title: "Gold rate December 2026: 10 gram ₹20,130 sasta, ab lein?"
+description: "Gold rate December 2026: 22 December ko 24K sona 10 gram ₹1,25,890, 5 November se ₹20,130 kam. 20 gram gehne ka bill, making charge aur kya karein."
 date: 2026-12-17
 slug: gold-rate-december-2026
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Asset Allocation Planner
 tool_url: https://retirementplankaro.com/asset-allocation-planner/
 linkedin: skip
 ---
 
-**Seedha jawab:** **Gold rate December 2026** mein neeche aaya hai. 17 December ko 24K sona 10 gram **₹1,27,640** par hai. 5 November ko yahi ₹1,46,020 tha. Yaani **₹18,380 kam**, lagbhag 12.6% ki girawat. 22K (gehne wala) sona 10 gram ₹1,17,000 par hai.
+**Seedha jawab:** **Gold rate December 2026** mein neeche aaya hai. 22 December ko 24K sona 10 gram **₹1,25,890** par hai. 5 November ko yahi ₹1,46,020 tha. Yaani **₹20,130 kam**, lagbhag 13.8% ki girawat. 22K (gehne wala) sona 10 gram ₹1,15,400 par hai.
+
+Ye post 17 December ko likhi gayi thi, tab 24K ₹1,27,640 aur 22K ₹1,17,000 tha. Neeche ka bill usi din ke rate par hai. 22 December ke rate par 20 gram haar ka bill lagbhag ₹3,692 aur kam, yaani ₹2,66,251 banta hai.
 
 Shaadi ke gehne lene hain to ye rahat hai. Par bill mein ek hissa aisa hai jo rate girne par bhi aapka paisa kha jaata hai. Neeche poora hisaab hai.
 
 ## Kya hua?
 
-Sona teen din se lagataar gir raha hai. 14 December ko 24K ₹1,28,460 tha, aaj ₹1,27,640 hai. Iski badi wajah America se aayi hai:
+14 December ko 24K ₹1,28,460 tha, 17 December ko ₹1,27,640 aur 22 December ko ₹1,25,890. Girawat abhi ruki nahi hai. Iski badi wajah America se aayi hai:
 
 - **Byaaj dar badhi:** 9 December ko America ke central bank (Fed) ne rate 0.25% badha kar 4% se 4.25% kiya. Bazaar ko January mein ek aur badhat ki ummeed hai.
 - **Dollar mazboot hua:** dollar lagbhag 21 mahine ke sabse oonche star ke paas hai.
@@ -64,15 +68,15 @@ Yaani kharidte hi haar mein sona ₹2.34 lakh ka hai, aur diya ₹2.70 lakh. Sir
 1. "Sasta ho gaya" soch kar loan ya credit card EMI par sona na lein.
 2. Emergency fund ya retirement ka paisa tod kar sona na kharidein.
 3. Ghabrahat mein ghar ka sona na bechein. Zaroorat na ho to ek mahine ki girawat dekh kar faisla na lein.
-4. Ye na maanein ki sona aur nahi girega. Jisne 5 November ko ₹1 lakh lagaye, uske aaj lagbhag ₹87,413 hain. Wapas ₹1 lakh hone ke liye sona 14.4% badhna chahiye.
+4. Ye na maanein ki sona aur nahi girega. Jisne 5 November ko ₹1 lakh lagaye, uske 22 December ko lagbhag ₹86,214 hain. Wapas ₹1 lakh hone ke liye sona 16% badhna chahiye.
 
 Surakshit paisa rakhna hai to dhyan dein ki FD ke rate abhi badhe hain. Poora hisaab [SBI FD rates December 2026](/sbi-fd-rates-december-2026/) mein hai.
 
 ## FAQ
 
-### Aaj 10 gram sone ka rate kya hai?
+### December 2026 mein 10 gram sone ka rate kya hai?
 
-17 December 2026 ki subah 24K lagbhag ₹1,27,640, 22K ₹1,17,000 aur 18K ₹95,730 par tha. Ismein GST aur making charge shaamil nahi hai. Rate roz badalta hai, isliye kharidne ke din dobara dekhein.
+22 December 2026 ko 24K lagbhag ₹1,25,890, 22K ₹1,15,400 aur 18K ₹94,420 par tha (17 December ko 24K ₹1,27,640 tha). Ismein GST aur making charge shaamil nahi hai. Rate roz badalta hai, isliye kharidne ke din dobara dekhein.
 
 ### Gold ka rate kyon gir raha hai?
 
@@ -84,12 +88,13 @@ Shaadi ya zaroorat ke liye lena hai to November se bill kam banega, aur hisson m
 
 ### 20 gram sone ke gehne par kitna kharch aayega?
 
-22K, 12% making charge aur 3% GST maan kar lagbhag ₹2,69,942. Making charge 8% ho to ₹2,60,302, aur 18% ho to ₹2,84,404.
+22K, 12% making charge aur 3% GST maan kar 17 December ke rate par lagbhag ₹2,69,942, aur 22 December ke rate par ₹2,66,251. Making charge 8% ho to ₹2,60,302, aur 18% ho to ₹2,84,404.
 
 ## Sources
 
 - [Goodreturns: 17 December 2026 ke gold rates](https://www.goodreturns.in/news/gold-rate-today-december-17-check-24k-22k-18k-gold-prices-at-tanishq-ibja-joyalukkas-malabar-kalyan-1554643.html)
 - [HDFC Sky: sona teesre din bhi gira, 17 December 2026](https://hdfcsky.com/news/gold-rate-today-17-december-2026-check-gold-price-of-24k-22k-18k-in-mumbai-kolkata-delhi-other-indian-cities-as-24k-rate-falls-rs110-per-10-gm)
+- [Upstox: 22 December 2026 ke gold rates](https://upstox.com/news/personal-finance/commodities/gold-rates-today-december-22-check-city-wise-rates-estimated-jewellery-bill-with-making-charges-and-tax-rules/article-205443/)
 - [Goodreturns: 5 November 2026 ke gold rates](https://www.goodreturns.in/news/gold-rates-today-november-5-biggest-gain-rs-71400-24k-22k-18k-gold-price-chennai-delhi-mumbai-cities-1545397.html)
 - [Reuters (Kitco par): dollar aur Fed ki wajah se sona do hafte ke neeche star par](https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom)
 - [CBS News: Fed ka 9 December 2026 ka faisla](https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/)

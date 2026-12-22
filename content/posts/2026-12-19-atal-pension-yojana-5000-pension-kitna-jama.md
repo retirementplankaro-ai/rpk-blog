@@ -3,6 +3,8 @@ title: "Atal Pension Yojana 5000 pension: ₹210 se ₹1,454 mahina"
 description: "Atal Pension Yojana 5000 pension ke liye 18 ki umar mein ₹210, 30 par ₹577, 40 par ₹1,454 mahina. Kul jama, asli return, mehangai aur kaun nahi jud sakta."
 date: 2026-12-19
 slug: atal-pension-yojana-5000-pension-kitna-jama
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
 linkedin_text: "₹5,000 mahine ki pension. Kitna jama karna padega?\n\n18 ki umar mein shuru kiya to sirf ₹210 mahina. 30 par ₹577. 40 par ₹1,454.\n\nAtal Pension Yojana ka yahi chart hai. Pension fix hai aur Sarkar guarantee deti hai.\n\nDo log, dono ko 60 ke baad same ₹5,000 milega. Ek ne 18 se shuru kiya aur kul ₹1.06 lakh jama kiya. Doosre ne 40 se shuru kiya aur ₹3.49 lakh jama kiya. Sirf deri ki keemat: ₹2.43 lakh.\n\nPar ek baat bahut kam log dekhte hain. ₹5,000 ki pension badhti nahi. Agar aap aaj 30 ke hain, to 30 saal baad ₹5,000 ki value 6% mehangai par aaj ke lagbhag ₹871 jitni hogi.\n\nAur doosri baat: 1 October 2022 se jo income tax payer hain ya rahe hain, wo naya APY account nahi khol sakte. Unke liye NPS rasta hai.\n\nYani APY ghar ke us sadasya ke liye accha base hai jo tax nahi bharta (gharelu sahayak, driver, ghar par rehne wali patni ki apni income). Poora retirement plan nahi.\n\nAapke ghar mein kaun hai jiske liye APY sahi baith sakta hai?"
@@ -27,7 +29,7 @@ Ye PFRDA ka official contribution chart hai (₹5,000 pension wala slab). Kul ja
 
 Apni row dhoondhiye. Sabse badi baat: **18 aur 40 ki umar wale dono ko 60 ke baad same ₹5,000 milega**, par 40 wala kul ₹3.49 lakh deta hai aur 18 wala sirf ₹1.06 lakh. Deri ki keemat **₹2,43,120**.
 
-Dhyan rahe, 40 saal ke baad koi naya account nahi khol sakta. Is mahine APY ke gross enrolment 10 crore paar gaye, aur FY 2026-27 mein judne walon mein aadhe se zyada mahilayen hain. Yojana ko Sarkar ne 2030-31 tak badha diya hai.
+Dhyan rahe, 40 saal ke baad koi naya account nahi khol sakta. December 2026 mein APY ke gross enrolment 10 crore paar gaye, aur FY 2026-27 mein judne walon mein aadhe se zyada mahilayen hain. Yojana ko Sarkar ne 2030-31 tak badha diya hai.
 
 ## Pension ke alawa kya milta hai?
 
@@ -72,7 +74,7 @@ Matlab saaf hai: zyaadatar salaried log jo tax bharte hain, unke liye APY ka dar
 
 - Ghar ke wo sadasya jo tax nahi bharte: gharelu sahayak, driver, chhote dukaandaar, gig worker.
 - Ghar par rehne wali patni ya pati, jinki apni koi pension nahi hai.
-- 18-25 ke young log jinki income abhi tax ke daayre mein nahi aayi (judne ke baad tax payer ban gaye to account chalta rehta hai, rule naye accounts par hai).
+- 18-25 ke young log jinki income abhi tax ke daayre mein nahi aayi (judne ke baad tax payer ban gaye to account chalta rehta hai, rule naye accounts par hai). Pehli naukri mein paisa kaise baantein, ye [25000 salary money plan](/25000-salary-money-plan-pehli-naukri/) mein hai.
 
 Private job mein EPF, EPS aur NPS se kitni pension banti hai, wo [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) wale post mein hai. Retirement ke liye asal mein kitna corpus chahiye, ye [free retirement planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=atal-pension-yojana-5000-pension-kitna-jama) se 2 minute mein dekh sakte hain. EPF, PPF aur NPS ka broad comparison main site par hai: [EPF vs PPF vs NPS for retirement](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/).
 

@@ -3,6 +3,8 @@ title: "5000 SIP 30 saal mein kitna banega? ₹18 lakh se ₹1.76 crore"
 description: "5000 SIP 30 saal mein 12% return par lagbhag ₹1.76 crore banta hai, aapka paisa sirf ₹18 lakh. Umar ke hisaab se table, tax aur mehangai ka sach."
 date: 2026-12-20
 slug: 5000-sip-30-saal-mein-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 ---
@@ -50,7 +52,7 @@ Agar aap 40 ke paas hain aur abhi shuru kar rahe hain, to ghabraiye mat, bas amo
 
 **2. Mehangai:** 6% mehangai maan lein to 30 saal baad ke ₹1.76 crore aaj ke lagbhag **₹30.7 lakh** jaise honge. Aaj ka ₹50,000 ka mahine ka kharcha 30 saal baad lagbhag ₹2.87 lakh ho jaayega. Matlab ₹5,000 ki SIP ek achhi shuruaat hai, poora retirement plan nahi.
 
-**3. Retirement par isse kitni income?** Agar ₹1.76 crore se har saal 4% nikaalein, to lagbhag **₹58,800 mahina** milta hai. Ye kaafi hai ya nahi, ye aapke kharche par nirbhar hai. Apna number [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) se nikaaliye.
+**3. Retirement par isse kitni income?** Agar ₹1.76 crore se har saal 4% nikaalein, to lagbhag **₹58,800 mahina** milta hai. 4% wala niyam India mein kitna chalta hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein dekhiye. Ye kaafi hai ya nahi, ye aapke kharche par nirbhar hai. Apna number [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) se nikaaliye.
 
 **Safe option se tulna:** Wahi ₹5,000 mahina kisi 7% waale safe option mein 30 saal lagaayein to lagbhag ₹61.4 lakh bante. Equity mein zyada sambhavna hai, par utaar-chadhaav bhi hai. Koi return guarantee nahi hota.
 

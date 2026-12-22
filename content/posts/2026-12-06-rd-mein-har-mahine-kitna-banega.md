@@ -3,10 +3,10 @@ title: "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)"
 description: "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax."
 date: 2026-12-06
 slug: rd-mein-har-mahine-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free RD Calculator
 tool_url: https://retirementplankaro.com/rd-calculator/
-updated: 2026-12-18
-audited: 2026-12-18
 linkedin_text: "₹5,000 har mahine. 5 saal. Kitna banega?\n\nPost Office RD abhi 6.7% de raha hai (October-December 2026 quarter). 60 kishton mein aap ₹3 lakh daalte hain aur maturity par lagbhag ₹3.57 lakh milta hai. Yaani ₹56,800 byaaj.\n\nAchha lagta hai. Par ek baat zyadatar log miss karte hain.\n\nRD ka byaaj poori tarah taxable hai. 30% slab mein us ₹56,800 mein se lagbhag ₹17,700 tax mein chala jaata hai. Haath mein byaaj bachta hai sirf ₹39,100.\n\nDoosri baat: RD ko 5 saal aur badha dein, to wahi ₹5,000 mahina 10 saal mein ₹8.54 lakh ban jaata hai. Daala ₹6 lakh, byaaj ₹2.54 lakh. Samay double, byaaj lagbhag 4.5 guna.\n\nTakeaway: 1-5 saal ka pakka lakshya (fees, shaadi, gaadi) ho to RD achha hai. 10 saal se lamba paisa ho to mehngai aur tax dono ka hisaab zaroor lagaiye.\n\nAap har mahine kitna RD ya SIP karte hain?"
 ---
 
@@ -38,7 +38,7 @@ Post Office RD, 6.7%, quarterly compounding. 5 saal ke baad RD ko 5 saal aur bad
 
 Dhyan dijiye: samay double kiya (5 se 10 saal), to daala gaya paisa double hua, par byaaj lagbhag **4.5 guna** ho gaya. ₹5,000 mahine par byaaj ₹56,829 se ₹2.54 lakh. Ye compounding ka asar hai: pehle saal ki kisht 10 saal tak byaaj kamaati hai.
 
-Bank RD 6.5% par ₹5,000 mahina 5 saal mein lagbhag ₹3.55 lakh deta hai. Yaani post office aur bade bank mein fark sirf ₹1,900 ke aas-paas hai. Rate ke 0.2% fark se zyada zaroori hai ki aap har mahine bina chooke kisht bharein.
+Bank RD 6.5% par ₹5,000 mahina 5 saal mein lagbhag ₹3.55 lakh deta hai. Yaani post office aur bade bank mein fark sirf ₹1,900 ke aas-paas hai. Rate ke 0.2% fark se zyada zaroori hai ki aap har mahine bina chooke kisht bharein. Alag-alag rate par paisa kitne saal mein double hota hai, ye [paisa double kitne saal mein hoga](/paisa-double-kitne-saal-mein-hoga/) mein dekhiye.
 
 ## Galti jo zyadatar log karte hain: byaaj ko tax-free maanna
 

@@ -3,10 +3,10 @@ title: "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh"
 description: "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan."
 date: 2026-11-30
 slug: 5000-sip-20-saal-mein-kitna-banega
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
-updated: 2026-12-15
-audited: 2026-12-15
 ---
 
 **Seedha jawab (5000 SIP for 20 years):** ₹5,000 mahina SIP, 20 saal, 12% saalana return maan kar lagbhag **₹49.96 lakh** banta hai. Isme aapka khud ka paisa sirf **₹12 lakh** hai, baaki lagbhag **₹38 lakh** compounding ki kamaai hai.
@@ -37,9 +37,9 @@ Yaani aapka paisa lagbhag **4.2 guna** ho jaata hai. Apni SIP aur return daal ka
 | 15 saal | ₹9 lakh | ₹25.2 lakh | ₹16.2 lakh |
 | 20 saal | ₹12 lakh | ₹50 lakh | ₹38 lakh |
 | 25 saal | ₹15 lakh | ₹94.9 lakh | ₹79.9 lakh |
-| 30 saal | ₹18 lakh | ₹1.77 crore | ₹1.59 crore |
+| 30 saal | ₹18 lakh | ₹1.76 crore | ₹1.58 crore |
 
-Table ko dhyaan se dekhiye. 10 se 20 saal mein amount lagbhag **4 guna** ho gaya, jabki aapka paisa sirf dugna hua. Aur 20 se 30 saal mein ₹50 lakh se ₹1.77 crore. Yahi compounding hai: aakhri saalon mein sabse zyada paisa banta hai. Isliye SIP beech mein band karna sabse mehenga faisla hota hai.
+Table ko dhyaan se dekhiye. 10 se 20 saal mein amount lagbhag **4 guna** ho gaya, jabki aapka paisa sirf dugna hua. Aur 20 se 30 saal mein ₹50 lakh se ₹1.76 crore. Yahi compounding hai: aakhri saalon mein sabse zyada paisa banta hai. Isliye SIP beech mein band karna sabse mehenga faisla hota hai. 30 saal ka poora hisaab, umar ke hisaab se, [5000 SIP 30 saal mein kitna banega](/5000-sip-30-saal-mein-kitna-banega/) mein hai.
 
 Amount alag hai? Ye bhi dekhiye: [₹2000 SIP 10 saal mein kitna banega](/2000-sip-10-saal-mein-kitna-banega/) aur [₹25,000 SIP 15 saal mein kitna banega](/25000-sip-15-saal-mein-kitna-banega/).
 

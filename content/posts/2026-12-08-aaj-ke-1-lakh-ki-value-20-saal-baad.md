@@ -3,10 +3,10 @@ title: "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180"
 description: "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach."
 date: 2026-12-08
 slug: aaj-ke-1-lakh-ki-value-20-saal-baad
+updated: 2026-12-22
+audited: 2026-12-22
 tool_name: Free Inflation Calculator
 tool_url: https://retirementplankaro.com/inflation-calculator/
-updated: 2026-12-19
-audited: 2026-12-19
 linkedin_text: "Aaj ke ₹1 lakh ki value 20 saal baad kitni hogi?\n\nJawab: sirf ₹31,180. Agar mehngai 6% saal chalti rahe.\n\nYaani note wahi ₹1 lakh ka rahega, par usse aaj ki keemat ka sirf ₹31,180 ka saaman aayega. 12 saal mein hi aadhi taakat khatam.\n\nAb twist. Papa ne ₹1 lakh FD mein 7% par daala, 20 saal ke liye. 30% tax slab mein haath mein lagbhag 4.9% bachta hai. 20 saal baad account mein ₹2.6 lakh dikhte hain. Khushi hoti hai.\n\nPar aaj ki keemat mein ye ₹2.6 lakh sirf ₹81,000 jitne hain. Paisa badha, taakat ghati.\n\nAur ye door ki baat nahi. October 2026 mein retail inflation 6.09% rahi aur RBI ne December mein repo rate 6% kar diya.\n\nTakeaway: kisi bhi lambe goal ke liye 'kitna chahiye' aaj ke rupaye mein nahi, mehngai jod kar nikaalo, aur dekho aapka paisa mehngai se tez badh raha hai ya nahi.\n\nAapka paisa abhi kahan pada hai: savings account, FD, ya kahin aur?"
 ---
 
@@ -71,7 +71,7 @@ Example: aaj jo course ₹10 lakh ka hai, 10% education inflation par:
 - 15 saal baad: lagbhag **₹41.8 lakh**
 - 18 saal baad: lagbhag **₹55.6 lakh**
 
-Isliye bachche ki padhaai ka goal aaj ke daam par mat banaiye. Pehle future cost nikaaliye, phir utna jodne ka plan.
+Isliye bachche ki padhaai ka goal aaj ke daam par mat banaiye. Pehle future cost nikaaliye, phir utna jodne ka plan. Aaj ke ₹25 lakh ke course ke liye kitni SIP chahiye, ye [bachche ki padhai ke liye 25 lakh plan](/bachche-ki-padhai-ke-liye-25-lakh-plan/) mein umar ke hisaab se diya hai.
 
 ## Mehngai se paisa kaise bachayein: 4 aasaan kadam
 
