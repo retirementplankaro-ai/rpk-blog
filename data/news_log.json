@@ -1,94 +1,107 @@
 [
- {
-  "date": "2026-12-15",
-  "slug": "sbi-fd-rates-december-2026",
-  "topic": "SBI ne 15 Dec 2026 se FD rates 0.30% tak badhaye (1 saal 6.50%, 2 saal 6.65%); November CPI 6.17%",
-  "sources": [
-   "https://upstox.com/news/personal-finance/investing/state-bank-of-india-hikes-fixed-deposit-rates-by-up-to-30-bps-check-revised-sbi-fd-interest-rates-for-general-and-senior-citizens-effective-15-december-2026/article-205028/",
-   "https://bfsi.eletsonline.com/sbi-fd-rate-hike-december/",
-   "https://thelivenagpur.com/2026/12/15/sbi-announces-new-fd-interest-rates-depositors-to-earn-up-to-30-bps-more-from-december-15/",
-   "https://businesstoday.in/personal-finance/story/good-time-to-open-a-fixed-deposit-several-banks-have-raised-interest-rates-573040-2026-12-14",
-   "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF",
-   "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&reg=48&lang=2",
-   "https://www.paisabazaar.com/fixed-deposit/sbi-fd-rates/",
-   "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits"
-  ]
- },
- {
-  "date": "2026-12-16",
-  "slug": "sbi-home-loan-rate-december-2026",
-  "topic": "SBI ne 15 Dec 2026 se EBLR 8.15% se 8.65%, RLLR 8.25%, 1 saal MCLR 8.95% kiya; home loan EMI par asar",
-  "sources": [
-   "https://www.freepressjournal.in/business/sbi-hikes-lending-fd-interest-after-rbi-repo-rate-increase",
-   "https://upstox.com/news/personal-finance/loans-and-credit/sbi-mclr-hike-from-today-15-december-higher-emis-ahead-for-home-loan-borrowers-check-revised-lending-rates/article-205077/",
-   "https://www.outlookmoney.com/personal-finance/rbi-repo-hike-impact-hdfc-bank-uco-bank-revise-mclr-bob-pnb-iob-others-change-eblr",
-   "https://www.paisabazaar.com/sbi-bank/home-loan-interest-rate/",
-   "https://www.businesstoday.in/personal-finance/story/eblr-vs-rllr-how-sbis-lending-rate-revision-affects-home-loan-borrowers-562597-2026-10-21",
-   "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF",
-   "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529",
-   "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12878"
-  ]
- },
- {
-  "date": "2026-12-17",
-  "slug": "gold-rate-december-2026",
-  "topic": "Gold 24K 5 Nov ke Rs 1,46,020 se girkar 17 Dec 2026 ko Rs 1,27,640 (10 gram); Fed rate hike aur mazboot dollar",
-  "sources": [
-   "https://www.goodreturns.in/news/gold-rate-today-december-17-check-24k-22k-18k-gold-prices-at-tanishq-ibja-joyalukkas-malabar-kalyan-1554643.html",
-   "https://hdfcsky.com/news/gold-rate-today-17-december-2026-check-gold-price-of-24k-22k-18k-in-mumbai-kolkata-delhi-other-indian-cities-as-24k-rate-falls-rs110-per-10-gm",
-   "https://www.goodreturns.in/news/gold-rates-today-november-5-biggest-gain-rs-71400-24k-22k-18k-gold-price-chennai-delhi-mumbai-cities-1545397.html",
-   "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
-   "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-   "https://www.tribuneindia.com/news/india/govt-raises-import-duty-on-gold-silver-to-15-per-cent-to-curb-non-essential-imports/",
-   "https://blog.bluestone.com/making-charges-on-gold-2026/",
-   "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq/?lang=en"
-  ]
- },
- {
-  "date": "2026-12-18",
-  "slug": "retail-inflation-november-2026",
-  "topic": "Retail inflation (CPI) November 2026 6.17% (Oct 6.09%), food 9.04%; Axis Bank 17 Dec: RBI 25-50 bps aur badha sakta hai; ghar kharche aur FD real return par asar",
-  "sources": [
-   "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
-   "https://www.business-standard.com/amp/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
-   "https://www.thestatesman.com/business/retail-inflation-rises-to-6-17pc-in-november-food-inflation-hits-9-04pc-1503674486.html",
-   "https://tribuneindia.com/news/business/indias-fy28-growth-seen-at-7-2-inflation-global-rate-risks-may-prompt-another-50-bps-hike-axis-bank",
-   "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF"
-  ]
- },
- {
-  "date": "2026-12-19",
-  "slug": "rbi-mpc-minutes-december-2026",
-  "topic": "RBI MPC minutes (2-4 Dec meeting) 18 Dec 2026 ko jaari: repo 6%, vote 5-1, Governor: rate cut abhi off the table, no preset path; CPI Q3 6.3%, Q4 6.1%; home loan EMI par asar",
-  "sources": [
-   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-   "https://www.businesstoday.in/latest/economy/story/rate-cuts-off-the-table-for-now-no-preset-path-for-monetary-policy-rbi-governor-sanjay-malhotra-574459-2026-12-18",
-   "https://www.goodreturns.in/news/rbi-december-policy-2026-rate-increased-to-gdp-growth-forecast-upgraded-to-7-5-amid-inflation-concer-1551405.html",
-   "https://www.tradingview.com/news/moneycontrol:544ee8024094b:0-rbi-mpc-december-2026-inflation-projected-at-6-or-higher-for-next-three-quarters/"
-  ]
- },
- {
-  "date": "2026-12-20",
-  "slug": "itr-31-december-2026-deadline",
-  "topic": "ITR 31 Dec 2026 deadline (AY 2026-27): belated return aakhri tareekh, 234F fee 1000/5000; revised return ab 31 Mar 2027 tak (Budget 2026), 1 Jan se 234I fee; ITR-U mein refund nahi",
-  "sources": [
-   "https://pib.gov.in/PressReleasePage.aspx?PRID=2221458",
-   "https://www.businesstoday.in/latest/trends/photo/missed-your-itr-31-december-need-to-correct-one-you-have-three-more-months-this-year-569746-2026-11-26",
-   "https://www.careerindia.com/news/itr-filing-deadline-2026-how-to-file-belated-or-revised-income-tax-returns-for-ay-2026-27-011-69857.html",
-   "https://www.taxaj.com/learn/?p=92774"
-  ]
- },
- {
-  "date": "2026-12-21",
-  "slug": "8th-pay-commission-salary-kitni-badhegi",
-  "topic": "8th Pay Commission: JPMorgan (fitment 1.83, avg Rs 15,400/mahina, Rs 3.4 lakh arrears) aur Morgan Stanley (10-20% bill) ke andaze, 18-19 Dec 2026; DA 63% ke baad asli badhotri 12.3%; report May 2027 tak",
-  "sources": [
-   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329485&reg=48&lang=1",
-   "https://businesstoday.in/personal-finance/story/8th-pay-commission-10-vs-20-salary-and-pension-hike-how-much-could-it-cost-the-centre-574509-2026-12-19",
-   "https://tribuneindia.com/news/business/eighth-pay-commission-could-lift-wage-and-pension-bill-by-up-to-1-of-gdp-morgan-stanley",
-   "https://aajtak.in/business/utility/story/8th-pay-commission-salary-pension-hike-arrears-estimates-jp-morgan-morgan-stanley-dpmx-smsr-2724659-2026-12-19",
-   "https://www.goodreturns.in/personal-finance/8th-pay-commission-jpmorgan-1-83-fitment-check-factor-salary-hike-pension-hike-arrears-calculation-1550123.html",
-   "https://www.incometaxindia.gov.in/documents/d/guest/form-39-faqs"
-  ]
- }
+  {
+    "date": "2026-12-15",
+    "slug": "sbi-fd-rates-december-2026",
+    "topic": "SBI ne 15 Dec 2026 se FD rates 0.30% tak badhaye (1 saal 6.50%, 2 saal 6.65%); November CPI 6.17%",
+    "sources": [
+      "https://upstox.com/news/personal-finance/investing/state-bank-of-india-hikes-fixed-deposit-rates-by-up-to-30-bps-check-revised-sbi-fd-interest-rates-for-general-and-senior-citizens-effective-15-december-2026/article-205028/",
+      "https://bfsi.eletsonline.com/sbi-fd-rate-hike-december/",
+      "https://thelivenagpur.com/2026/12/15/sbi-announces-new-fd-interest-rates-depositors-to-earn-up-to-30-bps-more-from-december-15/",
+      "https://businesstoday.in/personal-finance/story/good-time-to-open-a-fixed-deposit-several-banks-have-raised-interest-rates-573040-2026-12-14",
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&reg=48&lang=2",
+      "https://www.paisabazaar.com/fixed-deposit/sbi-fd-rates/",
+      "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "sbi-home-loan-rate-december-2026",
+    "topic": "SBI ne 15 Dec 2026 se EBLR 8.15% se 8.65%, RLLR 8.25%, 1 saal MCLR 8.95% kiya; home loan EMI par asar",
+    "sources": [
+      "https://www.freepressjournal.in/business/sbi-hikes-lending-fd-interest-after-rbi-repo-rate-increase",
+      "https://upstox.com/news/personal-finance/loans-and-credit/sbi-mclr-hike-from-today-15-december-higher-emis-ahead-for-home-loan-borrowers-check-revised-lending-rates/article-205077/",
+      "https://www.outlookmoney.com/personal-finance/rbi-repo-hike-impact-hdfc-bank-uco-bank-revise-mclr-bob-pnb-iob-others-change-eblr",
+      "https://www.paisabazaar.com/sbi-bank/home-loan-interest-rate/",
+      "https://www.businesstoday.in/personal-finance/story/eblr-vs-rllr-how-sbis-lending-rate-revision-affects-home-loan-borrowers-562597-2026-10-21",
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF",
+      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529",
+      "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12878"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "gold-rate-december-2026",
+    "topic": "Gold 24K 5 Nov ke Rs 1,46,020 se girkar 17 Dec 2026 ko Rs 1,27,640 (10 gram); Fed rate hike aur mazboot dollar",
+    "sources": [
+      "https://www.goodreturns.in/news/gold-rate-today-december-17-check-24k-22k-18k-gold-prices-at-tanishq-ibja-joyalukkas-malabar-kalyan-1554643.html",
+      "https://hdfcsky.com/news/gold-rate-today-17-december-2026-check-gold-price-of-24k-22k-18k-in-mumbai-kolkata-delhi-other-indian-cities-as-24k-rate-falls-rs110-per-10-gm",
+      "https://www.goodreturns.in/news/gold-rates-today-november-5-biggest-gain-rs-71400-24k-22k-18k-gold-price-chennai-delhi-mumbai-cities-1545397.html",
+      "https://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+      "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "https://www.tribuneindia.com/news/india/govt-raises-import-duty-on-gold-silver-to-15-per-cent-to-curb-non-essential-imports/",
+      "https://blog.bluestone.com/making-charges-on-gold-2026/",
+      "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq/?lang=en"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "retail-inflation-november-2026",
+    "topic": "Retail inflation (CPI) November 2026 6.17% (Oct 6.09%), food 9.04%; Axis Bank 17 Dec: RBI 25-50 bps aur badha sakta hai; ghar kharche aur FD real return par asar",
+    "sources": [
+      "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "https://www.business-standard.com/amp/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
+      "https://www.thestatesman.com/business/retail-inflation-rises-to-6-17pc-in-november-food-inflation-hits-9-04pc-1503674486.html",
+      "https://tribuneindia.com/news/business/indias-fy28-growth-seen-at-7-2-inflation-global-rate-risks-may-prompt-another-50-bps-hike-axis-bank",
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "rbi-mpc-minutes-december-2026",
+    "topic": "RBI MPC minutes (2-4 Dec meeting) 18 Dec 2026 ko jaari: repo 6%, vote 5-1, Governor: rate cut abhi off the table, no preset path; CPI Q3 6.3%, Q4 6.1%; home loan EMI par asar",
+    "sources": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+      "https://www.businesstoday.in/latest/economy/story/rate-cuts-off-the-table-for-now-no-preset-path-for-monetary-policy-rbi-governor-sanjay-malhotra-574459-2026-12-18",
+      "https://www.goodreturns.in/news/rbi-december-policy-2026-rate-increased-to-gdp-growth-forecast-upgraded-to-7-5-amid-inflation-concer-1551405.html",
+      "https://www.tradingview.com/news/moneycontrol:544ee8024094b:0-rbi-mpc-december-2026-inflation-projected-at-6-or-higher-for-next-three-quarters/"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "itr-31-december-2026-deadline",
+    "topic": "ITR 31 Dec 2026 deadline (AY 2026-27): belated return aakhri tareekh, 234F fee 1000/5000; revised return ab 31 Mar 2027 tak (Budget 2026), 1 Jan se 234I fee; ITR-U mein refund nahi",
+    "sources": [
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2221458",
+      "https://www.businesstoday.in/latest/trends/photo/missed-your-itr-31-december-need-to-correct-one-you-have-three-more-months-this-year-569746-2026-11-26",
+      "https://www.careerindia.com/news/itr-filing-deadline-2026-how-to-file-belated-or-revised-income-tax-returns-for-ay-2026-27-011-69857.html",
+      "https://www.taxaj.com/learn/?p=92774"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "8th-pay-commission-salary-kitni-badhegi",
+    "topic": "8th Pay Commission: JPMorgan (fitment 1.83, avg Rs 15,400/mahina, Rs 3.4 lakh arrears) aur Morgan Stanley (10-20% bill) ke andaze, 18-19 Dec 2026; DA 63% ke baad asli badhotri 12.3%; report May 2027 tak",
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329485&reg=48&lang=1",
+      "https://businesstoday.in/personal-finance/story/8th-pay-commission-10-vs-20-salary-and-pension-hike-how-much-could-it-cost-the-centre-574509-2026-12-19",
+      "https://tribuneindia.com/news/business/eighth-pay-commission-could-lift-wage-and-pension-bill-by-up-to-1-of-gdp-morgan-stanley",
+      "https://aajtak.in/business/utility/story/8th-pay-commission-salary-pension-hike-arrears-estimates-jp-morgan-morgan-stanley-dpmx-smsr-2724659-2026-12-19",
+      "https://www.goodreturns.in/personal-finance/8th-pay-commission-jpmorgan-1-83-fitment-check-factor-salary-hike-pension-hike-arrears-calculation-1550123.html",
+      "https://www.incometaxindia.gov.in/documents/d/guest/form-39-faqs"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "rbi-fraud-compensation-25000-rules",
+    "topic": "RBI digital fraud compensation 1 Jan 2027 se laagu: Rs 50,000 tak ke nuksan par 85% ya Rs 25,000 (jo kam), zindagi mein ek baar, 5 din mein bank + 1930/NCRP report; Outlook Money 21 Dec ne Jan 2027 changes mein gina",
+    "sources": [
+      "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13548&Mode=0",
+      "https://www.business-standard.com/industry/banking/rbi-finalises-fraud-compensation-framework-for-victims-of-digital-fraud-126062401240_1.html",
+      "https://moneylife.in/article/rbi-notifies-digital-fraud-compensation-rules-gives-banks-more-time-delays-rollout/80882.html",
+      "https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about",
+      "https://thefederal.com/category/personal-finance/rbi-digital-fraud-rules-2027-who-can-claim-compensation-and-who-cant-249168",
+      "https://fvbb.com/ns/banks-seek-centralised-fraud-reporting/330307"
+    ]
+  }
 ]
