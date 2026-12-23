@@ -3,8 +3,8 @@ title: "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table"
 description: "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table."
 date: 2026-11-25
 slug: 1-crore-ke-liye-kitna-sip
-updated: 2026-12-22
-audited: 2026-12-22
+updated: 2026-12-23
+audited: 2026-12-23
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 ---
@@ -51,7 +51,7 @@ Agar abhi badi SIP possible nahi hai, to **step-up SIP** sabse practical tareeka
 
 ## Inflation ko mat bhooliye
 
-Aaj ka 1 crore, 20 saal baad aaj jitna nahi lagega. 6% mehngai maanein to 20 saal baad ke 1 crore ki value aaj ke hisaab se lagbhag **₹31 lakh** jitni hogi. Isliye retirement plan banate waqt sirf "1 crore" nahi, balki **aapke kharchon ke hisaab se zaroori amount** nikaalna chahiye. Iske liye [free Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=1-crore-ke-liye-kitna-sip) 2 minute mein aapka number bata deta hai.
+Aaj ka 1 crore, 20 saal baad aaj jitna nahi lagega. 6% mehngai maanein to 20 saal baad ke 1 crore ki value aaj ke hisaab se lagbhag **₹31 lakh** jitni hogi. Isliye retirement plan banate waqt sirf "1 crore" nahi, balki **aapke kharchon ke hisaab se zaroori amount** nikaalna chahiye. Retirement ke liye 2 crore jaisa bada target ho to [35 ki umar mein 2 crore retirement corpus](/35-ki-umar-mein-2-crore-retirement-corpus/) mein SIP ka poora hisaab hai. Iske liye [free Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=1-crore-ke-liye-kitna-sip) 2 minute mein aapka number bata deta hai.
 
 ## 4 galtiyan jo log karte hain
 
@@ -73,6 +73,10 @@ Haan, agar aap ise lagbhag 25–26 saal tak 12% average return par continuously 
 ### ₹10,000 SIP se 1 crore kitne saal mein banega?
 
 12% saalana return par lagbhag 20 saal mein. Saal-dar-saal hisaab ke liye [10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) padhein.
+
+### 1 crore ke liye 15 saal mein kitna SIP chahiye?
+
+12% saalana return maan kar lagbhag ₹19,800 per month. 10% return par ye lagbhag ₹23,900 per month hoga.
 
 ### 12% return kya guaranteed hai?
 

@@ -3,8 +3,8 @@ title: "Emergency fund kitna hona chahiye? ₹51,000 kharcha = ₹3.06 lakh"
 description: "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein."
 date: 2026-11-26
 slug: emergency-fund-kitna-hona-chahiye
-updated: 2026-12-22
-audited: 2026-12-22
+updated: 2026-12-23
+audited: 2026-12-23
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
 ---
@@ -87,7 +87,7 @@ Sharma ji ke liye 24 mahine ka plan practical hai: har mahine ₹11,900 aur 2 sa
 Teen cheezein dekhni hain: paisa **surakshit** ho, **jaldi** nikle, aur thoda bahut **interest** mile.
 
 1. **Savings account (alag wala):** 1 mahine ka kharcha yahan rakhein, taaki usi din nikal sake. Salary wale account se alag rakhein, warna kharch ho jaayega.
-2. **Fixed Deposit (FD):** baaki ka bada hissa. Chhoti-chhoti kai FD banayein (jaise 3–4 alag FD), taaki zaroorat ho to sirf ek todni pade. FD par har mahine kitna byaaj milta hai, ye [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) mein dekhein.
+2. **Fixed Deposit (FD):** baaki ka bada hissa. Chhoti-chhoti kai FD banayein (jaise 3–4 alag FD), taaki zaroorat ho to sirf ek todni pade. FD par har mahine kitna byaaj milta hai, ye [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) mein dekhein. Lambi FD (jaise 5 saal) emergency fund ke liye kam sahi hai, kyunki beech mein todne par penalty lagti hai; uska hisaab [5 lakh FD 5 saal mein kitna milega](/5-lakh-fd-5-saal-mein-kitna-milega/) mein hai.
 3. **Liquid ya overnight debt fund:** kuch log yahan bhi rakhte hain. Paisa aam taur par 1 working day mein aa jaata hai, lekin return fixed nahi hota.
 
 Online fraud bhi ek tarah ki emergency hai. 1 January 2027 se RBI ke naye niyam mein chhote fraud par kuch paisa wapas mil sakta hai, par sirf ek baar aur zyada se zyada ₹25,000: [RBI fraud compensation ke niyam](/rbi-fraud-compensation-25000-rules/).

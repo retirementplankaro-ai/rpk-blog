@@ -3,8 +3,8 @@ title: "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh"
 description: "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab."
 date: 2026-11-27
 slug: inflation-se-retirement-kharcha-kitna-badhega
-updated: 2026-12-22
-audited: 2026-12-22
+updated: 2026-12-23
+audited: 2026-12-23
 tool_name: Free Inflation Calculator
 tool_url: https://retirementplankaro.com/inflation-calculator/
 ---
@@ -52,7 +52,7 @@ Ab numbers dekhiye:
 - Ye kharcha har saal 6% badhta rahega, 25 saal tak
 - Iske liye 60 ki umar par corpus chahiye: lagbhag **₹5.76 crore**
 
-Chaunk gaye? Zyaadatar log ₹1-2 crore ko bada target samajhte hain. Lekin mehngai jod dein to asli zaroorat kaafi upar nikalti hai. Corpus nikaalne ka poora tareeka [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) mein samjhaaya gaya hai. (EPF, PPF jaisi savings jo pehle se hain, wo isme se kam ho jaayengi.)
+Chaunk gaye? Zyaadatar log ₹1-2 crore ko bada target samajhte hain. Lekin mehngai jod dein to asli zaroorat kaafi upar nikalti hai. Corpus nikaalne ka poora tareeka [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) mein samjhaaya gaya hai. (EPF, PPF jaisi savings jo pehle se hain, wo isme se kam ho jaayengi.) Agar aapka target 2 crore hai to uske liye kitni SIP chahiye, ye [35 ki umar mein 2 crore retirement corpus](/35-ki-umar-mein-2-crore-retirement-corpus/) mein dekhiye.
 
 Amit ye kaise jodega? Agar uske investment par lambe samay mein **10% saal** ka return maan lein (ye guarantee nahi, sirf assumption hai):
 - Fixed SIP: lagbhag **₹43,090 mahina**, 25 saal tak

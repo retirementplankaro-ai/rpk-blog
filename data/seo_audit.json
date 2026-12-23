@@ -1,1019 +1,1064 @@
 [
- {
-  "date": "2026-12-14",
-  "slug": "1-crore-ke-liye-kitna-sip",
-  "old_title": "1 Crore ke liye kitna SIP karna padega? 10, 15, 20, 25 saal ki table",
-  "new_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
-  "old_description": "1 crore banane ke liye monthly SIP kitni chahiye? 10%, 12% return par 10 se 25 saal ki simple table, examples aur galtiyan jo log karte hain.",
-  "new_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
-  "changes": "Title mein answer number; description mein keyword + numbers; top par seedha jawab; keyword wala ## heading; 2 internal links (step-up SIP, 10000 SIP se 1 crore); 1 nayi FAQ. Saare numbers Python se dobara check kiye, sahi hain."
- },
- {
-  "date": "2026-12-14",
-  "slug": "emergency-fund-kitna-hona-chahiye",
-  "old_title": "Emergency Fund kitna hona chahiye? 3, 6 ya 9 mahine ka simple hisaab",
-  "new_title": "Emergency Fund kitna hona chahiye? Kharche ka 6 guna, hisaab",
-  "old_description": "Emergency fund kitna rakhein, kahan rakhein aur kaise banayein? Salaried family ke liye 3-6-9 mahine ki table, RD se banane ka plan aur common galtiyan.",
-  "new_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
-  "changes": "Title/description mein answer; top par seedha jawab (6 guna, ₹3.06 lakh); keyword wala ## heading; 2 internal links (RD, FD interest); 1 nayi FAQ. RD aur inflation numbers Python se check kiye, sahi hain."
- },
- {
-  "date": "2026-12-14",
-  "slug": "ppf-15-saal-mein-kitna-milega",
-  "old_title": "PPF mein 15 saal mein kitna milega? ₹12,000 se ₹1.5 lakh tak ka pura hisaab",
-  "new_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
-  "old_description": "PPF mein har saal paisa daalne par 15, 20 aur 25 saal baad kitna banega? 7.1% rate par table, 5 tareekh ka rule aur extension ka simple hisaab.",
-  "new_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
-  "changes": "PPF rate 7.1% (Oct-Dec 2026) dobara verify kiya; Income-tax Act 2025 (section number badle) ka note; top par seedha jawab; keyword wala ## heading; 2 internal links (PPF 1.5 lakh maturity, PPF vs SIP); 1 nayi FAQ; title/description mein number."
- },
- {
-  "date": "2026-12-14",
-  "slug": "inflation-se-retirement-kharcha-kitna-badhega",
-  "old_title": "Aaj ka ₹50,000 kharcha retirement par kitna hoga? Inflation ka pura hisaab",
-  "new_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
-  "old_description": "6% inflation par aaj ka ₹50,000 mahina kharcha 25 saal baad ₹2.15 lakh ban jaata hai. Simple table aur corpus ka hisaab samjhiye.",
-  "new_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
-  "changes": "Title mein keyword shuru mein; description 140 characters; top par seedha jawab; keyword wala ## heading; 2 internal links (1 lakh ki value, retirement corpus); 1 nayi FAQ. Table, corpus, SIP aur step-up numbers Python se check kiye, sahi hain."
- },
- {
-  "date": "2026-12-14",
-  "slug": "vpf-mein-extra-paisa-kitna-fayda",
-  "old_title": "VPF mein ₹5,000 extra daalein to retirement par kitna fayda? Pura hisaab",
-  "new_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
-  "old_description": "VPF kya hai, kaise shuru karein aur ₹2,000 se ₹10,000 mahina extra daalne par 10, 20, 30 saal mein kitna banta hai. 8.25% rate par simple table.",
-  "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
-  "changes": "Purana EPS hissa ₹1,250 badal kar ₹2,083 kiya (EPS wage ceiling Sept 2026 se ₹25,000); Rahul ke corpus Python se dobara nikaale: ₹2.21 cr se ₹2.08 cr aur ₹2.95 cr se ₹2.83 cr (VPF ka fayda ₹74 lakh wahi); PF withdrawal FAQ naye EPFO rules (3 category, 12 mahine, 25% balance) se update; EPF 8.25% verify; seedha jawab; keyword ## heading; 2 internal links; 1 nayi FAQ."
- },
- {
-  "date": "2026-12-15",
-  "slug": "nps-se-kitni-pension-milegi",
-  "old_title": "NPS mein ₹5,000 mahina daalein to 60 par kitni pension milegi? Pura hisaab",
-  "new_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
-  "old_description": "NPS mein ₹3,000, ₹5,000 ya ₹10,000 mahina daalne par 60 ki umar par kitna corpus aur kitni pension banti hai. Naye 80/20 exit rules ke saath simple table.",
-  "new_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
-  "changes": "Exit rules poore update kiye (PFRDA Dec 2025): 60 ya 15 saal par exit, ₹8 lakh tak poora paisa, ₹8-12 lakh ka alag rule; entry age 70 se 85; partial withdrawal 4 baar/25%; lump sum ke 60% se upar wale hisse par slab tax (₹18.44 lakh ka example); seedha jawab, keyword ## heading, 2 internal links, 1 nayi FAQ. Table Python se check ki, sahi hai."
- },
- {
-  "date": "2026-12-15",
-  "slug": "retirement-ke-liye-kitna-corpus-chahiye",
-  "old_title": "Retirement Corpus Calculator: Kitna paisa chahiye? (Age-wise)",
-  "new_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
-  "old_description": "Retirement corpus calculator ka simple hisaab. ₹50,000 mahina kharche par 35 ki umar wale ko 60 par lagbhag ₹5.2 crore chahiye. Age-wise table dekhein.",
-  "new_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
-  "changes": "Inflation October 6.09% se November 2026 ka 6.17% kiya (2 jagah); SCSS 8.2% verify; ₹1 crore kitne saal chalega 19 se 19-20 saal (Python se dobara); pehle 100 shabdon mein keyword; 2 naye internal links (50,000 salary plan, 40 ki umar). Age-wise table check ki, sahi hai."
- },
- {
-  "date": "2026-12-15",
-  "slug": "swp-se-har-mahine-kitna-nikal-sakte-hain",
-  "old_title": "SWP Calculator: ₹50 lakh se har mahine kitna nikaal sakte hain?",
-  "new_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
-  "old_description": "SWP calculator ka seedha hisaab. ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak nikaal sakte hain. Table, tax aur galtiyan dekhein.",
-  "new_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
-  "changes": "Pehle 100 shabdon mein keyword; 2 naye internal links (1 crore se monthly income, SBI FD rates December 2026); FD wali line mein December 2026 ke SBI rates ka sandarbh; LTCG 12.5%/₹1.25 lakh aur STCG 20% verify (2026-27 mein wahi). Table Python se check ki, sahi hai."
- },
- {
-  "date": "2026-12-15",
-  "slug": "xirr-vs-cagr-kya-fark-hai",
-  "old_title": "XIRR vs CAGR: Kya fark hai, SIP ka sahi return kaise dekhein?",
-  "new_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
-  "old_description": "XIRR vs CAGR ka seedha fark. ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table aur misaal dekhein.",
-  "new_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
-  "changes": "Inflation ka number 5-6% se November 2026 ke 6.17% par update; 2 naye internal links (25000 SIP, 1 lakh lumpsum); title mein answer number. Table aur CAGR numbers Python se check kiye, sahi hain."
- },
- {
-  "date": "2026-12-15",
-  "slug": "5000-sip-20-saal-mein-kitna-banega",
-  "old_title": "5000 SIP for 20 years: ₹5000 SIP 20 saal mein kitna banega?",
-  "new_title": "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh",
-  "old_description": "5000 SIP for 20 years ka seedha hisaab. 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25, 30 saal ki table bhi.",
-  "new_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
-  "changes": "Pehli line mein keyword; 2 naye internal links (2000 SIP, 25000 SIP); LTCG 12.5%/₹1.25 lakh aur STCG 20% verify (2026-27 mein wahi); title mein answer number. Saari table Python se check ki, sahi hai."
- },
- {
-  "date": "2026-12-16",
-  "slug": "step-up-sip-se-kitna-zyada-banega",
-  "old_title": "Step Up SIP Calculator: 10% badhane se kitna zyada banega?",
-  "new_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
-  "old_description": "Step up SIP calculator ka seedha hisaab. ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada.",
-  "new_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
-  "changes": "Pehli line mein keyword; title mein answer number; 2 naye internal links (10000 SIP se 1 crore, 40 ki umar mein planning). Table aur saare numbers Python se check kiye, sahi hain. LTCG 12.5%/₹1.25 lakh aur STCG 20% verify kiya, abhi bhi wahi."
- },
- {
-  "date": "2026-12-16",
-  "slug": "12-lakh-salary-par-kitna-tax",
-  "old_title": "12 Lakh Salary Tax: New aur Old regime mein kitna lagega?",
-  "new_title": "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh",
-  "old_description": "12 lakh salary tax new regime mein ₹0, old regime mein ₹1.12 lakh tak. FY 2026-27 ka poora hisaab, 13, 15, 20 lakh salary table ke saath.",
-  "new_description": "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table.",
-  "changes": "Title mein saal aur dono regime ke answer number; 2 naye internal links (15 lakh, 20 lakh salary tax); intro mein table ki range theek ki; ITR FAQ saaf kiya (TDS refund). FY 2026-27 slabs, ₹60,000 rebate aur ₹75,000 standard deduction verify kiye, wahi hain. Poori table Python se check ki, sahi hai."
- },
- {
-  "date": "2026-12-16",
-  "slug": "lumpsum-vs-sip-kya-behtar",
-  "old_title": "Lumpsum Calculator: ₹5 lakh ek saath lagayein ya SIP karein?",
-  "new_title": "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh",
-  "old_description": "Lumpsum calculator se seedha hisaab. ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine SIP se ₹14.8 lakh. Kab kya behtar, table ke saath.",
-  "new_description": "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath.",
-  "changes": "Title mein dono answer numbers; pehli line mein keyword; 2 naye internal links (1 lakh lumpsum 20 saal, FD vs SIP). Table aur dono market scenario Python se check kiye, sahi hain. LTCG/STCG rates verify kiye, wahi hain."
- },
- {
-  "date": "2026-12-16",
-  "slug": "ctc-se-in-hand-salary-kitni",
-  "old_title": "In Hand Salary Calculator: ₹10 lakh CTC par haath mein kitna?",
-  "new_title": "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina",
-  "old_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,000 se ₹77,500 mahina. PF, gratuity, tax katne ke baad 6 se 25 lakh CTC ki table.",
-  "new_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table.",
-  "changes": "PURANA NIYAM THEEK KIYA: PF wage ceiling ₹15,000 se ₹25,000 (17 Sept 2026), limit par PF ₹1,800 se ₹3,000. 10 lakh CTC ka in hand ₹77,521 se ₹75,121; poori table, tax aur PF corpus (₹60.8 lakh se ₹37.8 lakh, kyunki fark ab ₹4,000 mahina) Python se dobara nikaale. Labour code ki tareekh 1 April 2026 se 21 Nov 2025 ki aur 50% wages rule sahi samjhaya. Nayi PF limit section, 2 naye internal links, linkedin_text ke numbers bhi theek."
- },
- {
-  "date": "2026-12-16",
-  "slug": "gratuity-kitni-milegi-formula",
-  "old_title": "Gratuity Calculator: 5 saal naukri par kitni gratuity milegi?",
-  "new_title": "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh",
-  "old_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur 25k se 1 lakh basic ki table.",
-  "new_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table.",
-  "changes": "Title mein saal aur answer number; pehli line mein keyword; labour code ki laagu tareekh (21 Nov 2025) jodi aur 50% wages rule sahi samjhaya; 2 naye internal links (EPF retirement tak, private job pension). ₹20 lakh limit, 5 saal / fixed-term 1 saal aur 30 din ka niyam verify kiya. Table Python se check ki, sahi hai."
- },
- {
-  "date": "2026-12-17",
-  "slug": "epf-retirement-tak-kitna-banega",
-  "old_title": "EPF Calculator: Retirement tak PF mein kitna paisa banega?",
-  "new_title": "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore",
-  "old_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar aur salary ke hisaab se poori table aur naye niyam.",
-  "new_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam.",
-  "changes": "PURANA/ADHOORA NIYAM THEEK KIYA: PF nikaalne wale hisse mein ab EPF Scheme 2026 ke asli niyam (75% partial, 25% balance, 55+ par poora, naukri chhodne par 12 mahine; 10% aur 2 mahine abhi notify nahi). Nayi baat jodi: basic shuru se ₹25,000 se upar ho to EPS nahi, poora 24% PF mein (₹2.41 crore), aur sirf ceiling tak PF katne par ₹75.5 lakh. Wage ceiling ki tareekh 17 Sept 2026. 3 naye internal links. 8.25% rate verify kiya, table Python se check ki, sahi hai."
- },
- {
-  "date": "2026-12-17",
-  "slug": "eps-pension-kitni-milegi",
-  "old_title": "EPS Pension Calculator: PF wali pension kitni milegi?",
-  "new_title": "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500",
-  "old_description": "EPS pension calculator: ₹25,000 salary aur 33 saal naukri par pension lagbhag ₹12,500 mahina. 10 saal par ₹3,571. Formula, table aur naye niyam.",
-  "new_description": "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath.",
-  "changes": "ZAROORI SUDHAAR: pehle likha tha purani service purani ceiling par 'gini ja sakti hai'; EPS 2026 gazette ke hisaab se pension har ceiling ke samay ki alag (pro rata) nikalti hai. Purane member ki nayi table jodi (33 saal par ₹12,500 nahi, lagbhag ₹10,682). Kaun EPS mein nahi hai (PF join karte waqt salary ₹25,000 se upar) aur jaldi/der se pension ke niyam jode. 2 naye internal links. Formula, ₹1,000 minimum pension aur saare numbers check kiye."
- },
- {
-  "date": "2026-12-17",
-  "slug": "nps-tax-benefit-80ccd-1b",
-  "old_title": "NPS Tax Benefits: 80CCD(1B) se ₹50,000 extra, ₹15,600 tak bachat",
-  "new_title": "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat",
-  "old_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
-  "new_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
-  "changes": "PURANA NIYAM THEEK KIYA: 60 par 40% annuity zaroori likha tha, December 2025 se private naukri walon ke liye kam se kam 20% hai (FAQ aur article dono jagah). 80% nikaalne par bhi tax chhoot 60% tak hi, ye joda. Basic CTC ka 50% ho to bachat (₹16,380) jodi. 2 naye internal links (15 lakh salary tax, NPS vs PPF). 14%/10% limit, ₹50,000, ₹7.5 lakh cap aur tax table verify, sahi hain."
- },
- {
-  "date": "2026-12-17",
-  "slug": "pf-withdrawal-rules-kab-kitna-nikal-sakte",
-  "old_title": "PF Withdrawal Rules: Kab aur kitna paisa nikaal sakte hain?",
-  "new_title": "PF Withdrawal Rules 2026: 75% abhi, poora PF kab milega?",
-  "old_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Naukri chhodne, ghar, shaadi aur tax ke niyam.",
-  "new_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Poora paisa kab, ghar, shaadi, naukri chhodne aur tax ke niyam.",
-  "changes": "10% minimum balance aur 2 mahine wala niyam dobara check kiya: 16 December 2026 tak notify nahi hua, article mein tareekh ke saath likha. Nayi jaankari: retirement par PF kishton mein lene (SWP) ki board manzoori, aur claim ka ausat samay 11.15 se 2.57 din. 2 naye internal links (25,000 basic PF, private job pension). 75%, 12 mahine, 10% TDS, Form 121 aur saare numbers verify, sahi hain."
- },
- {
-  "date": "2026-12-17",
-  "slug": "nps-vs-ppf-kaun-behtar",
-  "old_title": "NPS vs PPF: ₹12,500 mahina, 25 saal baad kisme zyada paisa?",
-  "new_title": "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore",
-  "old_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Par NPS ka 20% annuity mein lock. Poora hisaab.",
-  "new_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar.",
-  "changes": "Niyam poore kiye: NPS (All Citizen) mein ab 15 saal ya 60 ki umar, jo pehle ho, par normal exit; 60 se pehle 4 withdrawal ke beech 4 saal ka gap. 80% nikaalne par 20% hissa taxable ho sakta hai, uska rupaye mein asar (₹31.1 lakh par 30% slab mein lagbhag ₹9.7 lakh) aur 60:40 ka vikalp joda. 2 naye internal links. PPF 7.1% (Oct-Dec 2026) aur poori table verify, sahi hai."
- },
- {
-  "date": "2026-12-18",
-  "slug": "ppf-vs-sip-kahan-zyada-paisa",
-  "old_title": "PPF vs SIP: ₹10,000 mahina, 15 saal mein kahan zyada paisa?",
-  "new_title": "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh",
-  "old_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
-  "new_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
-  "changes": "Title mein dono answer number (₹32.5 lakh vs ₹47.6 lakh). PPF 7.1% (Oct-Dec 2026) verify, sahi; agle quarter ki review ki line joda. Purani \"aaj subah\" wali line hata kar 2 internal links (NPS vs PPF, PPF 1.5 lakh 15 saal maturity). Description, FAQ, UTM links pehle se theek."
- },
- {
-  "date": "2026-12-18",
-  "slug": "fd-vs-sip-kya-chunein",
-  "old_title": "FD vs SIP: ₹1 lakh ke liye kya chunein? 5 aur 10 saal ka hisaab",
-  "new_title": "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?",
-  "old_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
-  "new_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
-  "changes": "Title mein answer numbers (₹1.57 lakh ya ₹2.55 lakh). Purana SBI FD rate (6.05-6.45%) badal kar 15 Dec 2026 wala (6.05-6.65%, 1 saal 6.50%); \"rates badha sakte hain\" ki jagah asli SBI hike. 2 naye internal links (SBI FD rates December 2026, 10 lakh FD interest). TDS, LTCG, DICGC verify, sahi."
- },
- {
-  "date": "2026-12-18",
-  "slug": "rd-mein-har-mahine-kitna-banega",
-  "old_title": "RD Calculator: Har mahine ₹5000 RD se kitna banega?",
-  "new_title": "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)",
-  "old_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
-  "new_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
-  "changes": "Title mein answer number (₹3.57 lakh) aur saal. Bank RD rate December 2026 ke SBI hike ke hisaab se update (6.05-6.65%), \"badha sakte hain\" ki jagah asli hike, FAQ mein bhi. Post Office RD 6.7% (Oct-Dec 2026) verify, sahi; maturity Python se dobara check. Naya internal link: SBI FD rates December 2026."
- },
- {
-  "date": "2026-12-18",
-  "slug": "30-lakh-home-loan-emi-kitni",
-  "old_title": "Home Loan EMI Calculator: 30 Lakh loan ki EMI kitni hogi?",
-  "new_title": "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)",
-  "old_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15, 20, 25 saal ki table, repo 6% ka asar aur ₹11.7 lakh bachane ka tarika.",
-  "new_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat.",
-  "changes": "Title mein answer number (₹26,035) aur saal. Rate section update: \"bank badhaenge\" ki jagah asli 15 Dec 2026 SBI hike (EBLR 8.65%, RLLR 8.25%, home loan 8-9.3%). Keyword wala ## heading. Description naye rate ke saath. 2 naye internal links (SBI home loan rate December 2026, prepayment vs SIP). EMI table Python se verify."
- },
- {
-  "date": "2026-12-18",
-  "slug": "salary-par-kitna-home-loan-milega",
-  "old_title": "Home Loan Eligibility Calculator: Salary par kitna loan milega?",
-  "new_title": "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh",
-  "old_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan. ₹30,000 se ₹1 lakh salary tak table, 8.5% aur 20 saal par.",
-  "new_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
-  "changes": "Title mein answer number (₹50,000 salary par ₹28.8 lakh). Repo section mein 15 Dec 2026 ka SBI hike aur naya rate (8-9.3%). Description mein rate aur tenure. 2 naye internal links (SBI home loan rate December 2026, 50 lakh home loan EMI). RBI LTV (90/80/75%) aur eligibility numbers Python se verify."
- },
- {
-  "date": "2026-12-19",
-  "slug": "aaj-ke-1-lakh-ki-value-20-saal-baad",
-  "old_title": "Inflation Calculator India: Aaj ke ₹1 lakh ki value 20 saal baad?",
-  "new_title": "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180",
-  "old_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. 4% se 8% tak table, FD ka sach aur bachne ke tarike.",
-  "new_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach.",
-  "changes": "Title mein answer number (₹31,180). Mehngai ka data October (6.09%) se November 2026 (6.17%, food 9.04%) par update, repo 6% verify. Description mein naya data. 2 naye internal links (retail inflation November 2026, paisa double kitne saal mein). FAQ update."
- },
- {
-  "date": "2026-12-19",
-  "slug": "umar-ke-hisaab-se-asset-allocation",
-  "old_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
-  "new_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
-  "old_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
-  "new_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
-  "changes": "Title aur description pehle se sahi (keyword shuru mein, answer number). Return assumptions aur ₹43.7 lakh ka fark Python se dobara verify. 2 naye internal links (retirement ke baad 1 lakh mahina corpus, 40 ki umar mein retirement planning) aur ek nayi galti point."
- },
- {
-  "date": "2026-12-19",
-  "slug": "aapka-risk-profile-kya-hai",
-  "old_title": "Risk Profile Test: kitna risk le sakte hain? ₹18 lakh ka sabak",
-  "new_title": "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak",
-  "old_description": "Risk profile test 2 minute mein: 5 sawaal, aapka score aur sahi equity %. Galat risk profile se ₹18 lakh kam bana, poora hisaab dekhiye.",
-  "new_description": "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye.",
-  "changes": "Title mein \"5 sawaal\" aur sahi equity % (search intent), description 150 characters. Riskometer wali line ko verify hone wale SEBI niyam (monthly review) se badla. Naya internal link (retirement ke baad 1 lakh mahina), FAQ mein current mehngai 6.17%. ₹45.2 lakh vs ₹63.1 lakh Python se verify."
- },
- {
-  "date": "2026-12-19",
-  "slug": "apni-net-worth-kaise-nikalein",
-  "old_title": "Net Worth Calculator: Umar ke hisaab se kitni net worth chahiye?",
-  "new_title": "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh",
-  "old_description": "Net worth calculator formula: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gina to galti, asli number nikaalein.",
-  "new_description": "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein.",
-  "changes": "Title mein answer number (35 saal, ₹12 lakh income par ₹42 lakh). Description 147 characters. 2 naye internal links (40 ki umar mein retirement planning, ghar khareedein ya kiraya). Vikas ke saare numbers Python se verify."
- },
- {
-  "date": "2026-12-19",
-  "slug": "10000-sip-se-1-crore-kitne-saal-mein",
-  "old_title": "1 Crore kitne saal mein? ₹10,000 SIP ka seedha hisaab",
-  "new_title": "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina",
-  "old_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
-  "new_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
-  "changes": "Title mein answer number (20 saal 1 mahina). LTCG 12.5% aur ₹1.25 lakh chhoot Budget 2026 ke baad bhi current, ye line jodi; tax ₹9.46 lakh Python se verify. 2 naye internal links (10000 SIP 10 saal, paisa double kitne saal mein)."
- },
- {
-  "date": "2026-12-20",
-  "slug": "15-lakh-salary-par-kitna-tax",
-  "old_title": "15 Lakh Salary Tax: New vs Old regime ka seedha hisaab",
-  "new_title": "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500",
-  "old_description": "15 lakh salary tax new regime mein ₹97,500, old regime mein 80C, 80D, NPS ke baad bhi ₹1.87 lakh. FY 2026-27 ka hisaab, in-hand aur table.",
-  "new_description": "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table.",
-  "changes": "Title mein saal (FY 2026-27) aur answer number ₹97,500. Description mein monthly TDS ₹8,125. Slabs, ₹75,000 standard deduction aur ₹12 lakh rebate Budget 2026 ke baad bhi current (verify); saare tax numbers Python se dobara check. 2 naye internal links (25000 rent par HRA exemption, 20 lakh salary par kitna tax)."
- },
- {
-  "date": "2026-12-20",
-  "slug": "20-lakh-salary-par-kitna-tax",
-  "old_title": "20 Lakh Salary Tax: ₹6 lakh nahi, asli tax ₹1.92 lakh",
-  "new_title": "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh",
-  "old_description": "20 lakh salary tax new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. FY 2026-27 ka slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
-  "new_description": "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
-  "changes": "Title mein saal FY 2026-27 joda (answer number pehle se tha). Slabs aur standard deduction Budget 2026 ke baad current (verify), saare numbers Python se dobara check. 2 naye internal links (25000 rent par HRA exemption, ITR 31 December 2026 deadline)."
- },
- {
-  "date": "2026-12-20",
-  "slug": "50-lakh-home-loan-emi-kitni",
-  "old_title": "50 Lakh Home Loan EMI kitni hogi? 20 aur 30 saal ka table",
-  "new_title": "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446",
-  "old_description": "50 lakh home loan EMI: 8.5% par 20 saal ₹43,391, 30 saal ₹38,446. Par 30 saal mein ₹34.3 lakh zyada byaaj. Poori table, salary aur bachat ka tarika.",
-  "new_description": "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika.",
-  "changes": "Title mein dono answer number (₹43,391 aur ₹38,446). Rate section update: \"bank badhaenge\" ki jagah asli 15 Dec 2026 SBI hike (EBLR 8.65%, RLLR 8.25%, home loan 8-9.3%) aur 18 Dec MPC minutes; FAQ mein bhi. Description mein current rate. 2 naye internal links (SBI home loan rate December 2026, home loan prepayment vs SIP). EMI numbers Python se verify."
- },
- {
-  "date": "2026-12-20",
-  "slug": "2000-sip-10-saal-mein-kitna-banega",
-  "old_title": "₹2000 SIP 10 saal mein kitna banega? 5, 10, 15 saal ka table",
-  "new_title": "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh",
-  "old_description": "2000 SIP for 10 years: 12% return par ₹2,000 mahina ki SIP 10 saal mein lagbhag ₹4.65 lakh banti hai. 5 se 25 saal tak ka poora table dekhiye.",
-  "new_description": "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table.",
-  "changes": "Title mein answer number (₹2.4 lakh se ₹4.65 lakh), keyword shuru mein. Description mein Hinglish keyword aur 20 saal ka number. LTCG 12.5% aur ₹1.25 lakh chhoot current (verify), tax ₹12,460 Python se check. 2 naye internal links (mutual fund par tax, 10000 SIP 10 saal)."
- },
- {
-  "date": "2026-12-20",
-  "slug": "25000-sip-15-saal-mein-kitna-banega",
-  "old_title": "25000 SIP for 15 years: ₹1.26 crore ya ₹2.17 crore?",
-  "new_title": "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?",
-  "old_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
-  "new_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
-  "changes": "Title mein \"step up\" joda taaki ₹2.17 crore ka matlab saaf ho (keyword aur answer number pehle se). Description sahi tha. LTCG niyam current (verify), ₹1.26 crore Python se check. 2 naye internal links (mutual fund par tax, 5000 SIP 30 saal)."
- },
- {
-  "date": "2026-12-21",
-  "slug": "1-crore-se-har-mahine-kitni-income",
-  "old_title": "1 crore retirement mein kitna milega? FD, SWP, annuity",
-  "new_title": "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333",
-  "old_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. Par 30 saal badhti income chahiye to SWP se sirf ₹42,000.",
-  "new_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000.",
-  "changes": "Title mein answer range (₹42,000 se ₹58,333). FD rates December 2026 ke hisaab se update (SBI senior 7.05%, HDFC/ICICI senior 7.25%, general rate alag), saaf kiya ki 7% senior rate hai. Mehngaai 6.17% (November) jodi. 2 naye internal links (50 lakh FD, 1 lakh mahina corpus)."
- },
- {
-  "date": "2026-12-21",
-  "slug": "10-lakh-fd-par-mahine-ka-interest",
-  "old_title": "10 lakh FD interest per month kitna? Bank-wise rate 2026",
-  "new_title": "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833",
-  "old_description": "10 lakh FD interest per month: 6.25% par ₹5,208, senior ko 7.05% par ₹5,875. Par 30% slab mein tax ke baad haath mein sirf ₹3,583.",
-  "new_description": "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye.",
-  "changes": "Purane rates badle: SBI 1-2 saal 6.25% se 6.50%, 444 din 6.60%, HDFC/ICICI/Axis best 6.90%, senior 7.00% se 7.65%. Table, tax ke baad, TDS, mehngaai aur 5 saal ke saare numbers Python se dobara nikaale. Title/description mein naya answer number. 2 naye internal links (SBI FD rates, SCSS). Sources jode."
- },
- {
-  "date": "2026-12-21",
-  "slug": "25000-basic-par-pf-kitna-banega",
-  "old_title": "EPF 25000 basic salary: PF kitna banega 10, 20, 30 saal mein",
-  "new_title": "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega",
-  "old_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal ₹7.2 lakh, 20 saal ₹23.1 lakh, 30 saal ₹58.2 lakh.",
-  "new_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh.",
-  "changes": "Title mein answer number (30 saal mein ₹58 lakh), keyword heading mein. Ceiling ki sahi tareekh (17 September 2026) aur purane members ki pro rata pension ka niyam saaf kiya. EPS ₹2,083 cap aur 8.25% rate verify; PF table Python se check. 2 naye internal links aur EPFO FAQ source."
- },
- {
-  "date": "2026-12-21",
-  "slug": "40-ki-umar-mein-retirement-planning-zero-saving",
-  "old_title": "40 ki umar mein retirement planning: zero saving ho to kya karein",
-  "new_title": "40 ki umar mein retirement planning: zero saving se ₹3.6 crore",
-  "old_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,400 ki step-up SIP se 60 tak ₹3.6 crore ka target pura ho sakta hai.",
-  "new_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai.",
-  "changes": "Purana niyam badla: EPS hissa ₹1,250 ki jagah ₹2,083 (ceiling ₹25,000, 17 September 2026 se). Amit aur Ravi ke PF, gap aur SIP numbers Python se dobara; EPS pension ₹4,286 se ₹6,429 (58 tak service). Mehngaai November ki 6.17%. Title mein ₹3.6 crore. 2 naye internal links."
- },
- {
-  "date": "2026-12-21",
-  "slug": "50000-salary-par-retirement-plan",
-  "old_title": "50000 salary retirement planning: 30 ki umar se poora plan",
-  "new_title": "50000 salary retirement planning: ₹4.6 crore ka poora plan",
-  "old_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.67 crore, baaki ₹4,000 ki step-up SIP se. Umar ke hisaab se hisaab.",
-  "new_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
-  "changes": "EPF ka hisaab EPFO ke tareeke (byaaj saal ke ant mein) se theek kiya: ₹1.67 crore se ₹1.60 crore; gap, SIP aur deri ke saare numbers Python se dobara. Budget ab in-hand ₹47,000 ke hisaab se. Mehngaai November ki 6.17%. Title mein ₹4.6 crore. 2 naye internal links."
- },
- {
-  "date": "2026-12-22",
-  "slug": "ppf-mein-1-5-lakh-15-saal-maturity",
-  "old_title": "PPF 1.5 lakh 15 years maturity: ₹40.7 lakh ya ₹1.03 crore?",
-  "new_title": "PPF 1.5 lakh 15 years maturity: ₹40.68 lakh, 25 saal ₹1.03 crore",
-  "old_description": "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209. Wahi account 25 saal chalaao to ₹1.03 crore. Pura hisaab, extension aur tax.",
-  "new_description": "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209, jisme ₹18.18 lakh byaaj tax-free. 25 saal chalaao to ₹1.03 crore. Extension, tax aur monthly vs ek saath.",
-  "changes": "Title mein exact ₹40.68 lakh. Description 160 ke andar, byaaj ka number joda. Jan-Mar 2027 PPF rate abhi ghoshit nahi (7.1% current, verified). 2 naye internal links (SCSS, paisa double)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "1-crore-term-insurance-premium-kitna",
-  "old_title": "Term insurance premium for 1 crore: 30 par ₹12,300 saal",
-  "new_title": "Term insurance premium for 1 crore: 30 ki umar mein ₹12,267 saal",
-  "old_description": "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,300 saal (₹34 roz). 25, 30, 35, 40 ki umar ka table, smoker aur GST ka asar.",
-  "new_description": "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,267 saal (₹34 roz). 25, 30, 35, 40 ka table, smoker ka premium aur GST zero ka asar.",
-  "changes": "Title aur description mein exact ₹12,267. FD byaaj ka example 7% se current 6.5% (SBI Dec 2026) par: ₹58,333 se ₹54,167 mahina. 1 naya internal link (25000 salary money plan)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "1-lakh-lumpsum-20-saal-mein-kitna-banega",
-  "old_title": "1 lakh lumpsum 20 saal mein kitna banega? ₹9.65 lakh ka sach",
-  "new_title": "1 lakh lumpsum 20 saal mein kitna banega? 12% par ₹9.65 lakh",
-  "old_description": "1 lakh lumpsum 20 saal mein kitna banega: 12% par ₹9.65 lakh, 10% par ₹6.73 lakh, 6.5% FD mein ₹3.63 lakh. Tax aur mehngai ke baad ka hisaab.",
-  "new_description": "1 lakh lumpsum 20 saal mein kitna banega: 12% par ₹9.65 lakh, 10% par ₹6.73 lakh, 6.5% FD mein ₹3.63 lakh. Tax aur mehngai ke baad ka hisaab.",
-  "changes": "Title mein rate ke saath answer (12% par ₹9.65 lakh). SBI 6.50% FD rate aur 6.17% mehngai current (verified). 2 naye internal links (MF tax, paisa double). Description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "home-loan-prepayment-vs-sip-50-lakh",
-  "old_title": "Home loan prepayment vs SIP: 50 lakh loan par pura hisaab",
-  "new_title": "Home loan prepayment vs SIP: ₹50 lakh loan par 9.06% wala rule",
-  "old_description": "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹50 lakh loan, ₹10,000 extra mahina ka poora hisaab aur table.",
-  "new_description": "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹10,000 extra se ₹21.8 lakh byaaj bachta hai. Pura hisaab aur table.",
-  "changes": "Title mein faisle ka number 9.06%. Description mein ₹21.8 lakh bachat. SBI EBLR 8.65% (15 Dec se, verified) joda. 2 naye internal links (SBI home loan rate, ghar vs kiraya)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "sbi-fd-rates-december-2026",
-  "old_title": "SBI FD rates December 2026: ₹5 lakh par kitna zyada milega?",
-  "new_title": "SBI FD rates December 2026: 1 saal 6.50%, ₹5 lakh par kitna?",
-  "old_description": "SBI FD rates December 2026: 1 saal ki FD ab 6.50%, 2 saal ki 6.65%. ₹5 lakh par 1 saal mein ₹1,311 zyada. Nayi table, senior rate aur purani FD ka hisaab.",
-  "new_description": "SBI FD rates December 2026: 1 saal ki FD 6.50%, 2 saal 6.65%, senior 7.15% tak. ₹5 lakh par ₹1,311 zyada byaaj. Nayi table aur purani FD ka hisaab.",
-  "changes": "Rates 22 Dec ko dobara check (15 Dec wale hi current). Title mein 6.50%. \"Aaj/Kal\" jaise purane shabd hataaye. FAQ mein ₹1 crore ki jagah sahi ₹3 crore limit. Sapta Nidhi senior/super senior rate joda. 2 naye internal links (50 lakh FD, SCSS)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "1-crore-ke-liye-kitna-sip",
-  "old_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
-  "new_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
-  "old_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
-  "new_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
-  "changes": "Title/description pehle se theek. 2 naye internal links (5000 SIP 30 saal, 1000 SIP 20 saal); SIP table aur 25.5 saal wala number Python se dobara check."
- },
- {
-  "date": "2026-12-22",
-  "slug": "retirement-ke-liye-kitna-corpus-chahiye",
-  "old_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
-  "new_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
-  "old_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
-  "new_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
-  "changes": "Title/description theek. 2 naye internal links (4 percent rule, 50 lakh corpus kitne saal chalega). CPI 6.17%, SCSS 8.2% current."
- },
- {
-  "date": "2026-12-22",
-  "slug": "lumpsum-vs-sip-kya-behtar",
-  "old_title": "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh",
-  "new_title": "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh",
-  "old_description": "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath.",
-  "new_description": "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath.",
-  "changes": "Title/description theek. Tax section mein naya internal link (mutual fund tax LTCG/STCG). LTCG 12.5%/₹1.25 lakh, STCG 20% current."
- },
- {
-  "date": "2026-12-22",
-  "slug": "pf-withdrawal-rules-kab-kitna-nikal-sakte",
-  "old_title": "PF Withdrawal Rules 2026: 75% abhi, poora PF kab milega?",
-  "new_title": "PF Withdrawal Rules 2026: 75% abhi, poora PF kab milega?",
-  "old_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Poora paisa kab, ghar, shaadi, naukri chhodne aur tax ke niyam.",
-  "new_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Poora paisa kab, ghar, shaadi, naukri chhodne aur tax ke niyam.",
-  "changes": "10% minimum balance aur 2 mahine wala badlaav ab bhi notify nahi hua (18 Dec tak ki khabar, verified); purani '16 December' wording update."
- },
- {
-  "date": "2026-12-22",
-  "slug": "salary-par-kitna-home-loan-milega",
-  "old_title": "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh",
-  "new_title": "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh",
-  "old_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
-  "new_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
-  "changes": "Repo section mein MPC minutes ka link aur agli meeting 3-5 Feb 2027 joda. Title/description theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "15-lakh-salary-par-kitna-tax",
-  "old_title": "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500",
-  "new_title": "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500",
-  "old_description": "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table.",
-  "new_description": "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table.",
-  "changes": "Title/description theek. Naya internal link (10 lakh salary tax). Tax numbers dobara check."
- },
- {
-  "date": "2026-12-22",
-  "slug": "10-lakh-fd-par-mahine-ka-interest",
-  "old_title": "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833",
-  "new_title": "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833",
-  "old_description": "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye.",
-  "new_description": "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye.",
-  "changes": "FAQ mein agli MPC 3-5 Feb 2027 aur MPC minutes link; 50 lakh FD wala naya link. Rates 21 Dec ko check hue the, SBI wale 15 Dec ke hi current."
- },
- {
-  "date": "2026-12-22",
-  "slug": "sbi-home-loan-rate-december-2026",
-  "old_title": "SBI home loan rate December 2026: EMI kitni badhegi?",
-  "new_title": "SBI home loan rate December 2026: ₹40 lakh par EMI ₹1,255 zyada",
-  "old_description": "SBI home loan rate December 2026: EBLR 8.15% se 8.65%. ₹40 lakh loan, 20 saal par EMI ₹1,255 zyada. Table, reset ka niyam aur ₹5.63 lakh bachane ka tarika.",
-  "new_description": "SBI home loan rate December 2026: EBLR 8.15% se 8.65%. ₹40 lakh loan, 20 saal par EMI ₹1,255 zyada. Table, reset ka niyam aur ₹5.63 lakh bachane ka tarika.",
-  "changes": "Title mein answer number (₹40 lakh par EMI ₹1,255 zyada). MPC minutes (rate cut nahi, agli meeting 3-5 Feb 2027) ka link aur salary par home loan link joda. EBLR 8.65% verified."
- },
- {
-  "date": "2026-12-22",
-  "slug": "1000-sip-20-saal-mein-kitna-banega",
-  "old_title": "1000 SIP for 20 years: ₹2.4 lakh se ₹9.99 lakh kaise?",
-  "new_title": "1000 SIP for 20 years: ₹2.4 lakh se ₹9.99 lakh kaise?",
-  "old_description": "1000 SIP for 20 years: 12% return maan kar ₹2.4 lakh se lagbhag ₹9.99 lakh. 8% se 14% tak table, 10% step-up par ₹19.9 lakh, tax aur mehangai ka sach.",
-  "new_description": "1000 SIP for 20 years: 12% return maan kar ₹2.4 lakh se lagbhag ₹9.99 lakh. 8% se 14% tak table, 10% step-up par ₹19.9 lakh, tax aur mehangai ka sach.",
-  "changes": "Title/description theek. 2 naye internal links (MF tax, 3000 SIP 15 saal). 1 crore mein 39 saal wala number check."
- },
- {
-  "date": "2026-12-22",
-  "slug": "rbi-mpc-minutes-december-2026",
-  "old_title": "RBI MPC minutes December 2026: rate cut nahi, EMI ka kya?",
-  "new_title": "RBI MPC minutes December 2026: repo 6%, EMI ₹2,344 zyada",
-  "old_description": "RBI MPC minutes December 2026: repo 6%, rate cut abhi nahi. ₹50 lakh home loan ki EMI ₹2,344 badhi. FD aur loan wale ab kya karein, simple hisaab.",
-  "new_description": "RBI MPC minutes December 2026: repo 6%, rate cut abhi nahi. ₹50 lakh home loan ki EMI ₹2,344 badhi. FD aur loan wale ab kya karein, simple hisaab.",
-  "changes": "Title mein repo 6% aur EMI ₹2,344. FAQ mein agli MPC ki pakki tareekh 3-5 Feb 2027 (pehle 'February ki shuruaat'). Raw URL anchor theek kiya, SBI home loan aur personal loan EMI links joda."
- },
- {
-  "date": "2026-12-22",
-  "slug": "10-lakh-salary-par-kitna-tax",
-  "old_title": "10 lakh salary par kitna tax? New regime ₹0, old ₹70,200",
-  "new_title": "10 lakh salary par kitna tax? New regime ₹0, old ₹70,200",
-  "old_description": "10 lakh salary par kitna tax (FY 2026-27): new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹70,200. In-hand, HRA case aur poori table.",
-  "new_description": "10 lakh salary par kitna tax (FY 2026-27): new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹70,200. In-hand, HRA case aur poori table.",
-  "changes": "Title/description theek. SIP section mein naya internal link (3000 SIP 15 saal). New regime ₹0 / 87A rebate current."
- },
- {
-  "date": "2026-12-22",
-  "slug": "50-lakh-corpus-kitne-saal-chalega",
-  "old_title": "50 lakh corpus kitne saal chalega? ₹30,000 par sirf 15 saal",
-  "new_title": "50 lakh corpus kitne saal chalega? ₹30,000 par sirf 15 saal",
-  "old_description": "50 lakh corpus kitne saal chalega: ₹30,000 mahina aur 6% mehngai par sirf 15.4 saal. ₹20,000 se ₹50,000 tak table, 30 saal ka sahi hisaab.",
-  "new_description": "50 lakh corpus kitne saal chalega: ₹30,000 mahina aur 6% mehngai par sirf 15.4 saal. ₹20,000 se ₹50,000 tak table, 30 saal ka sahi hisaab.",
-  "changes": "Title/description theek. 4 percent rule ka link joda; SCSS ke saath note ki Jan-Mar 2027 rate abhi announce nahi hua."
- },
- {
-  "date": "2026-12-22",
-  "slug": "emergency-fund-kitna-hona-chahiye",
-  "old_title": "Emergency Fund kitna hona chahiye? Kharche ka 6 guna, hisaab",
-  "new_title": "Emergency fund kitna hona chahiye? ₹51,000 kharcha = ₹3.06 lakh",
-  "old_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
-  "new_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
-  "changes": "Title mein answer number (₹51,000 kharcha = ₹3.06 lakh). RD 6.5% assumption ko SBI ki December 2026 RD rate 6.50% se joda (verified). 2 naye internal links (RBI fraud compensation, 25000 salary money plan). RD aur inflation numbers Python se dobara check, sahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "swp-se-har-mahine-kitna-nikal-sakte-hain",
-  "old_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
-  "new_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
-  "old_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
-  "new_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
-  "changes": "2 naye internal links (50 lakh corpus kitne saal chalega, mutual fund par tax). LTCG/STCG rules current (verified). Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "ctc-se-in-hand-salary-kitni",
-  "old_title": "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina",
-  "new_title": "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina",
-  "old_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table.",
-  "new_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table.",
-  "changes": "EPF ₹25,000 wage ceiling (17 Sep 2026) aur labour codes ki date dobara verify. 2 naye internal links (10 lakh salary tax, 25000 salary money plan). Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "nps-vs-ppf-kaun-behtar",
-  "old_title": "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore",
-  "new_title": "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore",
-  "old_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar.",
-  "new_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar.",
-  "changes": "NPS exit rules (80:20, ₹12 lakh, ₹5 lakh premature, 4 partial withdrawal 4 saal gap) verify kiye, sahi. 1 naya internal link (private job pension). Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "aaj-ke-1-lakh-ki-value-20-saal-baad",
-  "old_title": "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180",
-  "new_title": "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180",
-  "old_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach.",
-  "new_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach.",
-  "changes": "RBI ka FY27 CPI andaaza 5.3% verify kiya. Education inflation section mein naya internal link (bachche ki padhai 25 lakh plan). Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "20-lakh-salary-par-kitna-tax",
-  "old_title": "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh",
-  "new_title": "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh",
-  "old_description": "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
-  "new_description": "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
-  "changes": "1 naya internal link (10 lakh salary par kitna tax). Slabs aur old regime tax dobara check, sahi. Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "25000-basic-par-pf-kitna-banega",
-  "old_title": "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega",
-  "new_title": "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega",
-  "old_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh.",
-  "new_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh.",
-  "changes": "1 naya internal link (25000 salary money plan). Wage ceiling aur 8.25% rate current. Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "sukanya-samriddhi-yojana-5000-per-month-kitna-milega",
-  "old_title": "Sukanya Samriddhi Yojana 5000 per month: 21 saal mein ₹27.73 lakh",
-  "new_title": "Sukanya Samriddhi Yojana 5000 per month: ₹27.73 lakh milega",
-  "old_description": "Sukanya Samriddhi Yojana 5000 per month par 8.2% se 21 saal mein lagbhag ₹27.73 lakh. Aap daalenge ₹9 lakh. 250 se 12,500 tak ki poori table dekhiye.",
-  "new_description": "Sukanya Samriddhi Yojana 5000 per month par 8.2% se 21 saal mein lagbhag ₹27.73 lakh. Aap daalenge ₹9 lakh. 250 se 12,500 tak ki poori table dekhiye.",
-  "changes": "Title 65 se 59 characters (₹27.73 lakh milega). Saare numbers Python se verify (table, April vs March, 18 par 50%). Section 123 verify. Naya internal link (bachche ki padhai 25 lakh plan)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "bachche-ki-padhai-ke-liye-25-lakh-plan",
-  "old_title": "Bachche ki padhai ke liye kitna save karein: 25 lakh ka plan",
-  "new_title": "Bachche ki padhai ke liye kitna save karein: ₹16,700 SIP plan",
-  "old_description": "Bachche ki padhai ke liye kitna save karein? Aaj ka ₹25 lakh course 15 saal baad ₹79 lakh ka hoga: ₹16,700 SIP ya ₹9,600 step-up SIP se plan.",
-  "new_description": "Bachche ki padhai ke liye kitna save karein? Aaj ka ₹25 lakh course 15 saal baad ₹79 lakh ka hoga: ₹16,700 SIP ya ₹9,600 step-up SIP se plan.",
-  "changes": "Title mein answer number (₹16,700 SIP plan). Saare SIP, step-up, Sukanya, RD, loan EMI numbers Python se verify, sahi. Naya internal link (mutual fund par tax)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "scss-30-lakh-interest-per-month",
-  "old_title": "SCSS 30 lakh interest per month: ₹20,500, par har mahine nahi",
-  "new_title": "SCSS 30 lakh interest per month: ₹20,500, par har mahine nahi",
-  "old_description": "SCSS 30 lakh interest per month: 8.2% par ₹20,500 ka hisaab, par paisa har 3 mahine ₹61,500 aata hai. Tax, TDS, Form 15H aur 3 galtiyan.",
-  "new_description": "SCSS 30 lakh interest per month: 8.2% par ₹20,500 ka hisaab, par paisa har 3 mahine ₹61,500 aata hai. Tax, TDS, Form 121 aur 3 galtiyan.",
-  "changes": "Form 15H ki jagah Form 121 (1 April 2026 se naye Income-tax Rules, verified) body, step plan, FAQ aur description mein. 80C ke saath naya section 123 joda. SCSS rules (8.2%, ₹30 lakh, penalty, ₹1 lakh TDS) verify. Naya internal link (50 lakh corpus kitne saal chalega)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "25000-salary-money-plan-pehli-naukri",
-  "old_title": "25000 salary money plan: pehli naukri mein kya karein",
-  "new_title": "25000 salary money plan: ₹23,200 in hand se ₹5,000 bachat",
-  "old_description": "25000 salary money plan: haath mein lagbhag ₹23,200. Kharcha ₹18,200, bachat ₹5,000. Pehle emergency fund, phir SIP. 3 asli budget aur 12 mahine ka plan.",
-  "new_description": "25000 salary money plan: haath mein lagbhag ₹23,200. Kharcha ₹18,200, bachat ₹5,000. Pehle emergency fund, phir SIP. 3 asli budget aur 12 mahine ka plan.",
-  "changes": "Title mein answer number (₹23,200 in hand se ₹5,000 bachat). In-hand, PF, SIP aur credit card numbers Python se verify, sahi. Body mein badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "rbi-fraud-compensation-25000-rules",
-  "old_title": "RBI fraud compensation 1 Jan 2027 se: ₹25,000 kaise milega?",
-  "new_title": "RBI fraud compensation 1 Jan 2027 se: ₹25,000 kaise milega?",
-  "old_description": "RBI fraud compensation: 1 Jan 2027 se online fraud mein ₹50,000 tak ke nuksan par 85% ya ₹25,000 (jo kam ho) wapas. 5 din ka niyam aur poora hisaab.",
-  "new_description": "RBI fraud compensation: 1 Jan 2027 se online fraud mein ₹50,000 tak ke nuksan par 85% ya ₹25,000 (jo kam ho) wapas. 5 din ka niyam aur poora hisaab.",
-  "changes": "Sab check: 1 Jan 2027 date, 85%/₹25,000 cap, 5 din ka niyam abhi bhi current (verified), hisaab sahi. Koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "ppf-15-saal-mein-kitna-milega",
-  "old_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
-  "new_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
-  "old_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
-  "new_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
-  "changes": "Numbers Python se dobara check (sahi). PPF 7.1% current. Naya internal link: paisa double kitne saal mein (PPF 10.1 saal)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "xirr-vs-cagr-kya-fark-hai",
-  "old_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
-  "new_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
-  "old_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
-  "new_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
-  "changes": "Check kiya: title, description, keyword, FAQ, 4 internal links, UTM sab theek; inflation 6.17% current. Koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "gratuity-kitni-milegi-formula",
-  "old_title": "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh",
-  "new_title": "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh",
-  "old_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table.",
-  "new_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table.",
-  "changes": "₹20 lakh tax-free gratuity limit WebSearch se verify (abhi bhi wahi). Formula numbers sahi. Koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "ppf-vs-sip-kahan-zyada-paisa",
-  "old_title": "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh",
-  "new_title": "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh",
-  "old_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
-  "new_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
-  "changes": "LTCG 12.5%/₹1.25 lakh, STCG 20%, PPF 7.1% current. Naya internal link: mutual fund par tax (LTCG, STCG) tax wale section mein."
- },
- {
-  "date": "2026-12-22",
-  "slug": "umar-ke-hisaab-se-asset-allocation",
-  "old_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
-  "new_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
-  "old_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
-  "new_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
-  "changes": "Check kiya: sab SEO points aur links theek, koi rate stale nahi. Koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "50-lakh-home-loan-emi-kitni",
-  "old_title": "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446",
-  "new_title": "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446",
-  "old_description": "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika.",
-  "new_description": "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika.",
-  "changes": "Repo 6%, SBI EBLR 8.65% (15 Dec) current; EMI table sahi. Koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "40-ki-umar-mein-retirement-planning-zero-saving",
-  "old_title": "40 ki umar mein retirement planning: zero saving se ₹3.6 crore",
-  "new_title": "40 ki umar mein retirement planning: zero saving se ₹3.6 crore",
-  "old_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai.",
-  "new_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai.",
-  "changes": "Check kiya: EPF 8.25%, PPF 7.1%, CPI 6.17%, repo 6% sab current. Koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "10-lakh-car-loan-emi-5-saal",
-  "old_title": "10 lakh car loan EMI for 5 years: ₹20,517 ya ₹23,750?",
-  "new_title": "10 lakh car loan EMI for 5 years: ₹20,517 ya ₹23,750?",
-  "old_description": "10 lakh car loan EMI for 5 years: 8.5% reducing rate par ₹20,517, flat rate par ₹23,750. Rate same, fark ₹1.94 lakh. Bank-wise table aur check.",
-  "new_description": "10 lakh car loan EMI for 5 years: 8.5% reducing rate par ₹20,517, flat rate par ₹23,750. Rate same, fark ₹1.94 lakh. Bank-wise table aur check.",
-  "changes": "Saari EMI, flat vs reducing aur prepayment numbers Python se check (sahi). Car loan rates Dec 2026 reports se match. Naya internal link: 5 lakh personal loan EMI."
- },
- {
-  "date": "2026-12-22",
-  "slug": "paisa-double-kitne-saal-mein-hoga",
-  "old_title": "Paisa double kitne saal mein hoga? FD 11.5, PPF 10.1 saal",
-  "new_title": "Paisa double kitne saal mein hoga? FD 11.5, PPF 10.1 saal",
-  "old_description": "Paisa double kitne saal mein hoga: SBI FD 6.05% par 11.5 saal, PPF 7.1% par 10.1, KVP 115 mahine, 12% equity par lagbhag 6 saal. Rule of 72 aur tax ka sach.",
-  "new_description": "Paisa double kitne saal mein hoga: SBI FD 6.05% par 11.5 saal, PPF 7.1% par 10.1, KVP 115 mahine, 12% equity par lagbhag 6 saal. Rule of 72 aur tax ka sach.",
-  "changes": "Saare double-time numbers Python se check (sahi). Heading se 'aaj' hata kar 'December 2026'. Mehngai section mein Nov 2026 CPI 6.17% (food 9.04%) aur naya link retail inflation November 2026."
- },
- {
-  "date": "2026-12-22",
-  "slug": "25000-rent-par-hra-exemption-kitna",
-  "old_title": "25000 rent par HRA exemption: ₹20,000 mahina, ₹74,880 bachat",
-  "new_title": "25000 rent par HRA exemption: ₹20,000 mahina, ₹74,880 bachat",
-  "old_description": "25000 rent par HRA exemption kitna? ₹40,000-50,000 basic par ₹20,000 mahina (₹2.4 lakh saal), 30% slab par ₹74,880 tax bachat. 8 cities ka naya rule.",
-  "new_description": "25000 rent par HRA exemption kitna? ₹40,000-50,000 basic par ₹20,000 mahina (₹2.4 lakh saal), 30% slab par ₹74,880 tax bachat. 8 cities ka naya rule.",
-  "changes": "HRA table/examples Python se check (sahi). Naya internal link: 10 lakh salary par kitna tax (regime muqabla)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "5-lakh-personal-loan-emi-kitni",
-  "old_title": "5 lakh personal loan EMI: 5 saal ₹10,871, 3 saal ₹16,369",
-  "new_title": "5 lakh personal loan EMI: 5 saal ₹10,871, 3 saal ₹16,369",
-  "old_description": "5 lakh personal loan EMI kitni? 11% rate par 5 saal ke liye ₹10,871, 3 saal ke liye ₹16,369. Par 5 saal mein byaaj ₹62,976 zyada. Table aur check.",
-  "new_description": "5 lakh personal loan EMI kitni? 11% rate par 5 saal ke liye ₹10,871, 3 saal ke liye ₹16,369. Par 5 saal mein byaaj ₹62,976 zyada. Table aur check.",
-  "changes": "EMI, APR 11.8%, flat 18.8%, prepayment numbers Python se check (sahi). RBI prepayment rule current. Koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "inflation-se-retirement-kharcha-kitna-badhega",
-  "old_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
-  "new_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
-  "old_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
-  "new_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
-  "changes": "FD wala example purane 7% se SBI ke current 6.50% par (30% slab + cess ke baad 4.5%), November 2026 CPI 6.17% joda. 2 naye internal links (retail inflation Nov 2026, 50000 salary retirement plan). Title/description theek the."
- },
- {
-  "date": "2026-12-22",
-  "slug": "5000-sip-20-saal-mein-kitna-banega",
-  "old_title": "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh",
-  "new_title": "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh",
-  "old_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
-  "new_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
-  "changes": "30 saal row ki galat rounding theek: ₹1.77 crore se ₹1.76 crore, kamaai ₹1.59 se ₹1.58 crore (Python: ₹1,76,49,569). Naya internal link (5000 SIP 30 saal). Baaki numbers dobara check, sahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "epf-retirement-tak-kitna-banega",
-  "old_title": "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore",
-  "new_title": "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore",
-  "old_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam.",
-  "new_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam.",
-  "changes": "EPF 10% minimum balance / 2 mahine wala niyam abhi bhi notify nahi hua (search se check), wording '17 December tak' ko '22 December 2026 tak' kiya. ₹25,000 wage ceiling (17 Sep 2026) verified."
- },
- {
-  "date": "2026-12-22",
-  "slug": "fd-vs-sip-kya-chunein",
-  "old_title": "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?",
-  "new_title": "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?",
-  "old_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
-  "new_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
-  "changes": "Mehngai point mein November 2026 CPI 6.17% aur retail inflation post ka internal link joda. SBI rates current (15 Dec wale)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "aapka-risk-profile-kya-hai",
-  "old_title": "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak",
-  "new_title": "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak",
-  "old_description": "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye.",
-  "new_description": "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye.",
-  "changes": "Koi badlav nahi: checklist poori (19 Dec ko audit hua tha, links aur facts current)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "2000-sip-10-saal-mein-kitna-banega",
-  "old_title": "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh",
-  "new_title": "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh",
-  "old_description": "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table.",
-  "new_description": "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table.",
-  "changes": "Koi badlav nahi: numbers aur tax (₹12,460 bina cess) Python se check, links current."
- },
- {
-  "date": "2026-12-22",
-  "slug": "50000-salary-par-retirement-plan",
-  "old_title": "50000 salary retirement planning: ₹4.6 crore ka poora plan",
-  "new_title": "50000 salary retirement planning: ₹4.6 crore ka poora plan",
-  "old_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
-  "new_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
-  "changes": "Koi badlav nahi: 21 Dec ko audit hua, facts (EPF 8.25%, ₹25,000 ceiling, CPI 6.17%, repo 6%, PPF 7.1%) current."
- },
- {
-  "date": "2026-12-22",
-  "slug": "10000-sip-10-saal-mein-kitna-banega",
-  "old_title": "10000 SIP for 10 years: ₹12 lakh se banega ₹23.2 lakh",
-  "new_title": "10000 SIP for 10 years: ₹12 lakh se banega ₹23.2 lakh",
-  "old_description": "10000 SIP for 10 years: 12% return maan kar ₹12 lakh se lagbhag ₹23.2 lakh banta hai. 8% se 14% tak ka table, tax, aur 10 saal baad ki sabse badi galti.",
-  "new_description": "10000 SIP for 10 years: 12% return maan kar ₹12 lakh se lagbhag ₹23.2 lakh banta hai. 8% se 14% tak ka table, tax, aur 10 saal baad ki sabse badi galti.",
-  "changes": "Title mein answer number ₹23.2 lakh. 2 naye internal links (3000 SIP 15 saal, mutual fund tax LTCG/STCG). Tax ₹1.30 lakh aur ₹6.97 lakh Python se check."
- },
- {
-  "date": "2026-12-22",
-  "slug": "retail-inflation-november-2026",
-  "old_title": "Retail inflation November 2026: 6.17%, kharcha kitna badha?",
-  "new_title": "Retail inflation November 2026: 6.17%, kharcha kitna badha?",
-  "old_description": "Retail inflation November 2026 mein 6.17%, khana 9.04% mehnga. ₹50,000 ke ghar kharche par saal ka ₹37,020 extra. FD ka asli return aur kya karein.",
-  "new_description": "Retail inflation November 2026 mein 6.17%, khana 9.04% mehnga. ₹50,000 ke ghar kharche par saal ka ₹37,020 extra. FD ka asli return aur kya karein.",
-  "changes": "FAQ mein agli RBI MPC tareekh 3-5 February 2027 joda. 2 naye internal links (RBI MPC minutes Dec 2026, SBI home loan rate Dec 2026). FD table Python se check."
- },
- {
-  "date": "2026-12-22",
-  "slug": "5000-sip-30-saal-mein-kitna-banega",
-  "old_title": "5000 SIP 30 saal mein kitna banega? ₹18 lakh se ₹1.76 crore",
-  "new_title": "5000 SIP 30 saal mein kitna banega? ₹18 lakh se ₹1.76 crore",
-  "old_description": "5000 SIP 30 saal mein 12% return par lagbhag ₹1.76 crore banta hai, aapka paisa sirf ₹18 lakh. Umar ke hisaab se table, tax aur mehangai ka sach.",
-  "new_description": "5000 SIP 30 saal mein 12% return par lagbhag ₹1.76 crore banta hai, aapka paisa sirf ₹18 lakh. Umar ke hisaab se table, tax aur mehangai ka sach.",
-  "changes": "4% nikaalne wali line par naya internal link (4 percent rule India). Saare numbers (₹1.76 crore, ₹81.6 lakh, ₹17,665, ₹19.66 lakh tax, ₹30.7 lakh) Python se check."
- },
- {
-  "date": "2026-12-22",
-  "slug": "8th-pay-commission-salary-kitni-badhegi",
-  "old_title": "8th Pay Commission salary kitni badhegi? 1.83 ka asli hisaab",
-  "new_title": "8th Pay Commission salary kitni badhegi? 1.83 ka asli hisaab",
-  "old_description": "8th Pay Commission salary kitni badhegi? JPMorgan ka andaza: fitment 1.83, par asli badhotri 83% nahi, lagbhag 12-14%. Arrears aur pension ka hisaab.",
-  "new_description": "8th Pay Commission salary kitni badhegi? JPMorgan ka andaza: fitment 1.83, par asli badhotri 83% nahi, lagbhag 12-14%. Arrears aur pension ka hisaab.",
-  "changes": "Arrears tax point par naya internal link (10 lakh salary tax). Fitment ab bhi tay nahi (22 Dec search), DA 63% aur arrears math check."
- },
- {
-  "date": "2026-12-22",
-  "slug": "vpf-mein-extra-paisa-kitna-fayda",
-  "old_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
-  "new_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
-  "old_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
-  "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
-  "changes": "Table ke numbers Python se dobara check (sahi). EPF 8.25% aur EPS ceiling ₹25,000 (Sept 2026) verified. 80C ke saath naye Act ka section 123 note joda. Naya internal link: private job pension (EPF+EPS+NPS)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "step-up-sip-se-kitna-zyada-banega",
-  "old_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
-  "new_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
-  "old_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
-  "new_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
-  "changes": "Numbers Python se check (sahi). Tax section mein 'Budget 2026 mein LTCG/STCG rates nahi badle' aur naya link mutual fund par tax (20 Dec) joda."
- },
- {
-  "date": "2026-12-22",
-  "slug": "eps-pension-kitni-milegi",
-  "old_title": "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500",
-  "new_title": "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500",
-  "old_description": "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath.",
-  "new_description": "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath.",
-  "changes": "Koi badlaav nahi. ₹25,000 wage ceiling (17 Sept 2026), EPS 2026 aur minimum pension ₹1,000 abhi bhi current (verified). SEO checklist poora, links theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "rd-mein-har-mahine-kitna-banega",
-  "old_title": "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)",
-  "new_title": "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)",
-  "old_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
-  "new_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
-  "changes": "RD table Python se check (sahi). Repo 6%, SBI rates 15 Dec, Jan-Mar 2027 rate abhi announce nahi: sab current. Naya internal link: paisa double kitne saal mein."
- },
- {
-  "date": "2026-12-22",
-  "slug": "apni-net-worth-kaise-nikalein",
-  "old_title": "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh",
-  "new_title": "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh",
-  "old_description": "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein.",
-  "new_description": "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein.",
-  "changes": "Koi badlaav nahi. Koi rate/rule nahi jo purana ho; SEO checklist aur links (19 Dec tak) theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "25000-sip-15-saal-mein-kitna-banega",
-  "old_title": "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?",
-  "new_title": "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?",
-  "old_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
-  "new_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
-  "changes": "Koi badlaav nahi. 10/12/14% aur step up numbers Python se check (sahi), LTCG 12.5%/₹1.25 lakh current. Links pehle se naye posts tak."
- },
- {
-  "date": "2026-12-22",
-  "slug": "50-lakh-fd-interest-per-month",
-  "old_title": "50 lakh FD interest per month: ₹27,083, haath mein ₹18,633",
-  "new_title": "50 lakh FD interest per month: ₹27,083, haath mein ₹18,633",
-  "old_description": "50 lakh FD interest per month: SBI 6.50% par ₹27,083, senior citizen ko 7% par ₹29,167. Tax ke baad 30% slab mein ₹18,633. Bank-wise table dekhiye.",
-  "new_description": "50 lakh FD interest per month: SBI 6.50% par ₹27,083, senior citizen ko 7% par ₹29,167. Tax ke baad 30% slab mein ₹18,633. Bank-wise table dekhiye.",
-  "changes": "Saare numbers Python se check (sahi). SBI aur HDFC (16 Dec) rates, Form 121, DICGC ₹5 lakh verified. 2 naye internal links: SCSS 30 lakh, 50 lakh corpus kitne saal chalega."
- },
- {
-  "date": "2026-12-22",
-  "slug": "gold-rate-december-2026",
-  "old_title": "Gold rate December 2026: 10 gram ₹18,380 sasta, ab lein?",
-  "new_title": "Gold rate December 2026: 10 gram ₹20,130 sasta, ab lein?",
-  "old_description": "Gold rate December 2026: 24K sona 10 gram ₹1,27,640, 5 November se ₹18,380 kam. 20 gram gehne ka poora bill, making charge ka asar aur kya karein.",
-  "new_description": "Gold rate December 2026: 22 December ko 24K sona 10 gram ₹1,25,890, 5 November se ₹20,130 kam. 20 gram gehne ka bill, making charge aur kya karein.",
-  "changes": "22 December ka rate (24K ₹1,25,890, 22K ₹1,15,400, Upstox) joda; seedha jawab, title, description, FAQ aur ₹1 lakh wala example naye rate par (Python). 'Aaj/teen din se' wale purane shabd hataaye; 17 Dec ka bill table dated rakha. Upstox source joda."
- },
- {
-  "date": "2026-12-22",
-  "slug": "atal-pension-yojana-5000-pension-kitna-jama",
-  "old_title": "Atal Pension Yojana 5000 pension: ₹210 se ₹1,454 mahina",
-  "new_title": "Atal Pension Yojana 5000 pension: ₹210 se ₹1,454 mahina",
-  "old_description": "Atal Pension Yojana 5000 pension ke liye 18 ki umar mein ₹210, 30 par ₹577, 40 par ₹1,454 mahina. Kul jama, asli return, mehangai aur kaun nahi jud sakta.",
-  "new_description": "Atal Pension Yojana 5000 pension ke liye 18 ki umar mein ₹210, 30 par ₹577, 40 par ₹1,454 mahina. Kul jama, asli return, mehangai aur kaun nahi jud sakta.",
-  "changes": "'Is mahine' ki jagah 'December 2026 mein' (10 crore enrolment). Naya internal link: 25000 salary money plan (pehli naukri)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "itr-31-december-2026-deadline",
-  "old_title": "ITR 31 December 2026 deadline: 11 din bache, refund bachao",
-  "new_title": "ITR 31 December 2026 deadline: late fee ₹5,000, refund bachao",
-  "old_description": "ITR 31 December 2026 deadline: belated return ki aakhri tareekh. Late fee ₹1,000 ya ₹5,000. Chooke to ₹20,000 ka refund bhi ja sakta hai. Simple hisaab.",
-  "new_description": "ITR 31 December 2026 deadline: belated return ki aakhri tareekh. Late fee ₹1,000 ya ₹5,000. Chooke to ₹20,000 ka refund bhi ja sakta hai. Simple hisaab.",
-  "changes": "Purana '11 din bache' title aur pehli line se hataya (22 Dec ko galat). Deadline extend nahi hui (verified) ye likha. Naya internal link: 10 lakh salary par kitna tax."
- },
- {
-  "date": "2026-12-22",
-  "slug": "3000-sip-15-saal-mein-kitna-banega",
-  "old_title": "3000 SIP 15 saal mein kitna banega? ₹5.4 lakh se ₹15.1 lakh",
-  "new_title": "3000 SIP 15 saal mein kitna banega? ₹5.4 lakh se ₹15.1 lakh",
-  "old_description": "3000 SIP 15 saal mein 12% return par lagbhag ₹15.14 lakh banta hai, aapka paisa sirf ₹5.4 lakh. Return table, 5 saal deri ka nuksaan, tax ka sach.",
-  "new_description": "3000 SIP 15 saal mein 12% return par lagbhag ₹15.14 lakh banta hai, aapka paisa sirf ₹5.4 lakh. Return table, 5 saal deri ka nuksaan, tax ka sach.",
-  "changes": "Koi badlaav nahi (aaj hi publish hua). 8-14% aur step up numbers Python se check (sahi), tax rules current, SEO checklist poora."
- },
- {
-  "date": "2026-12-22",
-  "slug": "nps-se-kitni-pension-milegi",
-  "old_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
-  "new_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
-  "old_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
-  "new_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
-  "changes": "NPS 80% nikaasi aur 60% tax-free limit dobara check (Income-tax Act 2025 mein bhi 60%, verified). Naya internal link: private job pension ka hisaab. Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "12-lakh-salary-par-kitna-tax",
-  "old_title": "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh",
-  "new_title": "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh",
-  "old_description": "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table.",
-  "new_description": "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table.",
-  "changes": "Slab, ₹75,000 standard deduction, ₹12 lakh rebate current (verified). Naya internal link: 10 lakh salary par kitna tax. Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "nps-tax-benefit-80ccd-1b",
-  "old_title": "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat",
-  "new_title": "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat",
-  "old_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
-  "new_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
-  "changes": "Sab check kiya: 80CCD(2) 14%/10%, ₹7.5 lakh limit, 20% annuity, 60% tax-free current. Already 4 internal links + 2 calculator links, koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "30-lakh-home-loan-emi-kitni",
-  "old_title": "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)",
-  "new_title": "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)",
-  "old_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat.",
-  "new_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat.",
-  "changes": "Repo 6%, SBI EBLR 8.65%, RLLR 8.25% current. 2 naye internal links: RBI MPC minutes December 2026, ghar khareedein ya kiraye. Title/description pehle se theek."
- },
- {
-  "date": "2026-12-22",
-  "slug": "10000-sip-se-1-crore-kitne-saal-mein",
-  "old_title": "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina",
-  "new_title": "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina",
-  "old_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
-  "new_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
-  "changes": "Numbers aur LTCG 12.5%/₹1.25 lakh current. Pehle se 5 internal links aur SIP calculator UTM ke saath, koi badlaav nahi."
- },
- {
-  "date": "2026-12-22",
-  "slug": "1-crore-se-har-mahine-kitni-income",
-  "old_title": "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333",
-  "new_title": "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333",
-  "old_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000.",
-  "new_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000.",
-  "changes": "FD line theek ki: HDFC/ICICI ke 5 saal wale 7.25%/6.75% verify nahi hue, unki jagah verified SBI 7.05% (15 Dec se) aur bade private bank 2-3 saal par senior 7.50% tak. 2 naye internal links: 4 percent rule, 50 lakh corpus. Baaki numbers same."
- },
- {
-  "date": "2026-12-22",
-  "slug": "private-job-pension-epf-eps-nps-hisaab",
-  "old_title": "Private job pension kaise milegi: EPF, EPS, NPS ka hisaab",
-  "new_title": "Private job pension kaise milegi? EPS se ₹11,429 tak, hisaab",
-  "old_description": "Private job pension kaise milegi? EPS se 30 saal par ₹11,429 mahina, baaki EPF aur NPS se. 2026 ke naye niyam, teen logon ka hisaab aur plan.",
-  "new_description": "Private job pension kaise milegi? EPS se 30 saal par ₹11,429 mahina, baaki EPF aur NPS se. 2026 ke naye niyam, teen logon ka hisaab aur plan.",
-  "changes": "Title mein answer number (EPS se ₹11,429 tak). Naya internal link: 4 percent rule (5% nikaasi ke saath). Facts (EPS ceiling ₹25,000, min pension ₹1,000, NPS exit rules) sources se consistent."
- },
- {
-  "date": "2026-12-22",
-  "slug": "retirement-ke-baad-1-lakh-mahina-kitna-corpus",
-  "old_title": "Retirement ke baad 1 lakh mahina: kitna corpus, kahan rakhein",
-  "new_title": "Retirement ke baad 1 lakh mahina: ₹3 crore corpus kyun chahiye?",
-  "old_description": "Retirement ke baad 1 lakh mahina chahiye? 30 saal ke liye lagbhag ₹2.7 se ₹3.4 crore corpus. ₹3 crore kahan rakhein, kitna tax, teen logon ka hisaab.",
-  "new_description": "Retirement ke baad 1 lakh mahina chahiye? 30 saal ke liye lagbhag ₹2.7 se ₹3.4 crore corpus. ₹3 crore kahan rakhein, kitna tax, teen logon ka hisaab.",
-  "changes": "Title mein ₹3 crore answer. Rate table ki line '17 December aaj ke rate' se '22 December ko check kiye' (SCSS 8.2, MIS 7.4, FRSB 8.05, SBI senior 7.05 sab current). Naya internal link: 4 percent rule."
- },
- {
-  "date": "2026-12-22",
-  "slug": "ghar-khareedein-ya-kiraye-par-rahein-80-lakh",
-  "old_title": "Ghar khareedein ya kiraye par rahein: 80 lakh ghar ka hisaab",
-  "new_title": "Ghar khareedein ya kiraye par rahein? ₹2.12 vs ₹3.24 crore",
-  "old_description": "Ghar khareedein ya kiraye par rahein? ₹80 lakh flat par 20 saal: ghar ₹2.12 crore, kiraya + nivesh ₹3.24 crore. Kab khareedna sahi hai, pura hisaab.",
-  "new_description": "Ghar khareedein ya kiraye par rahein? ₹80 lakh flat par 20 saal: ghar ₹2.12 crore, kiraya + nivesh ₹3.24 crore. Kab khareedna sahi hai, pura hisaab.",
-  "changes": "Title mein dono answer number (₹2.12 vs ₹3.24 crore). Heading 'Aaj ki situation' se 'December 2026 ki situation'. Agli MPC 3-5 Feb 2027 joda. 2 naye internal links: RBI MPC minutes, 25000 rent HRA."
- },
- {
-  "date": "2026-12-22",
-  "slug": "mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg",
-  "old_title": "Mutual fund par tax kaise lagta hai: LTCG, STCG ka pura hisaab",
-  "new_title": "Mutual fund par tax kaise lagta hai? 20% STCG, 12.5% LTCG (2026)",
-  "old_description": "Mutual fund par tax kaise lagta hai? Equity fund 12 mahine se pehle beche to 20%, baad mein ₹1.25 lakh se upar 12.5%. Debt fund slab rate par. Pura hisaab.",
-  "new_description": "Mutual fund par tax kaise lagta hai? Equity fund 12 mahine se pehle beche to 20%, baad mein ₹1.25 lakh se upar 12.5%. Debt fund slab rate par. Pura hisaab.",
-  "changes": "Title mein rates (20% STCG, 12.5% LTCG). Rates current (verified facts). 2 naye internal links: 10 lakh salary tax (Ankit ke example ke saath), ITR 31 December deadline (loss carry forward wali galti)."
- },
- {
-  "date": "2026-12-22",
-  "slug": "4-percent-rule-india-mein-chalega",
-  "old_title": "4 percent rule India mein chalega? 30 saal ka retirement hisaab",
-  "new_title": "4 percent rule India mein chalega? 3.5% zyada surakshit, hisaab",
-  "old_description": "4 percent rule India mein seedha nahi chalta. ₹50,000 mahina kharche par ₹1.5 crore kam pad sakta hai; 3-3.5% rate se ₹1.7-2 crore chahiye. Poora hisaab.",
-  "new_description": "4 percent rule India mein seedha nahi chalta. ₹50,000 mahina kharche par ₹1.5 crore kam pad sakta hai; 3-3.5% rate se ₹1.7-2 crore chahiye. Poora hisaab.",
-  "changes": "Title mein answer (3.5% zyada surakshit). Naya internal link: 50 lakh corpus kitne saal chalega. Facts current (CPI 6.17%, SCSS 8.2% Oct-Dec)."
- }
+  {
+    "date": "2026-12-14",
+    "slug": "1-crore-ke-liye-kitna-sip",
+    "old_title": "1 Crore ke liye kitna SIP karna padega? 10, 15, 20, 25 saal ki table",
+    "new_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
+    "old_description": "1 crore banane ke liye monthly SIP kitni chahiye? 10%, 12% return par 10 se 25 saal ki simple table, examples aur galtiyan jo log karte hain.",
+    "new_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
+    "changes": "Title mein answer number; description mein keyword + numbers; top par seedha jawab; keyword wala ## heading; 2 internal links (step-up SIP, 10000 SIP se 1 crore); 1 nayi FAQ. Saare numbers Python se dobara check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "emergency-fund-kitna-hona-chahiye",
+    "old_title": "Emergency Fund kitna hona chahiye? 3, 6 ya 9 mahine ka simple hisaab",
+    "new_title": "Emergency Fund kitna hona chahiye? Kharche ka 6 guna, hisaab",
+    "old_description": "Emergency fund kitna rakhein, kahan rakhein aur kaise banayein? Salaried family ke liye 3-6-9 mahine ki table, RD se banane ka plan aur common galtiyan.",
+    "new_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
+    "changes": "Title/description mein answer; top par seedha jawab (6 guna, ₹3.06 lakh); keyword wala ## heading; 2 internal links (RD, FD interest); 1 nayi FAQ. RD aur inflation numbers Python se check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "ppf-15-saal-mein-kitna-milega",
+    "old_title": "PPF mein 15 saal mein kitna milega? ₹12,000 se ₹1.5 lakh tak ka pura hisaab",
+    "new_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
+    "old_description": "PPF mein har saal paisa daalne par 15, 20 aur 25 saal baad kitna banega? 7.1% rate par table, 5 tareekh ka rule aur extension ka simple hisaab.",
+    "new_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
+    "changes": "PPF rate 7.1% (Oct-Dec 2026) dobara verify kiya; Income-tax Act 2025 (section number badle) ka note; top par seedha jawab; keyword wala ## heading; 2 internal links (PPF 1.5 lakh maturity, PPF vs SIP); 1 nayi FAQ; title/description mein number."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "inflation-se-retirement-kharcha-kitna-badhega",
+    "old_title": "Aaj ka ₹50,000 kharcha retirement par kitna hoga? Inflation ka pura hisaab",
+    "new_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
+    "old_description": "6% inflation par aaj ka ₹50,000 mahina kharcha 25 saal baad ₹2.15 lakh ban jaata hai. Simple table aur corpus ka hisaab samjhiye.",
+    "new_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
+    "changes": "Title mein keyword shuru mein; description 140 characters; top par seedha jawab; keyword wala ## heading; 2 internal links (1 lakh ki value, retirement corpus); 1 nayi FAQ. Table, corpus, SIP aur step-up numbers Python se check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "vpf-mein-extra-paisa-kitna-fayda",
+    "old_title": "VPF mein ₹5,000 extra daalein to retirement par kitna fayda? Pura hisaab",
+    "new_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
+    "old_description": "VPF kya hai, kaise shuru karein aur ₹2,000 se ₹10,000 mahina extra daalne par 10, 20, 30 saal mein kitna banta hai. 8.25% rate par simple table.",
+    "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
+    "changes": "Purana EPS hissa ₹1,250 badal kar ₹2,083 kiya (EPS wage ceiling Sept 2026 se ₹25,000); Rahul ke corpus Python se dobara nikaale: ₹2.21 cr se ₹2.08 cr aur ₹2.95 cr se ₹2.83 cr (VPF ka fayda ₹74 lakh wahi); PF withdrawal FAQ naye EPFO rules (3 category, 12 mahine, 25% balance) se update; EPF 8.25% verify; seedha jawab; keyword ## heading; 2 internal links; 1 nayi FAQ."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "nps-se-kitni-pension-milegi",
+    "old_title": "NPS mein ₹5,000 mahina daalein to 60 par kitni pension milegi? Pura hisaab",
+    "new_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
+    "old_description": "NPS mein ₹3,000, ₹5,000 ya ₹10,000 mahina daalne par 60 ki umar par kitna corpus aur kitni pension banti hai. Naye 80/20 exit rules ke saath simple table.",
+    "new_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
+    "changes": "Exit rules poore update kiye (PFRDA Dec 2025): 60 ya 15 saal par exit, ₹8 lakh tak poora paisa, ₹8-12 lakh ka alag rule; entry age 70 se 85; partial withdrawal 4 baar/25%; lump sum ke 60% se upar wale hisse par slab tax (₹18.44 lakh ka example); seedha jawab, keyword ## heading, 2 internal links, 1 nayi FAQ. Table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "retirement-ke-liye-kitna-corpus-chahiye",
+    "old_title": "Retirement Corpus Calculator: Kitna paisa chahiye? (Age-wise)",
+    "new_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
+    "old_description": "Retirement corpus calculator ka simple hisaab. ₹50,000 mahina kharche par 35 ki umar wale ko 60 par lagbhag ₹5.2 crore chahiye. Age-wise table dekhein.",
+    "new_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
+    "changes": "Inflation October 6.09% se November 2026 ka 6.17% kiya (2 jagah); SCSS 8.2% verify; ₹1 crore kitne saal chalega 19 se 19-20 saal (Python se dobara); pehle 100 shabdon mein keyword; 2 naye internal links (50,000 salary plan, 40 ki umar). Age-wise table check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "swp-se-har-mahine-kitna-nikal-sakte-hain",
+    "old_title": "SWP Calculator: ₹50 lakh se har mahine kitna nikaal sakte hain?",
+    "new_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
+    "old_description": "SWP calculator ka seedha hisaab. ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak nikaal sakte hain. Table, tax aur galtiyan dekhein.",
+    "new_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
+    "changes": "Pehle 100 shabdon mein keyword; 2 naye internal links (1 crore se monthly income, SBI FD rates December 2026); FD wali line mein December 2026 ke SBI rates ka sandarbh; LTCG 12.5%/₹1.25 lakh aur STCG 20% verify (2026-27 mein wahi). Table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "xirr-vs-cagr-kya-fark-hai",
+    "old_title": "XIRR vs CAGR: Kya fark hai, SIP ka sahi return kaise dekhein?",
+    "new_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
+    "old_description": "XIRR vs CAGR ka seedha fark. ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table aur misaal dekhein.",
+    "new_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
+    "changes": "Inflation ka number 5-6% se November 2026 ke 6.17% par update; 2 naye internal links (25000 SIP, 1 lakh lumpsum); title mein answer number. Table aur CAGR numbers Python se check kiye, sahi hain."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "5000-sip-20-saal-mein-kitna-banega",
+    "old_title": "5000 SIP for 20 years: ₹5000 SIP 20 saal mein kitna banega?",
+    "new_title": "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh",
+    "old_description": "5000 SIP for 20 years ka seedha hisaab. 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25, 30 saal ki table bhi.",
+    "new_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
+    "changes": "Pehli line mein keyword; 2 naye internal links (2000 SIP, 25000 SIP); LTCG 12.5%/₹1.25 lakh aur STCG 20% verify (2026-27 mein wahi); title mein answer number. Saari table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "step-up-sip-se-kitna-zyada-banega",
+    "old_title": "Step Up SIP Calculator: 10% badhane se kitna zyada banega?",
+    "new_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
+    "old_description": "Step up SIP calculator ka seedha hisaab. ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada.",
+    "new_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
+    "changes": "Pehli line mein keyword; title mein answer number; 2 naye internal links (10000 SIP se 1 crore, 40 ki umar mein planning). Table aur saare numbers Python se check kiye, sahi hain. LTCG 12.5%/₹1.25 lakh aur STCG 20% verify kiya, abhi bhi wahi."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "12-lakh-salary-par-kitna-tax",
+    "old_title": "12 Lakh Salary Tax: New aur Old regime mein kitna lagega?",
+    "new_title": "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh",
+    "old_description": "12 lakh salary tax new regime mein ₹0, old regime mein ₹1.12 lakh tak. FY 2026-27 ka poora hisaab, 13, 15, 20 lakh salary table ke saath.",
+    "new_description": "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table.",
+    "changes": "Title mein saal aur dono regime ke answer number; 2 naye internal links (15 lakh, 20 lakh salary tax); intro mein table ki range theek ki; ITR FAQ saaf kiya (TDS refund). FY 2026-27 slabs, ₹60,000 rebate aur ₹75,000 standard deduction verify kiye, wahi hain. Poori table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "lumpsum-vs-sip-kya-behtar",
+    "old_title": "Lumpsum Calculator: ₹5 lakh ek saath lagayein ya SIP karein?",
+    "new_title": "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh",
+    "old_description": "Lumpsum calculator se seedha hisaab. ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine SIP se ₹14.8 lakh. Kab kya behtar, table ke saath.",
+    "new_description": "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath.",
+    "changes": "Title mein dono answer numbers; pehli line mein keyword; 2 naye internal links (1 lakh lumpsum 20 saal, FD vs SIP). Table aur dono market scenario Python se check kiye, sahi hain. LTCG/STCG rates verify kiye, wahi hain."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "ctc-se-in-hand-salary-kitni",
+    "old_title": "In Hand Salary Calculator: ₹10 lakh CTC par haath mein kitna?",
+    "new_title": "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina",
+    "old_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,000 se ₹77,500 mahina. PF, gratuity, tax katne ke baad 6 se 25 lakh CTC ki table.",
+    "new_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table.",
+    "changes": "PURANA NIYAM THEEK KIYA: PF wage ceiling ₹15,000 se ₹25,000 (17 Sept 2026), limit par PF ₹1,800 se ₹3,000. 10 lakh CTC ka in hand ₹77,521 se ₹75,121; poori table, tax aur PF corpus (₹60.8 lakh se ₹37.8 lakh, kyunki fark ab ₹4,000 mahina) Python se dobara nikaale. Labour code ki tareekh 1 April 2026 se 21 Nov 2025 ki aur 50% wages rule sahi samjhaya. Nayi PF limit section, 2 naye internal links, linkedin_text ke numbers bhi theek."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "gratuity-kitni-milegi-formula",
+    "old_title": "Gratuity Calculator: 5 saal naukri par kitni gratuity milegi?",
+    "new_title": "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh",
+    "old_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur 25k se 1 lakh basic ki table.",
+    "new_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table.",
+    "changes": "Title mein saal aur answer number; pehli line mein keyword; labour code ki laagu tareekh (21 Nov 2025) jodi aur 50% wages rule sahi samjhaya; 2 naye internal links (EPF retirement tak, private job pension). ₹20 lakh limit, 5 saal / fixed-term 1 saal aur 30 din ka niyam verify kiya. Table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "epf-retirement-tak-kitna-banega",
+    "old_title": "EPF Calculator: Retirement tak PF mein kitna paisa banega?",
+    "new_title": "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore",
+    "old_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar aur salary ke hisaab se poori table aur naye niyam.",
+    "new_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam.",
+    "changes": "PURANA/ADHOORA NIYAM THEEK KIYA: PF nikaalne wale hisse mein ab EPF Scheme 2026 ke asli niyam (75% partial, 25% balance, 55+ par poora, naukri chhodne par 12 mahine; 10% aur 2 mahine abhi notify nahi). Nayi baat jodi: basic shuru se ₹25,000 se upar ho to EPS nahi, poora 24% PF mein (₹2.41 crore), aur sirf ceiling tak PF katne par ₹75.5 lakh. Wage ceiling ki tareekh 17 Sept 2026. 3 naye internal links. 8.25% rate verify kiya, table Python se check ki, sahi hai."
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "eps-pension-kitni-milegi",
+    "old_title": "EPS Pension Calculator: PF wali pension kitni milegi?",
+    "new_title": "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500",
+    "old_description": "EPS pension calculator: ₹25,000 salary aur 33 saal naukri par pension lagbhag ₹12,500 mahina. 10 saal par ₹3,571. Formula, table aur naye niyam.",
+    "new_description": "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath.",
+    "changes": "ZAROORI SUDHAAR: pehle likha tha purani service purani ceiling par 'gini ja sakti hai'; EPS 2026 gazette ke hisaab se pension har ceiling ke samay ki alag (pro rata) nikalti hai. Purane member ki nayi table jodi (33 saal par ₹12,500 nahi, lagbhag ₹10,682). Kaun EPS mein nahi hai (PF join karte waqt salary ₹25,000 se upar) aur jaldi/der se pension ke niyam jode. 2 naye internal links. Formula, ₹1,000 minimum pension aur saare numbers check kiye."
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "nps-tax-benefit-80ccd-1b",
+    "old_title": "NPS Tax Benefits: 80CCD(1B) se ₹50,000 extra, ₹15,600 tak bachat",
+    "new_title": "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat",
+    "old_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
+    "new_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
+    "changes": "PURANA NIYAM THEEK KIYA: 60 par 40% annuity zaroori likha tha, December 2025 se private naukri walon ke liye kam se kam 20% hai (FAQ aur article dono jagah). 80% nikaalne par bhi tax chhoot 60% tak hi, ye joda. Basic CTC ka 50% ho to bachat (₹16,380) jodi. 2 naye internal links (15 lakh salary tax, NPS vs PPF). 14%/10% limit, ₹50,000, ₹7.5 lakh cap aur tax table verify, sahi hain."
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "pf-withdrawal-rules-kab-kitna-nikal-sakte",
+    "old_title": "PF Withdrawal Rules: Kab aur kitna paisa nikaal sakte hain?",
+    "new_title": "PF Withdrawal Rules 2026: 75% abhi, poora PF kab milega?",
+    "old_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Naukri chhodne, ghar, shaadi aur tax ke niyam.",
+    "new_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Poora paisa kab, ghar, shaadi, naukri chhodne aur tax ke niyam.",
+    "changes": "10% minimum balance aur 2 mahine wala niyam dobara check kiya: 16 December 2026 tak notify nahi hua, article mein tareekh ke saath likha. Nayi jaankari: retirement par PF kishton mein lene (SWP) ki board manzoori, aur claim ka ausat samay 11.15 se 2.57 din. 2 naye internal links (25,000 basic PF, private job pension). 75%, 12 mahine, 10% TDS, Form 121 aur saare numbers verify, sahi hain."
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "nps-vs-ppf-kaun-behtar",
+    "old_title": "NPS vs PPF: ₹12,500 mahina, 25 saal baad kisme zyada paisa?",
+    "new_title": "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore",
+    "old_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Par NPS ka 20% annuity mein lock. Poora hisaab.",
+    "new_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar.",
+    "changes": "Niyam poore kiye: NPS (All Citizen) mein ab 15 saal ya 60 ki umar, jo pehle ho, par normal exit; 60 se pehle 4 withdrawal ke beech 4 saal ka gap. 80% nikaalne par 20% hissa taxable ho sakta hai, uska rupaye mein asar (₹31.1 lakh par 30% slab mein lagbhag ₹9.7 lakh) aur 60:40 ka vikalp joda. 2 naye internal links. PPF 7.1% (Oct-Dec 2026) aur poori table verify, sahi hai."
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "ppf-vs-sip-kahan-zyada-paisa",
+    "old_title": "PPF vs SIP: ₹10,000 mahina, 15 saal mein kahan zyada paisa?",
+    "new_title": "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh",
+    "old_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
+    "new_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
+    "changes": "Title mein dono answer number (₹32.5 lakh vs ₹47.6 lakh). PPF 7.1% (Oct-Dec 2026) verify, sahi; agle quarter ki review ki line joda. Purani \"aaj subah\" wali line hata kar 2 internal links (NPS vs PPF, PPF 1.5 lakh 15 saal maturity). Description, FAQ, UTM links pehle se theek."
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "fd-vs-sip-kya-chunein",
+    "old_title": "FD vs SIP: ₹1 lakh ke liye kya chunein? 5 aur 10 saal ka hisaab",
+    "new_title": "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?",
+    "old_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
+    "new_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
+    "changes": "Title mein answer numbers (₹1.57 lakh ya ₹2.55 lakh). Purana SBI FD rate (6.05-6.45%) badal kar 15 Dec 2026 wala (6.05-6.65%, 1 saal 6.50%); \"rates badha sakte hain\" ki jagah asli SBI hike. 2 naye internal links (SBI FD rates December 2026, 10 lakh FD interest). TDS, LTCG, DICGC verify, sahi."
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "rd-mein-har-mahine-kitna-banega",
+    "old_title": "RD Calculator: Har mahine ₹5000 RD se kitna banega?",
+    "new_title": "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)",
+    "old_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
+    "new_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
+    "changes": "Title mein answer number (₹3.57 lakh) aur saal. Bank RD rate December 2026 ke SBI hike ke hisaab se update (6.05-6.65%), \"badha sakte hain\" ki jagah asli hike, FAQ mein bhi. Post Office RD 6.7% (Oct-Dec 2026) verify, sahi; maturity Python se dobara check. Naya internal link: SBI FD rates December 2026."
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "30-lakh-home-loan-emi-kitni",
+    "old_title": "Home Loan EMI Calculator: 30 Lakh loan ki EMI kitni hogi?",
+    "new_title": "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)",
+    "old_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15, 20, 25 saal ki table, repo 6% ka asar aur ₹11.7 lakh bachane ka tarika.",
+    "new_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat.",
+    "changes": "Title mein answer number (₹26,035) aur saal. Rate section update: \"bank badhaenge\" ki jagah asli 15 Dec 2026 SBI hike (EBLR 8.65%, RLLR 8.25%, home loan 8-9.3%). Keyword wala ## heading. Description naye rate ke saath. 2 naye internal links (SBI home loan rate December 2026, prepayment vs SIP). EMI table Python se verify."
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "salary-par-kitna-home-loan-milega",
+    "old_title": "Home Loan Eligibility Calculator: Salary par kitna loan milega?",
+    "new_title": "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh",
+    "old_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan. ₹30,000 se ₹1 lakh salary tak table, 8.5% aur 20 saal par.",
+    "new_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
+    "changes": "Title mein answer number (₹50,000 salary par ₹28.8 lakh). Repo section mein 15 Dec 2026 ka SBI hike aur naya rate (8-9.3%). Description mein rate aur tenure. 2 naye internal links (SBI home loan rate December 2026, 50 lakh home loan EMI). RBI LTV (90/80/75%) aur eligibility numbers Python se verify."
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "aaj-ke-1-lakh-ki-value-20-saal-baad",
+    "old_title": "Inflation Calculator India: Aaj ke ₹1 lakh ki value 20 saal baad?",
+    "new_title": "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180",
+    "old_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. 4% se 8% tak table, FD ka sach aur bachne ke tarike.",
+    "new_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach.",
+    "changes": "Title mein answer number (₹31,180). Mehngai ka data October (6.09%) se November 2026 (6.17%, food 9.04%) par update, repo 6% verify. Description mein naya data. 2 naye internal links (retail inflation November 2026, paisa double kitne saal mein). FAQ update."
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "umar-ke-hisaab-se-asset-allocation",
+    "old_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
+    "new_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
+    "old_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
+    "new_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
+    "changes": "Title aur description pehle se sahi (keyword shuru mein, answer number). Return assumptions aur ₹43.7 lakh ka fark Python se dobara verify. 2 naye internal links (retirement ke baad 1 lakh mahina corpus, 40 ki umar mein retirement planning) aur ek nayi galti point."
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "aapka-risk-profile-kya-hai",
+    "old_title": "Risk Profile Test: kitna risk le sakte hain? ₹18 lakh ka sabak",
+    "new_title": "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak",
+    "old_description": "Risk profile test 2 minute mein: 5 sawaal, aapka score aur sahi equity %. Galat risk profile se ₹18 lakh kam bana, poora hisaab dekhiye.",
+    "new_description": "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye.",
+    "changes": "Title mein \"5 sawaal\" aur sahi equity % (search intent), description 150 characters. Riskometer wali line ko verify hone wale SEBI niyam (monthly review) se badla. Naya internal link (retirement ke baad 1 lakh mahina), FAQ mein current mehngai 6.17%. ₹45.2 lakh vs ₹63.1 lakh Python se verify."
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "apni-net-worth-kaise-nikalein",
+    "old_title": "Net Worth Calculator: Umar ke hisaab se kitni net worth chahiye?",
+    "new_title": "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh",
+    "old_description": "Net worth calculator formula: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gina to galti, asli number nikaalein.",
+    "new_description": "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein.",
+    "changes": "Title mein answer number (35 saal, ₹12 lakh income par ₹42 lakh). Description 147 characters. 2 naye internal links (40 ki umar mein retirement planning, ghar khareedein ya kiraya). Vikas ke saare numbers Python se verify."
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "10000-sip-se-1-crore-kitne-saal-mein",
+    "old_title": "1 Crore kitne saal mein? ₹10,000 SIP ka seedha hisaab",
+    "new_title": "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina",
+    "old_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
+    "new_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
+    "changes": "Title mein answer number (20 saal 1 mahina). LTCG 12.5% aur ₹1.25 lakh chhoot Budget 2026 ke baad bhi current, ye line jodi; tax ₹9.46 lakh Python se verify. 2 naye internal links (10000 SIP 10 saal, paisa double kitne saal mein)."
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "15-lakh-salary-par-kitna-tax",
+    "old_title": "15 Lakh Salary Tax: New vs Old regime ka seedha hisaab",
+    "new_title": "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500",
+    "old_description": "15 lakh salary tax new regime mein ₹97,500, old regime mein 80C, 80D, NPS ke baad bhi ₹1.87 lakh. FY 2026-27 ka hisaab, in-hand aur table.",
+    "new_description": "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table.",
+    "changes": "Title mein saal (FY 2026-27) aur answer number ₹97,500. Description mein monthly TDS ₹8,125. Slabs, ₹75,000 standard deduction aur ₹12 lakh rebate Budget 2026 ke baad bhi current (verify); saare tax numbers Python se dobara check. 2 naye internal links (25000 rent par HRA exemption, 20 lakh salary par kitna tax)."
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "20-lakh-salary-par-kitna-tax",
+    "old_title": "20 Lakh Salary Tax: ₹6 lakh nahi, asli tax ₹1.92 lakh",
+    "new_title": "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh",
+    "old_description": "20 lakh salary tax new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. FY 2026-27 ka slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
+    "new_description": "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
+    "changes": "Title mein saal FY 2026-27 joda (answer number pehle se tha). Slabs aur standard deduction Budget 2026 ke baad current (verify), saare numbers Python se dobara check. 2 naye internal links (25000 rent par HRA exemption, ITR 31 December 2026 deadline)."
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "50-lakh-home-loan-emi-kitni",
+    "old_title": "50 Lakh Home Loan EMI kitni hogi? 20 aur 30 saal ka table",
+    "new_title": "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446",
+    "old_description": "50 lakh home loan EMI: 8.5% par 20 saal ₹43,391, 30 saal ₹38,446. Par 30 saal mein ₹34.3 lakh zyada byaaj. Poori table, salary aur bachat ka tarika.",
+    "new_description": "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika.",
+    "changes": "Title mein dono answer number (₹43,391 aur ₹38,446). Rate section update: \"bank badhaenge\" ki jagah asli 15 Dec 2026 SBI hike (EBLR 8.65%, RLLR 8.25%, home loan 8-9.3%) aur 18 Dec MPC minutes; FAQ mein bhi. Description mein current rate. 2 naye internal links (SBI home loan rate December 2026, home loan prepayment vs SIP). EMI numbers Python se verify."
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "2000-sip-10-saal-mein-kitna-banega",
+    "old_title": "₹2000 SIP 10 saal mein kitna banega? 5, 10, 15 saal ka table",
+    "new_title": "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh",
+    "old_description": "2000 SIP for 10 years: 12% return par ₹2,000 mahina ki SIP 10 saal mein lagbhag ₹4.65 lakh banti hai. 5 se 25 saal tak ka poora table dekhiye.",
+    "new_description": "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table.",
+    "changes": "Title mein answer number (₹2.4 lakh se ₹4.65 lakh), keyword shuru mein. Description mein Hinglish keyword aur 20 saal ka number. LTCG 12.5% aur ₹1.25 lakh chhoot current (verify), tax ₹12,460 Python se check. 2 naye internal links (mutual fund par tax, 10000 SIP 10 saal)."
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "25000-sip-15-saal-mein-kitna-banega",
+    "old_title": "25000 SIP for 15 years: ₹1.26 crore ya ₹2.17 crore?",
+    "new_title": "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?",
+    "old_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
+    "new_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
+    "changes": "Title mein \"step up\" joda taaki ₹2.17 crore ka matlab saaf ho (keyword aur answer number pehle se). Description sahi tha. LTCG niyam current (verify), ₹1.26 crore Python se check. 2 naye internal links (mutual fund par tax, 5000 SIP 30 saal)."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "1-crore-se-har-mahine-kitni-income",
+    "old_title": "1 crore retirement mein kitna milega? FD, SWP, annuity",
+    "new_title": "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333",
+    "old_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. Par 30 saal badhti income chahiye to SWP se sirf ₹42,000.",
+    "new_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000.",
+    "changes": "Title mein answer range (₹42,000 se ₹58,333). FD rates December 2026 ke hisaab se update (SBI senior 7.05%, HDFC/ICICI senior 7.25%, general rate alag), saaf kiya ki 7% senior rate hai. Mehngaai 6.17% (November) jodi. 2 naye internal links (50 lakh FD, 1 lakh mahina corpus)."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "10-lakh-fd-par-mahine-ka-interest",
+    "old_title": "10 lakh FD interest per month kitna? Bank-wise rate 2026",
+    "new_title": "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833",
+    "old_description": "10 lakh FD interest per month: 6.25% par ₹5,208, senior ko 7.05% par ₹5,875. Par 30% slab mein tax ke baad haath mein sirf ₹3,583.",
+    "new_description": "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye.",
+    "changes": "Purane rates badle: SBI 1-2 saal 6.25% se 6.50%, 444 din 6.60%, HDFC/ICICI/Axis best 6.90%, senior 7.00% se 7.65%. Table, tax ke baad, TDS, mehngaai aur 5 saal ke saare numbers Python se dobara nikaale. Title/description mein naya answer number. 2 naye internal links (SBI FD rates, SCSS). Sources jode."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "25000-basic-par-pf-kitna-banega",
+    "old_title": "EPF 25000 basic salary: PF kitna banega 10, 20, 30 saal mein",
+    "new_title": "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega",
+    "old_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal ₹7.2 lakh, 20 saal ₹23.1 lakh, 30 saal ₹58.2 lakh.",
+    "new_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh.",
+    "changes": "Title mein answer number (30 saal mein ₹58 lakh), keyword heading mein. Ceiling ki sahi tareekh (17 September 2026) aur purane members ki pro rata pension ka niyam saaf kiya. EPS ₹2,083 cap aur 8.25% rate verify; PF table Python se check. 2 naye internal links aur EPFO FAQ source."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "40-ki-umar-mein-retirement-planning-zero-saving",
+    "old_title": "40 ki umar mein retirement planning: zero saving ho to kya karein",
+    "new_title": "40 ki umar mein retirement planning: zero saving se ₹3.6 crore",
+    "old_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,400 ki step-up SIP se 60 tak ₹3.6 crore ka target pura ho sakta hai.",
+    "new_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai.",
+    "changes": "Purana niyam badla: EPS hissa ₹1,250 ki jagah ₹2,083 (ceiling ₹25,000, 17 September 2026 se). Amit aur Ravi ke PF, gap aur SIP numbers Python se dobara; EPS pension ₹4,286 se ₹6,429 (58 tak service). Mehngaai November ki 6.17%. Title mein ₹3.6 crore. 2 naye internal links."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "50000-salary-par-retirement-plan",
+    "old_title": "50000 salary retirement planning: 30 ki umar se poora plan",
+    "new_title": "50000 salary retirement planning: ₹4.6 crore ka poora plan",
+    "old_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.67 crore, baaki ₹4,000 ki step-up SIP se. Umar ke hisaab se hisaab.",
+    "new_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
+    "changes": "EPF ka hisaab EPFO ke tareeke (byaaj saal ke ant mein) se theek kiya: ₹1.67 crore se ₹1.60 crore; gap, SIP aur deri ke saare numbers Python se dobara. Budget ab in-hand ₹47,000 ke hisaab se. Mehngaai November ki 6.17%. Title mein ₹4.6 crore. 2 naye internal links."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "ppf-mein-1-5-lakh-15-saal-maturity",
+    "old_title": "PPF 1.5 lakh 15 years maturity: ₹40.7 lakh ya ₹1.03 crore?",
+    "new_title": "PPF 1.5 lakh 15 years maturity: ₹40.68 lakh, 25 saal ₹1.03 crore",
+    "old_description": "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209. Wahi account 25 saal chalaao to ₹1.03 crore. Pura hisaab, extension aur tax.",
+    "new_description": "PPF 1.5 lakh 15 years maturity: 7.1% par ₹40,68,209, jisme ₹18.18 lakh byaaj tax-free. 25 saal chalaao to ₹1.03 crore. Extension, tax aur monthly vs ek saath.",
+    "changes": "Title mein exact ₹40.68 lakh. Description 160 ke andar, byaaj ka number joda. Jan-Mar 2027 PPF rate abhi ghoshit nahi (7.1% current, verified). 2 naye internal links (SCSS, paisa double)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "1-crore-term-insurance-premium-kitna",
+    "old_title": "Term insurance premium for 1 crore: 30 par ₹12,300 saal",
+    "new_title": "Term insurance premium for 1 crore: 30 ki umar mein ₹12,267 saal",
+    "old_description": "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,300 saal (₹34 roz). 25, 30, 35, 40 ki umar ka table, smoker aur GST ka asar.",
+    "new_description": "Term insurance premium for 1 crore: 30 ki umar mein lagbhag ₹12,267 saal (₹34 roz). 25, 30, 35, 40 ka table, smoker ka premium aur GST zero ka asar.",
+    "changes": "Title aur description mein exact ₹12,267. FD byaaj ka example 7% se current 6.5% (SBI Dec 2026) par: ₹58,333 se ₹54,167 mahina. 1 naya internal link (25000 salary money plan)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "1-lakh-lumpsum-20-saal-mein-kitna-banega",
+    "old_title": "1 lakh lumpsum 20 saal mein kitna banega? ₹9.65 lakh ka sach",
+    "new_title": "1 lakh lumpsum 20 saal mein kitna banega? 12% par ₹9.65 lakh",
+    "old_description": "1 lakh lumpsum 20 saal mein kitna banega: 12% par ₹9.65 lakh, 10% par ₹6.73 lakh, 6.5% FD mein ₹3.63 lakh. Tax aur mehngai ke baad ka hisaab.",
+    "new_description": "1 lakh lumpsum 20 saal mein kitna banega: 12% par ₹9.65 lakh, 10% par ₹6.73 lakh, 6.5% FD mein ₹3.63 lakh. Tax aur mehngai ke baad ka hisaab.",
+    "changes": "Title mein rate ke saath answer (12% par ₹9.65 lakh). SBI 6.50% FD rate aur 6.17% mehngai current (verified). 2 naye internal links (MF tax, paisa double). Description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "home-loan-prepayment-vs-sip-50-lakh",
+    "old_title": "Home loan prepayment vs SIP: 50 lakh loan par pura hisaab",
+    "new_title": "Home loan prepayment vs SIP: ₹50 lakh loan par 9.06% wala rule",
+    "old_description": "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹50 lakh loan, ₹10,000 extra mahina ka poora hisaab aur table.",
+    "new_description": "Home loan prepayment vs SIP: 8.5% loan par SIP ko 9.06% se zyada return chahiye. ₹10,000 extra se ₹21.8 lakh byaaj bachta hai. Pura hisaab aur table.",
+    "changes": "Title mein faisle ka number 9.06%. Description mein ₹21.8 lakh bachat. SBI EBLR 8.65% (15 Dec se, verified) joda. 2 naye internal links (SBI home loan rate, ghar vs kiraya)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "sbi-fd-rates-december-2026",
+    "old_title": "SBI FD rates December 2026: ₹5 lakh par kitna zyada milega?",
+    "new_title": "SBI FD rates December 2026: 1 saal 6.50%, ₹5 lakh par kitna?",
+    "old_description": "SBI FD rates December 2026: 1 saal ki FD ab 6.50%, 2 saal ki 6.65%. ₹5 lakh par 1 saal mein ₹1,311 zyada. Nayi table, senior rate aur purani FD ka hisaab.",
+    "new_description": "SBI FD rates December 2026: 1 saal ki FD 6.50%, 2 saal 6.65%, senior 7.15% tak. ₹5 lakh par ₹1,311 zyada byaaj. Nayi table aur purani FD ka hisaab.",
+    "changes": "Rates 22 Dec ko dobara check (15 Dec wale hi current). Title mein 6.50%. \"Aaj/Kal\" jaise purane shabd hataaye. FAQ mein ₹1 crore ki jagah sahi ₹3 crore limit. Sapta Nidhi senior/super senior rate joda. 2 naye internal links (50 lakh FD, SCSS)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "1-crore-ke-liye-kitna-sip",
+    "old_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
+    "new_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
+    "old_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
+    "new_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
+    "changes": "Title/description pehle se theek. 2 naye internal links (5000 SIP 30 saal, 1000 SIP 20 saal); SIP table aur 25.5 saal wala number Python se dobara check."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "retirement-ke-liye-kitna-corpus-chahiye",
+    "old_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
+    "new_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
+    "old_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
+    "new_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
+    "changes": "Title/description theek. 2 naye internal links (4 percent rule, 50 lakh corpus kitne saal chalega). CPI 6.17%, SCSS 8.2% current."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "lumpsum-vs-sip-kya-behtar",
+    "old_title": "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh",
+    "new_title": "Lumpsum Calculator: ₹5 lakh se ₹15.5 lakh, SIP se ₹14.8 lakh",
+    "old_description": "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath.",
+    "new_description": "Lumpsum calculator se hisaab: ₹5 lakh ek saath 10 saal 12% par ₹15.5 lakh, 12 mahine ki SIP se ₹14.8 lakh. Market gire to kaun jeetega, table ke saath.",
+    "changes": "Title/description theek. Tax section mein naya internal link (mutual fund tax LTCG/STCG). LTCG 12.5%/₹1.25 lakh, STCG 20% current."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "pf-withdrawal-rules-kab-kitna-nikal-sakte",
+    "old_title": "PF Withdrawal Rules 2026: 75% abhi, poora PF kab milega?",
+    "new_title": "PF Withdrawal Rules 2026: 75% abhi, poora PF kab milega?",
+    "old_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Poora paisa kab, ghar, shaadi, naukri chhodne aur tax ke niyam.",
+    "new_description": "PF withdrawal rules 2026: ₹6 lakh PF mein se abhi ₹4.5 lakh (75%) tak nikaal sakte hain. Poora paisa kab, ghar, shaadi, naukri chhodne aur tax ke niyam.",
+    "changes": "10% minimum balance aur 2 mahine wala badlaav ab bhi notify nahi hua (18 Dec tak ki khabar, verified); purani '16 December' wording update."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "salary-par-kitna-home-loan-milega",
+    "old_title": "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh",
+    "new_title": "Home Loan Eligibility Calculator: ₹50,000 salary par ₹28.8 lakh",
+    "old_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
+    "new_description": "Home loan eligibility calculator: ₹50,000 salary par lagbhag ₹28.8 lakh loan (8.5%, 20 saal). ₹30,000 se ₹1 lakh salary tak table, December 2026.",
+    "changes": "Repo section mein MPC minutes ka link aur agli meeting 3-5 Feb 2027 joda. Title/description theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "15-lakh-salary-par-kitna-tax",
+    "old_title": "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500",
+    "new_title": "15 Lakh Salary Tax FY 2026-27: New regime mein ₹97,500",
+    "old_description": "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table.",
+    "new_description": "15 lakh salary tax FY 2026-27: new regime mein ₹97,500 (₹8,125 mahina), old regime mein deductions ke baad bhi ₹1.87 lakh. In-hand aur table.",
+    "changes": "Title/description theek. Naya internal link (10 lakh salary tax). Tax numbers dobara check."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "10-lakh-fd-par-mahine-ka-interest",
+    "old_title": "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833",
+    "new_title": "10 lakh FD interest per month: ₹5,417, senior ko ₹5,833",
+    "old_description": "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye.",
+    "new_description": "10 lakh FD interest per month: SBI 6.50% par ₹5,417, senior citizen ko 7% par ₹5,833. 30% slab mein tax ke baad sirf ₹3,727. Bank-wise nayi table dekhiye.",
+    "changes": "FAQ mein agli MPC 3-5 Feb 2027 aur MPC minutes link; 50 lakh FD wala naya link. Rates 21 Dec ko check hue the, SBI wale 15 Dec ke hi current."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "sbi-home-loan-rate-december-2026",
+    "old_title": "SBI home loan rate December 2026: EMI kitni badhegi?",
+    "new_title": "SBI home loan rate December 2026: ₹40 lakh par EMI ₹1,255 zyada",
+    "old_description": "SBI home loan rate December 2026: EBLR 8.15% se 8.65%. ₹40 lakh loan, 20 saal par EMI ₹1,255 zyada. Table, reset ka niyam aur ₹5.63 lakh bachane ka tarika.",
+    "new_description": "SBI home loan rate December 2026: EBLR 8.15% se 8.65%. ₹40 lakh loan, 20 saal par EMI ₹1,255 zyada. Table, reset ka niyam aur ₹5.63 lakh bachane ka tarika.",
+    "changes": "Title mein answer number (₹40 lakh par EMI ₹1,255 zyada). MPC minutes (rate cut nahi, agli meeting 3-5 Feb 2027) ka link aur salary par home loan link joda. EBLR 8.65% verified."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "1000-sip-20-saal-mein-kitna-banega",
+    "old_title": "1000 SIP for 20 years: ₹2.4 lakh se ₹9.99 lakh kaise?",
+    "new_title": "1000 SIP for 20 years: ₹2.4 lakh se ₹9.99 lakh kaise?",
+    "old_description": "1000 SIP for 20 years: 12% return maan kar ₹2.4 lakh se lagbhag ₹9.99 lakh. 8% se 14% tak table, 10% step-up par ₹19.9 lakh, tax aur mehangai ka sach.",
+    "new_description": "1000 SIP for 20 years: 12% return maan kar ₹2.4 lakh se lagbhag ₹9.99 lakh. 8% se 14% tak table, 10% step-up par ₹19.9 lakh, tax aur mehangai ka sach.",
+    "changes": "Title/description theek. 2 naye internal links (MF tax, 3000 SIP 15 saal). 1 crore mein 39 saal wala number check."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "rbi-mpc-minutes-december-2026",
+    "old_title": "RBI MPC minutes December 2026: rate cut nahi, EMI ka kya?",
+    "new_title": "RBI MPC minutes December 2026: repo 6%, EMI ₹2,344 zyada",
+    "old_description": "RBI MPC minutes December 2026: repo 6%, rate cut abhi nahi. ₹50 lakh home loan ki EMI ₹2,344 badhi. FD aur loan wale ab kya karein, simple hisaab.",
+    "new_description": "RBI MPC minutes December 2026: repo 6%, rate cut abhi nahi. ₹50 lakh home loan ki EMI ₹2,344 badhi. FD aur loan wale ab kya karein, simple hisaab.",
+    "changes": "Title mein repo 6% aur EMI ₹2,344. FAQ mein agli MPC ki pakki tareekh 3-5 Feb 2027 (pehle 'February ki shuruaat'). Raw URL anchor theek kiya, SBI home loan aur personal loan EMI links joda."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "10-lakh-salary-par-kitna-tax",
+    "old_title": "10 lakh salary par kitna tax? New regime ₹0, old ₹70,200",
+    "new_title": "10 lakh salary par kitna tax? New regime ₹0, old ₹70,200",
+    "old_description": "10 lakh salary par kitna tax (FY 2026-27): new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹70,200. In-hand, HRA case aur poori table.",
+    "new_description": "10 lakh salary par kitna tax (FY 2026-27): new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹70,200. In-hand, HRA case aur poori table.",
+    "changes": "Title/description theek. SIP section mein naya internal link (3000 SIP 15 saal). New regime ₹0 / 87A rebate current."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "50-lakh-corpus-kitne-saal-chalega",
+    "old_title": "50 lakh corpus kitne saal chalega? ₹30,000 par sirf 15 saal",
+    "new_title": "50 lakh corpus kitne saal chalega? ₹30,000 par sirf 15 saal",
+    "old_description": "50 lakh corpus kitne saal chalega: ₹30,000 mahina aur 6% mehngai par sirf 15.4 saal. ₹20,000 se ₹50,000 tak table, 30 saal ka sahi hisaab.",
+    "new_description": "50 lakh corpus kitne saal chalega: ₹30,000 mahina aur 6% mehngai par sirf 15.4 saal. ₹20,000 se ₹50,000 tak table, 30 saal ka sahi hisaab.",
+    "changes": "Title/description theek. 4 percent rule ka link joda; SCSS ke saath note ki Jan-Mar 2027 rate abhi announce nahi hua."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "emergency-fund-kitna-hona-chahiye",
+    "old_title": "Emergency Fund kitna hona chahiye? Kharche ka 6 guna, hisaab",
+    "new_title": "Emergency fund kitna hona chahiye? ₹51,000 kharcha = ₹3.06 lakh",
+    "old_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
+    "new_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
+    "changes": "Title mein answer number (₹51,000 kharcha = ₹3.06 lakh). RD 6.5% assumption ko SBI ki December 2026 RD rate 6.50% se joda (verified). 2 naye internal links (RBI fraud compensation, 25000 salary money plan). RD aur inflation numbers Python se dobara check, sahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "swp-se-har-mahine-kitna-nikal-sakte-hain",
+    "old_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
+    "new_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
+    "old_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
+    "new_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
+    "changes": "2 naye internal links (50 lakh corpus kitne saal chalega, mutual fund par tax). LTCG/STCG rules current (verified). Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "ctc-se-in-hand-salary-kitni",
+    "old_title": "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina",
+    "new_title": "In Hand Salary Calculator: ₹10 lakh CTC par ₹75,121 mahina",
+    "old_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table.",
+    "new_description": "In hand salary calculator: ₹10 lakh CTC par in hand ₹71,121 se ₹75,121 mahina. Nayi ₹25,000 PF limit, gratuity aur tax ke baad 6 se 25 lakh ki table.",
+    "changes": "EPF ₹25,000 wage ceiling (17 Sep 2026) aur labour codes ki date dobara verify. 2 naye internal links (10 lakh salary tax, 25000 salary money plan). Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "nps-vs-ppf-kaun-behtar",
+    "old_title": "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore",
+    "new_title": "NPS vs PPF: ₹12,500 mahina, 25 saal mein ₹1.55 vs ₹1.03 crore",
+    "old_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar.",
+    "new_description": "NPS vs PPF: ₹12,500 mahina 25 saal tak daalein to PPF ₹1.03 crore, NPS 10% par ₹1.55 crore. Tax, lock-in aur 20% annuity ke baad kaun behtar.",
+    "changes": "NPS exit rules (80:20, ₹12 lakh, ₹5 lakh premature, 4 partial withdrawal 4 saal gap) verify kiye, sahi. 1 naya internal link (private job pension). Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "aaj-ke-1-lakh-ki-value-20-saal-baad",
+    "old_title": "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180",
+    "new_title": "Inflation Calculator India: ₹1 lakh 20 saal baad sirf ₹31,180",
+    "old_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach.",
+    "new_description": "Inflation calculator India: 6% mehngai par aaj ke ₹1 lakh ki value 20 saal baad sirf ₹31,180. Nov 2026 mein 6.17% mehngai, 4-8% table aur FD ka sach.",
+    "changes": "RBI ka FY27 CPI andaaza 5.3% verify kiya. Education inflation section mein naya internal link (bachche ki padhai 25 lakh plan). Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "20-lakh-salary-par-kitna-tax",
+    "old_title": "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh",
+    "new_title": "20 Lakh Salary Tax FY 2026-27: ₹6 lakh nahi, ₹1.92 lakh",
+    "old_description": "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
+    "new_description": "20 lakh salary tax FY 2026-27: new regime mein ₹1,92,400 (9.6%), old regime mein ₹3.43 lakh. Slab-wise hisaab, in-hand, NPS aur zero tax ka sach.",
+    "changes": "1 naya internal link (10 lakh salary par kitna tax). Slabs aur old regime tax dobara check, sahi. Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "25000-basic-par-pf-kitna-banega",
+    "old_title": "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega",
+    "new_title": "EPF 25000 basic salary: 30 saal mein PF ₹58 lakh kaise banega",
+    "old_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh.",
+    "new_description": "EPF 25000 basic salary par PF khaate mein ₹3,917 mahina jaata hai. 8.25% par 10 saal mein ₹7.2 lakh, 20 saal mein ₹23.1 lakh aur 30 saal mein ₹58.2 lakh.",
+    "changes": "1 naya internal link (25000 salary money plan). Wage ceiling aur 8.25% rate current. Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "sukanya-samriddhi-yojana-5000-per-month-kitna-milega",
+    "old_title": "Sukanya Samriddhi Yojana 5000 per month: 21 saal mein ₹27.73 lakh",
+    "new_title": "Sukanya Samriddhi Yojana 5000 per month: ₹27.73 lakh milega",
+    "old_description": "Sukanya Samriddhi Yojana 5000 per month par 8.2% se 21 saal mein lagbhag ₹27.73 lakh. Aap daalenge ₹9 lakh. 250 se 12,500 tak ki poori table dekhiye.",
+    "new_description": "Sukanya Samriddhi Yojana 5000 per month par 8.2% se 21 saal mein lagbhag ₹27.73 lakh. Aap daalenge ₹9 lakh. 250 se 12,500 tak ki poori table dekhiye.",
+    "changes": "Title 65 se 59 characters (₹27.73 lakh milega). Saare numbers Python se verify (table, April vs March, 18 par 50%). Section 123 verify. Naya internal link (bachche ki padhai 25 lakh plan)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "bachche-ki-padhai-ke-liye-25-lakh-plan",
+    "old_title": "Bachche ki padhai ke liye kitna save karein: 25 lakh ka plan",
+    "new_title": "Bachche ki padhai ke liye kitna save karein: ₹16,700 SIP plan",
+    "old_description": "Bachche ki padhai ke liye kitna save karein? Aaj ka ₹25 lakh course 15 saal baad ₹79 lakh ka hoga: ₹16,700 SIP ya ₹9,600 step-up SIP se plan.",
+    "new_description": "Bachche ki padhai ke liye kitna save karein? Aaj ka ₹25 lakh course 15 saal baad ₹79 lakh ka hoga: ₹16,700 SIP ya ₹9,600 step-up SIP se plan.",
+    "changes": "Title mein answer number (₹16,700 SIP plan). Saare SIP, step-up, Sukanya, RD, loan EMI numbers Python se verify, sahi. Naya internal link (mutual fund par tax)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "scss-30-lakh-interest-per-month",
+    "old_title": "SCSS 30 lakh interest per month: ₹20,500, par har mahine nahi",
+    "new_title": "SCSS 30 lakh interest per month: ₹20,500, par har mahine nahi",
+    "old_description": "SCSS 30 lakh interest per month: 8.2% par ₹20,500 ka hisaab, par paisa har 3 mahine ₹61,500 aata hai. Tax, TDS, Form 15H aur 3 galtiyan.",
+    "new_description": "SCSS 30 lakh interest per month: 8.2% par ₹20,500 ka hisaab, par paisa har 3 mahine ₹61,500 aata hai. Tax, TDS, Form 121 aur 3 galtiyan.",
+    "changes": "Form 15H ki jagah Form 121 (1 April 2026 se naye Income-tax Rules, verified) body, step plan, FAQ aur description mein. 80C ke saath naya section 123 joda. SCSS rules (8.2%, ₹30 lakh, penalty, ₹1 lakh TDS) verify. Naya internal link (50 lakh corpus kitne saal chalega)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "25000-salary-money-plan-pehli-naukri",
+    "old_title": "25000 salary money plan: pehli naukri mein kya karein",
+    "new_title": "25000 salary money plan: ₹23,200 in hand se ₹5,000 bachat",
+    "old_description": "25000 salary money plan: haath mein lagbhag ₹23,200. Kharcha ₹18,200, bachat ₹5,000. Pehle emergency fund, phir SIP. 3 asli budget aur 12 mahine ka plan.",
+    "new_description": "25000 salary money plan: haath mein lagbhag ₹23,200. Kharcha ₹18,200, bachat ₹5,000. Pehle emergency fund, phir SIP. 3 asli budget aur 12 mahine ka plan.",
+    "changes": "Title mein answer number (₹23,200 in hand se ₹5,000 bachat). In-hand, PF, SIP aur credit card numbers Python se verify, sahi. Body mein badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "rbi-fraud-compensation-25000-rules",
+    "old_title": "RBI fraud compensation 1 Jan 2027 se: ₹25,000 kaise milega?",
+    "new_title": "RBI fraud compensation 1 Jan 2027 se: ₹25,000 kaise milega?",
+    "old_description": "RBI fraud compensation: 1 Jan 2027 se online fraud mein ₹50,000 tak ke nuksan par 85% ya ₹25,000 (jo kam ho) wapas. 5 din ka niyam aur poora hisaab.",
+    "new_description": "RBI fraud compensation: 1 Jan 2027 se online fraud mein ₹50,000 tak ke nuksan par 85% ya ₹25,000 (jo kam ho) wapas. 5 din ka niyam aur poora hisaab.",
+    "changes": "Sab check: 1 Jan 2027 date, 85%/₹25,000 cap, 5 din ka niyam abhi bhi current (verified), hisaab sahi. Koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "ppf-15-saal-mein-kitna-milega",
+    "old_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
+    "new_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
+    "old_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
+    "new_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
+    "changes": "Numbers Python se dobara check (sahi). PPF 7.1% current. Naya internal link: paisa double kitne saal mein (PPF 10.1 saal)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "xirr-vs-cagr-kya-fark-hai",
+    "old_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
+    "new_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
+    "old_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
+    "new_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
+    "changes": "Check kiya: title, description, keyword, FAQ, 4 internal links, UTM sab theek; inflation 6.17% current. Koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "gratuity-kitni-milegi-formula",
+    "old_title": "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh",
+    "new_title": "Gratuity Calculator 2026: ₹40,000 basic, 5 saal = ₹1.15 lakh",
+    "old_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table.",
+    "new_description": "Gratuity calculator: ₹40,000 basic par 5 saal baad ₹1,15,385 gratuity. Formula, naye labour code ke niyam, tax aur ₹25,000 se ₹1 lakh basic ki table.",
+    "changes": "₹20 lakh tax-free gratuity limit WebSearch se verify (abhi bhi wahi). Formula numbers sahi. Koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "ppf-vs-sip-kahan-zyada-paisa",
+    "old_title": "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh",
+    "new_title": "PPF vs SIP: ₹10,000 mahina 15 saal, ₹32.5 lakh vs ₹47.6 lakh",
+    "old_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
+    "new_description": "PPF vs SIP: ₹10,000 mahina 15 saal daalein to PPF ₹32.5 lakh, SIP 12% par ₹47.6 lakh. Par 8% return par tax ke baad PPF aage. Poora hisaab.",
+    "changes": "LTCG 12.5%/₹1.25 lakh, STCG 20%, PPF 7.1% current. Naya internal link: mutual fund par tax (LTCG, STCG) tax wale section mein."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "umar-ke-hisaab-se-asset-allocation",
+    "old_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
+    "new_title": "Asset Allocation by Age: 25, 35, 45, 55 par kitna equity?",
+    "old_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
+    "new_description": "Asset allocation by age: 25 par 75% equity, 35 par 65%, 45 par 55%, 55 par 45%. Table, ₹43.7 lakh ka fark aur gold kitna, sab numbers ke saath.",
+    "changes": "Check kiya: sab SEO points aur links theek, koi rate stale nahi. Koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "50-lakh-home-loan-emi-kitni",
+    "old_title": "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446",
+    "new_title": "50 Lakh Home Loan EMI: 20 saal ₹43,391, 30 saal ₹38,446",
+    "old_description": "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika.",
+    "new_description": "50 lakh home loan EMI 8.5% par: 20 saal ₹43,391, 30 saal ₹38,446. SBI rate Dec 2026 8-9.3%. 30 saal mein ₹34.3 lakh zyada byaaj, bachat ka tarika.",
+    "changes": "Repo 6%, SBI EBLR 8.65% (15 Dec) current; EMI table sahi. Koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "40-ki-umar-mein-retirement-planning-zero-saving",
+    "old_title": "40 ki umar mein retirement planning: zero saving se ₹3.6 crore",
+    "new_title": "40 ki umar mein retirement planning: zero saving se ₹3.6 crore",
+    "old_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai.",
+    "new_description": "40 ki umar mein retirement planning, saving zero: ₹75,000 salary par PF + ₹15,700 ki step-up SIP se 60 tak ₹3.6 crore ka target poora ho sakta hai.",
+    "changes": "Check kiya: EPF 8.25%, PPF 7.1%, CPI 6.17%, repo 6% sab current. Koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "10-lakh-car-loan-emi-5-saal",
+    "old_title": "10 lakh car loan EMI for 5 years: ₹20,517 ya ₹23,750?",
+    "new_title": "10 lakh car loan EMI for 5 years: ₹20,517 ya ₹23,750?",
+    "old_description": "10 lakh car loan EMI for 5 years: 8.5% reducing rate par ₹20,517, flat rate par ₹23,750. Rate same, fark ₹1.94 lakh. Bank-wise table aur check.",
+    "new_description": "10 lakh car loan EMI for 5 years: 8.5% reducing rate par ₹20,517, flat rate par ₹23,750. Rate same, fark ₹1.94 lakh. Bank-wise table aur check.",
+    "changes": "Saari EMI, flat vs reducing aur prepayment numbers Python se check (sahi). Car loan rates Dec 2026 reports se match. Naya internal link: 5 lakh personal loan EMI."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "paisa-double-kitne-saal-mein-hoga",
+    "old_title": "Paisa double kitne saal mein hoga? FD 11.5, PPF 10.1 saal",
+    "new_title": "Paisa double kitne saal mein hoga? FD 11.5, PPF 10.1 saal",
+    "old_description": "Paisa double kitne saal mein hoga: SBI FD 6.05% par 11.5 saal, PPF 7.1% par 10.1, KVP 115 mahine, 12% equity par lagbhag 6 saal. Rule of 72 aur tax ka sach.",
+    "new_description": "Paisa double kitne saal mein hoga: SBI FD 6.05% par 11.5 saal, PPF 7.1% par 10.1, KVP 115 mahine, 12% equity par lagbhag 6 saal. Rule of 72 aur tax ka sach.",
+    "changes": "Saare double-time numbers Python se check (sahi). Heading se 'aaj' hata kar 'December 2026'. Mehngai section mein Nov 2026 CPI 6.17% (food 9.04%) aur naya link retail inflation November 2026."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "25000-rent-par-hra-exemption-kitna",
+    "old_title": "25000 rent par HRA exemption: ₹20,000 mahina, ₹74,880 bachat",
+    "new_title": "25000 rent par HRA exemption: ₹20,000 mahina, ₹74,880 bachat",
+    "old_description": "25000 rent par HRA exemption kitna? ₹40,000-50,000 basic par ₹20,000 mahina (₹2.4 lakh saal), 30% slab par ₹74,880 tax bachat. 8 cities ka naya rule.",
+    "new_description": "25000 rent par HRA exemption kitna? ₹40,000-50,000 basic par ₹20,000 mahina (₹2.4 lakh saal), 30% slab par ₹74,880 tax bachat. 8 cities ka naya rule.",
+    "changes": "HRA table/examples Python se check (sahi). Naya internal link: 10 lakh salary par kitna tax (regime muqabla)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "5-lakh-personal-loan-emi-kitni",
+    "old_title": "5 lakh personal loan EMI: 5 saal ₹10,871, 3 saal ₹16,369",
+    "new_title": "5 lakh personal loan EMI: 5 saal ₹10,871, 3 saal ₹16,369",
+    "old_description": "5 lakh personal loan EMI kitni? 11% rate par 5 saal ke liye ₹10,871, 3 saal ke liye ₹16,369. Par 5 saal mein byaaj ₹62,976 zyada. Table aur check.",
+    "new_description": "5 lakh personal loan EMI kitni? 11% rate par 5 saal ke liye ₹10,871, 3 saal ke liye ₹16,369. Par 5 saal mein byaaj ₹62,976 zyada. Table aur check.",
+    "changes": "EMI, APR 11.8%, flat 18.8%, prepayment numbers Python se check (sahi). RBI prepayment rule current. Koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "inflation-se-retirement-kharcha-kitna-badhega",
+    "old_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
+    "new_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
+    "old_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
+    "new_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
+    "changes": "FD wala example purane 7% se SBI ke current 6.50% par (30% slab + cess ke baad 4.5%), November 2026 CPI 6.17% joda. 2 naye internal links (retail inflation Nov 2026, 50000 salary retirement plan). Title/description theek the."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "5000-sip-20-saal-mein-kitna-banega",
+    "old_title": "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh",
+    "new_title": "5000 SIP for 20 years: ₹12 lakh se banega ₹49.96 lakh",
+    "old_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
+    "new_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
+    "changes": "30 saal row ki galat rounding theek: ₹1.77 crore se ₹1.76 crore, kamaai ₹1.59 se ₹1.58 crore (Python: ₹1,76,49,569). Naya internal link (5000 SIP 30 saal). Baaki numbers dobara check, sahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "epf-retirement-tak-kitna-banega",
+    "old_title": "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore",
+    "new_title": "EPF Calculator: ₹30,000 basic par 58 tak PF ₹2.01 crore",
+    "old_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam.",
+    "new_description": "EPF calculator: ₹30,000 basic, 25 se 58 tak, 8.25% par PF lagbhag ₹2.01 crore. Umar ke hisaab se table, ₹25,000 ceiling aur nikaalne ke 2026 ke niyam.",
+    "changes": "EPF 10% minimum balance / 2 mahine wala niyam abhi bhi notify nahi hua (search se check), wording '17 December tak' ko '22 December 2026 tak' kiya. ₹25,000 wage ceiling (17 Sep 2026) verified."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "fd-vs-sip-kya-chunein",
+    "old_title": "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?",
+    "new_title": "FD vs SIP: ₹1 lakh 10 saal mein ₹1.57 lakh ya ₹2.55 lakh?",
+    "old_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
+    "new_description": "FD vs SIP: ₹1 lakh 10 saal FD (6.5%) mein 30% slab par tax ke baad ₹1.57 lakh, mutual fund 10% par ₹2.55 lakh. Par 3 saal ke liye FD behtar.",
+    "changes": "Mehngai point mein November 2026 CPI 6.17% aur retail inflation post ka internal link joda. SBI rates current (15 Dec wale)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "aapka-risk-profile-kya-hai",
+    "old_title": "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak",
+    "new_title": "Risk Profile Test: 5 sawaal, sahi equity % aur ₹18 lakh ka sabak",
+    "old_description": "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye.",
+    "new_description": "Risk profile test 2 minute mein: 5 sawaal se apna score aur sahi equity % jaaniye. Galat risk profile se ₹18 lakh kam bana, poora hisaab aur table dekhiye.",
+    "changes": "Koi badlav nahi: checklist poori (19 Dec ko audit hua tha, links aur facts current)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "2000-sip-10-saal-mein-kitna-banega",
+    "old_title": "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh",
+    "new_title": "2000 SIP 10 saal mein kitna banega? ₹2.4 lakh se ₹4.65 lakh",
+    "old_description": "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table.",
+    "new_description": "2000 SIP 10 saal mein kitna banega? 12% return par ₹2,000 mahina SIP lagbhag ₹4.65 lakh banti hai, 20 saal mein ₹20 lakh. 5 se 25 saal ka table.",
+    "changes": "Koi badlav nahi: numbers aur tax (₹12,460 bina cess) Python se check, links current."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "50000-salary-par-retirement-plan",
+    "old_title": "50000 salary retirement planning: ₹4.6 crore ka poora plan",
+    "new_title": "50000 salary retirement planning: ₹4.6 crore ka poora plan",
+    "old_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
+    "new_description": "50000 salary retirement planning: 60 par lagbhag ₹4.6 crore chahiye. EPF se ₹1.60 crore, baaki ₹4,100 ki step-up SIP se. 30, 35 aur 40 ki umar ka hisaab.",
+    "changes": "Koi badlav nahi: 21 Dec ko audit hua, facts (EPF 8.25%, ₹25,000 ceiling, CPI 6.17%, repo 6%, PPF 7.1%) current."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "10000-sip-10-saal-mein-kitna-banega",
+    "old_title": "10000 SIP for 10 years: ₹12 lakh se banega ₹23.2 lakh",
+    "new_title": "10000 SIP for 10 years: ₹12 lakh se banega ₹23.2 lakh",
+    "old_description": "10000 SIP for 10 years: 12% return maan kar ₹12 lakh se lagbhag ₹23.2 lakh banta hai. 8% se 14% tak ka table, tax, aur 10 saal baad ki sabse badi galti.",
+    "new_description": "10000 SIP for 10 years: 12% return maan kar ₹12 lakh se lagbhag ₹23.2 lakh banta hai. 8% se 14% tak ka table, tax, aur 10 saal baad ki sabse badi galti.",
+    "changes": "Title mein answer number ₹23.2 lakh. 2 naye internal links (3000 SIP 15 saal, mutual fund tax LTCG/STCG). Tax ₹1.30 lakh aur ₹6.97 lakh Python se check."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "retail-inflation-november-2026",
+    "old_title": "Retail inflation November 2026: 6.17%, kharcha kitna badha?",
+    "new_title": "Retail inflation November 2026: 6.17%, kharcha kitna badha?",
+    "old_description": "Retail inflation November 2026 mein 6.17%, khana 9.04% mehnga. ₹50,000 ke ghar kharche par saal ka ₹37,020 extra. FD ka asli return aur kya karein.",
+    "new_description": "Retail inflation November 2026 mein 6.17%, khana 9.04% mehnga. ₹50,000 ke ghar kharche par saal ka ₹37,020 extra. FD ka asli return aur kya karein.",
+    "changes": "FAQ mein agli RBI MPC tareekh 3-5 February 2027 joda. 2 naye internal links (RBI MPC minutes Dec 2026, SBI home loan rate Dec 2026). FD table Python se check."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "5000-sip-30-saal-mein-kitna-banega",
+    "old_title": "5000 SIP 30 saal mein kitna banega? ₹18 lakh se ₹1.76 crore",
+    "new_title": "5000 SIP 30 saal mein kitna banega? ₹18 lakh se ₹1.76 crore",
+    "old_description": "5000 SIP 30 saal mein 12% return par lagbhag ₹1.76 crore banta hai, aapka paisa sirf ₹18 lakh. Umar ke hisaab se table, tax aur mehangai ka sach.",
+    "new_description": "5000 SIP 30 saal mein 12% return par lagbhag ₹1.76 crore banta hai, aapka paisa sirf ₹18 lakh. Umar ke hisaab se table, tax aur mehangai ka sach.",
+    "changes": "4% nikaalne wali line par naya internal link (4 percent rule India). Saare numbers (₹1.76 crore, ₹81.6 lakh, ₹17,665, ₹19.66 lakh tax, ₹30.7 lakh) Python se check."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "8th-pay-commission-salary-kitni-badhegi",
+    "old_title": "8th Pay Commission salary kitni badhegi? 1.83 ka asli hisaab",
+    "new_title": "8th Pay Commission salary kitni badhegi? 1.83 ka asli hisaab",
+    "old_description": "8th Pay Commission salary kitni badhegi? JPMorgan ka andaza: fitment 1.83, par asli badhotri 83% nahi, lagbhag 12-14%. Arrears aur pension ka hisaab.",
+    "new_description": "8th Pay Commission salary kitni badhegi? JPMorgan ka andaza: fitment 1.83, par asli badhotri 83% nahi, lagbhag 12-14%. Arrears aur pension ka hisaab.",
+    "changes": "Arrears tax point par naya internal link (10 lakh salary tax). Fitment ab bhi tay nahi (22 Dec search), DA 63% aur arrears math check."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "vpf-mein-extra-paisa-kitna-fayda",
+    "old_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
+    "new_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
+    "old_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
+    "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
+    "changes": "Table ke numbers Python se dobara check (sahi). EPF 8.25% aur EPS ceiling ₹25,000 (Sept 2026) verified. 80C ke saath naye Act ka section 123 note joda. Naya internal link: private job pension (EPF+EPS+NPS)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "step-up-sip-se-kitna-zyada-banega",
+    "old_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
+    "new_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
+    "old_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
+    "new_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
+    "changes": "Numbers Python se check (sahi). Tax section mein 'Budget 2026 mein LTCG/STCG rates nahi badle' aur naya link mutual fund par tax (20 Dec) joda."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "eps-pension-kitni-milegi",
+    "old_title": "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500",
+    "new_title": "EPS Pension Calculator 2026: 10 saal ₹3,571, 33 saal ₹12,500",
+    "old_description": "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath.",
+    "new_description": "EPS pension calculator: ₹25,000 salary par 10 saal ki pension ₹3,571, 33 saal ki ₹12,500 mahina. Purani service ₹15,000 par ginegi, table ke saath.",
+    "changes": "Koi badlaav nahi. ₹25,000 wage ceiling (17 Sept 2026), EPS 2026 aur minimum pension ₹1,000 abhi bhi current (verified). SEO checklist poora, links theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "rd-mein-har-mahine-kitna-banega",
+    "old_title": "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)",
+    "new_title": "RD Calculator: ₹5000 mahina RD 5 saal mein ₹3.57 lakh (2026)",
+    "old_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
+    "new_description": "RD calculator: ₹5000 mahina Post Office RD (6.7%) 5 saal mein ₹3.57 lakh, 10 saal mein ₹8.54 lakh. ₹1000 se ₹10,000 tak poori table aur tax.",
+    "changes": "RD table Python se check (sahi). Repo 6%, SBI rates 15 Dec, Jan-Mar 2027 rate abhi announce nahi: sab current. Naya internal link: paisa double kitne saal mein."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "apni-net-worth-kaise-nikalein",
+    "old_title": "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh",
+    "new_title": "Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh",
+    "old_description": "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein.",
+    "new_description": "Net worth calculator: umar x saalana income / 10. 35 saal, ₹12 lakh income par target ₹42 lakh. Ghar gin liya to galti, asli number aise nikaalein.",
+    "changes": "Koi badlaav nahi. Koi rate/rule nahi jo purana ho; SEO checklist aur links (19 Dec tak) theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "25000-sip-15-saal-mein-kitna-banega",
+    "old_title": "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?",
+    "new_title": "25000 SIP for 15 years: ₹1.26 crore ya step up se ₹2.17 crore?",
+    "old_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
+    "new_description": "25000 SIP for 15 years: 12% return par ₹25,000 mahina SIP 15 saal mein lagbhag ₹1.26 crore banti hai. 10% step up se ₹2.17 crore. Poora table.",
+    "changes": "Koi badlaav nahi. 10/12/14% aur step up numbers Python se check (sahi), LTCG 12.5%/₹1.25 lakh current. Links pehle se naye posts tak."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "50-lakh-fd-interest-per-month",
+    "old_title": "50 lakh FD interest per month: ₹27,083, haath mein ₹18,633",
+    "new_title": "50 lakh FD interest per month: ₹27,083, haath mein ₹18,633",
+    "old_description": "50 lakh FD interest per month: SBI 6.50% par ₹27,083, senior citizen ko 7% par ₹29,167. Tax ke baad 30% slab mein ₹18,633. Bank-wise table dekhiye.",
+    "new_description": "50 lakh FD interest per month: SBI 6.50% par ₹27,083, senior citizen ko 7% par ₹29,167. Tax ke baad 30% slab mein ₹18,633. Bank-wise table dekhiye.",
+    "changes": "Saare numbers Python se check (sahi). SBI aur HDFC (16 Dec) rates, Form 121, DICGC ₹5 lakh verified. 2 naye internal links: SCSS 30 lakh, 50 lakh corpus kitne saal chalega."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "gold-rate-december-2026",
+    "old_title": "Gold rate December 2026: 10 gram ₹18,380 sasta, ab lein?",
+    "new_title": "Gold rate December 2026: 10 gram ₹20,130 sasta, ab lein?",
+    "old_description": "Gold rate December 2026: 24K sona 10 gram ₹1,27,640, 5 November se ₹18,380 kam. 20 gram gehne ka poora bill, making charge ka asar aur kya karein.",
+    "new_description": "Gold rate December 2026: 22 December ko 24K sona 10 gram ₹1,25,890, 5 November se ₹20,130 kam. 20 gram gehne ka bill, making charge aur kya karein.",
+    "changes": "22 December ka rate (24K ₹1,25,890, 22K ₹1,15,400, Upstox) joda; seedha jawab, title, description, FAQ aur ₹1 lakh wala example naye rate par (Python). 'Aaj/teen din se' wale purane shabd hataaye; 17 Dec ka bill table dated rakha. Upstox source joda."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "atal-pension-yojana-5000-pension-kitna-jama",
+    "old_title": "Atal Pension Yojana 5000 pension: ₹210 se ₹1,454 mahina",
+    "new_title": "Atal Pension Yojana 5000 pension: ₹210 se ₹1,454 mahina",
+    "old_description": "Atal Pension Yojana 5000 pension ke liye 18 ki umar mein ₹210, 30 par ₹577, 40 par ₹1,454 mahina. Kul jama, asli return, mehangai aur kaun nahi jud sakta.",
+    "new_description": "Atal Pension Yojana 5000 pension ke liye 18 ki umar mein ₹210, 30 par ₹577, 40 par ₹1,454 mahina. Kul jama, asli return, mehangai aur kaun nahi jud sakta.",
+    "changes": "'Is mahine' ki jagah 'December 2026 mein' (10 crore enrolment). Naya internal link: 25000 salary money plan (pehli naukri)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "itr-31-december-2026-deadline",
+    "old_title": "ITR 31 December 2026 deadline: 11 din bache, refund bachao",
+    "new_title": "ITR 31 December 2026 deadline: late fee ₹5,000, refund bachao",
+    "old_description": "ITR 31 December 2026 deadline: belated return ki aakhri tareekh. Late fee ₹1,000 ya ₹5,000. Chooke to ₹20,000 ka refund bhi ja sakta hai. Simple hisaab.",
+    "new_description": "ITR 31 December 2026 deadline: belated return ki aakhri tareekh. Late fee ₹1,000 ya ₹5,000. Chooke to ₹20,000 ka refund bhi ja sakta hai. Simple hisaab.",
+    "changes": "Purana '11 din bache' title aur pehli line se hataya (22 Dec ko galat). Deadline extend nahi hui (verified) ye likha. Naya internal link: 10 lakh salary par kitna tax."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "3000-sip-15-saal-mein-kitna-banega",
+    "old_title": "3000 SIP 15 saal mein kitna banega? ₹5.4 lakh se ₹15.1 lakh",
+    "new_title": "3000 SIP 15 saal mein kitna banega? ₹5.4 lakh se ₹15.1 lakh",
+    "old_description": "3000 SIP 15 saal mein 12% return par lagbhag ₹15.14 lakh banta hai, aapka paisa sirf ₹5.4 lakh. Return table, 5 saal deri ka nuksaan, tax ka sach.",
+    "new_description": "3000 SIP 15 saal mein 12% return par lagbhag ₹15.14 lakh banta hai, aapka paisa sirf ₹5.4 lakh. Return table, 5 saal deri ka nuksaan, tax ka sach.",
+    "changes": "Koi badlaav nahi (aaj hi publish hua). 8-14% aur step up numbers Python se check (sahi), tax rules current, SEO checklist poora."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "nps-se-kitni-pension-milegi",
+    "old_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
+    "new_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
+    "old_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
+    "new_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
+    "changes": "NPS 80% nikaasi aur 60% tax-free limit dobara check (Income-tax Act 2025 mein bhi 60%, verified). Naya internal link: private job pension ka hisaab. Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "12-lakh-salary-par-kitna-tax",
+    "old_title": "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh",
+    "new_title": "12 Lakh Salary Tax 2026-27: New regime ₹0, old ₹1.12 lakh",
+    "old_description": "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table.",
+    "new_description": "12 lakh salary tax FY 2026-27: new regime mein ₹0, old regime mein 80C aur 80D ke baad bhi ₹1.12 lakh. 12.75 lakh ka rule aur 10 se 25 lakh ki table.",
+    "changes": "Slab, ₹75,000 standard deduction, ₹12 lakh rebate current (verified). Naya internal link: 10 lakh salary par kitna tax. Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "nps-tax-benefit-80ccd-1b",
+    "old_title": "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat",
+    "new_title": "NPS Tax Benefits 2026: ₹50,000 par ₹15,600 tak ki bachat",
+    "old_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
+    "new_description": "NPS tax benefits 2026: old regime mein ₹50,000 extra deduction se ₹15,600 tak bachat. New regime mein employer NPS se ₹15 lakh CTC par ₹13,104.",
+    "changes": "Sab check kiya: 80CCD(2) 14%/10%, ₹7.5 lakh limit, 20% annuity, 60% tax-free current. Already 4 internal links + 2 calculator links, koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "30-lakh-home-loan-emi-kitni",
+    "old_title": "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)",
+    "new_title": "Home Loan EMI Calculator: ₹30 lakh loan ki EMI ₹26,035 (2026)",
+    "old_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat.",
+    "new_description": "Home loan EMI calculator: ₹30 lakh loan, 8.5% par 20 saal ki EMI ₹26,035. 15-25 saal table, December 2026 ke naye rate aur ₹11.7 lakh bachat.",
+    "changes": "Repo 6%, SBI EBLR 8.65%, RLLR 8.25% current. 2 naye internal links: RBI MPC minutes December 2026, ghar khareedein ya kiraye. Title/description pehle se theek."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "10000-sip-se-1-crore-kitne-saal-mein",
+    "old_title": "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina",
+    "new_title": "1 Crore kitne saal mein? ₹10,000 SIP se 20 saal 1 mahina",
+    "old_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
+    "new_description": "1 crore kitne saal mein banega? ₹10,000 SIP 12% par 20 saal leti hai, har saal 10% step up se sirf 15 saal 10 mahine. Poori table dekhiye.",
+    "changes": "Numbers aur LTCG 12.5%/₹1.25 lakh current. Pehle se 5 internal links aur SIP calculator UTM ke saath, koi badlaav nahi."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "1-crore-se-har-mahine-kitni-income",
+    "old_title": "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333",
+    "new_title": "1 crore retirement mein kitna milega? ₹42,000 se ₹58,333",
+    "old_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000.",
+    "new_description": "1 crore retirement mein kitna milega: FD 7% par ₹58,333 mahina, annuity lagbhag ₹54,167. 30 saal badhti income chahiye to SWP se shuruaat sirf ₹42,000.",
+    "changes": "FD line theek ki: HDFC/ICICI ke 5 saal wale 7.25%/6.75% verify nahi hue, unki jagah verified SBI 7.05% (15 Dec se) aur bade private bank 2-3 saal par senior 7.50% tak. 2 naye internal links: 4 percent rule, 50 lakh corpus. Baaki numbers same."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "private-job-pension-epf-eps-nps-hisaab",
+    "old_title": "Private job pension kaise milegi: EPF, EPS, NPS ka hisaab",
+    "new_title": "Private job pension kaise milegi? EPS se ₹11,429 tak, hisaab",
+    "old_description": "Private job pension kaise milegi? EPS se 30 saal par ₹11,429 mahina, baaki EPF aur NPS se. 2026 ke naye niyam, teen logon ka hisaab aur plan.",
+    "new_description": "Private job pension kaise milegi? EPS se 30 saal par ₹11,429 mahina, baaki EPF aur NPS se. 2026 ke naye niyam, teen logon ka hisaab aur plan.",
+    "changes": "Title mein answer number (EPS se ₹11,429 tak). Naya internal link: 4 percent rule (5% nikaasi ke saath). Facts (EPS ceiling ₹25,000, min pension ₹1,000, NPS exit rules) sources se consistent."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "retirement-ke-baad-1-lakh-mahina-kitna-corpus",
+    "old_title": "Retirement ke baad 1 lakh mahina: kitna corpus, kahan rakhein",
+    "new_title": "Retirement ke baad 1 lakh mahina: ₹3 crore corpus kyun chahiye?",
+    "old_description": "Retirement ke baad 1 lakh mahina chahiye? 30 saal ke liye lagbhag ₹2.7 se ₹3.4 crore corpus. ₹3 crore kahan rakhein, kitna tax, teen logon ka hisaab.",
+    "new_description": "Retirement ke baad 1 lakh mahina chahiye? 30 saal ke liye lagbhag ₹2.7 se ₹3.4 crore corpus. ₹3 crore kahan rakhein, kitna tax, teen logon ka hisaab.",
+    "changes": "Title mein ₹3 crore answer. Rate table ki line '17 December aaj ke rate' se '22 December ko check kiye' (SCSS 8.2, MIS 7.4, FRSB 8.05, SBI senior 7.05 sab current). Naya internal link: 4 percent rule."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "ghar-khareedein-ya-kiraye-par-rahein-80-lakh",
+    "old_title": "Ghar khareedein ya kiraye par rahein: 80 lakh ghar ka hisaab",
+    "new_title": "Ghar khareedein ya kiraye par rahein? ₹2.12 vs ₹3.24 crore",
+    "old_description": "Ghar khareedein ya kiraye par rahein? ₹80 lakh flat par 20 saal: ghar ₹2.12 crore, kiraya + nivesh ₹3.24 crore. Kab khareedna sahi hai, pura hisaab.",
+    "new_description": "Ghar khareedein ya kiraye par rahein? ₹80 lakh flat par 20 saal: ghar ₹2.12 crore, kiraya + nivesh ₹3.24 crore. Kab khareedna sahi hai, pura hisaab.",
+    "changes": "Title mein dono answer number (₹2.12 vs ₹3.24 crore). Heading 'Aaj ki situation' se 'December 2026 ki situation'. Agli MPC 3-5 Feb 2027 joda. 2 naye internal links: RBI MPC minutes, 25000 rent HRA."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg",
+    "old_title": "Mutual fund par tax kaise lagta hai: LTCG, STCG ka pura hisaab",
+    "new_title": "Mutual fund par tax kaise lagta hai? 20% STCG, 12.5% LTCG (2026)",
+    "old_description": "Mutual fund par tax kaise lagta hai? Equity fund 12 mahine se pehle beche to 20%, baad mein ₹1.25 lakh se upar 12.5%. Debt fund slab rate par. Pura hisaab.",
+    "new_description": "Mutual fund par tax kaise lagta hai? Equity fund 12 mahine se pehle beche to 20%, baad mein ₹1.25 lakh se upar 12.5%. Debt fund slab rate par. Pura hisaab.",
+    "changes": "Title mein rates (20% STCG, 12.5% LTCG). Rates current (verified facts). 2 naye internal links: 10 lakh salary tax (Ankit ke example ke saath), ITR 31 December deadline (loss carry forward wali galti)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "4-percent-rule-india-mein-chalega",
+    "old_title": "4 percent rule India mein chalega? 30 saal ka retirement hisaab",
+    "new_title": "4 percent rule India mein chalega? 3.5% zyada surakshit, hisaab",
+    "old_description": "4 percent rule India mein seedha nahi chalta. ₹50,000 mahina kharche par ₹1.5 crore kam pad sakta hai; 3-3.5% rate se ₹1.7-2 crore chahiye. Poora hisaab.",
+    "new_description": "4 percent rule India mein seedha nahi chalta. ₹50,000 mahina kharche par ₹1.5 crore kam pad sakta hai; 3-3.5% rate se ₹1.7-2 crore chahiye. Poora hisaab.",
+    "changes": "Title mein answer (3.5% zyada surakshit). Naya internal link: 50 lakh corpus kitne saal chalega. Facts current (CPI 6.17%, SCSS 8.2% Oct-Dec)."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "1-crore-ke-liye-kitna-sip",
+    "old_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
+    "new_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
+    "old_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
+    "new_description": "1 crore ke liye kitna SIP chahiye? 12% par 20 saal mein ₹10,000, 15 saal mein ₹19,800, 25 saal mein ₹5,300 mahina. 10% aur 12% ki poori table.",
+    "changes": "Title/description theek. SIP numbers Python se dobara check (sahi). Naya internal link: 35 ki umar mein 2 crore corpus. Nayi FAQ: 15 saal mein kitna SIP."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "emergency-fund-kitna-hona-chahiye",
+    "old_title": "Emergency fund kitna hona chahiye? ₹51,000 kharcha = ₹3.06 lakh",
+    "new_title": "Emergency fund kitna hona chahiye? ₹51,000 kharcha = ₹3.06 lakh",
+    "old_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
+    "new_description": "Emergency fund kitna hona chahiye? Zaroori kharche ka 6 guna: ₹51,000 kharche par ₹3.06 lakh. 3-6-9 mahine ki table, RD plan aur kahan rakhein.",
+    "changes": "Title/description theek. Naya internal link: 5 lakh FD 5 saal (lambi FD todne par penalty ka note)."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "ppf-15-saal-mein-kitna-milega",
+    "old_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
+    "new_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
+    "old_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
+    "new_description": "PPF 15 saal mein kitna milega? 7.1% par ₹1.5 lakh saal se ₹40.68 lakh, ₹12,000 saal se ₹3.25 lakh. Table, 5 tareekh ka rule aur extension.",
+    "changes": "PPF 7.1% (Oct-Dec 2026) abhi bhi current; Jan-Mar 2027 rate abhi announce nahi hua. Naya internal link: Post Office MIS 9 lakh."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "inflation-se-retirement-kharcha-kitna-badhega",
+    "old_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
+    "new_title": "Inflation se retirement kharcha: ₹50,000 banega ₹2.15 lakh",
+    "old_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
+    "new_description": "Inflation se retirement kharcha kitna badhega? 6% par aaj ka ₹50,000 mahina 25 saal baad ₹2.15 lakh. Table aur ₹5.76 crore corpus ka hisaab.",
+    "changes": "Numbers Python se check (₹2.15 lakh, ₹23.3 lakh sahi). Naya internal link: 35 ki umar mein 2 crore corpus."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "vpf-mein-extra-paisa-kitna-fayda",
+    "old_title": "VPF mein ₹5,000 extra: retirement par ₹74 lakh zyada",
+    "new_title": "VPF mein extra paisa: ₹5,000 se retirement par ₹74 lakh zyada",
+    "old_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
+    "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
+    "changes": "Title ab main keyword 'VPF mein extra paisa' se shuru. EPF 8.25% FY 2025-26 verified. Naya internal link: 35 ki umar mein 2 crore corpus."
+  }
 ]
