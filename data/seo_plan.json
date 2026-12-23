@@ -619,6 +619,20 @@
     "Kya FD ka byaaj tax free hai?"
    ],
    "added": "2026-12-23"
+  },
+  {
+   "keyword": "post office mis 9 lakh interest per month",
+   "slug": "post-office-mis-9-lakh-interest-per-month",
+   "title": "Post Office MIS 9 lakh interest per month: ₹5,550 har mahine",
+   "tool": "/fd-calculator/",
+   "tool_name": "Free FD Calculator",
+   "faq": [
+    "Post office MIS 9 lakh interest per month kitna milta hai?",
+    "Joint account mein 15 lakh par kitna milega?",
+    "Kya pati-patni 18 lakh MIS mein laga sakte hain?",
+    "Kya MIS ka byaaj tax free hai?"
+   ],
+   "added": "2026-12-23"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

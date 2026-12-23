@@ -1,0 +1,58 @@
+{
+ "keyword": "post office mis 9 lakh interest per month",
+ "date": "2026-12-23",
+ "source": "WebSearch fallback (vidIQ balance 1 credit, below the 5 needed; resets 3 Jan 2027). New searches show many '9 lakh se 5,550' and 'pati-patni 9,250' headlines but no visible view counts, so view-backed vidIQ Instagram outliers from earlier research (same audience, same lumpsum-to-monthly-income topic) are the pattern reference.",
+ "queries": [
+  "post office monthly income scheme 9 lakh reel hindi views",
+  "post office MIS shorts 5550 per month viral",
+  "post office monthly income scheme youtube shorts hindi lakh views 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DeBEQEmItvF",
+   "views": "216.5K (153x median, vidIQ, earlier research)",
+   "hook": "15 lakh se 9,250 every month (POMIS)",
+   "format": "shock number: lumpsum se monthly income, safe scheme explainer",
+   "thumb_layout": "number-first (big_number)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghzlKfxvxB",
+   "views": "1.3M (464x median, vidIQ, earlier research)",
+   "hook": "₹1.8 crore FD at 7% = ₹1.05 lakh a month",
+   "format": "shock number: lumpsum se monthly income",
+   "thumb_layout": "number-first (big_number)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdmcNPQB6vU",
+   "views": "361.5K (239x median, vidIQ, earlier research)",
+   "hook": "₹1 Cr investment, ₹90,000 monthly income",
+   "format": "shock number: corpus se monthly income",
+   "thumb_layout": "number-first (big_number)"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XQgLb9QHIow",
+   "views": "not visible (YouTube fetch rate-limited)",
+   "hook": "MIS mein ₹9 lakh se har mahine kamayein ₹5,550",
+   "format": "shock number on exact amount",
+   "thumb_layout": "big number"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/post-office/photo-gallery-post-office-monthly-income-scheme-pomis-husband-wife-joint-account-earn-111000-yearly-255521",
+   "views": "n/a (news, top Google result)",
+   "hook": "Pati-patni dono ki regular income, joint account",
+   "format": "couple angle on POMIS",
+   "thumb_layout": "n/a"
+  }
+ ],
+ "chosen_pattern": "X lakh se Y har mahine (number-first big_number cover: ₹5,550 har mahine), story twist = galti: joint 15 lakh (₹9,250) vs pati-patni 9+9 lakh (₹11,100)",
+ "angle": "Galti jo 90% log karte hain",
+ "why": "All view-backed outliers on lumpsum-to-monthly-income use a number-first cover (up to 1.3M views; the POMIS one 216.5K). News results push the pati-patni 9,250 angle, so the 18 lakh / ₹11,100 correction is a natural send-to-spouse twist. big_number not used in the last 2 posts (versus, strike); Galti angle differs from this morning's Do log.",
+ "cover_check": {
+  "who_is_it_for": "Safe monthly income chahne wale (red tag 'Safe income chahiye?'), Post Office MIS wale",
+  "lose_or_gain_rupees": "₹9 lakh se ₹5,550 har mahine (gain); andar pati-patni 9+9 se ₹11,100 vs joint ₹9,250",
+  "every_number_labelled": "Yes: ₹5,550 = 'har mahine byaaj', 9 lakh = 'jama' in the question sticker",
+  "readable_at_phone_grid": "Yes: checked cover.jpg, ig1.jpg (thumb_feed), yt.jpg and a 360px contact sheet; about 11 words",
+  "colour_not_in_last_7": "Yes: royal_blue (auto pick by thumbs.py, not in the last 7 posts)",
+  "video_mid_frame": "Checked contact sheet (every 2.4 s) and 13 s frame: no cut or overlapping text; AAC audio present; 26.5 s"
+ }
+}

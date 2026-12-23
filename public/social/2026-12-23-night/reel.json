@@ -1,0 +1,11 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "पोस्ट ऑफ़िस एम आई एस में नौ लाख, तो हर महीने पाँच हज़ार पाँच सौ पचास रुपये।", "cap": "Post Office MIS mein ₹9 lakh: har mahine ₹5,550."},
+  {"type": "count", "title": "Joint mein ₹15 lakh", "value": 9250, "prefix": "₹", "note": "har mahine, 7.4% par", "say": "ज़्यादातर पति पत्नी जॉइंट में पंद्रह लाख डालते हैं, और नौ हज़ार दो सौ पचास लेते हैं।", "cap": "Zyaadatar pati-patni joint mein ₹15 lakh daal kar ₹9,250 lete hain."},
+  {"type": "rows", "title": "Asli rule", "items": ["Har vyakti ki limit ₹9 lakh", "Joint ka hissa bhi isi mein", "Pati 9 + Patni 9 = ₹18 lakh"], "say": "पर हर व्यक्ति की लिमिट नौ लाख है। पति नौ, पत्नी नौ, यानी अठारह लाख।", "cap": "Par har vyakti ki limit ₹9 lakh hai. Pati 9 + patni 9 = ₹18 lakh."},
+  {"type": "bars", "title": "Har mahine kitna", "items": [["Joint ₹15 lakh", 9250, "₹9,250"], ["Alag 9 + 9 lakh", 11100, "₹11,100"]], "say": "अब हर महीने ग्यारह हज़ार एक सौ। साल के बाईस हज़ार दो सौ ज़्यादा।", "cap": "Ab har mahine ₹11,100. Saal ke ₹22,200 zyada."},
+  {"type": "cta", "title": "Un pati-patni ko bhejo jo MIS kholne wale hain", "tool": "Free FD Calculator", "say": "ये रील उन पति पत्नी को भेजो, जो एम आई एस खोलने वाले हैं।", "cap": "Ye reel un pati-patni ko bhejo jo MIS kholne wale hain."}
+ ]
+}

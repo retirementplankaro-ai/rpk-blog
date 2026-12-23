@@ -1,0 +1,13 @@
+{
+ "angle": "Galti jo 90% log karte hain: pati-patni joint 15 lakh (₹9,250) jabki 9+9 lakh se ₹11,100 mahina; phir mehngai + tax ka twist",
+ "slides": [
+  {"type": "hook", "kicker": "Safe income chahiye?", "title": "Post Office MIS: 9 lakh se kitna?", "highlight": "9 lakh se kitna?", "number": "₹5,550", "number_label": "har mahine byaaj"},
+  {"type": "stat", "label": "₹9 lakh x 7.4% (Oct-Dec 2026)", "value": "₹5,550", "caption": "Har mahine. Saal ka ₹66,600. Par pati-patni yahan ek galti karte hain..."},
+  {"type": "stat", "label": "Zyaadatar couple joint account mein daalte hain ₹15 lakh", "value": "₹9,250", "caption": "Sochte hain yahi maximum hai. Asli rule kuch aur hai..."},
+  {"type": "list", "title": "Asli rule", "items": ["Ek vyakti ki limit: ₹9 lakh", "Joint ka hissa bhi isi mein ginta hai", "Joint ₹15 lakh = har ek ka ₹7.5 lakh", "Yaani ₹1.5 lakh ki jagah aur bachi"]},
+  {"type": "compare", "title": "Joint 15 lakh vs alag-alag 9 + 9 lakh", "left": {"name": "Joint ₹15 lakh", "value": "₹9,250", "points": ["Ek account", "Har mahine"]}, "right": {"name": "Pati 9 + Patni 9", "value": "₹11,100", "points": ["Do single account", "Har mahine"]}, "winner": "right", "note": "Farq ₹1,850 mahina, ₹22,200 saal"},
+  {"type": "bars", "title": "Par ₹5,550 ki asli keemat ghatti hai", "unit": "₹", "items": [["Aaj", 5550], ["3 saal baad", 4660], ["5 saal baad", 4147]], "caption": "6% mehngai maan kar. Aur byaaj par slab se tax bhi lagta hai."},
+  {"type": "list", "title": "MIS se pehle 4 baatein", "items": ["5 saal ka paisa hi daalo", "1-3 saal mein todo to 2% katega", "Byaaj taxable hai, 80C nahi", "Retirement ka hissa, poora plan nahi"]},
+  {"type": "cta", "title": "Ye post un pati-patni ko bhejo jo MIS kholne wale hain", "tool": "Free FD Calculator", "url": "retirementplankaro.com"}
+ ]
+}
