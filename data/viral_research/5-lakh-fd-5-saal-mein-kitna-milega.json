@@ -1,0 +1,51 @@
+{
+ "keyword": "5 lakh fd 5 saal mein kitna milega",
+ "slug": "5-lakh-fd-5-saal-mein-kitna-milega",
+ "date": "2026-12-23",
+ "source": "WebSearch fallback (vidIQ balance only 1 credit, resets 3 Jan 2027)",
+ "queries": [
+  "5 lakh FD 5 saal mein kitna milega shorts",
+  "post office FD vs bank FD 5 lakh reel hindi",
+  "FD viral finance shorts india post office 5 year time deposit views",
+  "youtube shorts post office FD vs bank FD 5 lakh views hindi 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.youtube.com/watch?v=jnkeWPNfBR0",
+   "views": "not visible (YouTube fetch rate-limited)",
+   "hook": "Post Office FD vs SBI FD 2026 - ₹1 Lakh par kahan milega zyada byaaj?",
+   "format": "X vs Y",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QaXRCzoJp5k",
+   "views": "not visible",
+   "hook": "Post Office mein ₹5 lakh FD karne par 2026 mein kitna return milega",
+   "format": "shock number question",
+   "thumb_layout": "question + big number"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/post-office/sbi-fd-vs-post-office-td-5-lakh-investment-highest-returns-comparison-senior-citizens-270651",
+   "views": "n/a (news, top Google result)",
+   "hook": "SBI FD ya Post Office TD: ₹5 lakh par kahan zyada kamai",
+   "format": "X vs Y",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://upstox.com/news/personal-finance/investing/sbi-fixed-deposit-vs-post-office-time-deposit-where-will-your-rs-5-lakh-money-earn-more-over-1-2-3-and-5-years/article-205316/",
+   "views": "n/a (news, 21 Dec 2026)",
+   "hook": "SBI FD vs Post Office TD: ₹5 lakh where will money earn more",
+   "format": "X vs Y",
+   "thumb_layout": "versus"
+  }
+ ],
+ "chosen_pattern": "X vs Y (SBI FD vs Post Office TD, ₹5 lakh) told as 'Do log, ek rakam' + tax/mehngai twist",
+ "why": "Every top result for this keyword (YouTube, Zee Biz, BS Hindi, Upstox) uses the SBI vs Post Office versus frame on ₹5 lakh; versus layout was not used in the last 2 posts (strike, big_number). View counts were not visible this run.",
+ "cover_check": {
+  "who_is_it_for": "FD karne wale (tag)",
+  "rupee_gain_or_loss": "Yes: SBI ₹1.75 L vs Post Office ₹1.93 L byaaj on ₹5 lakh, 5 saal",
+  "every_number_labelled": "Yes: 'SBI FD byaaj', 'Post Office byaaj', '₹5 lakh, 5 saal'",
+  "readable_at_phone_grid": "Yes: 2 lines + 2 big boxes, checked cover, feed and yt",
+  "colour_not_in_last_7": "Yes: maroon_gold, picked by thumbs.py auto rule"
+ }
+}

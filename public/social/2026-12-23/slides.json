@@ -1,0 +1,13 @@
+{
+ "angle": "Do log, ek salary (ek rakam): Rahul SBI FD 6.05% vs Amit Post Office TD 7.5%, ₹5 lakh 5 saal, phir tax + mehngai ka twist",
+ "slides": [
+  {"type": "hook", "kicker": "FD karne wale", "title": "₹5 lakh, 5 saal: byaaj kahan zyada?", "highlight": "kahan zyada?", "number": "₹17,752", "number_label": "sirf jagah badalne ka fark"},
+  {"type": "compare", "title": "Rahul vs Amit, dono ke paas ₹5 lakh", "left": {"name": "Rahul: SBI FD", "value": "₹1.75 L", "points": ["6.05%, 5 saal", "Ghar ke paas wali branch"]}, "right": {"name": "Amit: Post Office TD", "value": "₹1.93 L", "points": ["7.5%, 5 saal", "₹38,568 har saal"]}, "winner": "right", "note": "5 saal ka kul byaaj, tax se pehle"},
+  {"type": "stat", "label": "Rahul ki FD, 5 saal baad", "value": "₹6,75,088", "caption": "Khaate mein badi rakam dikhti hai. Par ye kitne ki hai?"},
+  {"type": "stat", "label": "Mehngai 6.17% (Nov 2026). Aaj ka ₹5 lakh ka saaman, 5 saal baad", "value": "₹6,74,496", "caption": "Yaani FD mehngai se sirf ₹592 aage. Aur abhi tax baaki hai..."},
+  {"type": "bars", "title": "30% slab: tax ke baad haath mein", "unit": "₹", "items": [["Chahiye (mehngai)", 674496], ["Amit (PO TD)", 632674], ["Rahul (SBI FD)", 620461]], "caption": "Dono peeche. Rahul ₹54,035, Amit ₹41,822"},
+  {"type": "stat", "label": "Senior citizen ho to SBI 5 saal", "value": "₹7,09,129", "caption": "7.05% par. Ghar mein bade hain to unko ye number zaroor dikhao."},
+  {"type": "list", "title": "₹5 lakh ke liye 4 baatein", "items": ["1-5 saal ka kaam: FD ya PO TD theek", "FD se pehle rate milao", "Byaaj par slab se tax lagta hai", "Lamba lakshya: sirf FD kaafi nahi"]},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jo bina rate milaaye FD karta hai", "tool": "Free FD Calculator", "url": "retirementplankaro.com"}
+ ]
+}

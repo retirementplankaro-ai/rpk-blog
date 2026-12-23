@@ -1,0 +1,54 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "पाँच लाख की एफ डी, पाँच साल। एस बी आई में एक लाख पचहत्तर हज़ार, पोस्ट ऑफ़िस में एक लाख तिरानवे हज़ार।",
+   "cap": "₹5 lakh FD, 5 saal: SBI ₹1.75 lakh, Post Office ₹1.93 lakh."
+  },
+  {
+   "type": "count",
+   "title": "Sirf jagah badalne ka fark",
+   "value": 17752,
+   "prefix": "₹",
+   "note": "SBI 6.05% vs Post Office TD 7.5%",
+   "say": "सिर्फ़ जगह बदलने से सत्रह हज़ार सात सौ बावन ज़्यादा।",
+   "cap": "Sirf jagah badalne se ₹17,752 zyada."
+  },
+  {
+   "type": "bars",
+   "title": "5 saal baad",
+   "items": [
+    [
+     "SBI FD",
+     675088,
+     "₹6,75,088"
+    ],
+    [
+     "Mehngai ke barabar",
+     674496,
+     "₹6,74,496"
+    ]
+   ],
+   "say": "पर महंगाई जोड़ो, तो एस बी आई की एफ डी सिर्फ़ पाँच सौ बानवे रुपये आगे।",
+   "cap": "Par mehngai jodo, to SBI FD sirf ₹592 aage."
+  },
+  {
+   "type": "count",
+   "title": "30% slab: tax ke baad",
+   "value": 620461,
+   "prefix": "₹",
+   "note": "chahiye the ₹6,74,496",
+   "say": "तीस प्रतिशत टैक्स के बाद, हाथ में छह लाख बीस हज़ार। असली नुकसान।",
+   "cap": "30% tax ke baad haath mein ₹6.20 lakh. Asli nuksaan."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo bina rate milaaye FD karta hai",
+   "tool": "Free FD Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो बिना रेट मिलाए एफ डी करता है।",
+   "cap": "Ye reel us dost ko bhejo jo bina rate milaaye FD karta hai."
+  }
+ ]
+}
