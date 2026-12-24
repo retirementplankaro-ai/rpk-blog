@@ -633,6 +633,20 @@
     "Kya MIS ka byaaj tax free hai?"
    ],
    "added": "2026-12-23"
+  },
+  {
+   "keyword": "ppf extension 5 saal mein kitna milega",
+   "slug": "ppf-extension-5-saal-mein-kitna-milega",
+   "title": "PPF extension 5 saal mein kitna milega: ₹40.68 lakh se ₹66.58 lakh",
+   "tool": "/ppf-calculator/",
+   "tool_name": "Free PPF Calculator",
+   "faq": [
+    "PPF extension 5 saal mein kitna milega?",
+    "PPF 15 saal baad extend kaise karein?",
+    "Kya extension mein bhi byaaj tax free hai?",
+    "Extension ke dauran kitna paisa nikaal sakte hain?"
+   ],
+   "added": "2026-12-24"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

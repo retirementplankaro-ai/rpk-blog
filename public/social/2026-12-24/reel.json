@@ -1,0 +1,55 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "पंद्रह साल बाद पी पी एफ बंद मत करो। पाँच साल बढ़ाओ, तो छियासठ लाख अट्ठावन हज़ार।",
+   "cap": "15 saal baad PPF band mat karo. 5 saal badhao, to ₹66.58 lakh."
+  },
+  {
+   "type": "count",
+   "title": "15 saal par account",
+   "value": 4068209,
+   "prefix": "₹",
+   "note": "₹1.5 lakh saal, 7.1% par",
+   "say": "डेढ़ लाख सालाना, पंद्रह साल में बनते हैं चालीस लाख अड़सठ हज़ार।",
+   "cap": "₹1.5 lakh saal, 15 saal mein ₹40.68 lakh."
+  },
+  {
+   "type": "bars",
+   "title": "20 saal par account",
+   "items": [
+    [
+     "Bina deposit",
+     5732587,
+     "₹57.33 lakh"
+    ],
+    [
+     "₹1.5 lakh saal",
+     6658288,
+     "₹66.58 lakh"
+    ]
+   ],
+   "say": "बिना नया पैसा डाले भी सत्तावन लाख तैंतीस हज़ार। और जमा करते रहो तो छियासठ लाख अट्ठावन हज़ार।",
+   "cap": "Bina naya paisa daale bhi ₹57.33 lakh. Jama karte raho to ₹66.58 lakh."
+  },
+  {
+   "type": "rows",
+   "title": "Ek rule yaad rakho",
+   "items": [
+    "Maturity ke 1 saal ke andar form",
+    "Byaaj poora tax free"
+   ],
+   "say": "बस मैच्योरिटी के एक साल के अंदर फ़ॉर्म जमा करो।",
+   "cap": "Bas maturity ke 1 saal ke andar form jama karo."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jiska PPF mature hone wala hai",
+   "tool": "Free PPF Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जिसका पी पी एफ मैच्योर होने वाला है।",
+   "cap": "Ye reel us dost ko bhejo jiska PPF mature hone wala hai."
+  }
+ ]
+}

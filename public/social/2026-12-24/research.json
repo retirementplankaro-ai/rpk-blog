@@ -1,0 +1,56 @@
+{
+ "queries": [
+  "vidiq_balance: 1 credit (needs 5), WebSearch fallback used",
+  "PPF 15 saal ke baad extend reel hindi",
+  "PPF extension shorts 1.5 lakh 25 years crore",
+  "PPF viral finance shorts india warikoo / Rachana Ranade / Labour Law Advisor PPF extension maturity",
+  "PPF 15 saal baad kya karein extend ya nikalein shorts (youtube.com, instagram.com)"
+ ],
+ "top": [
+  {
+   "url": "https://www.youtube.com/watch?v=Ir9qCCHRAGs",
+   "views": "not visible (YouTube fetch rate-limited)",
+   "hook": "₹50 lakh to ₹1.4 crore: just by extending your PPF",
+   "format": "shock number, before se after",
+   "thumb_layout": "strike / number-first transform"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=H6Cwnpxt0u8",
+   "views": "not visible",
+   "hook": "PPF ke 15 saal poore, ab ye galti mat karna",
+   "format": "galti",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/PGXQCDaz1Aw",
+   "views": "not visible",
+   "hook": "What happens to PPF after 15 years?",
+   "format": "question / myth",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/ppf-account-account-maturity-extension-rules-and-benefits-after-15-years-rules-5000-monthly-investment-268054",
+   "views": "news article (top search result)",
+   "hook": "15 saal baad bhi chala sakte hain PPF, ₹5,000 monthly se ₹16 lakh",
+   "format": "sirf X rupaye se",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.timesbull.com/business/ppf-scheme-invest-%E2%82%B91-5-lakh-yearly-and-get-%E2%82%B91-03-crore-in-25-years-with-zero-risk-669803.html",
+   "views": "news article",
+   "hook": "₹1.5 lakh yearly, ₹1.03 crore in 25 years",
+   "format": "shock number",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "Myth vs Sach with a before-se-after number: '15 saal baad PPF khatam' (₹40.68 lakh) struck out, extension ₹66.58 lakh",
+ "why": "The most repeated hook on this topic is the 'small corpus se bada corpus just by extending' transform (₹50L se ₹1.4Cr). Strike layout shows that transform in one look. Galti and Do log angles were used in the last 2 posts, so Myth vs Sach; strike layout not used in the last 2 posts (question, versus).",
+ "cover_check": {
+  "who": "PPF account wale, jinka 15 saal ka account mature ho raha hai (tag 'PPF wale dhyan do')",
+  "gain_in_rupees": "₹40.68 lakh band karne ke bajaye 5 saal extend karke ₹66.58 lakh",
+  "every_number_labelled": "yes: struck ₹40.68 lakh under '15 saal baad PPF', ₹66.58 lakh labelled '5 saal extend karke'",
+  "readable_phone_grid": "yes, checked cover.jpg, ig1.jpg, yt.jpg",
+  "colour_not_in_last_7": "jet_black chosen by thumbs.py auto (last 7 excluded)",
+  "video_mid_frame": "checked at 14 s: bars scene clean, no cut text"
+ }
+}

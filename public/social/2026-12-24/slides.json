@@ -1,0 +1,103 @@
+{
+ "angle": "Myth vs Sach: '15 saal baad PPF band karo' (₹40.68 lakh) vs 5 saal extend = ₹66.58 lakh, bina deposit bhi ₹57.33 lakh; twist: 1 saal mein form",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "PPF wale dhyan do",
+   "title": "15 saal baad PPF band mat karo",
+   "highlight": "band mat karo",
+   "number": "₹66.58 lakh",
+   "number_label": "5 saal extend karke"
+  },
+  {
+   "type": "stat",
+   "label": "₹1.5 lakh saal x 15 saal (7.1%)",
+   "value": "₹40.68 L",
+   "caption": "Maturity par zyaadatar log yahi nikaal lete hain. Par ye galat soch hai..."
+  },
+  {
+   "type": "list",
+   "title": "Myth vs Sach",
+   "items": [
+    "Myth: 15 saal baad PPF khatam",
+    "Sach: 5-5 saal badha sakte hain",
+    "Byaaj tab bhi tax free",
+    "Jitni baar chaho, utni baar"
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "5 saal aur, ₹1.5 lakh saal daalte raho",
+   "value": "₹66.58 lakh",
+   "caption": "Naya paisa sirf ₹7.5 lakh. Account ₹25.90 lakh badha. Aur agar kuch na daalo to?",
+   "bars": [
+    [
+     "15 saal par",
+     40.68
+    ],
+    [
+     "20 saal par",
+     66.58
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Extend: deposit ke saath vs bina deposit",
+   "left": {
+    "name": "Bina deposit",
+    "value": "₹57.33L",
+    "points": [
+     "Naya paisa ₹0",
+     "+₹16.64 lakh"
+    ]
+   },
+   "right": {
+    "name": "₹1.5 lakh saal",
+    "value": "₹66.58L",
+    "points": [
+     "Naya paisa ₹7.5 lakh",
+     "+₹25.90 lakh"
+    ]
+   },
+   "winner": "right",
+   "note": "20 saal par, 7.1% maan kar"
+  },
+  {
+   "type": "bars",
+   "title": "Aur aage chalao to?",
+   "unit": "₹",
+   "items": [
+    [
+     "15 saal",
+     4068209
+    ],
+    [
+     "20 saal",
+     6658288
+    ],
+    [
+     "25 saal",
+     10308015
+    ]
+   ],
+   "caption": "25 saal par ₹1.03 crore. Par ek galti sab bigaad deti hai..."
+  },
+  {
+   "type": "list",
+   "title": "Ye rule yaad rakho",
+   "items": [
+    "Maturity ke 1 saal ke andar form",
+    "Form nahi = bina deposit wala",
+    "Deposit wale mein 60% tak nikasi",
+    "Rate har quarter badal sakta hai"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska PPF mature hone wala hai",
+   "tool": "Free PPF Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
