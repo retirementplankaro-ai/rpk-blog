@@ -647,6 +647,20 @@
     "Extension ke dauran kitna paisa nikaal sakte hain?"
    ],
    "added": "2026-12-24"
+  },
+  {
+   "keyword": "15000 sip 10 saal mein kitna banega",
+   "slug": "15000-sip-10-saal-mein-kitna-banega",
+   "title": "15000 SIP 10 saal mein kitna banega: ₹18 lakh se ₹34.85 lakh",
+   "tool": "/sip-calculator/",
+   "tool_name": "Free SIP Calculator",
+   "faq": [
+    "15000 SIP 10 saal mein kitna banega?",
+    "15000 SIP se 1 crore kitne saal mein banega?",
+    "15-15-15 rule sach hai kya?",
+    "10 saal baad SIP ka paisa nikaalne par kitna tax lagega?"
+   ],
+   "added": "2026-12-24"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

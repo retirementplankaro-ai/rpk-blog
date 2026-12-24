@@ -1,0 +1,11 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "पंद्रह हज़ार की एसआईपी, दस साल। चौंतीस लाख पचासी हज़ार। पर इसे निकालो मत।", "cap": "₹15,000 SIP, 10 saal: ₹34.85 lakh. Par nikaalo mat."},
+  {"type": "bars", "title": "Do dost, 40 ki umar", "items": [["Rahul: nikaal liya", 3485000, "₹34.85 lakh"], ["Amit: chhod diya", 3485000, "₹34.85 lakh"]], "say": "राहुल ने सब निकाल लिया। अमित ने पैसा छोड़ दिया।", "cap": "Rahul ne sab nikaal liya. Amit ne paisa chhod diya."},
+  {"type": "count", "title": "Amit, 50 ki umar mein", "value": 11502000, "prefix": "₹", "note": "ek rupaya naya nahi daala", "say": "पचास की उम्र में अमित के पास, एक करोड़ पंद्रह लाख।", "cap": "50 ki umar mein Amit ke paas ₹1.15 crore."},
+  {"type": "rows", "title": "15-15-15 rule ka sach", "items": ["15% par: ₹1.02 crore", "12% par: ₹75.69 lakh"], "say": "और पंद्रह पंद्रह पंद्रह रूल? बारह प्रतिशत पर, सिर्फ़ पचहत्तर लाख।", "cap": "15-15-15 rule? 12% par sirf ₹75.69 lakh."},
+  {"type": "cta", "title": "Us dost ko bhejo jo SIP nikaalne wala hai", "tool": "Free SIP Calculator", "say": "ये रील उस दोस्त को भेजो, जो दस साल बाद एसआईपी निकालने वाला है।", "cap": "Us dost ko bhejo jo 10 saal baad SIP nikaalne wala hai."}
+ ]
+}

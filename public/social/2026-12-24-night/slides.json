@@ -1,0 +1,130 @@
+{
+ "angle": "Do log, ek salary: ₹15,000 SIP 10 saal = ₹34.85 lakh; Rahul 40 par nikaal leta hai, Amit chhod deta hai = 50 par ₹1.15 crore; twist: 15-15-15 rule 15% maanta hai",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "15000 SIP karte ho?",
+   "title": "10 saal baad nikaalo mat",
+   "highlight": "nikaalo mat",
+   "number": "₹1.15 crore",
+   "number_label": "50 ki umar tak"
+  },
+  {
+   "type": "stat",
+   "label": "₹15,000 mahina x 10 saal (12%)",
+   "value": "₹34.85L",
+   "caption": "Aapka paisa ₹18 lakh. Par 10 saal baad ek faisla sab badal deta hai...",
+   "bars": [
+    [
+     "Aapka paisa",
+     18
+    ],
+    [
+     "Kamaai",
+     16.85
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Do dost, ek hi SIP",
+   "left": {
+    "name": "Rahul",
+    "value": "₹34.85L",
+    "points": [
+     "40 par sab nikaala",
+     "Nayi car li"
+    ]
+   },
+   "right": {
+    "name": "Amit",
+    "value": "₹34.85L",
+    "points": [
+     "SIP band hui",
+     "Par paisa chhod diya"
+    ]
+   },
+   "winner": "right",
+   "note": "Dono 30 ke, 12% maan kar. 50 par kya hua?"
+  },
+  {
+   "type": "bars",
+   "title": "50 ki umar mein",
+   "unit": "₹",
+   "items": [
+    [
+     "Rahul",
+     0
+    ],
+    [
+     "Amit",
+     11502000
+    ]
+   ],
+   "caption": "Amit ne ek rupaya naya nahi daala. Aur agar SIP chalti rehti?"
+  },
+  {
+   "type": "bars",
+   "title": "SIP 20 saal chalti to",
+   "unit": "₹",
+   "items": [
+    [
+     "10 saal",
+     3485000
+    ],
+    [
+     "15 saal",
+     7569000
+    ],
+    [
+     "20 saal",
+     14987000
+    ]
+   ],
+   "caption": "₹1.50 crore. To 15-15-15 rule sach hai kya?"
+  },
+  {
+   "type": "compare",
+   "title": "15-15-15 rule ka sach",
+   "left": {
+    "name": "15% par",
+    "value": "₹1.02 Cr",
+    "points": [
+     "Reels yahi dikhati hain"
+    ]
+   },
+   "right": {
+    "name": "12% par",
+    "value": "₹75.7 L",
+    "points": [
+     "Practical andaaza"
+    ]
+   },
+   "note": "₹15,000 x 15 saal. 10% par sirf ₹62.7 lakh"
+  },
+  {
+   "type": "list",
+   "title": "Ye 3 galti mat karna",
+   "items": [
+    "Market gire to SIP rokna",
+    "10 saal poore, sab nikaalna",
+    "Pakki zaroorat ka paisa equity mein"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Tax ka chhota sa hisaab",
+   "items": [
+    "Ek saath nikaala: ~₹2.04 lakh tax",
+    "Saal ka ₹1.25 lakh fayda tax free",
+    "Thoda thoda nikaalo, tax kam"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo SIP ka paisa nikaalne wala hai",
+   "tool": "Free SIP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

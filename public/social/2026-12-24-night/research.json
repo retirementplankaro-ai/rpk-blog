@@ -1,0 +1,49 @@
+{
+ "source": "Google search (vidIQ skipped: 21 credits, reset 3 Jan 2027; evening rule needs 21-5 >= 5 x 10 days)",
+ "queries": [
+  "15000 SIP 10 years shorts",
+  "15000 SIP reel hindi kitna banega",
+  "SIP viral finance shorts india views 15000 per month crore",
+  "15-15-15 rule SIP youtube shorts views"
+ ],
+ "top": [
+  {
+   "url": "https://www.youtube.com/shorts/asww5qv44CU",
+   "views": "not shown on page",
+   "hook": "The Truth Behind the 15x15x15 Rule (ET Money Hindi): 15,000 x 15 saal x 15% = crorepati",
+   "format": "myth vs sach, shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/GAzzLHitniM",
+   "views": "not shown on page",
+   "hook": "The First 1 Crore is the Hardest: 15,000/month for 15 years at 15% = 1 Crore",
+   "format": "shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://bazaar.businesstoday.in/mutual-funds/story/sip-investment-formula-explained-how-rupees-15000-monthly-sip-can-help-you-build-rupees-1-crore-in-15-years-with-the-15-15-15-rule-and-power-of-compounding-1470505-2026-11-02",
+   "views": "news article (Nov 2026)",
+   "hook": "15,000 monthly SIP se 1 crore, 15-15-15 rule",
+   "format": "formula / shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/mutual-fund/15000-monthly-sip-15-years-15-percent-return-269988",
+   "views": "news article",
+   "hook": "15,000 ki SIP se ban sakte hain crorepati, 15-15-15 formula",
+   "format": "formula / shock number",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "15,000 SIP shock-number hook (the 15-15-15 formula is everywhere) told as 'Do log, ek SIP': same 15,000 SIP for 10 years, one withdraws Rs 34.85 lakh, one leaves it and gets Rs 1.15 crore at 50. Cover = versus split.",
+ "why": "The 15,000 SIP + crore number is the trending hook in Dec 2026; morning post used Myth vs Sach, so the evening uses Do log, ek salary with the same number-first hook. View counts were not visible on the pages, so ranking is by how often the pattern appears across creators and news.",
+ "cover_check": {
+  "who_for": "15000 SIP karne wale (red tag '15000 SIP karte ho?')",
+  "gain_loss_rupees": "Haan: 40 par nikaala ₹34.85 lakh vs rakha to 50 par ₹1.15 crore",
+  "every_number_labelled": "Haan, dono boxes par label",
+  "readable_phone_grid": "Haan: 3 bade blocks, 2 bade numbers, ~13 words",
+  "colour_not_in_last_7": "Haan: royal_purple (thumbs.py auto)",
+  "video_mid_frame": "Checked: 11 s frame ₹1,15,02,000 counter + caption, no overlap"
+ }
+}
