@@ -5,6 +5,8 @@ date: 2026-12-23
 slug: post-office-mis-9-lakh-interest-per-month
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
+updated: 2026-12-24
+audited: 2026-12-24
 linkedin_text: "₹9 lakh Post Office MIS mein. Har mahine ₹5,550 seedha account mein.\n\nZyaadatar pati-patni yahan ek galti karte hain. Woh joint account kholte hain, ₹15 lakh daalte hain aur ₹9,250 mahina lete hain. Sochte hain yahi maximum hai.\n\nAsli rule ye hai: ek vyakti MIS mein kul ₹9 lakh tak rakh sakta hai, joint account mein uska hissa bhi isi mein ginta hai. Joint ₹15 lakh mein har ek ka hissa sirf ₹7.5 lakh hai. Matlab dono ke paas ₹1.5 lakh ki jagah aur bachi hai.\n\nPati ₹9 lakh single, patni ₹9 lakh single. Kul ₹18 lakh, aur har mahine ₹11,100. Joint wale tareeke se ₹1,850 zyada, saal ke ₹22,200.\n\nPar ek twist aur hai. 6% mehngai par aaj ka ₹5,550, 5 saal baad sirf ₹4,147 jitna kaam karega. Aur ye byaaj poora taxable hai.\n\nTakeaway: MIS pakki monthly income ke liye achha hai, par ye paisa badhata nahi. Ise retirement ka ek hissa banao, poora plan nahi.\n\nAapke ghar mein MIS single mein hai ya joint mein?"
 ---
 
@@ -75,7 +77,9 @@ MIS un logon ke liye achha hai jinhe har mahine pakki, bina risk wali aamdani ch
 
 60 saal se upar walon ke liye SCSS (8.2%) zyada deta hai: ₹9 lakh par ₹6,150 mahina, par byaaj har 3 mahine aata hai. Uska hisaab yahan: [SCSS 30 lakh interest per month](/scss-30-lakh-interest-per-month/). Bank FD se tulna ke liye: [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/). Safe schemes ka poora guide main site par: [Safe savings schemes](https://www.retirementplankaro.com/articles/safe-savings/).
 
-Ek aur sach: ₹20,000 mahina sirf MIS se chahiye to 7.4% par lagbhag ₹32.4 lakh lagenge, jo ek couple ki ₹18 lakh ki limit se zyada hai. Isliye MIS ko retirement income ka ek hissa banayein, poora plan nahi.
+Ek aur sach: ₹20,000 mahina sirf MIS se chahiye to 7.4% par lagbhag ₹32.4 lakh lagenge, jo ek couple ki ₹18 lakh ki limit se zyada hai. Isliye MIS ko retirement income ka ek hissa banayein, poora plan nahi. Ek lumpsum (jaise VRS ya gratuity) ko MIS, SCSS, FD aur SWP mein kaise baantein, ye [VRS ke 40 lakh kahan lagayein](/vrs-ke-40-lakh-kahan-lagayein-monthly-income/) mein hai. Bank FD aur Post Office TD ka seedha muqabla: [5 lakh FD 5 saal mein kitna milega](/5-lakh-fd-5-saal-mein-kitna-milega/).
+
+January-March 2027 quarter ke naye rates sarkar December ke aakhir tak batati hai. Rate badle to sirf naye accounts par asar hoga; aaj khola account 7.4% par hi chalega.
 
 ## FAQ
 

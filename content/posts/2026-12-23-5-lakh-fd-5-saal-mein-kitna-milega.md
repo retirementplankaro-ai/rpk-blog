@@ -5,6 +5,8 @@ date: 2026-12-23
 slug: 5-lakh-fd-5-saal-mein-kitna-milega
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
+updated: 2026-12-24
+audited: 2026-12-24
 linkedin_text: "₹5 lakh ki FD, 5 saal. Maturity par ₹6.75 lakh. Sunne mein achha lagta hai.\n\nRahul aur Amit dono ke paas ₹5 lakh the.\nRahul ne SBI ki 5 saal ki FD li, 6.05% par. 5 saal baad ₹6,75,088.\nAmit ne Post Office ka 5 saal ka Time Deposit liya, 7.5% par. Har saal ₹38,568 byaaj, 5 saal mein ₹1,92,840.\nSirf jagah badalne se Amit ko ₹17,752 zyada.\n\nPar asli twist yahan hai.\nNovember mein mehngai 6.17% thi. Isi raftaar par aaj ka ₹5 lakh ka saaman 5 saal baad ₹6,74,496 ka hoga.\nYaani Rahul ki FD ne mehngai se sirf ₹592 zyada kamaaye. Tax se pehle.\n30% slab mein tax katne ke baad Rahul ke paas ₹6,20,461 bachte hain, yaani kharid-shakti mein ₹54,000 ka nuksaan.\n\nTakeaway: FD paisa surakshit rakhti hai, badhaati nahi. Emergency fund aur 1-5 saal ke kaam ke liye FD theek hai. Lambe lakshya ke liye sirf FD par tikna mehnga padta hai.\n\nAapne apni FD ka hisaab tax aur mehngai jod kar kabhi lagaya hai?"
 ---
 
@@ -63,11 +65,11 @@ Mehngai aapke paise ko kitna kha jaati hai, ye [aaj ke 1 lakh ki value 20 saal b
 
 1. **Pehle kaam tay kijiye.** 1 se 5 saal mein ghar ka down payment, shaadi ya emergency fund chahiye, to FD ya Post Office TD sahi hai. Paisa surakshit aur samay par milta hai.
 2. **Rate milaaiye.** Ek hi kaam ke liye 1.45% ka fark 5 saal mein ₹17,752 ban gaya.
-3. **Senior citizen hain** to SBI ka 7.05% aur SCSS dono dekhiye. SCSS ka hisaab [SCSS 30 lakh interest per month](/scss-30-lakh-interest-per-month/) mein hai.
+3. **Har mahine income chahiye** to Post Office MIS (7.4%) bhi dekhiye; ₹9 lakh par ₹5,550 mahina ka hisaab [Post Office MIS 9 lakh interest per month](/post-office-mis-9-lakh-interest-per-month/) mein hai. **Senior citizen hain** to SBI ka 7.05% aur SCSS dono dekhiye. SCSS ka hisaab [SCSS 30 lakh interest per month](/scss-30-lakh-interest-per-month/) mein hai.
 4. **Lambe lakshya** (10 saal se upar, retirement) ke liye sirf FD par tikna mehnga padta hai. Wahan kuch hissa equity mein rakhne ka hisaab [FD vs SIP kya chunein](/fd-vs-sip-kya-chunein/) mein dekhiye.
 5. **Apna number khud nikaaliye:** rakam, samay aur dar daal kar [FD Calculator](https://retirementplankaro.com/fd-calculator/?utm_source=blog&utm_medium=article&utm_campaign=5-lakh-fd-5-saal-mein-kitna-milega) mein maturity aur [Inflation Calculator](https://retirementplankaro.com/inflation-calculator/?utm_source=blog&utm_medium=article&utm_campaign=5-lakh-fd-5-saal-mein-kitna-milega) mein mehngai ka asar dekhiye.
 
-Post Office ke naye rates January-March 2027 quarter ke liye December ke aakhir tak aate hain. Wo badle to Post Office wale number bhi badlenge, isliye FD karne se pehle us din ka rate check kar lijiye.
+Post Office ke naye rates January-March 2027 quarter ke liye December ke aakhir tak aate hain. Wo badle to Post Office wale number bhi badlenge, isliye FD karne se pehle us din ka rate check kar lijiye. Banks mein paise ki kami (liquidity) ka FD rates par kya asar pad raha hai, ye [bank liquidity crunch: FD rate aur EMI](/bank-liquidity-crunch-fd-rate-emi/) mein samjhaya hai.
 
 ## FAQ
 

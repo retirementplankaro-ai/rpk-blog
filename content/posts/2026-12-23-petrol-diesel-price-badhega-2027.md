@@ -1,11 +1,13 @@
 ---
-title: "Petrol diesel price badhega? OMC ko ₹88,153 crore ka nuksan"
-description: "Petrol diesel price badhega? Oil companies ko 8 mahine mein ₹88,153 crore ka nuksan. ₹3 badhe to 60 litre par ₹180 mahina extra. Poora hisaab yahan."
+title: "Petrol diesel price badhega 2027? OMC ko ₹88,153 cr nuksan"
+description: "Petrol diesel price badhega 2027 mein? OMC ko 8 mahine mein ₹88,153 crore nuksan. ₹3 badhe to 60 litre par ₹180 mahina, ₹2,160 saal extra."
 date: 2026-12-23
 slug: petrol-diesel-price-badhega-2027
 tool_name: Free Inflation Calculator
 tool_url: https://retirementplankaro.com/inflation-calculator/
 linkedin: skip
+updated: 2026-12-24
+audited: 2026-12-24
 ---
 
 **Seedha jawab:** Petrol diesel price badhega ya nahi, iska koi sarkari elaan abhi tak nahi hua hai. Delhi mein petrol abhi **₹102.12** aur diesel **₹95.20** litre hai. Par sarkar ne 21 December ko Rajya Sabha mein bataya ki sarkari oil companies (OMC) ko April se November 2026 ke beech petrol-diesel bechne par **₹88,153 crore** ka nuksan hua hai. Agar aage kabhi petrol ₹3 litre bhi badha, to 60 litre har mahine bharne wale parivaar ka kharcha **₹180 mahina, yaani ₹2,160 saal** badh jayega.
@@ -37,7 +39,7 @@ Seedha asar chhota lagta hai. Par asli asar dusri jagah hai. Diesel mehenga hota
 ## Kya karein
 
 - **Mahine ka budget 3-5% buffer ke saath banaiye.** Fuel aur ghar ka kharcha ek saath badh sakta hai. Apna asli kharcha [Expense Calculator](https://retirementplankaro.com/expense-calculator/?utm_source=blog&utm_medium=article&utm_campaign=petrol-diesel-price-badhega-2027) se ek baar nikal lijiye.
-- **Emergency fund check kijiye.** Kam se kam 6 mahine ka kharcha alag rakhiye.
+- **Emergency fund check kijiye.** Kam se kam 6 mahine ka kharcha alag rakhiye. FD mein rakhte hain to rates ka taaza haal [bank liquidity crunch: FD rate aur EMI](/bank-liquidity-crunch-fd-rate-emi/) mein dekhiye.
 - **Retirement plan mein mehngai ko 6-7% maan kar chaliye**, 4% nahi. Aaj ka ₹50,000 ka kharcha aage kitna ho jayega, ye [Inflation Calculator](https://retirementplankaro.com/inflation-calculator/?utm_source=blog&utm_medium=article&utm_campaign=petrol-diesel-price-badhega-2027) se dekhiye. Lambi baat [is post](/inflation-se-retirement-kharcha-kitna-badhega/) mein hai.
 - **Dollar wale kharche (fees, foreign trip) pehle se plan kijiye** aur ek saath bada payment karne ki jagah thoda-thoda paisa alag rakhiye.
 

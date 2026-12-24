@@ -1060,5 +1060,50 @@
     "old_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
     "new_description": "VPF mein extra paisa kitna fayda deta hai? ₹5,000 mahina 8.25% par 30 saal mein ₹74.3 lakh banta hai. ₹2,000 se ₹10,000 ki table aur tax rules.",
     "changes": "Title ab main keyword 'VPF mein extra paisa' se shuru. EPF 8.25% FY 2025-26 verified. Naya internal link: 35 ki umar mein 2 crore corpus."
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "35-ki-umar-mein-2-crore-retirement-corpus",
+    "old_title": "35 ki umar mein 2 crore retirement corpus: kitni SIP chahiye?",
+    "new_title": "35 ki umar mein 2 crore retirement corpus: ₹11,749 ki SIP",
+    "old_description": "35 ki umar mein 2 crore retirement corpus: 12% par ₹11,749 mahina SIP, ya ₹5,082 se step-up SIP. Par kya 2 crore kaafi hai? Poora hisaab aur plan.",
+    "new_description": "35 ki umar mein 2 crore retirement corpus: 12% par ₹11,749 mahina SIP, ya ₹5,082 se step-up SIP. Par kya 2 crore kaafi hai? Poora hisaab aur plan.",
+    "changes": "Title mein answer number (₹11,749 SIP) joda. Naya internal link: 15000 SIP 10 saal. EPF 8.25%, NPS 80/20 rules, LTCG 12.5% current verified."
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "5-lakh-fd-5-saal-mein-kitna-milega",
+    "old_title": "5 lakh FD 5 saal mein kitna milega? ₹6.75 lakh se ₹7.09 lakh",
+    "new_title": "5 lakh FD 5 saal mein kitna milega? ₹6.75 lakh se ₹7.09 lakh",
+    "old_description": "5 lakh FD 5 saal mein kitna milega: SBI 6.05% par ₹6,75,088, Post Office TD 7.5% par ₹1.93 lakh byaaj. Tax aur mehngai ke baad asli kamai ka hisaab.",
+    "new_description": "5 lakh FD 5 saal mein kitna milega: SBI 6.05% par ₹6,75,088, Post Office TD 7.5% par ₹1.93 lakh byaaj. Tax aur mehngai ke baad asli kamai ka hisaab.",
+    "changes": "Naye internal links: Post Office MIS 9 lakh, bank liquidity crunch FD rate. SBI 6.05%/7.05% aur PO TD 7.5% (Oct-Dec 2026) abhi bhi current; Jan-Mar 2027 rates abhi announce nahi hue."
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "petrol-diesel-price-badhega-2027",
+    "old_title": "Petrol diesel price badhega? OMC ko ₹88,153 crore ka nuksan",
+    "new_title": "Petrol diesel price badhega 2027? OMC ko ₹88,153 cr nuksan",
+    "old_description": "Petrol diesel price badhega? Oil companies ko 8 mahine mein ₹88,153 crore ka nuksan. ₹3 badhe to 60 litre par ₹180 mahina extra. Poora hisaab yahan.",
+    "new_description": "Petrol diesel price badhega 2027 mein? OMC ko 8 mahine mein ₹88,153 crore nuksan. ₹3 badhe to 60 litre par ₹180 mahina, ₹2,160 saal extra.",
+    "changes": "Title aur description mein 2027 joda, description mein saal ka extra (₹2,160). Naya internal link: bank liquidity crunch. Koi naya fuel price change nahi mila."
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "post-office-mis-9-lakh-interest-per-month",
+    "old_title": "Post Office MIS 9 lakh interest per month: ₹5,550 har mahine",
+    "new_title": "Post Office MIS 9 lakh interest per month: ₹5,550 har mahine",
+    "old_description": "Post office MIS 9 lakh interest per month: 7.4% par ₹5,550, joint 15 lakh par ₹9,250. Pati-patni 18 lakh se ₹11,100 kaise, tax aur mehngai ka hisaab.",
+    "new_description": "Post office MIS 9 lakh interest per month: 7.4% par ₹5,550, joint 15 lakh par ₹9,250. Pati-patni 18 lakh se ₹11,100 kaise, tax aur mehngai ka hisaab.",
+    "changes": "Naye internal links: VRS 40 lakh, 5 lakh FD. Jan-Mar 2027 rate review ka note joda. MIS 7.4% current verified."
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "nps-se-kitni-pension-milegi",
+    "old_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
+    "new_title": "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak",
+    "old_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
+    "new_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
+    "changes": "Naya internal link: 35 ki umar mein 2 crore corpus. 80% withdrawal / 60% tax-free rule abhi bhi current verified."
   }
 ]

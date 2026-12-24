@@ -1,11 +1,13 @@
 ---
-title: "35 ki umar mein 2 crore retirement corpus: kitni SIP chahiye?"
+title: "35 ki umar mein 2 crore retirement corpus: ₹11,749 ki SIP"
 description: "35 ki umar mein 2 crore retirement corpus: 12% par ₹11,749 mahina SIP, ya ₹5,082 se step-up SIP. Par kya 2 crore kaafi hai? Poora hisaab aur plan."
 date: 2026-12-23
 slug: 35-ki-umar-mein-2-crore-retirement-corpus
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
 linkedin: skip
+updated: 2026-12-24
+audited: 2026-12-24
 ---
 
 **Seedha jawab:** **35 ki umar mein 2 crore retirement corpus** 60 saal tak banane ke liye, 12% saalana return maan kar, **₹11,749 mahina SIP** 25 saal tak chahiye. Agar har saal SIP 10% badhate hain (step-up), to shuruaat sirf **₹5,082 mahina** se ho sakti hai. 10% return par ye raqam ₹16,088 (flat) ya ₹6,425 (step-up) ho jaati hai.
@@ -94,7 +96,7 @@ Sanjay ka EPF ho to ye raqam kaafi kam ho jaayegi (Example 2 jaisa). Par sabak y
 - 40 se shuru: ₹21,743 mahina, kul jama **₹52.2 lakh**.
 - 45 se shuru: ₹42,023 mahina, kul jama **₹75.6 lakh**.
 
-Sirf 5 saal ki der se mahina SIP lagbhag dugni ho jaati hai. 10 saal ki der se lagbhag 3.6 guna. Jo kaam aaj ₹12,000 mein ho raha hai, wahi 45 ki umar mein ₹42,000 maangega, jab bachchon ki fees aur home loan EMI bhi sabse zyada hoti hai.
+Sirf 5 saal ki der se mahina SIP lagbhag dugni ho jaati hai. 10 saal ki der se lagbhag 3.6 guna. Jo kaam aaj ₹12,000 mein ho raha hai, wahi 45 ki umar mein ₹42,000 maangega, jab bachchon ki fees aur home loan EMI bhi sabse zyada hoti hai. Chhoti avadhi ka hisaab dekhna ho to [₹15,000 SIP 10 saal mein kitna banega](/15000-sip-10-saal-mein-kitna-banega/) padhiye.
 
 ## Galtiyan jo 35 ki umar mein log karte hain
 

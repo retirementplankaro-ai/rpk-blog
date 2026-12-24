@@ -3,8 +3,8 @@ title: "NPS se kitni pension milegi? ₹5,000 mahine par ₹18,445 tak"
 description: "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax."
 date: 2026-11-28
 slug: nps-se-kitni-pension-milegi
-updated: 2026-12-22
-audited: 2026-12-22
+updated: 2026-12-24
+audited: 2026-12-24
 tool_name: Free NPS Calculator
 tool_url: https://retirementplankaro.com/nps-calculator/
 ---
@@ -54,7 +54,7 @@ Apni umar, amount aur return assumption badal kar exact hisaab dekhne ke liye [f
 
 ₹18,445 mahina pension sunne mein theek lagti hai. Lekin ye 30 saal baad milegi. Agar mehngai 6% saalana rahe, to us ₹18,445 ki value aaj ke hisaab se sirf **lagbhag ₹3,211** hogi.
 
-Iska matlab: NPS akele poora retirement nahi sambhaal sakta. Ise **ek hissa** maaniye. Saath mein EPF, PPF aur SIP jaise doosre saadhan bhi chahiye. NPS aur PPF mein kaun zyaada deta hai, ye yahan dekhiye: [NPS vs PPF ka hisaab](/nps-vs-ppf-kaun-behtar/). Mehngai ka asar detail mein: [aaj ke ₹1 lakh ki value 20 saal baad](/aaj-ke-1-lakh-ki-value-20-saal-baad/). EPS, EPF aur NPS teeno milakar private naukri mein kitni pension banti hai, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai. Apna poora retirement number nikaalne ke liye [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=nps-se-kitni-pension-milegi) use karein.
+Iska matlab: NPS akele poora retirement nahi sambhaal sakta. Ise **ek hissa** maaniye. Saath mein EPF, PPF aur SIP jaise doosre saadhan bhi chahiye. NPS aur PPF mein kaun zyaada deta hai, ye yahan dekhiye: [NPS vs PPF ka hisaab](/nps-vs-ppf-kaun-behtar/). Mehngai ka asar detail mein: [aaj ke ₹1 lakh ki value 20 saal baad](/aaj-ke-1-lakh-ki-value-20-saal-baad/). EPS, EPF aur NPS teeno milakar private naukri mein kitni pension banti hai, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai. Agar target 2 crore jaisa gol number hai, to NPS aur EPF ko ginkar kitni SIP chahiye, ye [35 ki umar mein 2 crore retirement corpus](/35-ki-umar-mein-2-crore-retirement-corpus/) mein dekhiye. Apna poora retirement number nikaalne ke liye [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=nps-se-kitni-pension-milegi) use karein.
 
 ## Amit ki kahani: der se shuru karne ki keemat
 
