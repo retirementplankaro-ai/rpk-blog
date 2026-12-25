@@ -1,0 +1,49 @@
+{
+ "source": "Google search (vidIQ skipped: 36 credits, reset 3 Jan 2027; evening rule needs 36-5 >= 5 x 9 days)",
+ "queries": [
+  "20000 SIP for 20 years shorts",
+  "20000 SIP 20 saal reel hindi",
+  "SIP viral finance shorts india 20000 per month crore warikoo OR Rachana Ranade OR Finance With Sharan",
+  "\"20-20-20\" SIP rule instagram reel 5 crore views"
+ ],
+ "top": [
+  {
+   "url": "https://www.youtube.com/shorts/SX1yZLZmTDM",
+   "views": "not shown on page",
+   "hook": "₹500 to ₹20000 SIP Returns Calculation for 20 Years",
+   "format": "shock number / umar-saal table",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/ndGsdkbiKKQ",
+   "views": "not shown on page",
+   "hook": "The DARK Reality of SIP (Mayank Gupta, Jun 2026)",
+   "format": "myth vs sach",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.zeebiz.com/personal-finance/news-20x20x20-sip-mutual-fund-investment-formula-how-inr-20000-monthly-deposit-can-give-you-50000000-retirement-planning-corpus-in-20-years-356543",
+   "views": "news article",
+   "hook": "20X20X20 SIP formula: ₹20,000 monthly SIP se lagbhag ₹5 crore (20% return maan kar)",
+   "format": "formula / shock number",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.zeebiz.com/hindi/personal-finance/mutual-fund/20000-monthly-sip-how-to-build-crores-in-20-years-270463",
+   "views": "news article",
+   "hook": "20 saal mein banenge karodon! ₹20,000 SIP, 20-20-20 ka poora ganit",
+   "format": "formula / shock number",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "Myth vs Sach on the 20-20-20 formula: number-first cover (big_number ₹1.99 Cr with '6 crore nahi' sticker), carousel breaks the 20% assumption, twist = aakhri 5 saal mein ₹98.9 lakh.",
+ "why": "The 20-20-20 formula is the hook repeated across shorts and finance news for ₹20,000 SIP; the 'dark reality / sach' angle is the counter-pattern. Morning post used Galti angle, so evening uses Myth vs Sach. big_number chosen because strike (news) and versus (deep) were the last 2 layouts. View counts were not visible on the pages.",
+ "cover_check": {
+  "who_is_it_for": "yes: 'SIP karte ho?' tag, ₹20,000 SIP investors",
+  "rupees_gain_or_loss": "yes: ₹1.99 Cr (vs 6 crore dawa), ₹48 lakh lagakar",
+  "every_number_labelled": "yes: ₹1.99 Cr labelled '12% return par, ₹48 lakh lagakar'; ₹20,000 SIP, 20 saal in white line",
+  "readable_phone_grid": "yes: giant cyan number on dark navy, checked at small size",
+  "colour_not_in_last_7": "yes: navy_cyan (last used 2026-12-23-news, 8+ posts back)",
+  "video_mid_frame": "checked at 13s and 17.5s: count scene, captions not overlapping"
+ }
+}

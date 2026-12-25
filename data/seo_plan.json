@@ -675,6 +675,20 @@
     "Card ka bakaya chukane ke liye personal loan lena sahi hai?"
    ],
    "added": "2026-12-25"
+  },
+  {
+   "keyword": "20000 SIP 20 saal mein kitna banega",
+   "slug": "20000-sip-20-saal-mein-kitna-banega",
+   "title": "20000 SIP 20 saal mein kitna banega: ₹48 lakh se ₹1.99 crore",
+   "tool": "/sip-calculator/",
+   "tool_name": "Free SIP Calculator",
+   "faq": [
+    "20000 SIP 20 saal mein kitna banega?",
+    "20-20-20 rule kya hai, aur kya ye sach hai?",
+    "20000 SIP se 1 crore kitne saal mein banega?",
+    "20 saal baad SIP ka paisa nikaalne par kitna tax lagega?"
+   ],
+   "added": "2026-12-25"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

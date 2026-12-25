@@ -1,0 +1,11 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "बीस हज़ार की एसआईपी, बीस साल। बारह प्रतिशत रिटर्न पर, लगभग एक करोड़ निन्यानवे लाख।", "cap": "₹20,000 SIP, 20 saal. 12% return par lagbhag ₹1.99 crore."},
+  {"type": "bars", "title": "Reels ka dawa vs sach", "items": [["20% maan kar", 632, "₹6.32 Cr"], ["12% par", 199.8, "₹1.99 Cr"]], "say": "रील्स कहती हैं छह करोड़ बत्तीस लाख। पर वो बीस प्रतिशत रिटर्न मानकर है।", "cap": "Reels kehti hain ₹6.32 crore. Par wo 20% return maan kar hai."},
+  {"type": "count", "title": "Aakhri 5 saal mein fund badha", "value": 9890000, "prefix": "₹", "note": "Aapne daale sirf ₹12 lakh", "say": "असली कमाल आख़िरी पाँच साल में। सिर्फ़ बारह लाख डाले, फंड बढ़ा अट्ठानवे लाख नब्बे हज़ार।", "cap": "Aakhri 5 saal: ₹12 lakh daale, fund badha ₹98.9 lakh."},
+  {"type": "rows", "title": "Iska matlab", "items": ["5 saal der = lagbhag ₹1 crore kam", "15 saal par mat nikaalo"], "say": "यानी पाँच साल देर से शुरू किया, तो लगभग एक करोड़ कम।", "cap": "Yani 5 saal der se shuru kiya to lagbhag ₹1 crore kam."},
+  {"type": "cta", "title": "Us dost ko bhejo jo 20% wala sapna dekh raha hai", "tool": "Free SIP Calculator", "say": "ये रील उस दोस्त को भेजो, जो बीस प्रतिशत वाला सपना देख रहा है।", "cap": "Us dost ko bhejo jo 20% wala sapna dekh raha hai."}
+ ]
+}

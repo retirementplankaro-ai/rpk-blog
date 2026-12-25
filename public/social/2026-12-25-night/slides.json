@@ -1,0 +1,115 @@
+{
+ "angle": "Myth vs Sach: 20-20-20 rule (₹20,000, 20 saal, 20%) = ₹6.32 crore ka dawa vs 12% par ₹1.99 crore; twist: aakhri 5 saal mein ₹98.9 lakh bante hain, 5 saal der = lagbhag ₹1 crore ka nuksaan",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "SIP karte ho?",
+   "title": "₹20,000 SIP, 20 saal: kitna banega?",
+   "highlight": "kitna banega?",
+   "number": "₹1.99 Cr",
+   "number_label": "12% return par"
+  },
+  {
+   "type": "stat",
+   "label": "Reels ka 20-20-20 rule",
+   "value": "₹6.32 Cr",
+   "caption": "₹20,000 x 20 saal x 20% return. Par 20% har saal milega?"
+  },
+  {
+   "type": "bars",
+   "title": "Wahi SIP, alag return",
+   "unit": "",
+   "items": [
+    [
+     "10% return",
+     153
+    ],
+    [
+     "12% return",
+     199.8
+    ],
+    [
+     "15% return",
+     303
+    ],
+    [
+     "20% return (reels wala)",
+     632
+    ]
+   ],
+   "caption": "Plan 10-12% par banao. Zyada mila to bonus.",
+   "labels": {
+    "10% return": "₹1.53 Cr",
+    "12% return": "₹1.99 Cr",
+    "15% return": "₹3.03 Cr",
+    "20% return (reels wala)": "₹6.32 Cr"
+   }
+  },
+  {
+   "type": "stat",
+   "label": "12% par, 20 saal",
+   "value": "₹1.99 Cr",
+   "caption": "Aapka paisa sirf ₹48 lakh. Par asli kamaal kab hota hai?",
+   "bars": [
+    [
+     "Aapka paisa",
+     48
+    ],
+    [
+     "Kamaai",
+     151.8
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "15 saal vs 20 saal",
+   "left": {
+    "name": "15 saal",
+    "value": "₹1.01 Cr",
+    "points": [
+     "₹36 lakh lagaye"
+    ]
+   },
+   "right": {
+    "name": "20 saal",
+    "value": "₹1.99 Cr",
+    "points": [
+     "₹48 lakh lagaye"
+    ]
+   },
+   "winner": "right",
+   "note": "Aakhri 5 saal: ₹12 lakh daale, ₹98.9 lakh bane"
+  },
+  {
+   "type": "list",
+   "title": "Iska matlab",
+   "items": [
+    "5 saal der se shuru = lagbhag ₹1 crore kam",
+    "15 saal par nikaala = aadha fund gaya",
+    "Market gira, SIP roki = sasti units chhoot gayi"
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Mehngai ka sach (6%)",
+   "value": "₹62 lakh",
+   "caption": "₹1.99 crore ki keemat aaj ke paise mein. Phir bhi ₹48 lakh se zyada."
+  },
+  {
+   "type": "list",
+   "title": "Aur badhana hai?",
+   "items": [
+    "SIP har saal 10% badhao",
+    "20 saal mein lagbhag ₹3.98 crore",
+    "Tax bachao: thoda thoda nikaalo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo 20% wala sapna dekh raha hai",
+   "tool": "Free SIP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
