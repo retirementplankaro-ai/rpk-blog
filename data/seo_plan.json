@@ -661,6 +661,20 @@
     "10 saal baad SIP ka paisa nikaalne par kitna tax lagega?"
    ],
    "added": "2026-12-24"
+  },
+  {
+   "keyword": "credit card minimum due",
+   "slug": "credit-card-minimum-due-50000-bill-kitna-byaaj",
+   "title": "Credit card minimum due: ₹50,000 bill chukane mein 30 saal",
+   "tool": "/loan-emi-calculator/",
+   "tool_name": "Free Loan EMI Calculator",
+   "faq": [
+    "Credit card minimum due bharne se kya hota hai?",
+    "₹50,000 credit card bill par minimum due kitna aata hai?",
+    "Sirf minimum due bharne se credit score kharab hota hai kya?",
+    "Card ka bakaya chukane ke liye personal loan lena sahi hai?"
+   ],
+   "added": "2026-12-25"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

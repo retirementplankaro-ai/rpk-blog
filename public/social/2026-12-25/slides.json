@@ -1,0 +1,110 @@
+{
+ "angle": "Galti jo 90% log karte hain: ₹50,000 card bill par sirf minimum due = 30 saal, ₹2.61 lakh byaaj; twist: ek saal mein ₹29,991 bhare, bill abhi bhi ₹45,426; hal: ₹5,000 fixed = 14 mahine",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Credit card wale",
+   "title": "₹50,000 bill, sirf minimum: kitne saal?",
+   "highlight": "kitne saal?",
+   "number": "30 saal",
+   "number_label": "+ ₹2.61 lakh byaaj"
+  },
+  {
+   "type": "stat",
+   "label": "Pehla mahina, ₹50,000 bakaya",
+   "value": "₹2,611",
+   "caption": "Minimum due bhara. Par bill kitna ghata? Agli slide...",
+   "bars": [
+    [
+     "Byaaj + GST",
+     2212
+    ],
+    [
+     "Bill ghata",
+     398
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Ye ₹2,212 kahan se aaya?",
+   "items": [
+    "Byaaj 3.75% mahina (45% saal)",
+    "Byaaj par 18% GST",
+    "Interest-free period khatam",
+    "Naye kharche par bhi turant byaaj"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "12 mahine sirf minimum bhara",
+   "unit": "₹",
+   "items": [
+    [
+     "Aapne bhara",
+     29991
+    ],
+    [
+     "Bill abhi bhi",
+     45426
+    ]
+   ],
+   "caption": "Karz ghata sirf ₹4,574. Is raaste par kitne saal?"
+  },
+  {
+   "type": "stat",
+   "label": "Sirf minimum due bharte rahe to",
+   "value": "30 saal",
+   "caption": "Kul ₹3.11 lakh bharoge. Par ek chhota badlaav sab badal deta hai...",
+   "bars": [
+    [
+     "Bill",
+     50000
+    ],
+    [
+     "Byaaj + GST",
+     261433
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Har mahine kitna bharein? (kul byaaj)",
+   "unit": "₹",
+   "items": [
+    [
+     "Sirf minimum",
+     261433
+    ],
+    [
+     "₹2,500 fixed",
+     74880
+    ],
+    [
+     "₹5,000 fixed",
+     17499
+    ],
+    [
+     "₹10,000 fixed",
+     7791
+    ]
+   ],
+   "caption": "₹5,000 fixed = 14 mahine mein free"
+  },
+  {
+   "type": "list",
+   "title": "Aaj hi ye 3 kaam",
+   "items": [
+    "Auto-debit total due par lagao",
+    "Card par naya kharcha band",
+    "Minimum ki jagah fixed rakam"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo sirf minimum due bharta hai",
+   "tool": "Free Loan EMI Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

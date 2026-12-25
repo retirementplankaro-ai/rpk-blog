@@ -1,0 +1,54 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: credit card minimum due trap interest explained (India, en/hi, since 2026-06-25, sort outlier_score)"
+ ],
+ "source": "vidIQ vidiq_instagram_tiktok_outlier_search, 25 Dec 2026, 5 credits",
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DhNyJxzRWbb",
+   "views": "25.3M (422x median)",
+   "hook": "6 Crores / Save Lakhs On New Car Purchase",
+   "format": "hidden cost galti, X vs Y (flat vs reducing interest)",
+   "thumb_layout": "big number first (number-first text on top)"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De84EeWBF6a",
+   "views": "2.4M (517x median)",
+   "hook": "NEVER BUY CAR ON EMI",
+   "format": "galti / mistake, hidden interest cost",
+   "thumb_layout": "bold red-white headline, no number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgr8m5Ozzy1",
+   "views": "2M (318x median)",
+   "hook": "Car Loan lete samay ye galti mat karna",
+   "format": "galti + interest trap comparison",
+   "thumb_layout": "versus split / case study"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfzWzrRSW36",
+   "views": "1.6M (161x median)",
+   "hook": "Credit Card Ki Sabse Badi Galti",
+   "format": "galti jo log karte hain (credit card)",
+   "thumb_layout": "question / headline text"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dei8o1jxvNq",
+   "views": "427K (305x median)",
+   "hook": "Poor mindset VS Rich mindset",
+   "format": "two people, compounding",
+   "thumb_layout": "versus split"
+  }
+ ],
+ "chosen_pattern": "Galti jo log karte hain: hidden interest cost of a loan habit, with ONE shocking rupee number first (₹50,000 bill = 30 saal, ₹2.61 lakh byaaj), then minimum vs fixed payment comparison",
+ "why": "The 3 biggest outliers (25.3M, 2.4M, 2M) are all 'hidden interest cost of a common loan habit' explained with numbers; the only credit-card result (1.6M) uses the 'sabse badi galti' hook. Previous 2 posts used Myth vs Sach and Do log, so we use Galti angle and a big_number cover (previous 2 covers: strike, versus).",
+ "cover_check": {
+  "who": "Credit card wale (red tag)",
+  "rupees": "₹50,000 bill par sirf minimum = 30 saal + ₹2.61 lakh byaaj (loss)",
+  "every_number_labelled": "yes: ₹50,000 bill, 30 saal, ₹2.61 lakh byaaj",
+  "readable_phone_grid": "yes, 30 saal giant, 4 text blocks, ~12 words",
+  "colour_new_in_7": "yes, sunset_orange picked by thumbs.py auto",
+  "video_mid_frame": "checked contact sheet: bars, count, rows, cta readable, no overlap",
+  "all_yes": true
+ }
+}

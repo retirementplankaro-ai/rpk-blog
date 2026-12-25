@@ -1,0 +1,11 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "पचास हज़ार का क्रेडिट कार्ड बिल। सिर्फ़ मिनिमम ड्यू भरा, तो तीस साल लगेंगे।", "cap": "₹50,000 card bill. Sirf minimum due bhara to 30 saal lagenge."},
+  {"type": "bars", "title": "Pehla mahina: ₹2,611 bhara", "items": [["Byaaj + GST", 2212, "₹2,212"], ["Bill ghata", 398, "₹398"]], "say": "पहले महीने दो हज़ार छह सौ ग्यारह भरे। बिल घटा सिर्फ़ तीन सौ अट्ठानवे।", "cap": "Pehle mahine ₹2,611 bhare. Bill ghata sirf ₹398."},
+  {"type": "count", "title": "Kul byaaj + GST", "value": 261433, "prefix": "₹", "note": "₹50,000 ke bill par", "say": "पूरे रास्ते में ब्याज और जीएसटी, दो लाख इकसठ हज़ार।", "cap": "Poore raaste mein byaaj + GST: ₹2.61 lakh."},
+  {"type": "rows", "title": "Hal: fixed rakam bharo", "items": ["₹5,000 mahina: 14 mahine", "Byaaj sirf ₹17,499"], "say": "पाँच हज़ार महीना भरो, तो चौदह महीने में बिल ख़त्म।", "cap": "₹5,000 mahina bharo to 14 mahine mein bill khatam."},
+  {"type": "cta", "title": "Us dost ko bhejo jo sirf minimum due bharta hai", "tool": "Free Loan EMI Calculator", "say": "ये रील उस दोस्त को भेजो, जो सिर्फ़ मिनिमम ड्यू भरता है।", "cap": "Us dost ko bhejo jo sirf minimum due bharta hai."}
+ ]
+}
