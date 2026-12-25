@@ -6,11 +6,13 @@ slug: bank-liquidity-crunch-fd-rate-emi
 tool_name: Free FD Calculator
 tool_url: https://retirementplankaro.com/fd-calculator/
 linkedin: skip
+updated: 2026-12-25
+audited: 2026-12-25
 ---
 
 **Seedha jawab:** December 2026 mein bank liquidity crunch, yaani banking system mein nakad (cash) ki kami, **₹3.76 lakh crore** tak pahunch gayi. Ye kam se kam 16 saal mein sabse badi kami bataayi ja rahi hai. Iska matlab: banks ko paisa mehenga mil raha hai, isliye **FD rate aur upar ja sakte hain**, aur aage chalkar **loan bhi mehenga** ho sakta hai. ₹30 lakh ke 20 saal ke home loan par rate sirf 0.50% badha to EMI **₹965 mahina** badh jayegi.
 
-## Kya hua?
+## Bank liquidity crunch: kya hua?
 
 - 1 December ke aas-paas banking system mein lagbhag ₹30,000 crore ka surplus tha. 21 December tak ye palat kar **₹3.76 lakh crore ki kami** ban gaya (Business Standard ne RBI data ke aadhar par 22 December ko report kiya).
 - Wajah: December mein log aur companies advance tax aur GST bharte hain, to paisa banks se nikal kar sarkar ke khate mein chala jata hai. Sarkar ka kharcha utni tezi se wapas nahi aaya. Sarkar ke paas lagbhag ₹8 lakh crore cash pada hai.
@@ -46,9 +48,10 @@ Twist ye hai ki zyadatar bank EMI nahi badhate, **tenure badha dete hain**. EMI 
 ## Kya karein
 
 - **Nayi FD ho to ek saath lambi lock mat kijiye.** Rate abhi badh rahe hain. Paisa 2-3 hisson mein baantiye (1, 2 aur 3 saal), taaki aage badhe rate ka fayda bhi mile.
-- **Jo FD mature ho rahi hai, auto-renew se pehle naya rate check kijiye.** Purani FD ka renewal aksar card rate par hota hai; doosre bank ka rate bhi dekhiye. SBI ke naye rate [yahan](/sbi-fd-rates-december-2026/) hain.
+- **Jo FD mature ho rahi hai, auto-renew se pehle naya rate check kijiye.** Purani FD ka renewal aksar card rate par hota hai; doosre bank ka rate bhi dekhiye. SBI ke naye rate [yahan](/sbi-fd-rates-december-2026/) hain, aur ₹5 lakh FD par 5 saal ka poora hisaab [5 lakh FD 5 saal mein kitna milega](/5-lakh-fd-5-saal-mein-kitna-milega/) mein hai.
 - **Home loan wale apna loan statement dekhiye:** rate kitna hai, aur bacha tenure kitna hai. Agar tenure badh raha hai aur bonus ya extra paisa hai, to thoda prepayment sochiye.
 - **Emergency fund savings account ya sweep-in FD mein rakhiye**, taaki zarurat par turant mile.
+- **Credit card ka poora bill bhariye.** Mehenge udhaar ke daur mein sirf minimum due bharna sabse mehenga padta hai; hisaab [credit card minimum due](/credit-card-minimum-due-50000-bill-kitna-byaaj/) wale post mein hai.
 
 ## Kya na karein
 

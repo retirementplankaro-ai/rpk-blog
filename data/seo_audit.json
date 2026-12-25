@@ -1105,5 +1105,50 @@
     "old_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
     "new_description": "NPS se kitni pension milegi? 30 saal ₹5,000 mahina daalein to corpus ₹92 lakh, pension ₹9,222 se ₹18,445 mahina. Naye 80/20 exit rules aur tax.",
     "changes": "Naya internal link: 35 ki umar mein 2 crore corpus. 80% withdrawal / 60% tax-free rule abhi bhi current verified."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "15000-sip-10-saal-mein-kitna-banega",
+    "old_title": "15000 SIP 10 saal mein kitna banega: ₹18 lakh se ₹34.85 lakh",
+    "new_title": "15000 SIP 10 saal mein kitna banega: ₹18 lakh se ₹34.85 lakh",
+    "old_description": "15000 SIP 10 saal mein kitna banega? 12% return par ₹18 lakh se lagbhag ₹34.85 lakh. 8% se 15% tak table, tax, aur 15-15-15 rule ka sach.",
+    "new_description": "15000 SIP 10 saal mein kitna banega? 12% return par ₹18 lakh se lagbhag ₹34.85 lakh. 8% se 15% tak table, tax, aur 15-15-15 rule ka sach.",
+    "changes": "Title/description already strong (keyword + number), unchanged. Naya internal link: 20000 SIP 20 saal. LTCG 12.5% / ₹1.25 lakh rule current verified."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "bank-liquidity-crunch-fd-rate-emi",
+    "old_title": "Bank liquidity crunch December 2026: FD rate badhega, EMI bhi?",
+    "new_title": "Bank liquidity crunch December 2026: FD rate badhega, EMI bhi?",
+    "old_description": "Bank liquidity crunch: banks mein ₹3.76 lakh crore ki kami, 16 saal mein sabse zyada. FD rate aur home loan EMI par kya asar, ₹30 lakh loan ka hisaab.",
+    "new_description": "Bank liquidity crunch: banks mein ₹3.76 lakh crore ki kami, 16 saal mein sabse zyada. FD rate aur home loan EMI par kya asar, ₹30 lakh loan ka hisaab.",
+    "changes": "Keyword ab ## heading mein ('Bank liquidity crunch: kya hua?'). Naye internal links: 5 lakh FD 5 saal, credit card minimum due. Repo 6% aur SBI FD rates (15 Dec 2026) verified."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "ppf-extension-5-saal-mein-kitna-milega",
+    "old_title": "PPF extension 5 saal mein kitna milega: ₹66.58 lakh tak",
+    "new_title": "PPF extension 5 saal mein kitna milega: ₹66.58 lakh tak",
+    "old_description": "PPF extension 5 saal mein kitna milega? ₹1.5 lakh saal par 15 saal ke ₹40.68 lakh, 5 saal extend karke ₹66.58 lakh. Bina deposit ₹57.33 lakh.",
+    "new_description": "PPF extension 5 saal mein kitna milega? ₹1.5 lakh saal par 15 saal ke ₹40.68 lakh, 5 saal extend karke ₹66.58 lakh. Bina deposit ₹57.33 lakh.",
+    "changes": "PPF 7.1% (Oct-Dec 2026) current verified; Jan-Mar 2027 rate review ka note joda. Naya internal link: EPFO new rules 2027."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "vrs-ke-40-lakh-kahan-lagayein-monthly-income",
+    "old_title": "VRS ke 40 lakh kahan lagayein: ₹24,817 mahina, poora plan",
+    "new_title": "VRS ke 40 lakh kahan lagayein: ₹24,817 mahina, poora plan",
+    "old_description": "VRS ke 40 lakh kahan lagayein? SCSS, MIS aur emergency fund ke saath safe plan se lagbhag ₹24,817 mahina. Tax, umar ke niyam aur mehngai ka hisaab.",
+    "new_description": "VRS ke 40 lakh kahan lagayein? SCSS, MIS aur emergency fund ke saath safe plan se lagbhag ₹24,817 mahina. Tax, umar ke niyam aur mehngai ka hisaab.",
+    "changes": "SCSS 8.2%, MIS 7.4%, SBI 5-10 saal FD 6.05%/7.05% (15 Dec 2026 card) verified. Naya internal link: 60 ke baad health insurance premium."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "retirement-ke-liye-kitna-corpus-chahiye",
+    "old_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
+    "new_title": "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?",
+    "old_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
+    "new_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
+    "changes": "Title/description unchanged (CTR version). Naye internal links: 35 ki umar mein 2 crore corpus, 20000 SIP 20 saal. Assumption-based numbers, koi rate change nahi."
   }
 ]

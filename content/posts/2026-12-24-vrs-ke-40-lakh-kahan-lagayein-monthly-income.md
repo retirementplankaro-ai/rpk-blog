@@ -6,6 +6,8 @@ slug: vrs-ke-40-lakh-kahan-lagayein-monthly-income
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
 linkedin: skip
+updated: 2026-12-25
+audited: 2026-12-25
 ---
 
 **Seedha jawab:** VRS ke 40 lakh kahan lagayein, iska sabse safe jawab hai: ₹3 lakh emergency fund mein, ₹30 lakh Senior Citizen Savings Scheme (SCSS) mein aur ₹7 lakh Post Office Monthly Income Scheme (MIS) mein. Isse aaj ke rates par lagbhag **₹24,817 har mahine** (saal ke ₹2,97,800) ki pakki income banti hai, aur mool paisa sarkari guarantee mein rehta hai.
@@ -97,7 +99,7 @@ Growth bucket se baad mein har mahine kitna nikal sakte hain, ye [free SWP Calcu
 
 1. **Paisa savings account mein padha rehna.** ₹30 lakh, 3% savings rate par, SCSS ke 8.2% ke muqable ek saal mein **₹1,56,000** kam deta hai. "Soch ke lagayenge" mein mahine nikal jaate hain.
 2. **SCSS ka 1 mahina miss karna.** 55-60 umar walon ke liye ye sabse badi galti hai. Upar dekha, 5 saal mein ₹3.2 lakh tak ka fark.
-3. **Health insurance bhool jaana.** Naukri ke saath company ka medical cover bhi chala jaata hai. VRS ke kagaz par sign karne se pehle apna aur family ka health insurance le lein. Ek hospital ka bill emergency fund khaali kar sakta hai.
+3. **Health insurance bhool jaana.** Naukri ke saath company ka medical cover bhi chala jaata hai. VRS ke kagaz par sign karne se pehle apna aur family ka health insurance le lein. Ek hospital ka bill emergency fund khaali kar sakta hai. Umar ke hisaab se premium kitna lagta hai, ye [60 ke baad health insurance premium kitna](/60-ke-baad-health-insurance-premium-kitna/) mein dekhiye.
 4. **Sab kuch ek hi jagah daalna.** Poora paisa ek FD, ek scheme ya ek market fund mein. Safe hissa aur growth hissa alag rakhiye.
 5. **Koi "ghar ka naya kaam" ya bachchon ki demand turant poori karna.** VRS ka paisa ek baar aata hai. Pehle income plan, phir baaki kharche.
 6. **Unchi "assured return" scheme ke jhaanse mein aana.** Agar koi 12-15% "guaranteed" bole, to ruk jaiye. Sarkari schemes bhi 7-8.2% de rahi hain, us se bahut upar ka vaada risk chhupata hai.

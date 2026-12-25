@@ -6,6 +6,8 @@ slug: ppf-extension-5-saal-mein-kitna-milega
 tool_name: Free PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
 linkedin_text: "15 saal PPF mein ₹1.5 lakh daale. Account mein ₹40.68 lakh.\n\nZyaadatar log yahan account band karke paisa nikaal lete hain. Ya FD mein daal dete hain.\n\nPar ek seedha option aur hai: 5 saal ke liye extend karna.\n\nAgar ₹1.5 lakh saal daalna jaari rakha, to 20 saal par ₹66.58 lakh. Naya paisa sirf ₹7.5 lakh lagaya, account ₹25.90 lakh badh gaya.\n\nAur agar ek rupaya bhi naya nahi daala, sirf paisa pada rehne diya, tab bhi ₹57.33 lakh. Ye ₹16.64 lakh ka byaaj bina kuch kiye, aur poora tax free.\n\nTwist ye hai: deposit ke saath extend karna hai to maturity ke 1 saal ke andar form jama karna padta hai. Bhool gaye to account apne aap bina deposit wala ban jaata hai, aur phir naya paisa nahi daal sakte.\n\nTakeaway: PPF maturity par jaldi mein paisa mat nikaalo. Pehle tay karo ki agle 5 saal paise ki zaroorat hai ya nahi.\n\nAapka ya ghar mein kisi ka PPF kab mature ho raha hai?"
+updated: 2026-12-25
+audited: 2026-12-25
 ---
 
 **Seedha jawab:** **PPF extension 5 saal mein kitna milega**, ye is baat par tika hai ki aap deposit jaari rakhte hain ya nahi. Agar aapne 15 saal tak har saal ₹1.5 lakh daale, to maturity par lagbhag **₹40.68 lakh** banta hai. Ab 5 saal extend karke ₹1.5 lakh saal daalte rahe, to 20 saal par **₹66.58 lakh**. Bina ek rupaya naya daale sirf extend karne par bhi **₹57.33 lakh** milta hai.
@@ -104,4 +106,4 @@ Jitni baar chahein, har baar 5 saal ke block mein. 25 saal tak ₹1.5 lakh saal 
 
 ### Kya PPF rate extension mein bhi wahi rahega?
 
-Nahi, rate har quarter sarkar tay karti hai aur poore account par wahi naya rate lagta hai. Abhi (October-December 2026) ye 7.1% hai.
+Nahi, rate har quarter sarkar tay karti hai aur poore account par wahi naya rate lagta hai. Abhi (October-December 2026) ye 7.1% hai. January-March 2027 ka rate sarkar December ke aakhir tak bataati hai; badle to hisaab thoda upar-neeche hoga. Retirement ke baaki saadhanon, jaise EPF, ke naye niyam [EPFO new rules 2027](/epfo-new-rules-2027-pf-badlav/) mein dekhiye.

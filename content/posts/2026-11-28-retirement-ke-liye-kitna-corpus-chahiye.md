@@ -3,10 +3,10 @@ title: "Retirement Corpus Calculator: 35 ki umar par ₹5.19 crore kyun?"
 description: "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP."
 date: 2026-11-28
 slug: retirement-ke-liye-kitna-corpus-chahiye
-updated: 2026-12-22
-audited: 2026-12-22
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
+updated: 2026-12-25
+audited: 2026-12-25
 ---
 
 **Seedha jawab (retirement corpus calculator ke hisaab se):** Agar aaj aapka ghar ka kharcha **₹50,000 mahina** hai aur aapki umar **35 saal** hai, to 60 par retire hone ke liye lagbhag **₹5.19 crore** ka corpus chahiye. Agar aap aaj hi 60 ke hain, to yahi kharcha chalane ke liye lagbhag **₹1.21 crore** chahiye.
@@ -52,7 +52,7 @@ Har ghar ka kharcha alag hota hai. Agar aap 35 ke hain:
 - ₹75,000 mahina kharcha: lagbhag **₹7.79 crore**
 - ₹1,00,000 mahina kharcha: lagbhag **₹10.38 crore**
 
-Simple rule: kharcha jitna guna, corpus utna guna. Apni umar aur kharcha daal kar exact number dekhne ke liye [free Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=retirement-ke-liye-kitna-corpus-chahiye) use karein. 2 minute lagenge.
+Simple rule: kharcha jitna guna, corpus utna guna. Apni umar aur kharcha daal kar exact number dekhne ke liye [free Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=retirement-ke-liye-kitna-corpus-chahiye) use karein. 2 minute lagenge. Agar aap 35 ke hain aur ₹2 crore ka target rakh rahe hain, to uska SIP plan [35 ki umar mein 2 crore retirement corpus](/35-ki-umar-mein-2-crore-retirement-corpus/) mein hai, aur SIP lambe samay mein kitna banta hai ye [₹20,000 SIP 20 saal](/20000-sip-20-saal-mein-kitna-banega/) mein.
 
 ## "25 guna" wala rule kyun kam padta hai?
 
