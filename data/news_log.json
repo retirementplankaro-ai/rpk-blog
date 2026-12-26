@@ -140,5 +140,17 @@
       "https://upstox.com/news/personal-finance/latest-updates/epfo-wage-ceiling-hiked-to-25-000-labour-ministry-issues-gazette-notification/article-200466/",
       "https://theprint.in/economy/govt-ratifies-8-25-pc-epf-interest-rate-for-fy26-to-be-credited-this-month/2963099/"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "failed-upi-transaction-refund-rbi-100-compensation",
+    "topic": "RBI (Digital Payments - Customer Protection) Directions 2026, 24 Dec 2026 (RBI/DPSS/2026-27/484): failed UPI/IMPS/ATM/card/NACH/PPI reversal TAT (T+1 / T+5), Rs 100 per day automatic compensation, in-app complaint in UPI apps, 4 old circulars repealed",
+    "sources": [
+      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&amp=&Mode=0",
+      "https://www.business-standard.com/finance/news/new-rbi-rules-100-daily-compensation-delayed-digital-payment-reversals-126122500111_1.html",
+      "https://www.ibtimes.co.in/rbis-rs-100-per-day-compensation-rule-what-upi-atm-imps-users-need-know-about-delayed-refunds-909473",
+      "https://www.indiatvnews.com/business/news/rbi-mandates-rs-100-daily-compensation-for-delayed-failed-digital-payment-reversals-2026-12-25-1062820",
+      "https://taxguru.in/rbi/rbi-digital-payments-customer-protection-directions-2026.html"
+    ]
   }
 ]
