@@ -2,9 +2,9 @@
 title: "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak"
 description: "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules."
 date: 2026-11-29
+updated: 2026-12-26
+audited: 2026-12-26
 slug: swp-se-har-mahine-kitna-nikal-sakte-hain
-updated: 2026-12-22
-audited: 2026-12-22
 tool_name: Free SWP Calculator
 tool_url: https://retirementplankaro.com/swp-calculator/
 ---
@@ -52,7 +52,7 @@ Agar aap chahte hain ki paisa ek fixed time tak chale aur phir zero ho jaaye, to
 - **25 saal** ke liye: ₹37,671 mahina
 - **30 saal** ke liye: ₹35,720 mahina
 
-60 ki umar mein retire ho rahe hain to 25-30 saal ka plan rakhiye, kyunki aaj kal log 85-90 tak jeete hain.
+60 ki umar mein retire ho rahe hain to 25-30 saal ka plan rakhiye, kyunki aaj kal log 85-90 tak jeete hain. Saal mein corpus ka kitna pratishat nikaalna surakshit hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein samjhaya hai.
 
 ## Mehngai ka asar: fixed SWP kaafi nahi
 
@@ -75,7 +75,7 @@ Aur agar aap abhi tay kar rahe hain ki retirement par kitna corpus chahiye, to y
 - **FD**: return fixed, lekin poora byaaj aapke slab ke hisaab se taxable.
 - **SWP**: return market ke saath upar-neeche hota hai, lekin tax sirf *kamaai wale hisse* par lagta hai.
 
-Isliye bahut log 2-3 saal ka kharcha FD ya liquid fund mein rakhte hain aur baaki SWP mein, taaki market girne par units sasti na bechni padein.
+Isliye bahut log 2-3 saal ka kharcha FD ya liquid fund mein rakhte hain aur baaki SWP mein, taaki market girne par units sasti na bechni padein. SCSS, MIS aur SWP ko milakar ek poora monthly income plan [VRS ke 40 lakh kahan lagayein](/vrs-ke-40-lakh-kahan-lagayein-monthly-income/) mein hai.
 
 ## SWP par tax kaise lagta hai?
 

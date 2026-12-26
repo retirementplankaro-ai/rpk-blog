@@ -1150,5 +1150,50 @@
     "old_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
     "new_description": "Retirement corpus calculator ka hisaab: ₹50,000 mahina kharche par 35 ki umar wale ko 60 par ₹5.19 crore, 45 wale ko ₹2.90 crore. Age-wise table aur SIP.",
     "changes": "Title/description unchanged (CTR version). Naye internal links: 35 ki umar mein 2 crore corpus, 20000 SIP 20 saal. Assumption-based numbers, koi rate change nahi."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "20000-sip-20-saal-mein-kitna-banega",
+    "old_title": "20000 SIP 20 saal mein kitna banega: ₹48 lakh se ₹1.99 crore",
+    "new_title": "20000 SIP 20 saal mein kitna banega? ₹1.99 crore (12% par)",
+    "old_description": "20000 SIP 20 saal mein kitna banega? 12% return par ₹48 lakh se lagbhag ₹1.99 crore. 20-20-20 rule ka sach, table, tax aur mehngai ka hisaab.",
+    "new_description": "20000 SIP 20 saal mein kitna banega? 12% return par ₹48 lakh se lagbhag ₹1.99 crore, 10% par ₹1.53 crore. 20-20-20 rule ka sach, table, tax 2026.",
+    "changes": "Title mein answer number aage; description mein 10% wala number. LTCG 12.5%/₹1.25 lakh, STCG 20% FY 2026-27 verified (Budget 2026 unchanged). Naya internal link: pati patni retirement plan."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "60-ke-baad-health-insurance-premium-kitna",
+    "old_title": "60 ke baad health insurance premium: 10 lakh cover ₹25,000 se",
+    "new_title": "60 ke baad health insurance premium: 10 lakh cover ₹25,000 se",
+    "old_description": "60 ke baad health insurance premium 10 lakh cover par lagbhag ₹25,000 saal (60 ki umar) se ₹65,000 (75) tak. Pura hisaab, co-pay, 80D aur plan.",
+    "new_description": "60 ke baad health insurance premium 10 lakh cover par lagbhag ₹25,000 saal (60 ki umar) se ₹65,000 (75) tak. Pura hisaab, co-pay, 80D aur plan.",
+    "changes": "Title/description already SEO-ready. Rules (GST zero, 10% hike cap, 65+ age limit removed, Vay Vandana) current. Naya internal link: pati patni retirement plan."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "credit-card-minimum-due-50000-bill-kitna-byaaj",
+    "old_title": "Credit card minimum due: ₹50,000 bill chukane mein 30 saal",
+    "new_title": "Credit card minimum due: ₹50,000 bill, 30 saal, ₹2.61 lakh byaaj",
+    "old_description": "Credit card minimum due hi bharte rahe to ₹50,000 ka bill 30 saal chalega aur ₹2.61 lakh byaaj lagega. Poora hisaab, table aur bachne ka tareeka.",
+    "new_description": "Credit card minimum due hi bharte rahe to ₹50,000 ka bill 30 saal chalega aur ₹2.61 lakh byaaj lagega. Poora hisaab, table aur bachne ka tareeka.",
+    "changes": "Title mein byaaj ka number joda. 3.75% mahina card rate abhi bhi aam. Naya internal link: RBI fraud compensation rules."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "epfo-new-rules-2027-pf-badlav",
+    "old_title": "EPFO new rules 2027: PF ke 5 bade badlav, kya lagu, kya baaki?",
+    "new_title": "EPFO new rules 2027: 5 PF badlav, ₹25,000 wage ceiling lagu",
+    "old_description": "EPFO new rules 2027: wage ceiling ₹25,000, minimum balance 25% se 10%, 2 mahine mein final PF, SWP. Kya lagu hai, kya baaki, ₹5 lakh PF ka hisaab.",
+    "new_description": "EPFO new rules 2027: wage ceiling ₹25,000 lagu; 10% minimum balance, 2 mahine mein final PF aur SWP baaki. ₹5 lakh PF par ₹60,000 ka fark.",
+    "changes": "Seedha jawab ki pehli line saaf ki (keyword + answer). 10%/2 mahine/SWP abhi bhi notification baaki (checked). Naya internal link: VRS ke 40 lakh monthly income plan."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "swp-se-har-mahine-kitna-nikal-sakte-hain",
+    "old_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
+    "new_title": "SWP Calculator: ₹50 lakh se ₹37,671 mahina, 25 saal tak",
+    "old_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
+    "new_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
+    "changes": "Title/description unchanged. SBI FD 6.50%/7.00% (15 Dec 2026) aur LTCG rules current. Naye internal links: 4 percent rule, VRS ke 40 lakh."
   }
 ]

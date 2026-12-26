@@ -1,7 +1,9 @@
 ---
-title: "Credit card minimum due: ₹50,000 bill chukane mein 30 saal"
+title: "Credit card minimum due: ₹50,000 bill, 30 saal, ₹2.61 lakh byaaj"
 description: "Credit card minimum due hi bharte rahe to ₹50,000 ka bill 30 saal chalega aur ₹2.61 lakh byaaj lagega. Poora hisaab, table aur bachne ka tareeka."
 date: 2026-12-25
+updated: 2026-12-26
+audited: 2026-12-26
 slug: credit-card-minimum-due-50000-bill-kitna-byaaj
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
@@ -82,6 +84,8 @@ Isliye retirement planning ka pehla kadam SIP nahi, **mehnga karz khatam karna**
 3. **Bill aate hi padhiye.** RBI ke niyam ke hisaab se statement mein likha hota hai ki sirf minimum bharne se karz kitna lamba chalega.
 4. **Ek mahina bhi chook jaaye to agle mahine se fixed rakam** tay kar lijiye.
 5. **Card se cash mat nikaaliye.** Usme pehle din se byaaj aur alag fee lagti hai.
+
+Statement mein koi anjaan kharcha dikhe to turant bank ko bataiye. Fraud par bank kab aur kitna paisa lautata hai, ye [RBI fraud compensation ke naye niyam](/rbi-fraud-compensation-25000-rules/) mein samjhaya hai.
 
 Ye lekh sirf samjhaane ke liye hai. Har bank ka byaaj, minimum due ka formula aur fees alag hoti hain, apne card ka statement aur bank ki terms zaroor padhiye.
 

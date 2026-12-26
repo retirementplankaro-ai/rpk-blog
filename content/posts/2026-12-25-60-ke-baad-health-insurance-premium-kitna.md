@@ -2,6 +2,8 @@
 title: "60 ke baad health insurance premium: 10 lakh cover ₹25,000 se"
 description: "60 ke baad health insurance premium 10 lakh cover par lagbhag ₹25,000 saal (60 ki umar) se ₹65,000 (75) tak. Pura hisaab, co-pay, 80D aur plan."
 date: 2026-12-25
+updated: 2026-12-26
+audited: 2026-12-26
 slug: 60-ke-baad-health-insurance-premium-kitna
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
@@ -54,7 +56,7 @@ Umar badhne aur medical kharche badhne, dono se premium har saal badhta hai. Do 
 
 Twist ye hai: Sharma ji ne cover ₹10 lakh ka liya, par 20 saal mein premium hi ₹11-14 lakh ho gaya. Isliye retirement plan mein health premium ki alag line banana zaroori hai.
 
-Ye paisa aaj kitna alag rakhna chahiye? Agar ye fund 7% saal kamaye, to aaj ke hisaab se ₹5.5 lakh (8% badhat wale case mein) se ₹6.7 lakh (10% wale case mein) alag rakhne honge. Yani sirf health premium ke liye retirement corpus mein lagbhag ₹6 lakh ka hissa. Apna poora corpus kaise nikalein, ye [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) wale article mein step by step samjhaya hai.
+Ye paisa aaj kitna alag rakhna chahiye? Agar ye fund 7% saal kamaye, to aaj ke hisaab se ₹5.5 lakh (8% badhat wale case mein) se ₹6.7 lakh (10% wale case mein) alag rakhne honge. Yani sirf health premium ke liye retirement corpus mein lagbhag ₹6 lakh ka hissa. Apna poora corpus kaise nikalein, ye [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) wale article mein step by step samjhaya hai. Pati patni dono ke premium ko retirement plan mein kaise jodein, iska hisaab [pati patni retirement plan](/pati-patni-1-5-lakh-income-retirement-plan/) mein hai.
 
 ## Worked example 2: Verma couple, 65 aur 60 saal
 

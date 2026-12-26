@@ -1,14 +1,16 @@
 ---
-title: "EPFO new rules 2027: PF ke 5 bade badlav, kya lagu, kya baaki?"
-description: "EPFO new rules 2027: wage ceiling ₹25,000, minimum balance 25% se 10%, 2 mahine mein final PF, SWP. Kya lagu hai, kya baaki, ₹5 lakh PF ka hisaab."
+title: "EPFO new rules 2027: 5 PF badlav, ₹25,000 wage ceiling lagu"
+description: "EPFO new rules 2027: wage ceiling ₹25,000 lagu; 10% minimum balance, 2 mahine mein final PF aur SWP baaki. ₹5 lakh PF par ₹60,000 ka fark."
 date: 2026-12-25
+updated: 2026-12-26
+audited: 2026-12-26
 slug: epfo-new-rules-2027-pf-badlav
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin: skip
 ---
 
-**Seedha jawab:** EPFO new rules 2027 se pehle saal ke aakhir mein (24 December 2026) Mint aur ETV Bharat ne 2026 ke saare PF badlav gine. Sabse bade do: **wage ceiling ₹15,000 se ₹25,000** ho chuki hai (17 September 2026 se lagu), aur EPFO board ne **minimum balance 25% se 10%** aur **final PF ka intezaar 12 mahine se 2 mahine** karna manzoor kiya hai. Par dhyan dijiye: ye do niyam **abhi notify nahi hue**, isliye aaj bhi purana niyam chal raha hai. ₹5 lakh PF wale ke liye naya niyam lagu hone par lagbhag **₹60,000 zyada** nikalna sambhav hoga.
+**Seedha jawab:** EPFO new rules 2027 mein PF ke 5 bade badlav hain, jinme se kuch lagu ho chuke hain aur kuch notification ka intezaar kar rahe hain. Sabse bade do: **wage ceiling ₹15,000 se ₹25,000** ho chuki hai (17 September 2026 se lagu), aur EPFO board ne **minimum balance 25% se 10%** aur **final PF ka intezaar 12 mahine se 2 mahine** karna manzoor kiya hai. Par dhyan dijiye: ye do niyam **abhi notify nahi hue**, isliye aaj bhi purana niyam chal raha hai. ₹5 lakh PF wale ke liye naya niyam lagu hone par lagbhag **₹60,000 zyada** nikalna sambhav hoga.
 
 ## Kya hua?
 
@@ -62,7 +64,7 @@ Sirf ₹5,000 mahina zyada nikalne se paisa aadhe se bhi kam samay chalta hai. A
 - **Salary slip dekhiye:** basic ₹25,000 tak hai to PF kat raha hai ya nahi, aur EPS ₹2,083 tak gaya ya nahi.
 - **UAN se Aadhaar, bank aur KYC jodiye**, taaki claim auto-settle ho.
 - **Ghar ya shaadi ke liye paisa chahiye to aaj ke 25% niyam se hisaab lagaiye**, naye niyam ke bharose nahi.
-- **Retire hone wale** SWP ka notification aane ka intezaar karein aur mahine ki rakam aisi rakhein ki paisa lamba chale. EPS pension ka hisaab [yahan](/private-job-pension-epf-eps-nps-hisaab/) hai.
+- **Retire hone wale** SWP ka notification aane ka intezaar karein aur mahine ki rakam aisi rakhein ki paisa lamba chale. EPS pension ka hisaab [yahan](/private-job-pension-epf-eps-nps-hisaab/) hai. Retirement ke baad mahine ki income ka poora plan [VRS ke 40 lakh kahan lagayein](/vrs-ke-40-lakh-kahan-lagayein-monthly-income/) mein bhi dekh sakte hain.
 
 ## Kya na karein
 

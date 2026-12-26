@@ -1,7 +1,9 @@
 ---
-title: "20000 SIP 20 saal mein kitna banega: ₹48 lakh se ₹1.99 crore"
-description: "20000 SIP 20 saal mein kitna banega? 12% return par ₹48 lakh se lagbhag ₹1.99 crore. 20-20-20 rule ka sach, table, tax aur mehngai ka hisaab."
+title: "20000 SIP 20 saal mein kitna banega? ₹1.99 crore (12% par)"
+description: "20000 SIP 20 saal mein kitna banega? 12% return par ₹48 lakh se lagbhag ₹1.99 crore, 10% par ₹1.53 crore. 20-20-20 rule ka sach, table, tax 2026."
 date: 2026-12-25
+updated: 2026-12-26
+audited: 2026-12-26
 slug: 20000-sip-20-saal-mein-kitna-banega
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
@@ -59,7 +61,7 @@ Har saal salary badhti hai. Agar SIP bhi har saal 10% badha dein (₹20,000, phi
 - Aapka kul paisa: ₹1.37 crore
 - Banega: lagbhag **₹3.98 crore**
 
-Yani seedhi SIP se lagbhag dugna. Bina 20% return maane, sirf thoda thoda badhaakar. Iska poora table [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+Yani seedhi SIP se lagbhag dugna. Bina 20% return maane, sirf thoda thoda badhaakar. Iska poora table [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai. Ghar mein do kamaane wale hain to dono ki SIP milakar retirement ka plan kaise banta hai, ye [pati patni retirement plan](/pati-patni-1-5-lakh-income-retirement-plan/) mein dekhiye.
 
 ## Tax kitna katega?
 
