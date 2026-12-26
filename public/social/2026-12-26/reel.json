@@ -1,0 +1,11 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "तीस की उम्र तक कितनी सेविंग्स? कम से कम एक साल की सैलरी जितनी।", "cap": "30 ki umar tak kitni savings? Kam se kam 1 saal ki salary jitni."},
+  {"type": "count", "title": "30 saal, ₹50,000 salary", "value": 600000, "prefix": "₹", "note": "PF, PPF, FD, fund mila kar", "say": "पचास हज़ार महीना सैलरी है, तो तीस पर लगभग छह लाख रुपये।", "cap": "₹50,000 mahina salary hai, to 30 par lagbhag ₹6 lakh."},
+  {"type": "bars", "title": "Salary ka kitna guna", "items": [["40 ki umar", 3.3, "3.3x"], ["50 ki umar", 6, "6x"], ["60 ki umar", 10, "10x"]], "say": "चालीस पर तीन गुना, पचास पर छह गुना, साठ पर दस गुना।", "cap": "40 par 3.3 guna, 50 par 6 guna, 60 par 10 guna."},
+  {"type": "bars", "title": "Salary ka itna % bachana padega", "items": [["25 se shuru", 19.8, "19.8%"], ["35 se shuru", 30.7, "30.7%"], ["45 se shuru", 56.4, "56.4%"]], "say": "पच्चीस से शुरू किया तो बीस प्रतिशत बचत काफ़ी। पैंतालीस से, तो छप्पन प्रतिशत।", "cap": "25 se shuru kiya to lagbhag 20% bachat kaafi. 45 se, to 56%."},
+  {"type": "cta", "title": "Us dost ko bhejo jo kehta hai abhi to umar hai", "tool": "Free Net Worth Tracker", "say": "ये रील उस दोस्त को भेजो, जो कहता है, अभी तो उम्र है।", "cap": "Us dost ko bhejo jo kehta hai abhi to umar hai."}
+ ]
+}

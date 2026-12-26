@@ -1,0 +1,28 @@
+{
+ "slug": "30-ki-umar-tak-kitni-savings-honi-chahiye",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "Naukri wale dekho",
+ "l1": "Umar ke hisaab se",
+ "l2": "kitni savings?",
+ "items": [
+  [
+   "30 par",
+   "1x salary"
+  ],
+  [
+   "40 par",
+   "3.3x salary"
+  ],
+  [
+   "50 par",
+   "6x salary"
+  ],
+  [
+   "60 par",
+   "10x salary"
+  ]
+ ],
+ "chart": true,
+ "_theme_used": "charcoal_lime"
+}

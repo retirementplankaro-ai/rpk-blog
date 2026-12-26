@@ -1,0 +1,13 @@
+{
+ "angle": "Umar ke hisaab se: 30 par 1x, 35 par 2.1x, 40 par 3.3x, 50 par 6x, 60 par 10x saalana salary (20% bachat PF milakar, 10% growth); twist: der se shuru = 25 se 19.8%, 35 se 30.7%, 45 se 56.4% salary bachani padegi",
+ "slides": [
+  {"type": "hook", "kicker": "Naukri wale dekho", "title": "Umar ke hisaab se kitni savings?", "highlight": "kitni savings?", "number": "1x salary", "number_label": "30 ki umar tak"},
+  {"type": "stat", "label": "30 saal, ₹50,000 mahina salary", "value": "₹6 lakh", "caption": "PF, PPF, FD, fund sab mila kar. Par ye number aaya kahan se?"},
+  {"type": "list", "title": "Hisaab ka raasta", "items": ["25 se naukri, salary har saal +8%", "Har mahine 20% bachat, PF milakar", "Bachat par 10% saalana (andaaza)", "60 par 10 guna salary ka fund"]},
+  {"type": "bars", "title": "Salary ka kitna guna?", "unit": "", "items": [["30 ki umar", 1.0], ["35 ki umar", 2.1], ["40 ki umar", 3.3], ["45 ki umar", 4.6], ["50 ki umar", 6.0], ["60 ki umar", 10.1]], "labels": {"30 ki umar": "1x", "35 ki umar": "2.1x", "40 ki umar": "3.3x", "45 ki umar": "4.6x", "50 ki umar": "6x", "60 ki umar": "10x"}, "caption": "Apni line dhoondo. Peeche ho to kya?"},
+  {"type": "compare", "title": "Rahul, 35, ₹80,000 salary", "left": {"name": "Raaste par", "value": "₹15,864", "points": ["har mahine bachat", "20 lakh jama hote"]}, "right": {"name": "Sirf ₹8 lakh jama", "value": "₹21,081", "points": ["har mahine bachat", "26.4% salary"]}, "winner": "left", "note": "Peeche ho to bachat badhao. Par der kitni mehngi?"},
+  {"type": "bars", "title": "Der ki keemat", "unit": "", "items": [["25 se shuru", 19.8], ["30 se shuru", 24.3], ["35 se shuru", 30.7], ["40 se shuru", 40.3], ["45 se shuru", 56.4]], "labels": {"25 se shuru": "19.8%", "30 se shuru": "24.3%", "35 se shuru": "30.7%", "40 se shuru": "40.3%", "45 se shuru": "56.4%"}, "caption": "Salary ka itna % bachana padega. Apna number kaise dekhein?"},
+  {"type": "list", "title": "2 minute ka check", "items": ["PF, PPF, FD, fund, NPS jodo", "Loan aur card ka baaki ghatao", "Saalana salary se bhaag do", "Upar ki table se milao"]},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jo kehta hai abhi to umar hai", "tool": "Free Net Worth Tracker", "url": "retirementplankaro.com"}
+ ]
+}

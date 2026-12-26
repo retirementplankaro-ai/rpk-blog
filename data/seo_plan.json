@@ -689,6 +689,20 @@
     "20 saal baad SIP ka paisa nikaalne par kitna tax lagega?"
    ],
    "added": "2026-12-25"
+  },
+  {
+   "keyword": "30 ki umar tak kitni savings honi chahiye",
+   "slug": "30-ki-umar-tak-kitni-savings-honi-chahiye",
+   "title": "30 ki umar tak kitni savings honi chahiye? 1 saal ki salary",
+   "tool": "/net-worth-tracker/",
+   "tool_name": "Free Net Worth Tracker",
+   "faq": [
+    "30 ki umar tak kitni savings honi chahiye?",
+    "35 aur 40 ki umar mein kitna paisa hona chahiye?",
+    "Kya PF ka paisa savings mein ginein?",
+    "Main apni umar ke hisaab se peeche hoon, ab kya karoon?"
+   ],
+   "added": "2026-12-26"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

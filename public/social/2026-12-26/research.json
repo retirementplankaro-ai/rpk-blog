@@ -1,0 +1,53 @@
+{
+ "source": "vidIQ vidiq_instagram_tiktok_outlier_search (morning run, 36 credits before, 31 after; resets 3 Jan 2027)",
+ "queries": [
+  "how much savings you should have by age 30 35 40 India salary multiple (Instagram, en/hi, since 2026-06-26, sort outlier_score)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DeF8xWBqnYC",
+   "views": "3.3M (719x creator median)",
+   "hook": "Take your monthly salary and apply these 6 simple rules",
+   "format": "salary multiplier rules list",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfKkpZHhdaw",
+   "views": "2.7M (831x creator median)",
+   "hook": "Financial rules using multipliers: 6,00,000 x 33",
+   "format": "numbered rules of thumb / shock number",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhSxLduxxcj",
+   "views": "1.4M (394x)",
+   "hook": "₹5,000 a month becomes ₹1 lakh by December 2027",
+   "format": "static table, sirf X rupaye se",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.2M (208x)",
+   "hook": "Retire with 5 crore, aap kitni SIP karte ho?",
+   "format": "umar ke hisaab se / delay cost",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgIUI7cgkvX",
+   "views": "449.8K (734x)",
+   "hook": "How to get Rs. 10 crore according to your age",
+   "format": "umar ke hisaab se chart",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Umar ke hisaab se + salary multiplier list: cover = list layout (30 par 1x, 40 par 3.3x, 50 par 6x, 60 par 10x salary); carousel walks age table, Rahul example, then delay cost (25 se 19.8% vs 45 se 56.4%).",
+ "why": "Top 3 outliers (3.3M, 2.7M, 450K) all use a numbered list of salary multipliers or an age chart; viewers find their own row and tag friends of the same age. Previous 2 posts used Galti and Myth angles with question/big_number covers, so list + Umar ke hisaab se is fresh.",
+ "cover_check": {
+  "who_is_it_for": "Naukri wale (salaried), red tag says it",
+  "lose_or_gain_rupees": "Each row is a multiple of the reader's own annual salary (30 par 1x = ₹6 lakh on ₹50,000 salary, shown on slide 2 and in the reel's second scene); cover shows multiples, not rupees, by design since salary differs",
+  "every_number_labelled": "Yes: each multiple has its age label and the word salary",
+  "readable_phone_grid": "Yes: 4 large rows, lime on near-black, checked cover.jpg, ig1.jpg and yt.jpg",
+  "colour_not_in_last_7": "Yes: charcoal_lime picked by thumbs.py auto (not in previous 7 posts)",
+  "video_mid_frame": "Checked: bars scene and count scene clean, no overlap"
+ }
+}
