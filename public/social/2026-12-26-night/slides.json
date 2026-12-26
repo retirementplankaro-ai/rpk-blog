@@ -1,0 +1,13 @@
+{
+ "angle": "Do log, ek loan: Rahul aur Amit dono ka ₹40 lakh loan, 8.5%, 20 saal, EMI ₹34,713; Rahul same EMI = 20 saal, byaaj ₹43.3 lakh; Amit EMI har saal 5% badhaata hai = 12 saal 3 mahine, byaaj ₹27.7 lakh, ₹15.6 lakh bachat",
+ "slides": [
+  {"type": "hook", "kicker": "Home loan wale", "title": "₹40 lakh loan jaldi khatam", "highlight": "jaldi khatam", "number": "12 saal", "number_label": "EMI har saal 5% badhao"},
+  {"type": "stat", "label": "₹40 lakh, 8.5%, 20 saal", "value": "₹34,713", "caption": "Har mahine EMI. Par bank ko sirf byaaj kitna jaata hai?"},
+  {"type": "stat", "label": "20 saal mein kul byaaj", "value": "₹43.3 lakh", "caption": "Loan ₹40 lakh, chukaaya ₹83.3 lakh. Ab do dost dekho.", "bars": [["Loan", 40], ["Byaaj", 43.3]]},
+  {"type": "compare", "title": "Do log, ek loan", "left": {"name": "Rahul", "value": "20 saal", "points": ["Wahi EMI bharta raha"]}, "right": {"name": "Amit", "value": "12 saal", "points": ["aur 3 mahine", "EMI har saal 5% badhayi"]}, "winner": "right", "note": "Amit ne aisa kya kiya?"},
+  {"type": "list", "title": "Amit ki EMI", "items": ["Saal 1: ₹34,713", "Saal 2: ₹36,449", "Saal 3: ₹38,271", "Increment aaya, EMI thodi badhi"]},
+  {"type": "bars", "title": "Kul byaaj kitna gaya", "unit": "", "items": [["Rahul (same EMI)", 43.3], ["Har saal 1 extra EMI", 35.1], ["₹5,000 extra mahina", 30.3], ["Amit (EMI 5% badhi)", 27.7]], "labels": {"Rahul (same EMI)": "₹43.3 lakh", "Har saal 1 extra EMI": "₹35.1 lakh", "₹5,000 extra mahina": "₹30.3 lakh", "Amit (EMI 5% badhi)": "₹27.7 lakh"}, "caption": "Amit ki bachat ₹15.6 lakh. Par ek shart hai..."},
+  {"type": "list", "title": "Shart: bank ko likh kar bolo", "items": ["Extra paisa tenure kam karne mein lage", "Floating loan par prepayment charge nahi", "Emergency fund pehle alag rakho"]},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jisne abhi home loan liya hai", "tool": "Free Loan EMI Calculator", "url": "retirementplankaro.com"}
+ ]
+}

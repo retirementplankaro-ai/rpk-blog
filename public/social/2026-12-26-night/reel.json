@@ -1,0 +1,11 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "चालीस लाख का होम लोन, बीस साल का। पर ये बारह साल में ख़त्म हो सकता है।", "cap": "₹40 lakh home loan, 20 saal ka. Par ye 12 saal mein khatam ho sakta hai."},
+  {"type": "count", "title": "₹40 lakh, 8.5%, 20 saal ki EMI", "value": 34713, "prefix": "₹", "note": "Kul byaaj ₹43.3 lakh", "say": "साढ़े आठ प्रतिशत पर ईएमआई चौंतीस हज़ार सात सौ तेरह। ब्याज जाता है तैंतालीस लाख।", "cap": "8.5% par EMI ₹34,713. Byaaj jaata hai ₹43.3 lakh."},
+  {"type": "bars", "title": "Kul byaaj", "items": [["Rahul: same EMI", 43.3, "₹43.3 lakh"], ["Amit: EMI 5% badhi", 27.7, "₹27.7 lakh"]], "say": "अमित ने हर साल ईएमआई सिर्फ़ पाँच प्रतिशत बढ़ाई। ब्याज बचा पंद्रह लाख साठ हज़ार।", "cap": "Amit ne har saal EMI sirf 5% badhayi. Byaaj bacha ₹15.6 lakh."},
+  {"type": "rows", "title": "Bas ek shart", "items": ["Bank ko likh kar bolo", "Tenure kam karo, EMI nahi"], "say": "बस बैंक को लिखकर बोलो, कि टेन्योर कम करो।", "cap": "Bas bank ko likh kar bolo ki tenure kam karo."},
+  {"type": "cta", "title": "Us dost ko bhejo jisne abhi home loan liya hai", "tool": "Free Loan EMI Calculator", "say": "ये रील उस दोस्त को भेजो, जिसने अभी होम लोन लिया है।", "cap": "Us dost ko bhejo jisne abhi home loan liya hai."}
+ ]
+}

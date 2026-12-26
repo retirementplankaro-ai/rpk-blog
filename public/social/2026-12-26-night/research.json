@@ -1,0 +1,53 @@
+{
+ "source": "vidIQ instagram outlier search (1 call, 5 credits)",
+ "queries": [
+  "home loan EMI kitni aayegi 40 lakh loan, 20 vs 30 saal, kitna byaaj, prepayment trick (vidIQ, instagram, en/hi, since 2026-06-26, sort outlier_score)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DfmfyPLhJQS",
+   "views": "5.8M (579.5x median)",
+   "hook": "Ameer log EMI kaise bharte hain",
+   "format": "rich vs poor / do log",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DeCXjzXTFtj",
+   "views": "2.3M (789.8x median)",
+   "hook": "Banks won't tell you this home loan trick",
+   "format": "secret trick, status quo vs improved chart",
+   "thumb_layout": "strike"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgZu9N6Ra__",
+   "views": "2.1M (841.2x median)",
+   "hook": "Ameer log EMI kaise bharte hain?",
+   "format": "rich vs poor / do log",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DelAKYoPuQ2",
+   "views": "1.3M (1350.3x median)",
+   "hook": "Ameer log EMI aise bharte hain",
+   "format": "rich vs poor",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DejmOkgSOdk",
+   "views": "401.7K (308.4x median)",
+   "hook": "25 saal ka loan 10 saal mein (pen se 25 kaat kar 10)",
+   "format": "strike old tenure, new tenure",
+   "thumb_layout": "strike"
+  }
+ ],
+ "chosen_pattern": "Do log, ek loan (Rahul same EMI vs Amit EMI 5% badhaata hai) + strike cover: 20 saal kaat kar 12 saal 3 mahine",
+ "why": "Sabse zyada views 'Ameer log EMI kaise bharte hain' (do log, smart vs normal) aur '25 saal ka loan 10 saal mein' (purana tenure kaat kar naya) ko mile. Strike layout pichhli 2 posts (list, big_number) mein nahi tha.",
+ "cover_check": {
+  "who": "Home loan wale (tag)",
+  "gain_rupees": "₹15.6 lakh byaaj bachat, 20 saal ki jagah 12 saal",
+  "numbers_labelled": "haan: 20 saal (kata hua), 12 saal, label 'EMI 5% badhao, ₹15.6 lakh bache', ₹40 lakh loan",
+  "readable_phone_grid": "haan, 12 saal bahut bada, high contrast",
+  "colour_new": "crimson, thumbs.py auto (pichhli 7 posts mein nahi)",
+  "video_mid_frame": "checked 13s and 20s: bars aur rows saaf, kuch kata nahi"
+ }
+}

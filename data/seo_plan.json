@@ -703,6 +703,18 @@
     "Main apni umar ke hisaab se peeche hoon, ab kya karoon?"
    ],
    "added": "2026-12-26"
+  },
+  {
+   "keyword": "40 lakh home loan emi",
+   "slug": "40-lakh-home-loan-emi-kitni",
+   "title": "40 Lakh Home Loan EMI: 20 saal aur 30 saal ki EMI kitni?",
+   "tool": "/loan-emi-calculator/",
+   "tool_name": "Free Loan EMI Calculator",
+   "faq": [
+    "40 lakh home loan ki EMI kitni hogi?",
+    "40 lakh loan ke liye kitni salary chahiye?",
+    "40 lakh par 20 saal mein kitna interest lagega?"
+   ]
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
