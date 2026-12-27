@@ -1195,5 +1195,50 @@
     "old_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
     "new_description": "SWP calculator ka seedha hisaab: ₹50 lakh par 8% return maan kar ₹37,671 mahina 25 saal tak, ya ₹32,170 mahina mool bacha kar. Table aur 2026 ke tax rules.",
     "changes": "Title/description unchanged. SBI FD 6.50%/7.00% (15 Dec 2026) aur LTCG rules current. Naye internal links: 4 percent rule, VRS ke 40 lakh."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "30-ki-umar-tak-kitni-savings-honi-chahiye",
+    "old_title": "30 ki umar tak kitni savings honi chahiye? 1 saal ki salary",
+    "new_title": "30 ki umar tak kitni savings honi chahiye? 1 saal ki salary",
+    "old_description": "30 ki umar tak kitni savings honi chahiye: kam se kam 1 saal ki salary. 35 par 2 guna, 40 par 3.3 guna, 60 par 10 guna. Umar ke hisaab se poori table.",
+    "new_description": "30 ki umar tak kitni savings honi chahiye: kam se kam 1 saal ki salary. 35 par 2 guna, 40 par 3.3 guna, 60 par 10 guna. Umar ke hisaab se poori table.",
+    "changes": "Keyword ek ## heading mein daala. Naye internal links: SIP band karne se nuksan, pati patni retirement plan. Title/description theek the (59/150 chars)."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "40-lakh-home-loan-emi-kitni",
+    "old_title": "40 Lakh Home Loan EMI: 20 saal ₹34,713, 30 saal ₹30,757",
+    "new_title": "40 Lakh Home Loan EMI: 20 saal ₹34,713, 30 saal ₹30,757",
+    "old_description": "40 lakh home loan EMI 8.5% par 20 saal ₹34,713, 30 saal ₹30,757. Byaaj ₹43.3 lakh. EMI 5% badhaao, loan 12 saal 3 mahine mein khatam.",
+    "new_description": "40 lakh home loan EMI 8.5% par 20 saal ₹34,713, 30 saal ₹30,757 (Dec 2026). Byaaj ₹43.3 lakh. EMI har saal 5% badhaao, loan 12 saal 3 mahine mein khatam.",
+    "changes": "Description mein Dec 2026 jodkar 153 chars. Repo rate 6% (4 Dec 2026) abhi bhi current (checked). Naya internal link: home loan prepayment vs SIP."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "failed-upi-transaction-refund-rbi-100-compensation",
+    "old_title": "Failed UPI transaction refund: RBI ka ₹100 roz ka niyam 2026",
+    "new_title": "Failed UPI transaction refund: RBI ka ₹100 roz ka niyam 2026",
+    "old_description": "Failed UPI transaction refund: paisa kata, pahuncha nahi? RBI ke naye niyam mein T+1 ya T+5 ke baad ₹100 roz apne aap milega. Poora hisaab yahan.",
+    "new_description": "Failed UPI transaction refund: paisa kata, pahuncha nahi? RBI ke naye niyam mein T+1 ya T+5 ke baad ₹100 roz apne aap milega. Poora hisaab yahan.",
+    "changes": "Title/description theek. RBI Digital Payments Directions 2026 current. Naya internal link: UPI SMS alert January 2027."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "pati-patni-1-5-lakh-income-retirement-plan",
+    "old_title": "Pati patni retirement plan 1.5 lakh income: kitna SIP chahiye",
+    "new_title": "Pati patni retirement plan 1.5 lakh income: kitna SIP chahiye",
+    "old_description": "Pati patni retirement plan 1.5 lakh income par: 32/30 ki umar mein ₹19,500 step-up SIP se ₹9.5 crore ka lakshya. Teen couples ka poora hisaab.",
+    "new_description": "Pati patni retirement plan 1.5 lakh income par: 32/30 ki umar mein ₹19,500 step-up SIP se ₹9.5 crore ka lakshya. Teen couples ka poora hisaab.",
+    "changes": "Title/description theek. PPF 7.1%, SCSS 8.2% (Oct-Dec 2026), EPF 8.25%, CPI 6.17% current (checked). Naye internal links: job chhodne par EPF, 30 ki umar tak savings."
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "xirr-vs-cagr-kya-fark-hai",
+    "old_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
+    "new_title": "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab",
+    "old_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
+    "new_description": "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula.",
+    "changes": "Title/description theek. Inflation 6.17% (Nov 2026) current. Naye internal links: SIP band karne se nuksan, 10 lakh lumpsum 10 saal."
   }
 ]

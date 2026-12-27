@@ -6,6 +6,8 @@ slug: failed-upi-transaction-refund-rbi-100-compensation
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
 linkedin: skip
+updated: 2026-12-27
+audited: 2026-12-27
 ---
 
 **Seedha jawab:** Failed UPI transaction refund ke liye RBI ne 24 December 2026 ko naye niyam jaari kiye hain. Agar UPI se kisi ko paise bheje, account se kat gaye par saamne wale ko nahi mile, to bank ko **agle din (T+1) tak** paisa wapas karna hoga. Der hui to har din ka **₹100 compensation** aapke khaate mein **apne aap** aayega, complaint ki bhi zarurat nahi. ATM se paise na nikle aur account kat gaya, to limit **T+5** hai.
@@ -68,7 +70,7 @@ Mahine ke kharch aur aise chhote nuksaan ka hisaab rakhne ke liye hamara [free e
 - Koi refund ke naam par **UPI PIN** maange to kabhi na dein. Paisa lene ke liye PIN kabhi nahi lagta.
 - Ek hi payment baar baar na karein jab tak pehle wale ka status saaf na ho. Do baar kat sakta hai.
 
-Dhyan rahe: ye niyam **failed transaction** ka hai, jahan aapne sahi jagah paisa bheja par technical wajah se nahi pahuncha. Agar kisi fraud mein paisa gaya, to alag niyam hai, jo humne [RBI fraud compensation ₹25,000](/rbi-fraud-compensation-25000-rules/) wale post mein samjhaya hai. Credit card ka bill time par na bharne ka asli kharch jaanna ho to [credit card minimum due](/credit-card-minimum-due-50000-bill-kitna-byaaj/) wala hisaab dekhein.
+Dhyan rahe: ye niyam **failed transaction** ka hai, jahan aapne sahi jagah paisa bheja par technical wajah se nahi pahuncha. Agar kisi fraud mein paisa gaya, to alag niyam hai, jo humne [RBI fraud compensation ₹25,000](/rbi-fraud-compensation-25000-rules/) wale post mein samjhaya hai. Credit card ka bill time par na bharne ka asli kharch jaanna ho to [credit card minimum due](/credit-card-minimum-due-50000-bill-kitna-byaaj/) wala hisaab dekhein. January 2027 se bank SMS alert mein kya badal raha hai, wo [UPI SMS alert ₹500 se kam band](/upi-sms-alert-500-se-kam-band-january-2027/) mein hai.
 
 ## FAQ
 

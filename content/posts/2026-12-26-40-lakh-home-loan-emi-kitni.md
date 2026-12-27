@@ -1,11 +1,13 @@
 ---
 title: "40 Lakh Home Loan EMI: 20 saal ₹34,713, 30 saal ₹30,757"
-description: "40 lakh home loan EMI 8.5% par 20 saal ₹34,713, 30 saal ₹30,757. Byaaj ₹43.3 lakh. EMI 5% badhaao, loan 12 saal 3 mahine mein khatam."
+description: "40 lakh home loan EMI 8.5% par 20 saal ₹34,713, 30 saal ₹30,757 (Dec 2026). Byaaj ₹43.3 lakh. EMI har saal 5% badhaao, loan 12 saal 3 mahine mein khatam."
 date: 2026-12-26
 slug: 40-lakh-home-loan-emi-kitni
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin_text: "₹40 lakh ka home loan. EMI kitni?\n\n8.5% byaaj par 20 saal ki EMI ₹34,713 aati hai. 30 saal lein to ₹30,757.\n\nAb do dost sochiye. Rahul aur Amit, dono ne December 2026 mein ₹40 lakh ka loan liya, 20 saal ke liye, same EMI.\n\nRahul har mahine wahi EMI bharta raha. 20 saal baad loan khatam, aur bank ko sirf byaaj ₹43.3 lakh gaya.\n\nAmit ne ek chhota kaam kiya. Har saal increment aane par EMI 5% badha di. Pehle saal ₹34,713, doosre saal lagbhag ₹36,449.\n\nNateeja: Amit ka loan 12 saal 3 mahine mein khatam. Byaaj ₹27.7 lakh. Yaani ₹15.6 lakh ki bachat aur lagbhag 8 saal pehle azaadi.\n\nRepo rate 6% hone ke baad naye loan lagbhag 7.85% se shuru ho rahe hain, aur aage kya hoga koi nahi jaanta. Loan jitna jaldi khatam, rate ka risk utna kam.\n\nTakeaway: EMI ki raqam nahi, loan kitne saal chalega, ye dekhiye.\n\nAapne apni EMI pichhli baar kab badhaayi thi?"
+updated: 2026-12-27
+audited: 2026-12-27
 ---
 
 **Seedha jawab:** **40 lakh home loan EMI** **8.5%** byaaj par **20 saal** ke liye lagbhag **₹34,713 mahina** aur **30 saal** ke liye **₹30,757 mahina** banti hai. 15 saal ka loan lein to EMI ₹39,390 hoti hai.
@@ -60,7 +62,7 @@ Bina EMI badhaaye bhi do raste hain:
 - **Har saal ek extra EMI** (bonus se): loan 16 saal 9 mahine mein khatam, bachat **₹8.2 lakh**.
 - **Har mahine ₹5,000 extra**: loan 14 saal 10 mahine mein khatam, bachat **₹13.0 lakh**.
 
-Floating rate loan par individual borrower se prepayment ka charge nahi liya jaata. Extra paisa dete waqt bank ko likh kar boliye ki ye **tenure kam karne** mein lage, EMI kam karne mein nahi.
+Floating rate loan par individual borrower se prepayment ka charge nahi liya jaata. Extra paisa dete waqt bank ko likh kar boliye ki ye **tenure kam karne** mein lage, EMI kam karne mein nahi. Extra paisa loan mein daalein ya SIP mein, iska hisaab [home loan prepayment vs SIP](/home-loan-prepayment-vs-sip-50-lakh/) mein hai.
 
 ## Pehle saal ka jhatka: EMI ka kitna hissa byaaj?
 

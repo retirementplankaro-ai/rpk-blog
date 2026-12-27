@@ -3,10 +3,10 @@ title: "XIRR vs CAGR: SIP ka return 6.2% ya 12%? Sahi hisaab"
 description: "XIRR vs CAGR ka seedha fark: ₹10,000 SIP 5 saal mein ₹8.11 lakh bani to galat CAGR 6.2% dikhega, asli XIRR 12% hai. Table, misaal aur Excel formula."
 date: 2026-11-29
 slug: xirr-vs-cagr-kya-fark-hai
-audited: 2026-12-22
 tool_name: Free CAGR Calculator
 tool_url: https://retirementplankaro.com/cagr-calculator/
-updated: 2026-12-15
+updated: 2026-12-27
+audited: 2026-12-27
 ---
 
 **Seedha jawab:** Agar aapne **₹10,000 mahina SIP** 5 saal kiya aur paisa **₹8.11 lakh** ho gaya, to CAGR formula lagaane par return sirf **6.2%** dikhega. Lekin asli return, yaani **XIRR**, **12%** hai. **XIRR vs CAGR** ka yahi fark hai: ek baar ke paise (lumpsum) ke liye CAGR, aur SIP ke liye XIRR.
@@ -45,7 +45,7 @@ Neeche ₹10,000 mahina SIP ka hisaab hai, maan lijiye fund ne asli mein **12% s
 | 5 saal | ₹6 lakh | ₹8.11 lakh | 35.2% | 6.2% | 12% |
 | 10 saal | ₹12 lakh | ₹22.4 lakh | 86.7% | 6.4% | 12% |
 
-Table dekhiye: fund ne har case mein **12%** kamaya, lekin total paise par CAGR lagaane se sirf **6.2-6.4%** dikhta hai. Yaani lagbhag **aadha**. Is galti ki wajah se kai log achha chal raha SIP bhi band kar dete hain.
+Table dekhiye: fund ne har case mein **12%** kamaya, lekin total paise par CAGR lagaane se sirf **6.2-6.4%** dikhta hai. Yaani lagbhag **aadha**. Is galti ki wajah se kai log achha chal raha SIP bhi band kar dete hain, aur iska nuksan bada hai: [SIP band karne se kitna nuksan](/sip-band-karne-se-kitna-nuksan/).
 
 **Absolute return** (35.2%, 86.7%) bhi saalana return nahi hai. Wo sirf batata hai ki total paise par kitna % fayda hua, chahe kitne bhi saal lage.
 
@@ -55,7 +55,7 @@ Apne lumpsum investment ka CAGR khud nikaalne ke liye [free CAGR Calculator](htt
 
 Ek aur cheez samajhiye. Agar wahi ₹6 lakh aap pehle din **ek saath** 12% par lagaate, to 5 saal baad **₹10.57 lakh** hote. SIP mein same ₹6 lakh ₹8.11 lakh bane.
 
-Iska matlab ye nahi ki SIP ka return kam tha. Dono ka saalana return 12% hi hai. Fark sirf itna hai ki lumpsum mein poora paisa 5 saal laga raha, aur SIP mein paisa dheere-dheere aaya. Isliye final value ko dekh kar return judge na karein, XIRR dekhein. Lumpsum ka lamba hisaab yahan hai: [1 lakh lumpsum 20 saal mein kitna banega](/1-lakh-lumpsum-20-saal-mein-kitna-banega/).
+Iska matlab ye nahi ki SIP ka return kam tha. Dono ka saalana return 12% hi hai. Fark sirf itna hai ki lumpsum mein poora paisa 5 saal laga raha, aur SIP mein paisa dheere-dheere aaya. Isliye final value ko dekh kar return judge na karein, XIRR dekhein. Lumpsum ka lamba hisaab yahan hai: [1 lakh lumpsum 20 saal mein kitna banega](/1-lakh-lumpsum-20-saal-mein-kitna-banega/) aur [10 lakh lumpsum 10 saal mein kitna banega](/10-lakh-lumpsum-10-saal-mein-kitna-banega/).
 
 ## Kab kaunsa number dekhein?
 

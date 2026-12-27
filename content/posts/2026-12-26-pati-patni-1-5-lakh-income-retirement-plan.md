@@ -6,6 +6,8 @@ slug: pati-patni-1-5-lakh-income-retirement-plan
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
 linkedin: skip
+updated: 2026-12-27
+audited: 2026-12-27
 ---
 
 Pati patni retirement plan 1.5 lakh income par seedha jawab: agar aap 32 aur 30 saal ke hain aur retirement mein aaj ke hisaab se ₹60,000 mahina chahiye, to lakshya lagbhag ₹9.5 crore ka corpus hai. Iske liye aaj se ₹19,500 mahine ki SIP kaafi hai, bas har saal use 10% badhate rahiye. Bina step-up ke yahi kaam ₹52,000 mahine mein hoga.
@@ -85,7 +87,7 @@ Retirement ke baad bhi yahi niyam kaam aata hai. Senior Citizen Savings Scheme (
 
 ## NPS, EPF aur PPF: kaun si cheez kis naam par
 
-- **EPF:** Har kamaane wale ka apna. 2025-26 ke liye interest 8.25% tay hua. Naukri badalne par transfer karein, nikaal kar kharch na karein.
+- **EPF:** Har kamaane wale ka apna. 2025-26 ke liye interest 8.25% tay hua. Naukri badalne par transfer karein, nikaal kar kharch na karein. Kyun, iska rupaye mein hisaab [job chhodne par EPF nikalein ya nahi](/job-chhodne-par-epf-10-lakh-nikalein-ya-nahi/) mein hai.
 - **PPF:** Har vyakti ka ek account, saal ki limit ₹1.5 lakh. Dono ke account = ₹3 lakh saal. Abhi rate 7.1%. Ghar sambhaalne wale saathi ke naam par bhi khul sakta hai.
 - **NPS:** Har vyakti ka apna account. December 2025 ke naye niyam ke baad non-government subscribers 60 par corpus ka 80% tak ek saath le sakte hain, kam se kam 20% annuity mein jaata hai. ₹8 lakh tak ka corpus ho to poora nikaal sakte hain.
 - **SCSS:** 60 ke baad, har vyakti ₹30 lakh tak.
@@ -111,7 +113,7 @@ Har account mein nominee ek doosre ko banaiye, aur ek simple will zaroor likhiye
 6. **Suraksha pehle.** Dono ka term insurance (kamaane wale ka zaroor), family floater health cover, aur 6 mahine ka emergency fund.
 7. **Har saal ek "money date".** Salary badhne par SIP badhaiye, nominee check kijiye, aur plan dobara chalaiye.
 
-Corpus kaise nikaalte hain, iska basic tareeka hamare [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) article mein hai.
+Akele ke liye umar ke hisaab se target [30 ki umar tak kitni savings honi chahiye](/30-ki-umar-tak-kitni-savings-honi-chahiye/) mein dekhiye. Corpus kaise nikaalte hain, iska basic tareeka hamare [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) article mein hai.
 
 ## FAQ
 

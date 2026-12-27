@@ -6,13 +6,15 @@ slug: 30-ki-umar-tak-kitni-savings-honi-chahiye
 tool_name: Free Net Worth Tracker
 tool_url: https://retirementplankaro.com/net-worth-tracker/
 linkedin_text: "30 saal ki umar. ₹50,000 mahina salary. Bank mein kitna hona chahiye?\n\nHamara hisaab kehta hai: lagbhag ₹6 lakh. Yaani poore 1 saal ki salary.\n\nYe number hawa mein nahi hai. Agar aap 25 ki umar se salary ka 20% (PF milakar) bachate hain, 10% saalana growth maan kar, to 60 par itna fund banta hai jo aakhri salary ke aadhe kharche ko 25 saal chala sake.\n\nUsi raaste par:\n35 par 2 guna salary\n40 par 3.3 guna\n45 par 4.6 guna\n50 par 6 guna\n60 par 10 guna\n\nAsli twist der ka hai. 25 se shuru karne wale ko salary ka 20% bachana hai. 35 se shuru kiya to 31%. 45 se shuru kiya to 56%. Har 5 saal ki der bachat ka bojh 1.2 se 1.4 guna kar deti hai.\n\nTakeaway: apni umar ki line dekhiye, PF, PPF, FD aur fund jod kar apna number nikaaliye. Peeche hain to ghabraiye nahi, bachat ka percent badhaiye.\n\nAap apni umar ke hisaab se aage hain ya peeche?"
+updated: 2026-12-27
+audited: 2026-12-27
 ---
 
 **Seedha jawab: 30 ki umar tak kitni savings honi chahiye?** Kam se kam **1 saal ki salary jitni**. Agar aapki salary ₹50,000 mahina (₹6 lakh saal) hai, to 30 par PF, PPF, FD aur mutual fund mila kar lagbhag **₹6 lakh** hone chahiye. 35 par 2 guna, 40 par 3.3 guna aur 60 par 10 guna salary.
 
 Ye numbers hamne Python mein nikaale hain. Neeche poora hisaab hai, taaki aap apni umar ki line dhoondh kar khud check kar sakein.
 
-## Ye number aaya kahan se?
+## 30 ki umar tak kitni savings honi chahiye: ye number kahan se aaya?
 
 Hamne ek seedha sa raasta maana:
 
@@ -57,7 +59,7 @@ Sab log kehte hain "jaldi shuru karo". Par kitni jaldi, aur der ka bill kitna? A
 - 40 se shuru: **40.3%**
 - 45 se shuru: **56.4%**
 
-Har 5 saal ki der bachat ka bojh lagbhag 1.2 se 1.4 guna kar deti hai. 45 se shuru karne wale ko aadhi se zyada salary bachani padegi, jo zyada tar parivaar ke liye mumkin nahi.
+Har 5 saal ki der bachat ka bojh lagbhag 1.2 se 1.4 guna kar deti hai. 45 se shuru karne wale ko aadhi se zyada salary bachani padegi, jo zyada tar parivaar ke liye mumkin nahi. Shuru karke beech mein rokna bhi utna hi mehnga hai: hisaab [SIP band karne se kitna nuksan](/sip-band-karne-se-kitna-nuksan/) mein dekhiye.
 
 ## Apna number 2 minute mein kaise nikaalein
 
@@ -71,7 +73,7 @@ Ye jod-ghata [free Net Worth Tracker](https://retirementplankaro.com/net-worth-t
 
 - **Salary tez badhi to multiple kam lagega.** Promotion ke saal mein salary uchhalti hai, to us saal aap "peeche" dikhenge. Ek saal ke number par mat ghabraiye, 2-3 saal ka trend dekhiye.
 - **Return kam mila to zyada chahiye.** Agar sab paisa FD jaise 7% wale saadhan mein hai, to 20% bachat kaafi nahi hogi.
-- **Kharcha zyada ho to target badhega.** Retirement mein aakhri salary ka 60% chahiye to 60 par 10 nahi, lagbhag 12 guna chahiye. 70% par lagbhag 14 guna.
+- **Kharcha zyada ho to target badhega.** Retirement mein aakhri salary ka 60% chahiye to 60 par 10 nahi, lagbhag 12 guna chahiye. 70% par lagbhag 14 guna. Shaadi-shuda hain to dono ki umar jod kar plan banaiye: [pati patni retirement plan](/pati-patni-1-5-lakh-income-retirement-plan/).
 - **Emergency fund alag rakhiye.** 6 mahine ka kharcha is retirement wale paise se alag hona chahiye.
 
 Retirement planning ki poori guide main site par hai: [Retirement planning guide](https://www.retirementplankaro.com/articles/retirement/).
