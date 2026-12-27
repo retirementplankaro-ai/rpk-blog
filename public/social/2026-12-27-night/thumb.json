@@ -1,0 +1,17 @@
+{
+ "slug": "sip-band-karne-se-kitna-nuksan",
+ "layout": "versus",
+ "theme": "auto",
+ "tag": "SIP karte ho?",
+ "l1": "1 saal SIP roki",
+ "l2": "kitna nuksan?",
+ "a": [
+  "Bachaya",
+  "₹1.2 L"
+ ],
+ "b": [
+  "Gawaya",
+  "₹9.75 L"
+ ],
+ "_theme_used": "deep_teal"
+}

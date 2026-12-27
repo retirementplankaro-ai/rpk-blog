@@ -729,6 +729,20 @@
     "10 lakh lumpsum par tax kitna lagega?"
    ],
    "added": "2026-12-27"
+  },
+  {
+   "keyword": "sip band karne se kitna nuksan",
+   "slug": "sip-band-karne-se-kitna-nuksan",
+   "title": "SIP band karne se kitna nuksan? 1 saal ka break = ₹9.75 lakh",
+   "tool": "/sip-calculator/",
+   "tool_name": "Free SIP Calculator",
+   "faq": [
+    "SIP band karne se kitna nuksan hota hai?",
+    "Market girne par SIP band karein ya nahi?",
+    "SIP pause karna behtar hai ya band karna?",
+    "SIP band karne par jama paisa kat jaata hai kya?"
+   ],
+   "added": "2026-12-27"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

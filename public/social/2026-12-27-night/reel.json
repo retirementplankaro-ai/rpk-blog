@@ -1,0 +1,65 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "एक साल एस आई पी रोकी, तो बीस साल बाद पौने दस लाख कम।",
+   "cap": "1 saal SIP roki, to 20 saal baad ₹9.75 lakh kam."
+  },
+  {
+   "type": "count",
+   "title": "₹10,000 SIP, 20 saal poori",
+   "value": 9991479,
+   "prefix": "₹",
+   "note": "12% saalana maan kar",
+   "say": "दस हज़ार की एस आई पी, बीस साल चले, तो लगभग एक करोड़।",
+   "cap": "₹10,000 SIP 20 saal chale to lagbhag ₹99.9 lakh."
+  },
+  {
+   "type": "bars",
+   "title": "Teesre saal 1 saal ka break",
+   "items": [
+    [
+     "Poori SIP",
+     99.91,
+     "₹99.9 lakh"
+    ],
+    [
+     "1 saal roki",
+     90.16,
+     "₹90.2 lakh"
+    ]
+   ],
+   "say": "तीसरे साल बाज़ार गिरा, एक साल रोकी, तो नब्बे लाख।",
+   "cap": "Teesre saal market gira, 1 saal roki, to ₹90.2 lakh."
+  },
+  {
+   "type": "rows",
+   "title": "Bachaya ₹1.2 lakh, gawaya ₹9.75 lakh",
+   "items": [
+    "Shuru ka paisa 17 saal badhta",
+    "Girte market mein sasti units"
+   ],
+   "say": "बचाए एक लाख बीस हज़ार, गँवाए पौने दस लाख। शुरू का पैसा सबसे लंबा चलता है।",
+   "cap": "Bachaye ₹1.2 lakh, gawaye ₹9.75 lakh. Shuru ka paisa sabse lamba chalta hai."
+  },
+  {
+   "type": "rows",
+   "title": "Tangi ho to",
+   "items": [
+    "Band nahi, SIP chhoti karo",
+    "Jama units mat becho"
+   ],
+   "say": "तंगी हो, तो एस आई पी बंद नहीं, छोटी करो।",
+   "cap": "Tangi ho to SIP band nahi, chhoti karo."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo SIP rokne wala hai",
+   "tool": "Free SIP Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो एस आई पी रोकने वाला है।",
+   "cap": "Us dost ko bhejo jo SIP rokne wala hai."
+  }
+ ]
+}

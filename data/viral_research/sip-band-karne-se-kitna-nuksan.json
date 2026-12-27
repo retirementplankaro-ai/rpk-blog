@@ -1,0 +1,59 @@
+{
+ "source": "WebSearch fallback (vidIQ balance 2 credits, below the 5 needed for one search; resets 3 Jan 2027)",
+ "queries": [
+  "SIP band mat karo reel hindi market girne par SIP",
+  "stop SIP mistake shorts india viral finance warikoo pranjal kamra market crash SIP",
+  "\"SIP\" pause 1 year loss compounding instagram reel views finance creator India",
+  "SIP band karne se nuksan stop SIP market fall loss compounding India 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.youtube.com/shorts/qYgzcjqGauQ",
+   "views": "not shown on page (Value Research Short, May 2026)",
+   "hook": "What Happens If You Stop Your SIP Midway?",
+   "format": "galti / question + number answer",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.valueresearchonline.com/stories/227558/think-pausing-sips-doesnt-hurt-cost-investor-rs-17-lakh/",
+   "views": "n/a (article, widely shared)",
+   "hook": "Think pausing SIPs doesn't hurt? Cost investor Rs 17 lakh",
+   "format": "myth vs sach, shock rupee loss",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://niveshpe.com/blog/cost-of-pausing-your-sip",
+   "views": "n/a",
+   "hook": "Skip ₹1.2 Lakh, Lose ₹5.4 Lakh",
+   "format": "small saving vs big loss (galti)",
+   "thumb_layout": "number-first / versus"
+  },
+  {
+   "url": "https://www.whalesbook.com/news/Hinglish/personal-finance/The-Hidden-Cost-of-Pausing-Your-SIP/6a300054d017fdb509973127",
+   "views": "n/a",
+   "hook": "SIP Band Karne Ki Keemat: Ek Saal ka Break = Lakhon ka Nuksan",
+   "format": "galti + rupee cost",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://gocredit.money/blog/sip-during-market-crash-why-you-lose-3l",
+   "views": "n/a",
+   "hook": "SIP During Market Crash: Why You Lose ₹3L?",
+   "format": "question + loss number",
+   "thumb_layout": "question"
+  }
+ ],
+ "news_hook": "AMFI November 2026: 50.87 lakh SIPs discontinued/matured vs 49.62 lakh new, stoppage ratio 102.52% (Upstox, The Hans India, 10-14 Dec 2026)",
+ "chosen_pattern": "Galti jo 90% log karte hain: 'Skip a small amount, lose a big amount' shock number first (₹1.2 lakh bachaya, ₹9.75 lakh gawaya), number-first cover",
+ "why": "View counts were not visible in search (vidIQ credits finished), so the pattern repeated across the most-shared pieces was chosen: a pause-SIP loss told as one rupee number. Timely because more SIPs closed than opened in Nov 2026. Different from this morning's Myth vs Sach / versus angle.",
+ "cover_check": {
+  "who": "SIP karne wale (tag 'SIP karte ho?')",
+  "rupees": "1 saal SIP rokne par bachaya ₹1.2 L, gawaya ₹9.75 L (20 saal baad)",
+  "labelled": "Yes: 'Bachaya' aur 'Gawaya' dono boxes ke upar",
+  "phone_grid": "Yes: cover, ig1 (thumb_feed) aur yt.jpg dekhe; yt par lamba label chhota karke 'Gawaya' kiya",
+  "colour": "deep_teal; pichle 7 posts (navy_cyan, charcoal_lime, jet_black, royal_blue, crimson, emerald, sunset_orange, royal_purple) mein nahi",
+  "mid_video_frame": "10 s (bars), 15 s (rows) aur 20.8 s frames checked: text saaf, overlap nahi; audio AAC 48 kHz",
+  "word_count": "about 11 words"
+ },
+ "layout": "versus (last 2 posts: question, big_number)"
+}

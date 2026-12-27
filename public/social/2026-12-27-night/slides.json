@@ -1,0 +1,110 @@
+{
+ "angle": "Galti jo 90% log karte hain: market girte hi SIP rokna. ₹10,000 SIP, 20 saal, 12%: 1 saal ka break = ₹1.2 lakh bachaye, ₹9.75 lakh kam corpus",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "SIP karte ho?",
+   "title": "1 saal SIP roki? ₹9.75 lakh ka nuksan",
+   "highlight": "₹9.75 lakh",
+   "number": "₹9.75 lakh",
+   "number_label": "20 saal baad kam corpus"
+  },
+  {
+   "type": "stat",
+   "label": "₹10,000 mahina x 20 saal (12% maan kar)",
+   "value": "₹99.9 lakh",
+   "caption": "Poori SIP chalu rahe to. Par teesre saal market gira...",
+   "bars": [
+    [
+     "Aapka paisa",
+     24
+    ],
+    [
+     "Kamaai",
+     75.9
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Sirf 1 saal ka break",
+   "left": {
+    "name": "Poori SIP",
+    "value": "₹99.9 L",
+    "points": [
+     "20 saal chalu"
+    ]
+   },
+   "right": {
+    "name": "1 saal roki",
+    "value": "₹90.2 L",
+    "points": [
+     "3rd saal band"
+    ]
+   },
+   "winner": "left",
+   "note": "Bachaya ₹1.2 L. Gawaya ₹9.75 L. Kyun?"
+  },
+  {
+   "type": "list",
+   "title": "₹1.2 lakh, ₹9.75 lakh kaise bana?",
+   "items": [
+    "Teesre saal ka paisa 17 saal badhta",
+    "12% par paisa ~6 saal mein double",
+    "Shuru ka rupaya sabse lamba chalta hai"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Break kab liya, fark utna",
+   "unit": "₹",
+   "items": [
+    [
+     "3rd saal mein break",
+     975000
+    ],
+    [
+     "20th saal mein break",
+     128000
+    ]
+   ],
+   "caption": "Break wahi, nuksan 7 guna alag"
+  },
+  {
+   "type": "bars",
+   "title": "Aur hamesha ke liye band ki to?",
+   "unit": "₹",
+   "items": [
+    [
+     "1 saal ka break",
+     975000
+    ],
+    [
+     "2 saal ka break",
+     1841000
+    ],
+    [
+     "5 saal baad band",
+     5046000
+    ]
+   ],
+   "caption": "Nov 2026: 50.87 lakh SIP band ya mature hui"
+  },
+  {
+   "type": "list",
+   "title": "Tangi ho to ye karo",
+   "items": [
+    "Band nahi, SIP chhoti karo",
+    "Pause option, band nahi",
+    "Jama units mat becho",
+    "Wapas aao to ₹11,460 daalo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo market girte hi SIP rokne wala hai",
+   "tool": "Free SIP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
