@@ -1,0 +1,54 @@
+{
+ "source": "vidIQ vidiq_instagram_tiktok_outlier_search (Instagram, en+hi, after 2026-06-27, sort outlier_score, 8 results), 5 credits",
+ "queries": [
+  "10 lakh one time lumpsum investment kitna banega 10 saal mein, FD vs mutual fund"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DehLXsEu8Z0",
+   "views": "547.3K (361.7x median)",
+   "hook": "Current value of 10 Lakhs invested just 5 years ago",
+   "format": "X vs Y: same ₹10 lakh across savings, FD, Nifty, gold; best option last",
+   "thumb_layout": "versus / comparison reveal"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df2iPiugmC5",
+   "views": "1.2M (165.2x median)",
+   "hook": "FD vs RD vs SIP - Pick the Right Choice",
+   "format": "X vs Y infographic, comparison",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df1yJDKNZlv",
+   "views": "470.6K (447.3x median)",
+   "hook": "₹10 LAKH. ₹6,000 every month. Estimated value: ₹44.08 Lakh",
+   "format": "shock number with data table",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghzlKfxvxB",
+   "views": "1.3M (486.3x median)",
+   "hook": "₹1.8 crore FD at 7% = ₹12.60 lakh a year",
+   "format": "shock number, FD scenario",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgIUI7cgkvX",
+   "views": "449.8K (733.7x median)",
+   "hook": "How to get your 10 Crore as per your age?",
+   "format": "umar ke hisaab se chart",
+   "thumb_layout": "table/list"
+  }
+ ],
+ "chosen_pattern": "X vs Y with the same ₹10 lakh (FD vs equity mutual fund, 10 saal), plus the twist most people miss: FD after tax and 6% inflation is worth less than today's ₹10 lakh. Angle: Myth vs Sach ('FD safe hai').",
+ "why": "Two of the top Instagram outliers (547K and 1.2M views) use the same-amount comparison across FD and market options; the number-first hook ('₹10 LAKH ...') also works. Previous 2 posts used 'Umar ke hisaab se' and 'Do log' angles and list/strike thumbnails, so versus + Myth vs Sach is fresh.",
+ "cover_check": {
+  "who": "Jiske haath mein ₹10 lakh ek saath hai (tag: '₹10 lakh haath mein?')",
+  "rupees": "10 saal baad FD ₹18.2 L vs equity 12% ₹31.1 L, lagbhag ₹12.8 lakh ka fark",
+  "labelled": "Yes: dono numbers ke upar 'FD 6.05%' aur 'Equity 12%'",
+  "phone_grid": "Yes: do bade numbers aur 'kitna banega?' sticker chhote size par bhi padhe ja sakte hain (cover, ig1, yt dekhe)",
+  "colour": "emerald; pichle 7 posts (deep_teal, navy_cyan, sunset_orange, jet_black, royal_blue, crimson, charcoal_lime) mein nahi",
+  "mid_video_frame": "9.5 s frame checked: ₹15,17,348 count, caption saaf, koi overlap nahi",
+  "word_count": "about 11 words"
+ }
+}

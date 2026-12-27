@@ -1,0 +1,104 @@
+{
+ "angle": "Myth vs Sach: 'FD safe hai'. ₹10 lakh, 10 saal: FD 6.05% = ₹18.23 lakh, 30% slab tax ke baad ₹15.17 lakh, jabki 6% mehngai par ₹17.91 lakh chahiye (aaj ki keemat ₹8.47 lakh); equity 12% = ₹31.06 lakh, tax ke baad ₹28.48 lakh",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "₹10 lakh haath mein?",
+   "title": "10 saal baad kitna banega?",
+   "highlight": "kitna banega?",
+   "number": "₹31.1 L",
+   "number_label": "Equity 12% vs FD ₹18.2 L"
+  },
+  {
+   "type": "stat",
+   "label": "₹10 lakh FD mein, 10 saal",
+   "value": "₹18.23 lakh",
+   "caption": "SBI 5-10 saal FD, 6.05%. Safe aur achha lagta hai. Par ruko...",
+   "bars": [
+    [
+     "Aapka paisa",
+     10
+    ],
+    [
+     "Byaaj",
+     8.23
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "30% slab par tax ke baad",
+   "value": "₹15.17 lakh",
+   "caption": "₹3 lakh tax mein gaye. Asli jhatka abhi baaki hai."
+  },
+  {
+   "type": "stat",
+   "label": "Aaj ke ₹10 lakh ka saamaan, 10 saal baad",
+   "value": "₹17.91 lakh",
+   "caption": "6% mehngai par. FD ka ₹15.17 lakh isse bhi kam pad gaya."
+  },
+  {
+   "type": "compare",
+   "title": "Wahi ₹10 lakh, 10 saal",
+   "left": {
+    "name": "FD 6.05%",
+    "value": "₹15.2 L",
+    "points": [
+     "Tax ke baad",
+     "Utaar-chadhaav nahi"
+    ]
+   },
+   "right": {
+    "name": "Equity 12%",
+    "value": "₹28.5 L",
+    "points": [
+     "LTCG tax ke baad",
+     "Utaar-chadhaav hai"
+    ]
+   },
+   "winner": "right",
+   "note": "12% sirf andaaza, guaranteed nahi"
+  },
+  {
+   "type": "bars",
+   "title": "Aaj ki keemat mein kitna?",
+   "unit": "₹",
+   "items": [
+    [
+     "FD (tax ke baad)",
+     8.47
+    ],
+    [
+     "Equity 10%",
+     13.42
+    ],
+    [
+     "Equity 12%",
+     15.9
+    ]
+   ],
+   "caption": "6% mehngai ghata kar. Equity tax ke baad.",
+   "labels": {
+    "FD (tax ke baad)": "₹8.47 L",
+    "Equity 10%": "₹13.42 L",
+    "Equity 12%": "₹15.90 L"
+   }
+  },
+  {
+   "type": "list",
+   "title": "To kya karein?",
+   "items": [
+    "2-3 saal mein chahiye: FD theek hai",
+    "10 saal ka paisa: equity ka mix",
+    "Ek saath darr lage: 6-12 mahine STP",
+    "Emergency fund pehle alag rakhein"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska saara paisa FD mein hai",
+   "tool": "Free Lumpsum Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

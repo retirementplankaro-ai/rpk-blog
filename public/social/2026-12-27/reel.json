@@ -1,0 +1,64 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "दस लाख रुपये, दस साल। एफ़ डी में अठारह लाख, इक्विटी में इकतीस लाख।",
+   "cap": "₹10 lakh, 10 saal. FD mein ₹18.2 lakh, equity 12% par ₹31.1 lakh."
+  },
+  {
+   "type": "count",
+   "title": "FD, 30% slab tax ke baad",
+   "value": 1517348,
+   "prefix": "₹",
+   "note": "SBI 5-10 saal FD, 6.05%",
+   "say": "तीस प्रतिशत टैक्स के बाद, एफ़ डी बचती है पंद्रह लाख सत्रह हज़ार।",
+   "cap": "30% tax ke baad FD bachti hai ₹15.17 lakh."
+  },
+  {
+   "type": "count",
+   "title": "Aaj ka ₹10 lakh ka saamaan, 10 saal baad",
+   "value": 1790848,
+   "prefix": "₹",
+   "note": "6% mehngai maan kar",
+   "say": "पर आज का दस लाख का सामान, दस साल बाद लगभग अठारह लाख का होगा।",
+   "cap": "Par aaj ka ₹10 lakh ka saamaan 10 saal baad ₹17.91 lakh ka hoga."
+  },
+  {
+   "type": "bars",
+   "title": "Aaj ki keemat mein",
+   "items": [
+    [
+     "FD, tax ke baad",
+     8.47,
+     "₹8.47 lakh"
+    ],
+    [
+     "Equity 12%, tax ke baad",
+     15.9,
+     "₹15.90 lakh"
+    ]
+   ],
+   "say": "एफ़ डी का पैसा बढ़ा दिखता है, पर उसकी ताक़त घट गई।",
+   "cap": "FD ka paisa badha dikhta hai, par uski taakat ghat gayi."
+  },
+  {
+   "type": "rows",
+   "title": "To kya karein?",
+   "items": [
+    "2-3 saal ka paisa: FD",
+    "10 saal ka paisa: equity mix"
+   ],
+   "say": "दो तीन साल का पैसा एफ़ डी में, दस साल का इक्विटी मिक्स में।",
+   "cap": "2-3 saal ka paisa FD mein, 10 saal ka equity mix mein."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jiska saara paisa FD mein hai",
+   "tool": "Free Lumpsum Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जिसका सारा पैसा एफ़ डी में है।",
+   "cap": "Us dost ko bhejo jiska saara paisa FD mein hai."
+  }
+ ]
+}

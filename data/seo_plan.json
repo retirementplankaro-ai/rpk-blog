@@ -715,6 +715,20 @@
     "40 lakh loan ke liye kitni salary chahiye?",
     "40 lakh par 20 saal mein kitna interest lagega?"
    ]
+  },
+  {
+   "keyword": "10 lakh lumpsum 10 saal mein kitna banega",
+   "slug": "10-lakh-lumpsum-10-saal-mein-kitna-banega",
+   "title": "10 lakh lumpsum 10 saal mein kitna banega? 12% par ₹31 lakh",
+   "tool": "/lumpsum-calculator/",
+   "tool_name": "Free Lumpsum Calculator",
+   "faq": [
+    "10 lakh lumpsum 10 saal mein kitna banega?",
+    "10 lakh FD mein 10 saal mein kitna milega?",
+    "10 lakh ek saath invest karein ya SIP/STP se?",
+    "10 lakh lumpsum par tax kitna lagega?"
+   ],
+   "added": "2026-12-27"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."
