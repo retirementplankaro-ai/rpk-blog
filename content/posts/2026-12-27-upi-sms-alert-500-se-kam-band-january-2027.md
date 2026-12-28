@@ -3,6 +3,8 @@ title: "UPI SMS alert ₹500 se kam band: 1 January 2027 ka naya niyam"
 description: "UPI SMS alert ₹500 tak ke payment par 1 January 2027 se band ho sakta hai. Email alert chalu rahega. 5 din ki fraud deadline ke liye ab kya karein, yahan."
 date: 2026-12-27
 slug: upi-sms-alert-500-se-kam-band-january-2027
+updated: 2026-12-28
+audited: 2026-12-28
 tool_name: Free Expense Calculator
 tool_url: https://retirementplankaro.com/expense-calculator/
 linkedin: skip
@@ -13,7 +15,7 @@ linkedin: skip
 ## Kya hua?
 
 - RBI ne 24 June 2026 ko **Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026** jaari kiye. Inme transaction alert ke niyam badle. Ye **1 January 2027** ya uske baad ke transactions par lagu hain.
-- Ab HDFC Bank ne grahakon ko bataya hai ki ₹500 tak ke UPI payment par SMS 1 January se band hoga. ICICI Bank bhi ₹500 tak ke electronic transaction par SMS band kar raha hai (7 January se, Business Standard ke mutabik). Canara Bank debit par ₹200 se upar SMS bhejta rahega.
+- Ab HDFC Bank ne grahakon ko bataya hai ki ₹500 tak ke UPI payment par SMS 1 January se band hoga. ICICI Bank bhi ₹500 tak ke electronic transaction par SMS band kar raha hai (7 January se, Business Standard ke mutabik). Axis Bank ne bhi ₹500 tak ke payment par SMS band karne ki jaankari di hai (Goodreturns ke mutabik). Canara Bank debit par ₹200 se upar SMS bhejta rahega.
 - Achhi baat: niyam wale SMS ke liye bank aapse koi charge nahi le sakta. Pehle kai bank ₹15-18 har teen mahine katte the, yaani saal ke ₹60-72.
 
 ## Aapke liye iska matlab: UPI SMS alert band hone ka asli khatra
@@ -42,7 +44,8 @@ Twist jo log miss karte hain: SMS band hona khud nuksaan nahi hai. Nuksaan tab h
 2. **Bank app ke push notification chalu rakhein.** UPI app aur bank app dono mein notification "on" rakhein.
 3. **Hafte mein ek baar 2 minute statement dekhein.** Har ₹99-₹499 ka debit pehchaaniye. Anjaan debit dikhe to turant bank ko batayein aur 1930 par call karein. 5 din ki ginti yaad rakhein.
 4. **Auto-pay ki list saaf karein.** UPI app mein "Autopay" ya "Mandates" section kholkar wo subscription band karein jo use nahi hote.
-5. **Chhote kharch ka hisaab rakhein.** Mahine ke chhote UPI kharch jodne ke liye hamara [free expense calculator](https://retirementplankaro.com/expense-calculator/?utm_source=blog&utm_medium=article&utm_campaign=upi-sms-alert-500-se-kam-band-january-2027) use karein.
+5. **Credit card ka bill bhi isi tarah dekhein.** Card par byaaj se kaise bachein, ye [credit card interest kaise bachaye](/credit-card-interest-se-bachne-ki-trick/) mein hai.
+6. **Chhote kharch ka hisaab rakhein.** Mahine ke chhote UPI kharch jodne ke liye hamara [free expense calculator](https://retirementplankaro.com/expense-calculator/?utm_source=blog&utm_medium=article&utm_campaign=upi-sms-alert-500-se-kam-band-january-2027) use karein.
 
 ## Kya na karein
 
@@ -73,4 +76,5 @@ RBI ke naye niyam mein shartein poori hone par mil sakta hai, par 5 din ke andar
 - [RBI: Responsible Business Conduct Third Amendment Directions, 2026 (24 June 2026)](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0)
 - [Business Standard: Banks to stop SMS alerts for transactions of ₹500 or less from January 2027](https://www.business-standard.com/finance/news/banks-stop-sms-alerts-transactions-500-or-less-january-2027-rbi-notice-126120900222_1.html)
 - [India TV News: No SMS alerts for UPI transactions below Rs 500 from January 1](https://www.indiatvnews.com/technology/news/no-sms-alerts-for-upi-transactions-below-rs-500-from-january-1-hdfc-icici-customers-should-check-this-2026-12-25-1062866)
+- [Goodreturns: HDFC, ICICI, Axis Bank ₹500 tak SMS band karenge](https://www.goodreturns.in/personal-finance/upi-sms-alerts-hdfc-bank-icici-bank-axis-bank-to-stop-sms-notifications-for-payments-up-to-rs-500-1555597.html)
 - [Outlook Money: January 2027 money changes](https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about)

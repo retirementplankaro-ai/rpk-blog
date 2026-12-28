@@ -1,8 +1,10 @@
 ---
-title: "Job chhodne par EPF nikalein ya nahi: 10 lakh ka hisaab"
+title: "Job chhodne par EPF nikalein ya nahi? ₹10 lakh bane ₹92 lakh"
 description: "Job chhodne par EPF nikalein ya nahi? ₹10 lakh PF na nikaalein to 8.25% par 58 ki umar tak ₹92 lakh ban sakta hai. Tax, 75% niyam aur sahi faisla."
 date: 2026-12-27
 slug: job-chhodne-par-epf-10-lakh-nikalein-ya-nahi
+updated: 2026-12-28
+audited: 2026-12-28
 tool_name: Free EPF Calculator
 tool_url: https://retirementplankaro.com/epf-calculator/
 linkedin: skip
@@ -29,7 +31,7 @@ Pehle niyam saaf kar lein, kyunki 2025-26 mein inme bade badlav hue hain aur soc
 
 **1. 75% turant, baaki 25% ek saal baad.** EPFO ke October 2025 ke sudhaar ke baad naukri chhootne par PF ka **75% turant** nikala ja sakta hai. Poora paisa (final settlement) tabhi milta hai jab aap **12 mahine** tak berozgaar rahein. Pehle ye intezaar sirf 2 mahine ka tha.
 
-**2. 2 mahine wala niyam abhi lagu nahi.** 19 November 2026 ko EPFO board ne final settlement ka intezaar 12 mahine se ghatakar **2 mahine** aur minimum balance 25% se **10%** karne ki manzoori di. Lekin iska notification abhi nahi aaya hai, isliye aaj bhi 12 mahine aur 25% wala niyam chal raha hai. Detail ke liye [EPFO new rules 2027](/epfo-new-rules-2027-pf-badlav/) padhiye.
+**2. 2 mahine wala niyam abhi lagu nahi.** 19 November 2026 ko EPFO board ne final settlement ka intezaar 12 mahine se ghatakar **2 mahine** aur minimum balance 25% se **10%** karne ki manzoori di. Lekin 28 December 2026 tak iska notification nahi aaya hai, isliye aaj bhi 12 mahine aur 25% wala niyam chal raha hai. Detail ke liye [EPFO new rules 2027](/epfo-new-rules-2027-pf-badlav/) padhiye.
 
 **3. Pension (EPS) hissa.** Agar EPS mein service 10 saal se kam hai, to pension ka hissa bhi ek baar mein nikal sakta hai. October 2025 ke board faisle ke mutabik iske liye intezaar 2 mahine se badhakar **36 mahine** kiya gaya, taaki log 10 saal poore karke pension ke haqdaar ban sakein. 10 saal ya usse zyada service par pension hissa nikalta nahi, 58 ki umar par pension banta hai. Pension ka hisaab [EPS pension kitni milegi](/eps-pension-kitni-milegi/) mein hai.
 
@@ -112,7 +114,7 @@ In sab mein ek baat common hai: paisa kisi **zaruri** kaam ke liye ja raha hai, 
 4. **Nayi naukri mili:** naye employer ko wahi UAN dijiye aur portal par "One Member One EPF Account" se transfer request daaliye.
 5. **Break le rahe hain:** account ko waise hi chhod dijiye. 58 tak byaaj milta rahega. Break ke saal ka byaaj ITR mein dikhaiye.
 6. **Paisa sach mein chahiye:** pehle partial withdrawal ya 75% wala hissa dekhiye, aur sirf zarurat jitni rakam ka claim kijiye. Final settlement aakhri raasta rakhiye.
-7. **Retirement ka bada hisaab:** PF ke saath poora corpus kitna chahiye, ye [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=job-chhodne-par-epf-10-lakh-nikalein-ya-nahi) mein dekhiye. Aapka PF 58 tak kitna ban sakta hai, iska tareeka [EPF retirement tak kitna banega](/epf-retirement-tak-kitna-banega/) mein hai.
+7. **Retirement ka bada hisaab:** PF ke saath poora corpus kitna chahiye, ye [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=job-chhodne-par-epf-10-lakh-nikalein-ya-nahi) mein dekhiye. Aapka PF 58 tak kitna ban sakta hai, iska tareeka [EPF retirement tak kitna banega](/epf-retirement-tak-kitna-banega/) mein hai. Nayi salary aate hi PF ke alawa kitna invest karein, ye [1 lakh salary par kitna invest karein](/1-lakh-salary-par-kitna-invest-karein/) mein dekhiye.
 
 ## Ek line mein nichod
 

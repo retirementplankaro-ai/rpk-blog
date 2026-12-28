@@ -3,6 +3,8 @@ title: "10 lakh lumpsum 10 saal mein kitna banega? 12% par ₹31 lakh"
 description: "10 lakh lumpsum 10 saal mein kitna banega: 12% par ₹31.06 lakh, 10% par ₹25.94 lakh, FD 6.05% par ₹18.23 lakh. Tax aur mehngai ke baad asli hisaab."
 date: 2026-12-27
 slug: 10-lakh-lumpsum-10-saal-mein-kitna-banega
+updated: 2026-12-28
+audited: 2026-12-28
 tool_name: Free Lumpsum Calculator
 tool_url: https://retirementplankaro.com/lumpsum-calculator/
 linkedin_text: "₹10 lakh ek saath haath mein aaye. Bonus, zameen ka paisa, ya gratuity. 10 saal ke liye kahan rakhein?\n\nHamne dono raaste Python mein chalaaye.\n\nFD (SBI, 5-10 saal, 6.05%): 10 saal baad ₹18.23 lakh. 30% tax slab waale ke haath mein tax ke baad lagbhag ₹15.17 lakh.\n\nEquity mutual fund, 12% maan kar: ₹31.06 lakh. LTCG tax ke baad bhi lagbhag ₹28.48 lakh.\n\nAsli twist mehngai mein hai. 6% mehngai par aaj ke ₹10 lakh jitna saamaan 10 saal baad ₹17.91 lakh ka hoga. Yaani FD ka ₹15.17 lakh, aaj ki keemat mein sirf ₹8.47 lakh jitna hai. Paisa badha dikhta hai, par khareedne ki taakat ghat gayi.\n\nIska matlab ye nahi ki FD bekaar hai. Jo paisa 2-3 saal mein chahiye, wo FD mein hi theek hai. Par 10 saal ke paise ko sirf FD mein rakhna 'safe' nahi, dheere-dheere ghatna hai. Equity mein utaar-chadhaav hota hai aur return guaranteed nahi hai, isliye mix aur dhairya dono chahiye.\n\nAapne apna lumpsum paisa kahan rakha hai, aur kyun?"
@@ -55,7 +57,7 @@ Zaroori nahi. Lumpsum ka sabse bada darr hai: paisa daalte hi market gir jaaye. 
 3. **10 saal wala paisa dheere-dheere equity mein.** ₹10 lakh ko 6-12 mahine mein baraabar hisson mein daalne ka tareeka (STP) girte market ka darr kam karta hai.
 4. **Apna risk jaanein.** Agar 30-40% ki giraavat dekh kar neend udd jaati hai, to equity ka hissa kam rakhiye. [Risk profile test](https://retirementplankaro.com/risk-profile-test/?utm_source=blog&utm_medium=article&utm_campaign=10-lakh-lumpsum-10-saal-mein-kitna-banega) 2 minute mein bata deta hai.
 
-Lumpsum aur SIP mein se kab kya theek hai, ye [lumpsum vs SIP](/lumpsum-vs-sip-kya-behtar/) wale post mein samjhaaya hai.
+Lumpsum aur SIP mein se kab kya theek hai, ye [lumpsum vs SIP](/lumpsum-vs-sip-kya-behtar/) wale post mein samjhaaya hai. Lumpsum ke saath har mahine kitna invest karna theek hai, iska hisaab [1 lakh salary par kitna invest karein](/1-lakh-salary-par-kitna-invest-karein/) mein hai.
 
 ## 5 saal der karne ki keemat
 

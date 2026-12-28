@@ -3,6 +3,8 @@ title: "SIP band karne se kitna nuksan? 1 saal ka break = ₹9.75 lakh"
 description: "SIP band karne se kitna nuksan: ₹10,000 SIP sirf 1 saal rokne se 20 saal baad lagbhag ₹9.75 lakh kam banta hai. Poora hisaab, table aur sahi tareeka."
 date: 2026-12-27
 slug: sip-band-karne-se-kitna-nuksan
+updated: 2026-12-28
+audited: 2026-12-28
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin_text: "₹1.2 lakh bachaye. ₹9.75 lakh gawaye.\n\nYe hisaab us aadmi ka hai jo ₹10,000 ki SIP 20 saal ke liye shuru karta hai, aur teesre saal market girte hi ek saal ke liye SIP rok deta hai. Baaki sab same.\n\nPoori 20 saal ki SIP (12% maan kar): lagbhag ₹99.9 lakh.\nBeech mein sirf 1 saal ka break: lagbhag ₹90.2 lakh.\nFark: ₹9.75 lakh. Jabki jeb mein bacha sirf ₹1.2 lakh.\n\nAisa kyun? Kyunki teesre saal ka paisa 17 saal tak badhta. Shuru ke saalon ka har rupaya sabse lambe time tak kaam karta hai. Wahi saal chhod diya to compounding ka sabse keemti hissa chala gaya.\n\nNovember 2026 mein 50.87 lakh SIP band ya mature hui, jabki naye 49.62 lakh hi bane. Matlab bahut log abhi yahi faisla le rahe hain.\n\nAgar paise ki sach mein tangi hai, to SIP band karne se behtar hai amount chhota kar dena. ₹10,000 ki jagah ₹3,000 bhi chalu rahe to aadat aur compounding dono bache rehte hain. Aur pehle se 6 mahine ka emergency fund ho, to aisi naubat hi kam aati hai.\n\nKya aapne kabhi market girne par SIP roki thi? Baad mein kya laga?"
@@ -62,7 +64,7 @@ Aur jab income badhe, to SIP bhi badhaiye. [Step-up SIP](/step-up-sip-se-kitna-z
 
 ## Ek galti jo nuksan ko double kar deti hai
 
-Bahut log SIP band karne ke saath-saath gire hue market mein units bhi bech dete hain, "aur girne se pehle nikal leta hoon" soch kar. Aisa karne se girawat ka nuksan pakka ho jaata hai, aur baad ki recovery ka fayda nahi milta. Agar lakshya 10-20 saal door hai, to beech ke girawat ko normal maan kar chalna hi zyada samajhdari hai. Jis paise ki 2-3 saal mein zaroorat hai, wo shuru se hi equity mein nahi hona chahiye.
+Bahut log SIP band karne ke saath-saath gire hue market mein units bhi bech dete hain, "aur girne se pehle nikal leta hoon" soch kar. Aisa karne se girawat ka nuksan pakka ho jaata hai, aur baad ki recovery ka fayda nahi milta. Agar lakshya 10-20 saal door hai, to beech ke girawat ko normal maan kar chalna hi zyada samajhdari hai. Jis paise ki 2-3 saal mein zaroorat hai, wo shuru se hi equity mein nahi hona chahiye. Ek saath bada paisa aaye to use kaise lagayein, ye [10 lakh lumpsum 10 saal mein kitna banega](/10-lakh-lumpsum-10-saal-mein-kitna-banega/) mein samjhaaya hai.
 
 ## FAQ
 
