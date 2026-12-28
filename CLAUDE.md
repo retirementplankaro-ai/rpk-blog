@@ -116,6 +116,37 @@ Rules:
 - Never repeat a topic or slug already in `content/posts/`.
 - Do not use the word "AI" in article copy.
 
+## Daily 5 blogs (owner's plan, 28 Dec 2026) - this replaces the topic choice of the older tasks
+The site now sells a Stock Market Masterclass (/courses/stock-market/), an F&O Masterclass (/courses/futures-options/) and NISM mock tests (/nism-mock-test/ + 8 certificate pages). Blogs should bring market-related traffic. Every day, 5 new posts, one of each type:
+| Time (IST) | Type | Topic list | Social posts? |
+|---|---|---|---|
+| 6:41 AM | Personal financial planning (retirement, SIP, tax, EPF/NPS/PPF, insurance) | data/seo_plan.json (when used up: research and append new long-tail questions) | Yes (as before) |
+| 11:43 AM | Current business news (NEWS post section) | news of the last 48 hours | No |
+| 3:17 PM | NISM exam / certification guide | data/nism_plan.json | No |
+| 6:41 PM | Finance tricks (legal money hacks, savings, loans, cards, tax) | data/tricks_plan.json | Yes (as before) |
+| 8:41 PM | Share market education, fully compliant | data/market_plan.json | No |
+Pick the FIRST entry of the list whose slug is not in content/posts/; use its keyword, slug, title_idea, tool_name and tool_url (put them in the front matter). When a list is used up, research 10 new search-demand topics of the same type and append them.
+NEWS, NISM and MARKET posts are blog-only (no post.json, no slides, no reel) and add `linkedin: skip`; they still get a cover: public/social/<D>-news|<D>-nism|<D>-market/thumb.json + scripts/thumbs.py.
+
+### MARKET rules (no SEBI registration: Retirement Plan Karo is NOT a SEBI Investment Adviser or Research Analyst) - apply to MARKET, NISM and NEWS posts
+1. Education only. No buy / sell / hold, targets, stop-loss levels, entry/exit, stock or fund picks, "best stocks/funds", "kya ye share lena chahiye".
+2. Price data rule (SEBI circular of 8 May 2026, in force from 1 July 2026; replaced the 3-month rule): an education-only person may use market price data only with a lag of at least 30 days. So: no live or recent prices, no "aaj market kyun gira", no Nifty/Sensex levels for tomorrow, no support/resistance, no chart of the last 30 days, and never a security name or code together with price data of the last 30 days. Every market number must be older than 30 days and dated ("31 Oct 2026 ko"). Check each run whether SEBI changed this rule; follow the stricter rule in force.
+3. No lists of named listed companies ("top EV shares"); use made-up "Company A" / "MX50 index" examples. Real exchanges, regulators and indices may be named for facts (NSE, BSE, Nifty 50 as an index, SEBI, AMFI).
+4. No guaranteed or implied returns: never "pakka munafa", "multibagger", "double paisa", "risk-free", "guaranteed".
+5. No tips groups, paid advisory, broker or demat referral links. Our own course / NISM mock test link is allowed as an education product, with the line "Course sirf shiksha ke liye hai, nivesh salah nahi." For any F&O topic also: "SEBI study: FY25 mein F&O ke 91% individual traders ko nuksaan hua."
+6. Never claim or hint SEBI registration or NISM affiliation. NISM posts: "Retirement Plan Karo ka NISM se koi sambandh nahi hai; ye mock tests hamare apne banaye sawaal hain." Never copy NISM workbook text or real exam questions; practice questions must be original. Exam facts (fees, pattern, passing marks, validity) only from nism.ac.in, checked each run, with the date.
+7. Disclosure box right after the first paragraph and again at the end:
+"Zaroori soochna: Yeh lekh sirf shiksha (education) aur jaankari ke liye hai. Retirement Plan Karo aur iske lekhak SEBI-registered Investment Adviser ya Research Analyst nahi hain. Isme kisi share, fund ya security ko kharidne, bechne ya rakhne ki salah nahi di gayi hai. Share market mein nivesh market risk ke adheen hai. Koi bhi nivesh karne se pehle SEBI-registered Investment Adviser se salah lein."
+8. "## Data sources" section: each official source (SEBI, NSE, BSE, NISM, AMFI, RBI, Income Tax dept) with link and the date the data refers to. Only URLs that search returned or you opened.
+9. Self-check script before publishing: scan for buy/sell/kharid/bech/target/stop loss level/multibagger/pakka/guaranteed/double/best/free/AI/tip/tips group, listed company names, and any price dated within the last 30 days; fix or drop. Never publish a post that fails.
+- NEWS posts: business/economy/policy news is fine; company news only when it affects households, explained generally, with no share price, no "share kitna chadhega/girega", and no security name with price data of the last 30 days.
+
+### NISM posts
+- 1,300-2,000 words, simple Hinglish, SEO title with the keyword at the start (people search "NISM Series V A", "NISM exam fees"). Answer first (pattern / marks / fees table with the nism.ac.in date), then syllabus in plain words, a 2-4 week study plan, 5 ORIGINAL practice questions with answers and short explanations, common mistakes, ## FAQ (4-5 ### questions), ## Data sources. Link the matching mock test page (tool_url) once near the top ("Test 1 sabke liye khula hai") and once at the end, and 1-2 related blog posts. Never write "free"; never promise passing.
+
+### FINANCE TRICKS posts (6:41 PM, with social files)
+- Legal, practical money tricks for salaried families: a number in the title, the trick in the first 2 lines, worked rupee example computed in Python, step-by-step how to do it, when it does NOT work, ## FAQ. Never anything that evades tax, breaks bank or card rules, or needs a referral link. 900-1,200 words. Social files and posting exactly as the evening SEO post (viral research, thumbnail v5, carousel, reel, captions).
+
 ## Daily extra posts (owner's instruction, 14 Dec 2026)
 Every day: 2 SEO posts (morning + evening, with social files, as above) + 1 NEWS post + 1 DEEP article + an SEO audit of 5 older posts.
 NEWS and DEEP posts are blog-only: no slides, no reel, no captions, no post.json (so the GitHub Action posts nothing for them).
