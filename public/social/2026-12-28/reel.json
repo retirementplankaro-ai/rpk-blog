@@ -1,0 +1,24 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.32,
+ "scenes": [
+  {"type":"cover",
+   "say":"पच्चीस लाख की सैलरी पर टैक्स साढ़े सात लाख नहीं, सिर्फ़ तीन लाख बीस हज़ार।",
+   "cap":"₹25 lakh salary par tax ₹7.5 lakh nahi, sirf ₹3.2 lakh."},
+  {"type":"count","title":"New regime tax, ₹25 lakh salary","value":319800,"prefix":"₹","note":"4% cess ke saath, salary ka 12.8%",
+   "say":"न्यू रिजीम में टैक्स है तीन लाख उन्नीस हज़ार आठ सौ रुपये।",
+   "cap":"New regime mein tax ₹3,19,800."},
+  {"type":"rows","title":"30% kahan laga?","items":["Taxable income ₹24.25 lakh","30% sirf aakhri ₹25,000 par"],
+   "say":"तीस प्रतिशत सिर्फ़ आख़िरी पच्चीस हज़ार रुपये पर लगता है।",
+   "cap":"30% sirf aakhri ₹25,000 par lagta hai."},
+  {"type":"bars","title":"Kaunsa regime sasta?","items":[["New regime",3.198,"₹3.20 lakh"],["Old, ₹2.25L deduction",4.992,"₹4.99 lakh"]],
+   "say":"ओल्ड रिजीम में सवा दो लाख डिडक्शन के बाद भी टैक्स पाँच लाख के क़रीब।",
+   "cap":"Old regime mein ₹2.25 lakh deduction ke baad bhi ₹4.99 lakh."},
+  {"type":"count","title":"Employer NPS se tax kam","value":37700,"prefix":"₹","note":"Basic ₹10 lakh ka 14%",
+   "say":"एम्प्लॉयर एन पी एस से सैंतीस हज़ार सात सौ रुपये और बचते हैं।",
+   "cap":"Employer NPS se ₹37,700 aur bachte hain."},
+  {"type":"cta","title":"Us dost ko bhejo jo 30% se darta hai","tool":"Free Income Tax Calculator",
+   "say":"ये रील उस दोस्त को भेजो, जो तीस प्रतिशत टैक्स से डरता है।",
+   "cap":"Us dost ko bhejo jo 30% tax se darta hai."}
+ ]
+}

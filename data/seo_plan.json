@@ -743,6 +743,20 @@
     "SIP band karne par jama paisa kat jaata hai kya?"
    ],
    "added": "2026-12-27"
+  },
+  {
+   "keyword": "25 lakh salary par kitna tax",
+   "slug": "25-lakh-salary-par-kitna-tax",
+   "title": "25 lakh salary par kitna tax? New regime ₹3.2 lakh, 30% nahi",
+   "tool": "/income-tax-calculator/",
+   "tool_name": "Free Income Tax Calculator",
+   "faq": [
+    "25 lakh salary par kitna tax lagta hai?",
+    "25 lakh salary par old regime kab behtar hai?",
+    "25 lakh CTC ki in-hand salary kitni hoti hai?",
+    "Kya 25 lakh salary par 30% tax lagta hai?"
+   ],
+   "added": "2026-12-28"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

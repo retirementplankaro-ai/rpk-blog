@@ -1,0 +1,48 @@
+{
+ "source": "vidIQ skipped: only 2 credits left (renews 3 Jan 2027). WebSearch fallback (extended).",
+ "queries": [
+  "salary tax reel hindi viral \"lakh salary\" tax instagram",
+  "25 lakh salary par kitna tax shorts youtube",
+  "income tax salary viral finance shorts india CA Rachana Ranade Labour Law Advisor new tax regime 2026",
+  "\"new tax regime\" reel viral million views salary tax explained creator 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.youtube.com/watch?v=2r8Keg3qe94",
+   "views": "not visible (page blocked)",
+   "hook": "How to Save ₹1 Lakh Tax on ₹25 Lakh Salary in New Tax Regime",
+   "format": "shock number + tax saving for one exact salary",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://github.com/gainlyfinance/social/issues/6",
+   "views": "not visible",
+   "hook": "₹10 lakh salary par tax: old mein ₹70,200, new mein?",
+   "format": "X vs Y with question",
+   "thumb_layout": "question / versus"
+  },
+  {
+   "url": "https://hindi.asianetnews.com/career/gurugram-ca-says-1-lakh-salary-is-new-30000-monthly-budget-breakdown-middle-class-expenses-india-instagram-viral-post/articleshow-xleg7zk",
+   "views": "covered by news media as viral (count not given)",
+   "hook": "₹1 lakh salary is the new ₹30,000",
+   "format": "myth / shock number on salary",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PH-7AJ-KIAI",
+   "views": "not visible",
+   "hook": "Zero Tax up to ₹12.75 Lakh!",
+   "format": "shock number, slab explainer",
+   "thumb_layout": "number-first"
+  }
+ ],
+ "chosen_pattern": "Shock number for one exact salary: struck-out feared tax (₹7.5 lakh) vs real tax (₹3.2 lakh), then 'Ye check karo abhi' checklist before January proofs",
+ "why": "Exact-salary tax hooks with one rupee number are the repeating pattern; strike layout shows the myth vs real number in one glance; last 2 posts used versus layout and Myth/Galti angles, so strike + checklist keeps variety. View counts were not visible in search results.",
+ "cover_check": {
+  "who": "₹25 lakh salary wale (red tag)",
+  "rupees": "Tax ₹7.5 lakh nahi, ₹3.2 lakh: ₹4.3 lakh kam darr",
+  "labelled": "Yes: '30% wala tax?' explains struck ₹7.5 lakh, label 'asli tax, new regime' for ₹3.2 lakh",
+  "phone_grid": "Yes, number is giant, few words",
+  "colour": "maroon_gold, not in last 7 (jet_black, royal_purple, sunset_orange, navy_cyan, charcoal_lime, crimson, emerald, deep_teal)"
+ }
+}

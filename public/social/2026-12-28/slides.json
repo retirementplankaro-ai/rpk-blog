@@ -1,0 +1,98 @@
+{
+ "angle": "Ye check karo abhi: ₹25 lakh salary, '30% = ₹7.5 lakh' ka darr vs asli tax ₹3,19,800 (new regime, 12.8%); 30% sirf aakhri ₹25,000 par; old regime ₹4.99 lakh; employer NPS se ₹37,700 kam; January proof se pehle 3 checks",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "₹25 lakh salary?",
+   "title": "30% wala tax? Asli hisaab",
+   "highlight": "Asli hisaab",
+   "number": "₹3.2 lakh",
+   "number_label": "Asli tax, new regime"
+  },
+  {
+   "type": "stat",
+   "label": "Log sochte hain: 25 lakh x 30%",
+   "value": "₹7.5 lakh",
+   "caption": "Ye hisaab galat hai. Asli tax iske aadhe se bhi kam hai."
+  },
+  {
+   "type": "stat",
+   "label": "₹25 lakh salary, new regime tax",
+   "value": "₹3,19,800",
+   "caption": "Mahine ka ₹26,650. Salary ka sirf 12.8%. Par 30% gaya kahan?"
+  },
+  {
+   "type": "bars",
+   "title": "Har slab sirf apne hisse par",
+   "unit": "₹",
+   "items": [
+    [
+     "4-8 lakh, 5%",
+     20000
+    ],
+    [
+     "8-12 lakh, 10%",
+     40000
+    ],
+    [
+     "12-16 lakh, 15%",
+     60000
+    ],
+    [
+     "16-20 lakh, 20%",
+     80000
+    ],
+    [
+     "20-24 lakh, 25%",
+     100000
+    ],
+    [
+     "24+ lakh, 30%",
+     7500
+    ]
+   ],
+   "caption": "30% sirf aakhri ₹25,000 par. Plus 4% cess."
+  },
+  {
+   "type": "compare",
+   "title": "Old regime se bachega?",
+   "left": {
+    "name": "New regime",
+    "value": "₹3.20 L",
+    "points": [
+     "Bina deduction"
+    ]
+   },
+   "right": {
+    "name": "Old regime",
+    "value": "₹4.99 L",
+    "points": [
+     "₹2.25 lakh deduction ke baad"
+    ]
+   },
+   "winner": "left",
+   "note": "Old tabhi barabar jab deductions ₹8 lakh hon"
+  },
+  {
+   "type": "stat",
+   "label": "Employer NPS se tax kam (basic ₹10 lakh, 14%)",
+   "value": "₹37,700",
+   "caption": "Tax ₹3,19,800 se ₹2,82,100. Aur paisa retirement mein."
+  },
+  {
+   "type": "list",
+   "title": "January proof se pehle check karo",
+   "items": [
+    "Regime sahi chuna? Deductions ₹8 lakh se kam to new",
+    "HR se poochho: employer NPS milega?",
+    "Salary slip: TDS lagbhag ₹26,650 mahina?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo 30% ke darr se old regime chun raha hai",
+   "tool": "Free Income Tax Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}
