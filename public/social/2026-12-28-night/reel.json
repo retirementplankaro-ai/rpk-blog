@@ -1,0 +1,65 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "सिर्फ़ एक हज़ार बाकी छोड़ा, तो बत्तीस सौ रुपये ब्याज।",
+   "cap": "Sirf ₹1,000 baaki chhoda, to ₹3,215 byaj."
+  },
+  {
+   "type": "count",
+   "title": "₹50,000 bill, ₹49,000 bhara",
+   "value": 3215,
+   "prefix": "₹",
+   "note": "3.75% mahina + 18% GST maan kar",
+   "say": "पचास हज़ार का बिल, उनचास हज़ार भरे, फिर भी इतना ब्याज।",
+   "cap": "₹50,000 bill, ₹49,000 bhare, phir bhi itna byaj."
+  },
+  {
+   "type": "rows",
+   "title": "Kyun?",
+   "items": [
+    "Free din sirf poora bill bharne par",
+    "Baaki raha to kharidari ke din se byaj"
+   ],
+   "say": "क्योंकि फ्री दिन तभी मिलते हैं, जब पूरा बिल भरा हो।",
+   "cap": "Free din tabhi milte hain jab poora bill bhara ho."
+  },
+  {
+   "type": "bars",
+   "title": "Poora nahi bhar sakte? (₹50,000, 1 saal)",
+   "items": [
+    [
+     "Card par kisht",
+     15518,
+     "₹15,518"
+    ],
+    [
+     "14% loan",
+     3872,
+     "₹3,872"
+    ]
+   ],
+   "say": "कार्ड पर एक साल, साढ़े पंद्रह हज़ार ब्याज। लोन पर करीब चार हज़ार।",
+   "cap": "Card par 1 saal: ₹15,518 byaj. Loan par lagbhag ₹3,872."
+  },
+  {
+   "type": "rows",
+   "title": "Aaj hi karo",
+   "items": [
+    "Auto-pay: Total Amount Due",
+    "Billing date salary ke baad"
+   ],
+   "say": "आज ही ऑटो पे, टोटल अमाउंट ड्यू पर लगाओ।",
+   "cap": "Aaj hi auto-pay Total Amount Due par lagao."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo thoda bill baaki chhodta hai",
+   "tool": "Free Loan EMI Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो थोड़ा बिल बाकी छोड़ता है।",
+   "cap": "Us dost ko bhejo jo thoda bill baaki chhodta hai."
+  }
+ ]
+}

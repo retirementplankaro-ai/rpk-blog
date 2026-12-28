@@ -1,0 +1,89 @@
+{
+ "angle": "Myth vs Sach: 'thoda sa baaki to thoda sa byaj' vs asli ₹3,215; 5 tricks se ₹0 byaj",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Credit card wale",
+   "title": "₹1,000 baaki chhoda? ₹3,215 byaj",
+   "highlight": "₹3,215",
+   "number": "₹3,215",
+   "number_label": "agle bill mein byaj + GST"
+  },
+  {
+   "type": "stat",
+   "label": "Myth: thoda baaki, thoda byaj",
+   "value": "₹3,215",
+   "caption": "Sach: ₹50,000 bill, ₹49,000 bhara, ₹1,000 baaki. Phir bhi itna byaj. Kaise?"
+  },
+  {
+   "type": "list",
+   "title": "Ek line ka niyam",
+   "items": [
+    "Free din tabhi, jab POORA bill bhara",
+    "Baaki raha: kharidari ke din se byaj",
+    "Nayi kharidari par bhi pehle din se"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Byaj kahan se aaya?",
+   "unit": "₹",
+   "items": [
+    [
+     "₹50,000 par 35 din",
+     2158
+    ],
+    [
+     "Nayi ₹30,000 par",
+     555
+    ],
+    [
+     "GST 18%",
+     490
+    ]
+   ],
+   "caption": "3.75% mahina maan kar. To bachein kaise?"
+  },
+  {
+   "type": "list",
+   "title": "Trick 1 aur 2",
+   "items": [
+    "Auto-pay: Total Amount Due",
+    "Minimum due nahi",
+    "Billing date: salary ke 2-4 din baad"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Poora nahi bhar sakte?",
+   "left": {
+    "name": "Card par 1 saal",
+    "value": "₹15,518",
+    "points": [
+     "byaj + GST"
+    ]
+   },
+   "right": {
+    "name": "14% loan",
+    "value": "₹3,872",
+    "points": [
+     "byaj, fee alag"
+    ]
+   },
+   "winner": "right",
+   "note": "₹50,000, 12 mahine. Aur ek galti baaki hai..."
+  },
+  {
+   "type": "stat",
+   "label": "Card se ₹10,000 cash, 30 din",
+   "value": "₹936+",
+   "caption": "₹436 byaj + aam taur par ₹500 fee. Pehle din se byaj."
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo 'thoda sa' bill baaki chhodta hai",
+   "tool": "Free Loan EMI Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

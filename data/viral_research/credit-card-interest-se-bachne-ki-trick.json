@@ -1,0 +1,48 @@
+{
+ "slug": "credit-card-interest-se-bachne-ki-trick",
+ "date": "2026-12-28",
+ "source": "WebSearch fallback (vidIQ: 10 credits, evening rule needs credits-5 >= 5 x 6 days left until reset on 3 Jan 2027, so no paid call)",
+ "queries": [
+  "credit card minimum due trap reel hindi viral interest 42% shorts",
+  "credit card minimum amount due galti shorts warikoo OR Rachana Ranade OR Labour Law Advisor credit card interest",
+  "credit card viral finance shorts india interest free period trick views"
+ ],
+ "top": [
+  {
+   "url": "https://thirtytwo.xyz/2025/11/11/credit-card-ka-minimum-due-payment-big-mistake-%F0%9F%98%B1shorts/",
+   "views": "not shown",
+   "hook": "Credit card ka minimum due payment? BIG MISTAKE",
+   "format": "galti, question hook",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=h4BQIcIgg4Y",
+   "views": "not readable (YouTube blocked the fetch)",
+   "hook": "Credit Card Trap se kaise bachein?",
+   "format": "galti / trap + tareeka",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://investindia.blog/the-55-day-lie-how-credit-card-interest-actually-works-in-india/",
+   "views": "n/a (article)",
+   "hook": "The 55-Day Lie: how credit card interest actually works",
+   "format": "myth vs sach",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.myatfinance.com/blog/hidden-cost-of-minimum-credit-card-payments",
+   "views": "n/a",
+   "hook": "Minimum Payment Trap: 42% APR math",
+   "format": "shock rupee number",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://creditsmart.in/credit-card-billing-cycle-50-day-interest-free-period/",
+   "views": "n/a",
+   "hook": "50-day interest-free period: billing cycle hack",
+   "format": "trick / hack",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Myth vs Sach + trap question: 'Thoda bill baaki? kitna byaj?' with a short labelled list (₹0 / ₹3,215 / ₹15,518)"
+}
