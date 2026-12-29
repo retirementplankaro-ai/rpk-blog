@@ -1,8 +1,10 @@
 ---
-title: "FAST-DS 2026: ESOP, RSU wale 31 Dec tak kya karein?"
+title: "FAST-DS 2026: ₹1 lakh fee, ESOP RSU wale 31 Dec tak kya karein"
 description: "FAST-DS 2026 ki aakhri tareekh 31 Dec. Videshi ESOP, RSU ya account ITR mein nahi dikhaya? ₹1 lakh fee se ₹10 lakh penalty ka risk khatam ho sakta hai."
 date: 2026-12-28
 slug: fast-ds-2026-esop-rsu-foreign-income-31-december
+updated: 2026-12-29
+audited: 2026-12-29
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin: skip
@@ -86,5 +88,6 @@ Nahi. US jaise deshon mein kata tax FAST-DS mein credit nahi hota. Wo credit sir
 - [Free Press Journal: I-T Department flags nearly ₹10,000 crore in overseas income (24 Dec 2026)](https://www.freepressjournal.in/business/i-t-department-flags-nearly-10000-crore-in-overseas-income-urges-taxpayers-to-declare-earnings-by-dec-31-report)
 - [IBTimes India: Income Tax Department flags Rs 10,000 crore in foreign income](https://www.ibtimes.co.in/income-tax-department-flags-rs-10000-crore-foreign-income-what-taxpayers-must-declare-by-909475)
 - [Income Tax Department: FAST-DS FAQs (official)](https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf)
+- [Income Tax Department: Circular 2 of 2026](https://www.incometaxindia.gov.in/documents/d/guest/circular-2-2026-pdf)
 - [All India Radio News: FAST-DS 2026 scheme comes into force](https://newsonair.gov.in/cbdts-fast-ds-2026-scheme-for-small-taxpayers-to-come-into-force-tomorrow/)
 - [TaxGuru: Missed ESOPs/RSUs in the ITR? FAST-DS 2026 before 31 December](https://taxguru.in/income-tax/missed-esops-rsus-schedule-fa-fast-ds-2026-31-december.html)

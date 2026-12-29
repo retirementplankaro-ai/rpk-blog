@@ -3,8 +3,8 @@ title: "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada"
 description: "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein."
 date: 2026-11-30
 slug: step-up-sip-se-kitna-zyada-banega
-updated: 2026-12-22
-audited: 2026-12-22
+updated: 2026-12-29
+audited: 2026-12-29
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 ---
@@ -67,6 +67,8 @@ Koi ek sahi number nahi hai. Simple rule:
 - **Salary har saal 8-10% badhti hai:** 10% step up rakh sakte hain.
 - **Salary 5% ke aas-paas badhti hai:** 5% step up rakhiye.
 - **Business ya irregular income:** fixed amount step up (jaise har saal ₹1,000) zyada aasaan hai.
+
+Salary ke hisaab se shuruaati SIP kitni ho, ye [1 lakh salary par kitna invest karein](/1-lakh-salary-par-kitna-invest-karein/) mein ek poore budget ke saath samjhaya hai.
 
 Agar return 10% hi mile (12% nahi), tab bhi fark bada hai: 20 saal mein normal SIP ₹76.6 lakh aur 10% step up ₹1.61 crore. Isliye step up ka fayda kisi ek return assumption par tika nahi hai.
 

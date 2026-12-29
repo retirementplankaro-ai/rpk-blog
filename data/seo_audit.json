@@ -1285,5 +1285,50 @@
     "old_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
     "new_description": "5000 SIP for 20 years ka seedha hisaab: 12% return maan kar ₹49.96 lakh, aapka paisa sirf ₹12 lakh. 10, 15, 25 aur 30 saal ki table, tax aur galtiyan.",
     "changes": "Title/description theek (₹49.96 lakh Python se verify). LTCG 12.5% / ₹1.25 lakh niyam current. Naya internal link: SIP band karne se kitna nuksan."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "1-lakh-salary-par-kitna-invest-karein",
+    "old_title": "1 lakh salary par kitna invest karein: ₹25,000 ka poora plan",
+    "new_title": "1 lakh salary par kitna invest karein? ₹25,000 se ₹7 crore",
+    "old_description": "1 lakh salary par kitna invest karein? Kam se kam ₹25,000 mahina (25%), EPF alag. 28, 35 aur 45 ki umar ke 3 hisaab, budget table aur step-by-step plan.",
+    "new_description": "1 lakh salary par kitna invest karein? Kam se kam ₹25,000 mahina (25%), EPF alag. 28, 35 aur 45 ki umar ke 3 hisaab, budget table aur step-by-step plan.",
+    "changes": "Title mein answer number (₹7 crore, Python se verify). Tax slabs/rebate current. Naya internal link: kitna term insurance lena chahiye (50000 salary)."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "25-lakh-salary-par-kitna-tax",
+    "old_title": "25 lakh salary par kitna tax? New regime ₹3.2 lakh, 30% nahi",
+    "new_title": "25 lakh salary par kitna tax? New regime ₹3.2 lakh, 30% nahi",
+    "old_description": "25 lakh salary par kitna tax: new regime mein ₹3,19,800 (12.8%), old mein ₹4.99 lakh. Slab hisaab, in-hand aur employer NPS se ₹37,700 bachat.",
+    "new_description": "25 lakh salary par kitna tax: new regime mein ₹3,19,800 (12.8%), old mein ₹4.99 lakh. Slab-wise hisaab, in-hand salary aur employer NPS se ₹37,700 bachat.",
+    "changes": "₹3,19,800 Python se verify, FY 2026-27 slabs current. Description thodi saaf. Naya internal link: 1 lakh salary par kitna invest karein."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "credit-card-interest-se-bachne-ki-trick",
+    "old_title": "Credit card interest kaise bachaye: 5 tricks, ₹0 byaj ka tarika",
+    "new_title": "Credit card interest kaise bachaye: 5 tricks, ₹0 byaj ka tarika",
+    "old_description": "Credit card interest kaise bachaye: poora bill due date tak bharo to ₹0 byaj. ₹1,000 baaki chhoda to agle bill mein lagbhag ₹3,215 byaj. 5 legal tricks.",
+    "new_description": "Credit card interest kaise bachaye: poora bill due date tak bharo to ₹0 byaj. ₹1,000 baaki chhoda to agle bill mein lagbhag ₹3,215 byaj. 5 legal tricks.",
+    "changes": "Title/description theek. RBI credit card Master Direction niyam current. Naya internal link: home loan jaldi kaise khatam kare."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "fast-ds-2026-esop-rsu-foreign-income-31-december",
+    "old_title": "FAST-DS 2026: ESOP, RSU wale 31 Dec tak kya karein?",
+    "new_title": "FAST-DS 2026: ₹1 lakh fee, ESOP RSU wale 31 Dec tak kya karein",
+    "old_description": "FAST-DS 2026 ki aakhri tareekh 31 Dec. Videshi ESOP, RSU ya account ITR mein nahi dikhaya? ₹1 lakh fee se ₹10 lakh penalty ka risk khatam ho sakta hai.",
+    "new_description": "FAST-DS 2026 ki aakhri tareekh 31 Dec. Videshi ESOP, RSU ya account ITR mein nahi dikhaya? ₹1 lakh fee se ₹10 lakh penalty ka risk khatam ho sakta hai.",
+    "changes": "Title mein ₹1 lakh fee joda. 31 Dec 2026 deadline abhi bhi wahi (koi extension nahi mila). Official CBDT Circular 2/2026 source joda."
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "step-up-sip-se-kitna-zyada-banega",
+    "old_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
+    "new_title": "Step Up SIP Calculator: 10% badhane par ₹99 lakh zyada",
+    "old_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
+    "new_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
+    "changes": "Poori table Python se dobara verify (sab sahi). LTCG 12.5%/₹1.25 lakh current. Naya internal link: 1 lakh salary par kitna invest karein."
   }
 ]

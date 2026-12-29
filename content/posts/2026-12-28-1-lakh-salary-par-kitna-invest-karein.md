@@ -1,8 +1,10 @@
 ---
-title: "1 lakh salary par kitna invest karein: ₹25,000 ka poora plan"
+title: "1 lakh salary par kitna invest karein? ₹25,000 se ₹7 crore"
 description: "1 lakh salary par kitna invest karein? Kam se kam ₹25,000 mahina (25%), EPF alag. 28, 35 aur 45 ki umar ke 3 hisaab, budget table aur step-by-step plan."
 date: 2026-12-28
 slug: 1-lakh-salary-par-kitna-invest-karein
+updated: 2026-12-29
+audited: 2026-12-29
 tool_name: Free SIP Calculator
 tool_url: https://retirementplankaro.com/sip-calculator/
 linkedin: skip
@@ -149,7 +151,7 @@ Dono ka balance rakhiye. Loan ki dar, tax fayda aur aapka risk dekhkar faisla ho
 
 ### 1 lakh salary par kitna term insurance lena chahiye?
 
-Saal ki income ka 10 se 15 guna, yaani ₹1.2 crore se ₹1.8 crore. Loan ho to uski rakam bhi jodiye.
+Saal ki income ka 10 se 15 guna, yaani ₹1.2 crore se ₹1.8 crore. Loan ho to uski rakam bhi jodiye. Kam salary par cover kaise nikaalein, ye [kitna term insurance lena chahiye](/kitna-term-insurance-lena-chahiye-50000-salary/) mein step by step hai.
 
 ## Sources
 

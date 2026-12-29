@@ -1,8 +1,10 @@
 ---
 title: "25 lakh salary par kitna tax? New regime ₹3.2 lakh, 30% nahi"
-description: "25 lakh salary par kitna tax: new regime mein ₹3,19,800 (12.8%), old mein ₹4.99 lakh. Slab hisaab, in-hand aur employer NPS se ₹37,700 bachat."
+description: "25 lakh salary par kitna tax: new regime mein ₹3,19,800 (12.8%), old mein ₹4.99 lakh. Slab-wise hisaab, in-hand salary aur employer NPS se ₹37,700 bachat."
 date: 2026-12-28
 slug: 25-lakh-salary-par-kitna-tax
+updated: 2026-12-29
+audited: 2026-12-29
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin_text: "₹25 lakh salary. Log maan lete hain 30% slab hai, to tax ₹7.5 lakh. Asli tax hai ₹3,19,800.\n\nNew tax regime mein ₹75,000 standard deduction ke baad taxable income ₹24.25 lakh bachti hai. 30% sirf aakhri ₹25,000 par lagta hai, poori salary par nahi. Cess ke saath tax ₹3,19,800, yaani mahine ka ₹26,650. Effective rate sirf 12.8%.\n\nOld regime ka sach: 80C, 80D aur NPS milakar ₹2.25 lakh claim karo, phir bhi tax ₹4,99,200. Home loan interest ₹2 lakh aur jodo, tab bhi ₹4,36,800. Old regime tabhi barabar aata hai jab deductions poore ₹8 lakh hon.\n\nJanuary mein HR investment proof maangta hai. Us se pehle teen cheezein check karo: regime sahi chuna hai ya nahi, company employer NPS deti hai ya nahi (basic ₹10 lakh par 14% NPS = ₹37,700 kam tax), aur salary slip mein TDS sahi kat raha hai ya nahi.\n\nTakeaway: slab ka darr nahi, hisaab dekho. Aur jo tax bache, use retirement mein lagao.\n\nAapne is saal kaunsa regime chuna hai?"
@@ -102,7 +104,7 @@ Sirf ₹24 lakh se upar ki taxable income par. Standard deduction ke baad ₹25 
 
 ### 25 lakh salary par tax kaise bachayein?
 
-New regime mein employer NPS (basic ka 14% tak) sabse kaam ka tareeka hai: basic ₹10 lakh par ₹37,700 kam tax. Old regime tabhi chunein jab HRA, home loan interest aur 80C milakar deductions ₹8 lakh se upar jaayein.
+New regime mein employer NPS (basic ka 14% tak) sabse kaam ka tareeka hai: basic ₹10 lakh par ₹37,700 kam tax. Old regime tabhi chunein jab HRA, home loan interest aur 80C milakar deductions ₹8 lakh se upar jaayein. Tax bachane ke baad bacha paisa kahan lagayein, iska ek budget [1 lakh salary par kitna invest karein](/1-lakh-salary-par-kitna-invest-karein/) mein hai.
 
 ### Kya 25 lakh salary par surcharge lagta hai?
 
