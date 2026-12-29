@@ -1,0 +1,98 @@
+{
+ "angle": "Umar ke hisaab se: ₹50,000 salary, term cover kitna? 25-35 = 20 guna (₹1.2 crore), 35-45 = 15 guna (₹90 lakh), 45-55 = 10 guna (₹60 lakh); Rahul 32 ka hisaab ₹1.17 crore; ₹60 lakh cover sirf 11 saal chalta; group cover mat gino",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "₹50,000 salary?",
+   "title": "Term insurance kitna lein?",
+   "highlight": "kitna lein?",
+   "number": "₹1.2 crore",
+   "number_label": "Saal ki salary ka 20 guna"
+  },
+  {
+   "type": "stat",
+   "label": "Zyadatar log yahi lete hain",
+   "value": "₹50 lakh",
+   "caption": "Round number lagta hai. Par family ke liye kitne saal chalega?"
+  },
+  {
+   "type": "list",
+   "title": "Apni umar dhoondo (₹50,000 salary)",
+   "items": [
+    "25-35 saal: 20 guna = ₹1.2 crore",
+    "35-45 saal: 15 guna = ₹90 lakh",
+    "45-55 saal: 10 guna = ₹60 lakh"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Rahul, 32: zarurat kaise bani",
+   "unit": "₹",
+   "items": [
+    [
+     "28 saal ka ghar kharcha",
+     89
+    ],
+    [
+     "Home loan baaki",
+     20
+    ],
+    [
+     "Bete ki padhai",
+     15
+    ],
+    [
+     "Kul, ₹7 lakh bachat ghata kar",
+     117
+    ]
+   ],
+   "caption": "Par agar Rahul ne sirf ₹60 lakh liya hota?",
+   "labels": {
+    "28 saal ka ghar kharcha": "₹89 lakh",
+    "Home loan baaki": "₹20 lakh",
+    "Bete ki padhai": "₹15 lakh",
+    "Kul, ₹7 lakh bachat ghata kar": "₹1.17 crore"
+   }
+  },
+  {
+   "type": "stat",
+   "label": "₹60 lakh cover, loan chukane ke baad",
+   "value": "11 saal",
+   "caption": "Bas itne saal ghar chalega. Beta tab sirf 15 ka hoga."
+  },
+  {
+   "type": "compare",
+   "title": "Same salary, alag umar",
+   "left": {
+    "name": "Rahul, 32",
+    "value": "₹1.17 Cr",
+    "points": [
+     "Loan + chhota beta"
+    ]
+   },
+   "right": {
+    "name": "Sunil, 45",
+    "value": "₹46 L",
+    "points": [
+     "Loan khatam, bachat zyada"
+    ]
+   },
+   "note": "Ek number sabke liye sahi nahi. Aur ek galti lagbhag sab karte hain..."
+  },
+  {
+   "type": "list",
+   "title": "Sabse aam galti: office ka cover",
+   "items": [
+    "Naukri gayi to cover gaya",
+    "Aksar sirf 2-3 guna salary",
+    "Apna alag term plan lo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiske paas sirf office ka insurance hai",
+   "tool": "Free Term Insurance Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

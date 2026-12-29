@@ -757,6 +757,72 @@
     "Kya 25 lakh salary par 30% tax lagta hai?"
    ],
    "added": "2026-12-28"
+  },
+  {
+   "keyword": "kitna term insurance lena chahiye",
+   "slug": "kitna-term-insurance-lena-chahiye-50000-salary",
+   "title": "Kitna term insurance lena chahiye? ₹50,000 salary par ₹1.2 crore",
+   "tool": "/term-insurance-calculator/",
+   "tool_name": "Free Term Insurance Calculator",
+   "faq": [
+    "Kitna term insurance lena chahiye?",
+    "50,000 salary par kitna term insurance lena chahiye?",
+    "Kya office ka group insurance kaafi hai?",
+    "Salary ka kitna guna term cover hona chahiye?"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "18 lakh salary par kitna tax",
+   "slug": "18-lakh-salary-par-kitna-tax",
+   "title": "18 lakh salary par kitna tax? New vs old regime ka hisaab",
+   "tool": "/income-tax-calculator/",
+   "tool_name": "Free Income Tax Calculator",
+   "faq": [
+    "18 lakh salary par kitna tax lagta hai?",
+    "18 lakh CTC ki in-hand salary kitni?",
+    "18 lakh par old regime kab behtar hai?"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "nps mein 5000 per month 25 saal",
+   "slug": "nps-mein-5000-per-month-25-saal-kitna-milega",
+   "title": "NPS mein 5000 per month 25 saal: corpus aur pension kitni?",
+   "tool": "/nps-calculator/",
+   "tool_name": "Free NPS Calculator",
+   "faq": [
+    "NPS mein 5000 per month 25 saal mein kitna milega?",
+    "NPS se kitni monthly pension milegi?",
+    "NPS mein kitna paisa tax-free nikalta hai?"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "45 ki umar mein retirement ke liye kitna sip",
+   "slug": "45-ki-umar-mein-retirement-ke-liye-kitna-sip",
+   "title": "45 ki umar mein retirement ke liye kitna SIP? 15 saal ka plan",
+   "tool": "/retirement-planner/",
+   "tool_name": "Free Retirement Planner",
+   "faq": [
+    "45 ki umar mein retirement ke liye kitna SIP karna chahiye?",
+    "45 ke baad SIP shuru karna late hai kya?",
+    "15 saal mein 1 crore ke liye kitna SIP?"
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "keyword": "5000 ppf per month 15 saal",
+   "slug": "5000-ppf-per-month-15-saal-kitna-milega",
+   "title": "5000 PPF per month 15 saal mein kitna milega? Pura hisaab",
+   "tool": "/ppf-calculator/",
+   "tool_name": "Free PPF Calculator",
+   "faq": [
+    "5000 PPF per month 15 saal mein kitna milega?",
+    "PPF mein 5 tarikh se pehle jama kyun karein?",
+    "PPF maturity par tax lagta hai kya?"
+   ],
+   "added": "2026-12-29"
   }
  ],
  "avoid_overlap_with_main_site": "The main site retirementplankaro.com/articles/ already covers broad guides (tax regime, HRA, SCSS, POMIS, term/health cover, FIRE, budgeting, retirement by age, Sukanya, annuity vs SWP...). Blog posts must be specific numeric questions (exact amount / salary / years) and link to the related main-site article instead of repeating it."

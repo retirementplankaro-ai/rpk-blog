@@ -1,0 +1,57 @@
+{
+ "source": "vidIQ vidiq_instagram_tiktok_outlier_search (5 credits, morning run), Instagram, en+hi, after 2026-06-29, sort outlier_score",
+ "queries": [
+  "how much term insurance cover should I take, term insurance kitna lena chahiye salary ka kitna guna"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DeF8xWBqnYC",
+   "views": "3.3M (719x creator median)",
+   "hook": "Take your monthly salary and apply these 6 simple rules",
+   "number": "salary multipliers",
+   "format": "salary ka guna / step list",
+   "thumb_layout": "list / question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgIUI7cgkvX",
+   "views": "464.8K (758x creator median)",
+   "hook": "How to get your 10 Crore as per your age?",
+   "number": "₹10 crore by age",
+   "format": "umar ke hisaab se",
+   "thumb_layout": "big_number + age table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.2M (209x creator median)",
+   "hook": "Retire with 5 CRORE, aap kitni SIP karte ho?",
+   "number": "₹5 crore",
+   "format": "shock number + delay cost",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dd6bHTwpClG",
+   "views": "773K (150x creator median)",
+   "hook": "LIC ka sabse sasta plan",
+   "number": "low premium vs chai",
+   "format": "sirf X rupaye se",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhHhUSBC_gZ",
+   "views": "976.9K (118x creator median)",
+   "hook": "3 lakh 5 years EMI 6374, 5 lakh..., 8 lakh...",
+   "number": "EMI list",
+   "format": "number list",
+   "thumb_layout": "list"
+  }
+ ],
+ "chosen_pattern": "Umar ke hisaab se + salary ka guna: one exact salary (₹50,000), the answer number first (₹1.2 crore = 20 guna), then age rows 20x/15x/10x so the reader finds his row and sends to friends of his age",
+ "why": "The two biggest outliers (3.3M and 465K views, 700x+ median) both turn the viewer's own salary/age into a number. Question layout keeps the cover number-first and was not used in the last 2 posts (strike, list). Angle 'Umar ke hisaab se' not used in the last 2 posts (Ye check karo, Myth vs Sach).",
+ "cover_check": {
+  "who": "₹50,000 salary wale (red tag)",
+  "rupees": "₹1.2 crore cover chahiye; ₹50-60 lakh lene par family ka kharcha 11 saal mein khatam",
+  "labelled": "Yes: ₹1.2 crore labelled 'saal ki salary ka 20 guna', tag gives salary",
+  "phone_grid": "Yes: giant yellow number on black, about 12 words",
+  "colour": "jet_black, not in last 7 (maroon_gold, royal_blue, navy_cyan, charcoal_lime, emerald, deep_teal, royal_purple)"
+ }
+}

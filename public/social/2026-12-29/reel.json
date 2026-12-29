@@ -1,0 +1,24 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.4,
+ "scenes": [
+  {"type":"cover",
+   "say":"पचास हज़ार की सैलरी है? तो टर्म इंश्योरेंस कम से कम एक करोड़ बीस लाख का।",
+   "cap":"₹50,000 salary? Term insurance kam se kam ₹1.2 crore."},
+  {"type":"rows","title":"Apni umar dhoondo","items":["25-35: 20 guna, ₹1.2 crore","35-45: 15 guna, ₹90 lakh","45-55: 10 guna, ₹60 lakh"],
+   "say":"पैंतीस तक सालाना सैलरी का बीस गुना, पैंतालीस तक पंद्रह गुना, फिर दस गुना।",
+   "cap":"35 tak 20 guna. 45 tak 15 guna. Phir 10 guna."},
+  {"type":"count","title":"Rahul, 32 ki asli zarurat","value":11700000,"prefix":"₹","note":"Ghar kharcha + ₹20 lakh loan + padhai, bachat ghata kar",
+   "say":"बत्तीस साल के राहुल की असली ज़रूरत निकली एक करोड़ सत्रह लाख।",
+   "cap":"Rahul, 32 ki asli zarurat: ₹1.17 crore."},
+  {"type":"count","title":"₹60 lakh cover lete to","value":11,"suffix":" saal","note":"Loan chukane ke baad itna hi ghar chalta",
+   "say":"साठ लाख लेता, तो लोन चुकाने के बाद घर सिर्फ़ ग्यारह साल चलता।",
+   "cap":"₹60 lakh lete to ghar sirf 11 saal chalta."},
+  {"type":"rows","title":"Office ka cover mat gino","items":["Naukri gayi, cover gaya","Apna term plan lo"],
+   "say":"और ऑफ़िस का कवर मत गिनो, नौकरी गई तो कवर भी गया।",
+   "cap":"Office ka cover mat gino. Naukri gayi to cover gaya."},
+  {"type":"cta","title":"Us dost ko bhejo jiske paas sirf office ka insurance hai","tool":"Free Term Insurance Calculator",
+   "say":"ये रील उस दोस्त को भेजो, जिसके पास सिर्फ़ ऑफ़िस का इंश्योरेंस है।",
+   "cap":"Us dost ko bhejo jiske paas sirf office ka insurance hai."}
+ ]
+}
