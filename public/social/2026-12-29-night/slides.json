@@ -1,0 +1,99 @@
+{
+ "angle": "Sirf X rupaye se: saal mein 1 extra EMI (ya ₹3,616 mahina) se ₹50 lakh ka 20 saal ka loan 16 saal 9 mahine mein khatam, ₹10.29 lakh byaj bachat (tenure strike pattern)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Home loan wale",
+   "title": "Saal mein 1 extra EMI, 3 saal pehle azaad",
+   "highlight": "1 extra EMI",
+   "number": "₹10.29 lakh",
+   "number_label": "byaj bachat, ₹50 lakh loan"
+  },
+  {
+   "type": "stat",
+   "label": "₹50 lakh, 8.5%, 20 saal",
+   "value": "₹54.14 lakh",
+   "caption": "Sirf byaj. Loan se bhi zyada. Itna byaj kahan se aata hai?"
+  },
+  {
+   "type": "stat",
+   "label": "Pehli EMI ₹43,391 mein byaj",
+   "value": "₹35,417",
+   "caption": "Principal sirf ₹7,974 ghata. Isliye extra paisa yahan kamaal karta hai."
+  },
+  {
+   "type": "compare",
+   "title": "Ek extra EMI ka fark",
+   "left": {
+    "name": "Sirf EMI",
+    "value": "20 saal",
+    "points": [
+     "Byaj ₹54.14 lakh"
+    ]
+   },
+   "right": {
+    "name": "+1 EMI saal mein",
+    "value": "16 saal 9 mah",
+    "points": [
+     "Byaj ₹43.85 lakh"
+    ]
+   },
+   "winner": "right",
+   "note": "Bonus nahi aata? Ek aur tarika hai..."
+  },
+  {
+   "type": "stat",
+   "label": "Har mahine sirf ₹3,616 extra",
+   "value": "₹10.89 lakh",
+   "caption": "byaj bacha, loan 16 saal 7 mahine mein khatam. Par ek galti sab bigaad deti hai..."
+  },
+  {
+   "type": "list",
+   "title": "Sabse zaroori step",
+   "items": [
+    "Extra paisa EMI se alag, part prepayment mein",
+    "Bank ko likhit: tenure kam karo, EMI nahi",
+    "Floating rate par koi charge nahi (RBI)"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Aur tez chahiye?",
+   "items": [
+    [
+     "1 extra EMI",
+     10.29
+    ],
+    [
+     "EMI har saal 5% badhao",
+     19.52
+    ],
+    [
+     "Dono saath",
+     22.81
+    ]
+   ],
+   "labels": {
+    "1 extra EMI": "₹10.29 lakh",
+    "EMI har saal 5% badhao": "₹19.52 lakh",
+    "Dono saath": "₹22.81 lakh"
+   },
+   "caption": "Byaj bachat. Dono saath: loan 11 saal 4 mahine. Par kab NAHI karna?"
+  },
+  {
+   "type": "list",
+   "title": "Kab NAHI karna",
+   "items": [
+    "Emergency fund nahi hai",
+    "Card ya personal loan chal raha hai",
+    "Fixed rate loan (charge lag sakta hai)"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska home loan 20 saal ka hai",
+   "tool": "Free Loan EMI Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

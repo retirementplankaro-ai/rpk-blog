@@ -1,0 +1,65 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "बीस साल का होम लोन, सिर्फ़ सोलह साल नौ महीने में ख़त्म।",
+   "cap": "20 saal ka home loan, 16 saal 9 mahine mein khatam."
+  },
+  {
+   "type": "count",
+   "title": "₹50 lakh, 8.5%, 20 saal",
+   "value": 5414000,
+   "prefix": "₹",
+   "note": "sirf byaj",
+   "say": "पचास लाख के लोन पर, चौवन लाख चौदह हज़ार सिर्फ़ ब्याज।",
+   "cap": "₹50 lakh loan par ₹54.14 lakh sirf byaj."
+  },
+  {
+   "type": "rows",
+   "title": "Trick",
+   "items": [
+    "Saal mein 1 extra EMI",
+    "Ya har mahine ₹3,616 extra"
+   ],
+   "say": "ट्रिक: साल में बस एक एक्स्ट्रा ई एम आई भरो।",
+   "cap": "Trick: saal mein bas 1 extra EMI bharo."
+  },
+  {
+   "type": "bars",
+   "title": "Byaj bachat (₹50 lakh loan)",
+   "items": [
+    [
+     "1 extra EMI",
+     1029000,
+     "₹10.29 lakh"
+    ],
+    [
+     "+ EMI 5% har saal",
+     2281000,
+     "₹22.81 lakh"
+    ]
+   ],
+   "say": "दस लाख उनतीस हज़ार ब्याज बचा। ई एम आई हर साल पाँच प्रतिशत बढ़ाओ, तो बाईस लाख इक्यासी हज़ार।",
+   "cap": "₹10.29 lakh byaj bacha. EMI 5% badhao to ₹22.81 lakh."
+  },
+  {
+   "type": "rows",
+   "title": "Dhyan rahe",
+   "items": [
+    "Bank ko likhit: tenure kam karo",
+    "Floating rate par charge nahi"
+   ],
+   "say": "बैंक को लिखकर बोलो, टेन्योर कम करो, ई एम आई नहीं।",
+   "cap": "Bank ko likh kar bolo: tenure kam karo, EMI nahi."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jiska home loan 20 saal ka hai",
+   "tool": "Free Loan EMI Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जिसका होम लोन बीस साल का है।",
+   "cap": "Us dost ko bhejo jiska home loan 20 saal ka hai."
+  }
+ ]
+}
