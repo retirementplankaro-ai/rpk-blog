@@ -6,6 +6,8 @@ slug: kitna-term-insurance-lena-chahiye-50000-salary
 tool_name: Free Term Insurance Calculator
 tool_url: https://retirementplankaro.com/term-insurance-calculator/
 linkedin_text: "₹50,000 mahine ki salary. Term insurance kitna?\n\nZyada log kehte hain ₹50 lakh kaafi hai. Hisaab kuch aur kehta hai.\n\nRahul, 32 saal. Ghar ka kharcha ₹30,000 mahina. Home loan ₹20 lakh baaki. Bete ki padhai ke liye ₹15 lakh chahiye.\n\nAgar kal Rahul na rahe, to family ko 28 saal tak kharcha chahiye. 6% mehngai aur 7% return maan kar iske liye aaj lagbhag ₹89 lakh chahiye. Loan aur padhai jodo, bachat ghatao, to kul zarurat ₹1.17 crore banti hai.\n\nYani salary ka 20 guna.\n\nUmar ke hisaab se seedha rule:\n25-35 saal: 20 guna\n35-45 saal: 15 guna\n45-55 saal: 10 guna\n\nAur ek galti mat kijiye: office ka group cover naukri ke saath chala jaata hai. Use apne plan mein mat giniye.\n\nAapka term cover aapki salary ka kitna guna hai?"
+audited: 2026-12-30
+updated: 2026-12-30
 ---
 
 **Seedha jawab:** **Kitna term insurance lena chahiye?** Agar aapki salary **₹50,000 mahina (₹6 lakh saal)** hai aur aap 25-35 saal ke hain, to cover lagbhag **₹1.2 crore, yani saal ki income ka 20 guna** hona chahiye. 35-45 ki umar mein 15 guna (₹90 lakh) aur 45-55 mein 10 guna (₹60 lakh) se shuru kijiye, phir loan aur bachchon ke goals jodiye.
@@ -60,7 +62,7 @@ Bahut log sochte hain "company ne ₹6 lakh ka cover diya hai, kaafi hai." Teen 
 2. **Amount chhota hota hai.** Aksar 2-3 guna salary, jabki zarurat 15-20 guna ki hai.
 3. **Aapke control mein nahi.** Company kabhi bhi shartein badal sakti hai.
 
-Group cover ko bonus maaniye, plan mein mat giniye. Apna alag term plan lijiye.
+Group cover ko bonus maaniye, plan mein mat giniye. Apna alag term plan lijiye. Home loan ke saath bank jo policy jodta hai, wo bhi zaroori nahi; 1 January 2027 ke RBI niyam [loan ke saath insurance zaroori nahi](/loan-ke-saath-insurance-zaroori-nahi-rbi-2027/) mein samjhaye hain.
 
 ## Premium kitna padega?
 

@@ -1,14 +1,16 @@
 ---
-title: "Loan ke saath insurance zaroori nahi: RBI niyam 1 Jan 2027"
-description: "Loan ke saath insurance ab zabardasti nahi: 1 January 2027 se RBI ka mis-selling niyam. Galat bechi policy par poora paisa wapas. ₹60,000 ka asli kharcha dekhein."
+title: "Loan ke saath insurance zaroori nahi: RBI niyam 1 Jan 2027 se"
+description: "Loan ke saath insurance zaroori nahi: 1 January 2027 se RBI niyam. Galat bechi policy par poora paisa wapas. ₹60,000 policy ka asli kharcha ₹1.25 lakh."
 date: 2026-12-29
 slug: loan-ke-saath-insurance-zaroori-nahi-rbi-2027
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin: skip
+audited: 2026-12-30
+updated: 2026-12-30
 ---
 
-Loan ke saath insurance ab bank zabardasti nahi bech sakega. 1 January 2027 se RBI ke naye niyam lagu ho rahe hain: home loan, personal loan ya khata kholne ke liye koi insurance ya investment product "shart" nahi ban sakta. Agar mis-selling saabit hui, to bank ko poora paisa wapas karna hoga, aur nuksaan ka muavza bhi dena hoga.
+Loan ke saath insurance ab bank zabardasti nahi bech sakega. 1 January 2027 se RBI ke naye niyam lagu hain: home loan, personal loan ya khata kholne ke liye koi insurance ya investment product "shart" nahi ban sakta. Agar mis-selling saabit hui, to bank ko poora paisa wapas karna hoga, aur nuksaan ka muavza bhi dena hoga.
 
 Seedha fayda: ₹40 lakh ke home loan par agar bank ₹60,000 ki policy loan mein jod de, to 20 saal mein aap us policy ke liye lagbhag ₹1.25 lakh chuka dete hain. Ab aap mana kar sakte hain.
 
@@ -16,7 +18,7 @@ Seedha fayda: ₹40 lakh ke home loan par agar bank ₹60,000 ki policy loan mei
 
 ## Kya hua?
 
-RBI ne 15 June 2026 ko "Responsible Business Conduct Second Amendment Directions, 2026" jaari kiye the. Ye 1 January 2027 se commercial banks par lagu honge. Pichhle kuch dinon mein naye saal ke banking badlav ki khabron mein ye niyam phir charcha mein hai, kyunki ab sirf 3 din baaki hain.
+RBI ne 15 June 2026 ko "Responsible Business Conduct Second Amendment Directions, 2026" jaari kiye the. Ye 1 January 2027 se commercial banks par lagu honge. Naye saal ke banking badlavon mein ye niyam sabse zyada charcha mein hai, kyunki ye har naye loan aur khate par asar daalta hai.
 
 Teen badi baatein:
 
@@ -44,10 +46,11 @@ Apni EMI par extra rakam ka asar khud dekhna ho to [Loan EMI Calculator](https:/
 ## Kya karein
 
 1. **Loan ke kaagaz dhyaan se padhein:** Sanction letter mein dekhein ki loan rakam mein koi premium to nahi joda gaya.
-2. **Har tick khud lagayein:** Online application mein pehle se tick kiya hua koi box dikhe, to hata dein.
-3. **Likhit mein poochhein:** "Kya ye insurance loan ke liye zaroori hai?" Jawab email par maangein.
-4. **30 din ka dhyaan rakhein:** Agar regulator ne alag samay tay nahi kiya, to signed agreement milne ke 30 din ke andar mis-selling ki shikayat ki ja sakti hai. Bank bhi 30 din ke andar feedback call ya survey karega; usme sach bataiye.
-5. **Shikayat ka raasta:** Pehle bank ki grievance cell, phir RBI ka CMS portal (cms.rbi.org.in).
+2. **Prepayment ka plan bhi saath banayein:** Policy ka paisa loan mein na jode, aur bachat ho to [home loan jaldi khatam karne ki trick](/home-loan-jaldi-khatam-karne-ki-trick/) dekhein.
+3. **Har tick khud lagayein:** Online application mein pehle se tick kiya hua koi box dikhe, to hata dein.
+4. **Likhit mein poochhein:** "Kya ye insurance loan ke liye zaroori hai?" Jawab email par maangein.
+5. **30 din ka dhyaan rakhein:** Agar regulator ne alag samay tay nahi kiya, to signed agreement milne ke 30 din ke andar mis-selling ki shikayat ki ja sakti hai. Bank bhi 30 din ke andar feedback call ya survey karega; usme sach bataiye.
+6. **Shikayat ka raasta:** Pehle bank ki grievance cell, phir RBI ka CMS portal (cms.rbi.org.in). Recovery agent pareshaan kare to [loan recovery agent rules 2027](/loan-recovery-agent-rules-2027/) padhein.
 
 ## Kya na karein
 

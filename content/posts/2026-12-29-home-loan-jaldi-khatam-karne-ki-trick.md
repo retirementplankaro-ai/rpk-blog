@@ -6,6 +6,8 @@ slug: home-loan-jaldi-khatam-karne-ki-trick
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin: skip
+audited: 2026-12-30
+updated: 2026-12-30
 ---
 
 **Seedha jawab:** **Home loan jaldi kaise khatam kare?** Har saal sirf **1 extra EMI** bhariye aur bank ko bolo ki ye paisa **tenure kam karne** mein lagaye. ₹50 lakh, 8.5%, 20 saal ke loan par EMI ₹43,391 hai. Saal mein ek extra EMI se loan **16 saal 9 mahine** mein khatam ho jaata hai aur **₹10.29 lakh byaj** bachta hai.
@@ -62,7 +64,7 @@ Rate badhne ka matlab hai ki floating loan par aapki EMI ya tenure dono badh sak
 - **Retirement ki bachat rok kar:** Prepayment ke liye SIP, EPF ya NPS band mat karo. Dono saath chalne chahiye.
 - **Old tax regime aur byaj ki chhoot:** Old regime mein self-occupied ghar ke byaj par section 24(b) mein ₹2 lakh tak chhoot milti hai. Prepayment se byaj ghatega to chhoot bhi thodi ghategi, par bachat phir bhi zyada hoti hai. New regime mein self-occupied ghar par ye chhoot hai hi nahi.
 
-Aapki salary par kitna loan theek hai, wo [salary par kitna home loan milega](/salary-par-kitna-home-loan-milega/) mein dekhiye.
+Aapki salary par kitna loan theek hai, wo [salary par kitna home loan milega](/salary-par-kitna-home-loan-milega/) mein dekhiye. Naya loan le rahe hain to ye bhi jaan lein ki [loan ke saath insurance zaroori nahi](/loan-ke-saath-insurance-zaroori-nahi-rbi-2027/), aur EMI chhoot jaaye to [loan recovery agent ke naye niyam](/loan-recovery-agent-rules-2027/) kya kehte hain.
 
 ## FAQ
 

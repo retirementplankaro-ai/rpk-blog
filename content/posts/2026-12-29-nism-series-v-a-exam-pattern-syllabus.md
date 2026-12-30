@@ -6,6 +6,8 @@ slug: nism-series-v-a-exam-pattern-syllabus
 tool_name: NISM Series V-A Mock Test
 tool_url: https://www.retirementplankaro.com/nism-mock-test/series-v-a-mutual-fund-distributors/
 linkedin: skip
+audited: 2026-12-30
+updated: 2026-12-30
 ---
 
 NISM Series V-A exam mein 100 sawaal aate hain, har sawaal 1 mark ka, time 2 ghante, aur pass hone ke liye 50 marks (50%) chahiye. Galat jawab par marks nahi katte (negative marking nahi hai). Exam fees ₹1,500 hai (payment gateway charges alag), aur certificate 3 saal tak valid rehta hai. Ye sab nism.ac.in par 29 December 2026 ko check kiya gaya. Agar aap mutual fund distributor banna chahte hain, ya bank, AMC ya broking firm mein mutual fund distribution ka kaam karte hain, to NISM Series V-A aapka pehla qadam hai.
@@ -41,7 +43,7 @@ SEBI ke Certification of Associated Persons in the Securities Markets Regulation
 - Bank, broking firm ya distribution company ke wo employees jo mutual funds ka kaam dekhte hain
 - AMC (asset management company) ke distribution team ke log
 
-Students aur naukri dhoondh rahe log bhi ye exam de sakte hain, kyunki koi minimum padhai ki shart nahi hai. Finance mein career shuru karne wale ke liye ye sabse aam pehla certificate maana jata hai.
+Students aur naukri dhoondh rahe log bhi ye exam de sakte hain, kyunki koi minimum padhai ki shart nahi hai. Finance mein career shuru karne wale ke liye ye sabse aam pehla certificate maana jata hai. Kaun sa NISM exam kis job ke liye hai, ye [NISM certificate kya hai](/nism-certificate-kya-hai/) mein dekhein.
 
 Pass hone ke baad distributor banne ke liye AMFI se ARN (AMFI Registration Number) lena hota hai. Poora process hamare agle lekh mein aayega; abhi ke liye amfiindia.com par distributor section dekhein.
 

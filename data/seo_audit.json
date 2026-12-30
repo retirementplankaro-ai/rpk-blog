@@ -1330,5 +1330,50 @@
     "old_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
     "new_description": "Step up SIP calculator ka seedha hisaab: ₹10,000 SIP har saal 10% badhayein to 20 saal mein ₹1.99 crore, normal SIP se ₹99 lakh zyada. Poori table dekhein.",
     "changes": "Poori table Python se dobara verify (sab sahi). LTCG 12.5%/₹1.25 lakh current. Naya internal link: 1 lakh salary par kitna invest karein."
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "home-loan-jaldi-khatam-karne-ki-trick",
+    "old_title": "Home loan jaldi kaise khatam kare: 1 extra EMI, ₹10 lakh bachat",
+    "new_title": "Home loan jaldi kaise khatam kare: 1 extra EMI, ₹10 lakh bachat",
+    "old_description": "Home loan jaldi kaise khatam kare: ₹50 lakh loan par saal mein 1 extra EMI se 20 saal ka loan 16 saal 9 mahine mein khatam, ₹10.29 lakh byaj bachat.",
+    "new_description": "Home loan jaldi kaise khatam kare: ₹50 lakh loan par saal mein 1 extra EMI se 20 saal ka loan 16 saal 9 mahine mein khatam, ₹10.29 lakh byaj bachat.",
+    "changes": "Title/description already in limit. Repo 6% (4 Dec 2026) verified, EMI table Python se sahi. 2 naye internal links: loan ke saath insurance, loan recovery agent rules."
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "kitna-term-insurance-lena-chahiye-50000-salary",
+    "old_title": "Kitna term insurance lena chahiye? ₹50,000 salary par ₹1.2 crore",
+    "new_title": "Kitna term insurance lena chahiye? ₹50,000 salary par ₹1.2 crore",
+    "old_description": "Kitna term insurance lena chahiye? ₹50,000 mahine ki salary par lagbhag ₹1.2 crore (20 guna). Umar ke hisaab se table, loan aur goals ka pura hisaab.",
+    "new_description": "Kitna term insurance lena chahiye? ₹50,000 mahine ki salary par lagbhag ₹1.2 crore (20 guna). Umar ke hisaab se table, loan aur goals ka pura hisaab.",
+    "changes": "Title/description theek. GST zero (22 Sep 2025 se) current. Naya internal link: loan ke saath insurance zaroori nahi."
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "loan-ke-saath-insurance-zaroori-nahi-rbi-2027",
+    "old_title": "Loan ke saath insurance zaroori nahi: RBI niyam 1 Jan 2027",
+    "new_title": "Loan ke saath insurance zaroori nahi: RBI niyam 1 Jan 2027 se",
+    "old_description": "Loan ke saath insurance ab zabardasti nahi: 1 January 2027 se RBI ka mis-selling niyam. Galat bechi policy par poora paisa wapas. ₹60,000 ka asli kharcha dekhein.",
+    "new_description": "Loan ke saath insurance zaroori nahi: 1 January 2027 se RBI niyam. Galat bechi policy par poora paisa wapas. ₹60,000 policy ka asli kharcha ₹1.25 lakh.",
+    "changes": "Description 162 se 151 characters, answer number ₹1.25 lakh joda. 'Sirf 3 din baaki' jaisi purani hone wali line hatayi. EMI table Python se verify. 2 internal links: home loan jaldi khatam, loan recovery agent rules."
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "nism-series-v-a-exam-pattern-syllabus",
+    "old_title": "NISM Series V-A exam 2027: pattern, syllabus, passing marks",
+    "new_title": "NISM Series V-A exam 2027: pattern, syllabus, passing marks",
+    "old_description": "NISM Series V-A exam: 100 sawaal, 2 ghante, 50% pass marks, negative marking nahi, fees ₹1,500. Syllabus, 3 hafte ka plan aur 5 practice sawaal.",
+    "new_description": "NISM Series V-A exam: 100 sawaal, 2 ghante, 50% pass marks, negative marking nahi, fees ₹1,500. Syllabus, 3 hafte ka plan aur 5 practice sawaal.",
+    "changes": "nism.ac.in par fees ₹1,500, 100 sawaal, 120 min, 50%, no negative marking, 3 saal validity verify (30 Dec 2026). Naya internal link: NISM certificate kya hai."
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "stock-market-holidays-2027",
+    "old_title": "Stock market holidays 2027: NSE BSE kab band rahenge (poori list)",
+    "new_title": "Stock market holidays 2027: NSE BSE kab band rahenge (poori list)",
+    "old_description": "Stock market holidays 2027: NSE aur BSE 10 weekdays par band rahenge. Poori list, Muhurat trading 29 October, long weekends aur T+1 par asar.",
+    "new_description": "Stock market holidays 2027: NSE aur BSE 10 weekdays par band rahenge. Poori list, Muhurat trading 29 October, long weekends aur T+1 par asar.",
+    "changes": "Title 65, description 141 theek. Naya internal link: IPO allotment status kaise check karein."
   }
 ]

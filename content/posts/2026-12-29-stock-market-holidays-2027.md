@@ -6,6 +6,8 @@ slug: stock-market-holidays-2027
 tool_name: Stock Market Masterclass
 tool_url: https://www.retirementplankaro.com/courses/stock-market/
 linkedin: skip
+audited: 2026-12-30
+updated: 2026-12-30
 ---
 
 Stock market holidays 2027 ki list aa gayi hai: NSE aur BSE ke equity aur F&O segment saal 2027 mein 10 weekdays par band rahenge. Pehli chhutti 26 January (Tuesday, Republic Day) ko hai aur aakhri weekday chhutti 29 October (Friday, Diwali Laxmi Pujan) ko, jis din Muhurat trading ka special session hoga. Iske alawa 9 tyohaar Saturday ya Sunday par pad rahe hain, isliye un par trading ka koi nuksaan nahi. NSE ne ye list 22 December 2026 ke circular mein jaari ki, aur BSE ne bhi usi din apni list di.
@@ -77,7 +79,7 @@ Bahut log sochte hain ki chhutti ka matlab bas "aaj trading nahi". Asli asar set
 - 27-28 March weekend hai.
 - Isliye T+1 ka agla trading day **29 March (Monday)** hai.
 
-Yaani trade ke din se ginein to ₹50,000 ka settlement 1 din mein nahi, **4 calendar din** baad hoga. Broker se bank account mein paisa aane mein uske baad bhi kuch samay lag sakta hai. Agar Meena ji ne ye calendar pehle dekha hota, to wo apni planning ek-do din pehle kar leti.
+Yaani trade ke din se ginein to ₹50,000 ka settlement 1 din mein nahi, **4 calendar din** baad hoga. Broker se bank account mein paisa aane mein uske baad bhi kuch samay lag sakta hai. IPO ki allotment aur refund ki tareekhein bhi trading days se hi gini jaati hain; tarika [IPO allotment status kaise check karein](/ipo-allotment-status-kaise-check-kare/) mein hai. Agar Meena ji ne ye calendar pehle dekha hota, to wo apni planning ek-do din pehle kar leti.
 
 Yahi baat Diwali par bhi lagti hai: 28 October (Thursday) ke trade ka settlement 29 October ko nahi, seedha **1 November (Monday)** ko hoga.
 
