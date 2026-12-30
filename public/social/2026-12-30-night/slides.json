@@ -1,0 +1,121 @@
+{
+ "angle": "Sirf X rupaye se: hafte 1 mein ₹50, har hafte ₹50 badhao, 52 hafte mein ₹68,900 (roz ₹189); twist: aakhri quarter mein ₹29,900, isliye log chhod dete hain; trick: ulta (reverse) challenge, byaj ₹716 se ₹1,391; 15 saal PPF mein ₹18.69 lakh (7.1%)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "2027 mein bachat?",
+   "title": "₹50 se shuru karo, 52 hafte baad",
+   "highlight": "₹50",
+   "number": "₹68,900",
+   "number_label": "52 week saving challenge"
+  },
+  {
+   "type": "list",
+   "title": "Challenge kaise chalta hai",
+   "items": [
+    "Hafte 1: ₹50",
+    "Hafte 2: ₹100",
+    "Hafte 3: ₹150",
+    "Hafte 52: ₹2,600"
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Saal ka kul jama",
+   "value": "₹68,900",
+   "caption": "Roz ke hisaab se sirf ₹189. Par 90% log beech mein chhod dete hain. Kyun?"
+  },
+  {
+   "type": "bars",
+   "title": "Har quarter kitna daalna hai",
+   "items": [
+    [
+     "Jan-Mar",
+     4550
+    ],
+    [
+     "Apr-Jun",
+     13000
+    ],
+    [
+     "Jul-Sep",
+     21450
+    ],
+    [
+     "Oct-Dec",
+     29900
+    ]
+   ],
+   "labels": {
+    "Jan-Mar": "₹4,550",
+    "Apr-Jun": "₹13,000",
+    "Jul-Sep": "₹21,450",
+    "Oct-Dec": "₹29,900"
+   },
+   "caption": "Diwali aur shaadiyon ke time sabse bhaari hafte. Iska ilaaj?"
+  },
+  {
+   "type": "compare",
+   "title": "Challenge ulta chalao",
+   "left": {
+    "name": "Seedha",
+    "value": "₹50",
+    "points": [
+     "Hafte 1 se",
+     "Oct-Dec ₹29,900"
+    ]
+   },
+   "right": {
+    "name": "Ulta",
+    "value": "₹2,600",
+    "points": [
+     "Hafte 1 se",
+     "Oct-Dec ₹4,550"
+    ]
+   },
+   "winner": "right",
+   "note": "Kul jama dono mein ₹68,900. Par ek aur fayda hai..."
+  },
+  {
+   "type": "compare",
+   "title": "Byaj bhi lagbhag double",
+   "left": {
+    "name": "Seedha",
+    "value": "₹716",
+    "points": [
+     "3% savings a/c"
+    ]
+   },
+   "right": {
+    "name": "Ulta",
+    "value": "₹1,391",
+    "points": [
+     "Bada paisa pehle"
+    ]
+   },
+   "winner": "right",
+   "note": "Aur saal ke ant mein ₹68,900 ka kya karein?"
+  },
+  {
+   "type": "stat",
+   "label": "Har saal ₹68,900 PPF mein, 15 saal",
+   "value": "₹18.69 lakh",
+   "caption": "Jama ₹10.34 lakh. Abhi ki dar 7.1% maan kar; dar badal sakti hai."
+  },
+  {
+   "type": "list",
+   "title": "Shuru karne se pehle",
+   "items": [
+    "Salary se alag account",
+    "52 khaane ka chart, har hafte tick",
+    "Card ka karz pehle chukao"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo kehta hai paisa bachta hi nahi",
+   "tool": "Free SIP Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

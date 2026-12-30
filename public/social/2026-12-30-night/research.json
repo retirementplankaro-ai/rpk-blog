@@ -1,0 +1,55 @@
+{
+ "source": "vidIQ instagram outlier search (1 call, 5 credits). Balance 40 before; evening rule 40-5=35 >= 5 x 4 days left until reset 3 Jan 2027, so call allowed. 35 left after.",
+ "queries": [
+  "vidiq_instagram_tiktok_outlier_search: 52 week saving challenge, save money every week challenge, small savings trick rupees (India, en/hi, after 30 Jun 2026, outlier_score)",
+  "WebSearch: 52 week saving challenge India rupees reel hindi",
+  "WebSearch: small savings interest rates January-March 2027 (RD 6.7%, PPF 7.1% for Oct-Dec 2026; Jan-Mar 2027 rates due 31 Dec)"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DhdOcAeTmuh",
+   "views": "5.6M (176x median)",
+   "hook": "2027 ka money plant",
+   "format": "new-year savings challenge",
+   "thumb_layout": "question / big number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgILfUASoXq",
+   "views": "2.3M (285x median)",
+   "hook": "₹365 se shuru karo, roz ₹1 kam = ₹66,795 in 1 year",
+   "format": "Sirf X se: reverse daily challenge, total number first",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhUGuP1T1Pw",
+   "views": "1.5M (3062x median)",
+   "hook": "Rozana 10 rupaye se shuru karo, saal ke ant tak ₹55,800",
+   "format": "Sirf X se: date-based challenge, calculations on screen",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhSRQ9px918",
+   "views": "661.5K (171x median)",
+   "hook": "₹5,000 a month becomes ₹1 lakh by December 2027",
+   "format": "2027 savings plan with table",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhDcf6TTEOv",
+   "views": "424.2K (362x median)",
+   "hook": "₹1 se shuru karke 2027 mein ₹66,795 bachao",
+   "format": "Sirf X se: incremental challenge",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "Number-first new-year challenge: '₹50 se shuru karo, 52 hafte baad ₹68,900' (big_number cover with rising chart), then the twist (Oct-Dec ₹29,900) and the reverse trick that the 2.3M reel used (start big, go down), with our own computed numbers",
+ "angle": "Sirf X rupaye se",
+ "why": "4 of the top 5 India outliers in the last 6 months are incremental savings challenges with the yearly total in the hook, posted just before 2027. Big_number not used in the last 2 posts (versus, strike). Morning angle was Myth vs Sach.",
+ "cover_check": {
+  "who": "2027 mein bachat karna chahne wale (red tag '2027 mein bachat?')",
+  "rupees": "₹50 se shuru, 52 hafte baad ₹68,900 jama",
+  "labelled": "Yes: '52 hafte baad' sticker above, 'har hafte ₹50 badhao' label below the number",
+  "phone_grid": "Yes, one giant lime number and 13 words",
+  "colour": "charcoal_lime, not in last 7 posts (navy_cyan, maroon_gold, deep_teal, sunset_orange, royal_purple, emerald, crimson)"
+ }
+}

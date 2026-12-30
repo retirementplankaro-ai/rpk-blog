@@ -1,0 +1,12 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "पचास रुपये से शुरू करो, बावन हफ़्ते में अड़सठ हज़ार नौ सौ।", "cap": "₹50 se shuru karo, 52 hafte mein ₹68,900."},
+  {"type": "rows", "title": "52 week challenge", "items": ["Hafte 1: ₹50", "Hafte 2: ₹100", "Hafte 52: ₹2,600"], "say": "पहले हफ़्ते पचास, दूसरे हफ़्ते सौ, हर हफ़्ते पचास बढ़ाओ।", "cap": "Pehle hafte ₹50, phir ₹100, har hafte ₹50 badhao."},
+  {"type": "count", "title": "Aakhri 3 mahine (Oct-Dec)", "value": 29900, "prefix": "₹", "note": "isi waqt log chhod dete hain", "say": "पर आख़िरी तीन महीनों में उनतीस हज़ार नौ सौ डालने पड़ते हैं।", "cap": "Par aakhri 3 mahine mein ₹29,900 daalne padte hain."},
+  {"type": "rows", "title": "Trick: ulta chalao", "items": ["Hafte 1: ₹2,600", "Hafte 52: sirf ₹50", "Kul wahi ₹68,900"], "say": "ट्रिक: उल्टा चलाओ। पहले हफ़्ते छब्बीस सौ, आख़िरी हफ़्ते सिर्फ़ पचास।", "cap": "Trick: ulta chalao. Pehle hafte ₹2,600, aakhri hafte sirf ₹50."},
+  {"type": "bars", "title": "Byaj (3% savings account)", "items": [["Seedha", 716, "₹716"], ["Ulta", 1391, "₹1,391"]], "say": "कुल वही, पर ब्याज लगभग डबल। सात सौ सोलह की जगह तेरह सौ इक्यानवे।", "cap": "Kul wahi, par byaj lagbhag double: ₹716 ki jagah ₹1,391."},
+  {"type": "cta", "title": "Us dost ko bhejo jo kehta hai paisa bachta hi nahi", "tool": "Free SIP Calculator", "say": "ये रील उस दोस्त को भेजो, जो कहता है पैसा बचता ही नहीं।", "cap": "Us dost ko bhejo jo kehta hai paisa bachta hi nahi."}
+ ]
+}
