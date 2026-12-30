@@ -1,0 +1,23 @@
+{
+ "slug": "ipo-allotment-status-kaise-check-kare",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "IPO lagaya hai?",
+ "l1": "Allotment status kab",
+ "l2": "3 din ka hisaab",
+ "items": [
+  [
+   "Result",
+   "T+1"
+  ],
+  [
+   "Shares ya paisa",
+   "T+2"
+  ],
+  [
+   "Listing",
+   "T+3"
+  ]
+ ],
+ "_theme_used": "royal_blue"
+}
