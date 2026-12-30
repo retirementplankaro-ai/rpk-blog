@@ -1,0 +1,23 @@
+{
+ "slug": "loan-recovery-agent-rules-2027",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "EMI chhooti hai?",
+ "l1": "Recovery agent niyam",
+ "l2": "1 Jan 2027 se",
+ "items": [
+  [
+   "Call ka samay",
+   "8 se 7 baje"
+  ],
+  [
+   "Pehli visit",
+   "1 din notice"
+  ],
+  [
+   "Phone lock deri",
+   "₹250/ghanta"
+  ]
+ ],
+ "_theme_used": "maroon_gold"
+}
