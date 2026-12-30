@@ -55,7 +55,7 @@ SBI ki 6.05% FD, quarterly compounding ke saath, saal ka lagbhag 6.19% deti hai.
 - **20% slab (cess ke saath 20.8%):** asli return 4.9%, paisa double hone mein **14.5 saal**
 - **30% slab (cess ke saath 31.2%):** asli return 4.26%, paisa double hone mein **16.6 saal**
 
-Matlab 30% slab wale ke liye FD lagbhag post office savings jitni dheemi ho jaati hai. Isi wajah se PPF, jiska 7.1% poora tax-free hai, high slab walon ke liye kaafi aage nikal jaata hai. PPF ka poora hisaab [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) mein dekhiye.
+Matlab 30% slab wale ke liye FD lagbhag post office savings jitni dheemi ho jaati hai. Isi wajah se PPF, jiska 7.1% poora tax-free hai, high slab walon ke liye kaafi aage nikal jaata hai. PPF ka poora hisaab [PPF 15 saal mein kitna milega](https://www.retirementplankaro.com/ppf-calculator/) mein dekhiye.
 
 ## Twist 2: mehngai bhi double hoti hai
 

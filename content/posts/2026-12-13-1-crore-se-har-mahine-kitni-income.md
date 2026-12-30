@@ -26,7 +26,7 @@ Ye teeno number sach hain, par teeno alag cheez naapte hain. Is article mein dek
 - Fixed raqam 30 saal chalaani ho: lagbhag **₹77,391 mahina**
 - Har saal 6% badhti raqam, 30 saal tak: shuruaat **₹42,060 mahina** se
 
-SWP ka poora hisaab humne pehle bhi samjhaaya hai: [SWP se har mahine kitna nikaal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/).
+SWP ka poora hisaab humne pehle bhi samjhaaya hai: [SWP se har mahine kitna nikaal sakte hain](https://www.retirementplankaro.com/articles/annuity-vs-swp-retirement-income/).
 
 ## Twist: ₹58,333 ki value 20 saal baad kitni?
 
@@ -38,7 +38,7 @@ November 2026 mein retail mehngaai 6.17% thi. Lambe samay ke liye 6% maan kar �
 - 20 saal baad: aaj ke **₹18,189** jitni
 - 25 saal baad: aaj ke **₹13,592** jitni
 
-Ulta dekhiye: aaj ka ₹58,333 ka lifestyle 20 saal baad chalaane ke liye lagbhag **₹1,87,082 mahina** chahiye. Agar 60 par retire hue, to 80 ki umar tak FD ki income aadhi se bhi kam lagne lagegi. Mehngaai ka poora hisaab yahan hai: [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/).
+Ulta dekhiye: aaj ka ₹58,333 ka lifestyle 20 saal baad chalaane ke liye lagbhag **₹1,87,082 mahina** chahiye. Agar 60 par retire hue, to 80 ki umar tak FD ki income aadhi se bhi kam lagne lagegi. Mehngaai ka poora hisaab yahan hai: [Inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/).
 
 Isliye asli sawaal "kitna byaaj milega" nahi, balki "kitne saal tak badhti income milegi" hai.
 
@@ -74,7 +74,7 @@ Bahut se parivaar teeno ko milaate hain: kuch saal ka kharcha FD mein, ek base p
 
 ## Takeaway
 
-₹1 crore bada number lagta hai, aur 60 ki umar mein ye sach mein kaam aata hai. Par 30 saal ki retirement ke liye, mehngaai ke saath badhti income ke hisaab se, ye lagbhag ₹42,000 mahina hi deta hai. Agar aapka aaj ka kharcha isse zyada hai, to ya to corpus bada karna hoga, ya retirement thoda der se. Kitna corpus chahiye, ye [Retirement corpus calculator wala article](/retirement-ke-liye-kitna-corpus-chahiye/) bata dega. Aur ₹1 lakh mahina chahiye to [uska corpus yahan](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) dekhiye. Pehle saal kitne percent nikaalna surakshit hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein hai, aur chhote corpus ka hisaab [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) mein.
+₹1 crore bada number lagta hai, aur 60 ki umar mein ye sach mein kaam aata hai. Par 30 saal ki retirement ke liye, mehngaai ke saath badhti income ke hisaab se, ye lagbhag ₹42,000 mahina hi deta hai. Agar aapka aaj ka kharcha isse zyada hai, to ya to corpus bada karna hoga, ya retirement thoda der se. Kitna corpus chahiye, ye [Retirement corpus calculator wala article](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/) bata dega. Aur ₹1 lakh mahina chahiye to [uska corpus yahan](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) dekhiye. Pehle saal kitne percent nikaalna surakshit hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein hai, aur chhote corpus ka hisaab [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) mein.
 
 ## FAQ
 

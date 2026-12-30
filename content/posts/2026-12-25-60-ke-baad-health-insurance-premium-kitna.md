@@ -56,7 +56,7 @@ Umar badhne aur medical kharche badhne, dono se premium har saal badhta hai. Do 
 
 Twist ye hai: Sharma ji ne cover ₹10 lakh ka liya, par 20 saal mein premium hi ₹11-14 lakh ho gaya. Isliye retirement plan mein health premium ki alag line banana zaroori hai.
 
-Ye paisa aaj kitna alag rakhna chahiye? Agar ye fund 7% saal kamaye, to aaj ke hisaab se ₹5.5 lakh (8% badhat wale case mein) se ₹6.7 lakh (10% wale case mein) alag rakhne honge. Yani sirf health premium ke liye retirement corpus mein lagbhag ₹6 lakh ka hissa. Apna poora corpus kaise nikalein, ye [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) wale article mein step by step samjhaya hai. Pati patni dono ke premium ko retirement plan mein kaise jodein, iska hisaab [pati patni retirement plan](/pati-patni-1-5-lakh-income-retirement-plan/) mein hai.
+Ye paisa aaj kitna alag rakhna chahiye? Agar ye fund 7% saal kamaye, to aaj ke hisaab se ₹5.5 lakh (8% badhat wale case mein) se ₹6.7 lakh (10% wale case mein) alag rakhne honge. Yani sirf health premium ke liye retirement corpus mein lagbhag ₹6 lakh ka hissa. Apna poora corpus kaise nikalein, ye [retirement ke liye kitna corpus chahiye](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/) wale article mein step by step samjhaya hai. Pati patni dono ke premium ko retirement plan mein kaise jodein, iska hisaab [pati patni retirement plan](/pati-patni-1-5-lakh-income-retirement-plan/) mein hai.
 
 ## Worked example 2: Verma couple, 65 aur 60 saal
 
@@ -93,7 +93,7 @@ Plan A har saal ₹17,450 bachata hai. Par maan lijiye ek din ₹6 lakh ka hospi
 | 20% co-pay wala plan | 20% | ₹1,20,000 | ₹4,80,000 |
 | Plan B | 0% | ₹0 | ₹6,00,000 |
 
-Ek bade claim mein Plan A ka ₹1.8 lakh ka bojh, Plan B ke 10 saal ke extra premium (₹1.74 lakh) ke barabar hai. Isliye co-pay sirf tab lein jab aapke paas emergency fund ho jo ye hissa chuka sake. Kitna emergency fund rakhein, ye [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein samjhaya hai.
+Ek bade claim mein Plan A ka ₹1.8 lakh ka bojh, Plan B ke 10 saal ke extra premium (₹1.74 lakh) ke barabar hai. Isliye co-pay sirf tab lein jab aapke paas emergency fund ho jo ye hissa chuka sake. Kitna emergency fund rakhein, ye [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) mein samjhaya hai.
 
 Gupta ji 70+ hain, to unhe Ayushman Vay Vandana card bhi banwana chahiye. Empanelled hospital mein ye ₹5 lakh tak ka extra suraksha kavach hai, private policy ke saath bhi.
 
@@ -110,7 +110,7 @@ Gupta ji 70+ hain, to unhe Ayushman Vay Vandana card bhi banwana chahiye. Empane
 
 - **Sirf premium dekh kar plan chunna.** Sabse sasta plan aksar 30-50% co-pay ya bimari-wise sub-limit wala hota hai.
 - **Purani bimari chhupana.** BP, sugar ya thyroid na batane par claim reject ho sakta hai. Sab kuch proposal form mein likhein.
-- **Retirement corpus mein premium na ginna.** Example 1 mein dekha, 20 saal mein ₹11-14 lakh. Ye kharcha [inflation ke saath kaise badhta hai](/inflation-se-retirement-kharcha-kitna-badhega/), wo bhi samajh lein.
+- **Retirement corpus mein premium na ginna.** Example 1 mein dekha, 20 saal mein ₹11-14 lakh. Ye kharcha [inflation ke saath kaise badhta hai](https://www.retirementplankaro.com/inflation-calculator/), wo bhi samajh lein.
 - **Parents ko apni corporate policy par chhod dena.** Job badli ya chhuti, to parents ka cover bhi gaya.
 - **Ayushman Vay Vandana ko ignore karna.** 70+ par ye bina premium ka ₹5 lakh cover hai.
 

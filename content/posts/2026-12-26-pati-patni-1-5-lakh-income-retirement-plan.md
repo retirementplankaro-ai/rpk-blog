@@ -49,7 +49,7 @@ Ab twist dekhiye. Agar Rohit-Neha sochein "abhi to shaadi hui hai, 5 saal baad s
 
 Ek aur baat. Agar plan sirf Rohit ke 85 saal tak banaya hota (25 saal ka retirement), to corpus ₹7.81 crore aata. Neha ki lambi umar ka hisaab na lagaane se ₹1.7 crore ki kami reh jaati, aur wo kami Neha ko 80 ke baad akele jhelni padti.
 
-SIP har saal 10% badhane ka matlab hai ki salary bhi badhni chahiye. 28ve saal tak ye SIP ₹2.56 lakh mahina ho jayegi. Isliye EPF ka contribution bhi isi saving mein gin lijiye. Step-up ka poora hisaab hamare [step-up SIP wale article](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+SIP har saal 10% badhane ka matlab hai ki salary bhi badhni chahiye. 28ve saal tak ye SIP ₹2.56 lakh mahina ho jayegi. Isliye EPF ka contribution bhi isi saving mein gin lijiye. Step-up ka poora hisaab hamare [step-up SIP wale article](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai.
 
 ## Worked example 2: Amit (40) aur Pooja (37), ek hi kamaane wala
 
@@ -113,7 +113,7 @@ Har account mein nominee ek doosre ko banaiye, aur ek simple will zaroor likhiye
 6. **Suraksha pehle.** Dono ka term insurance (kamaane wale ka zaroor), family floater health cover, aur 6 mahine ka emergency fund.
 7. **Har saal ek "money date".** Salary badhne par SIP badhaiye, nominee check kijiye, aur plan dobara chalaiye.
 
-Akele ke liye umar ke hisaab se target [30 ki umar tak kitni savings honi chahiye](/30-ki-umar-tak-kitni-savings-honi-chahiye/) mein dekhiye. Corpus kaise nikaalte hain, iska basic tareeka hamare [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) article mein hai.
+Akele ke liye umar ke hisaab se target [30 ki umar tak kitni savings honi chahiye](/30-ki-umar-tak-kitni-savings-honi-chahiye/) mein dekhiye. Corpus kaise nikaalte hain, iska basic tareeka hamare [retirement ke liye kitna corpus chahiye](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/) article mein hai.
 
 ## FAQ
 

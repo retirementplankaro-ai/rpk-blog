@@ -57,7 +57,7 @@ Zaroori nahi. Lumpsum ka sabse bada darr hai: paisa daalte hi market gir jaaye. 
 3. **10 saal wala paisa dheere-dheere equity mein.** ₹10 lakh ko 6-12 mahine mein baraabar hisson mein daalne ka tareeka (STP) girte market ka darr kam karta hai.
 4. **Apna risk jaanein.** Agar 30-40% ki giraavat dekh kar neend udd jaati hai, to equity ka hissa kam rakhiye. [Risk profile test](https://retirementplankaro.com/risk-profile-test/?utm_source=blog&utm_medium=article&utm_campaign=10-lakh-lumpsum-10-saal-mein-kitna-banega) 2 minute mein bata deta hai.
 
-Lumpsum aur SIP mein se kab kya theek hai, ye [lumpsum vs SIP](/lumpsum-vs-sip-kya-behtar/) wale post mein samjhaaya hai. Lumpsum ke saath har mahine kitna invest karna theek hai, iska hisaab [1 lakh salary par kitna invest karein](/1-lakh-salary-par-kitna-invest-karein/) mein hai.
+Lumpsum aur SIP mein se kab kya theek hai, ye [lumpsum vs SIP](https://www.retirementplankaro.com/articles/lumpsum-vs-sip/) wale post mein samjhaaya hai. Lumpsum ke saath har mahine kitna invest karna theek hai, iska hisaab [1 lakh salary par kitna invest karein](/1-lakh-salary-par-kitna-invest-karein/) mein hai.
 
 ## 5 saal der karne ki keemat
 

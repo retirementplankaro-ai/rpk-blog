@@ -41,7 +41,7 @@ Ek baat dhyan dijiye. 45 wale ka target chhota dikhta hai, kyunki mehngaai ke sa
 
 Iska matlab ye nahi ki 40 par der ho gayi. Matlab ye hai ki **ab aur der nahi karni**. 40 se 45 ki deri, 30 se 35 ki deri se kahin zyada mehngi hai.
 
-Step-up SIP itna fark kyun daalti hai, ye [step-up SIP wale article](/step-up-sip-se-kitna-zyada-banega/) mein detail mein hai.
+Step-up SIP itna fark kyun daalti hai, ye [step-up SIP wale article](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein detail mein hai.
 
 ## Example 1: Amit, 40 saal, ₹75,000 salary, sirf PF
 

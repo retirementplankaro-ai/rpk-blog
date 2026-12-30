@@ -44,7 +44,7 @@ Apne amount aur saal ke liye seedha hisaab yahan dekh sakte hain: [Free SIP Calc
 
 To ₹1,000 se shuru kariye, par wahan rukiye mat. ₹3,000 ki SIP ka 15 saal wala hisaab yahan hai: [3000 SIP 15 saal mein kitna banega](/3000-sip-15-saal-mein-kitna-banega/).
 
-**3. Har saal thoda badhaiye (step-up).** Agar ₹1,000 ki SIP ko har saal 10% badhayein (pehle saal ₹1,000, doosre saal ₹1,100, aise hi), to 20 saal mein aapka kul paisa ₹6.87 lakh lagta hai aur 12% par fund lagbhag **₹19.89 lakh** ban sakta hai. Yani seedhi SIP se lagbhag dugna. Step-up ka poora hisaab [Step Up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+**3. Har saal thoda badhaiye (step-up).** Agar ₹1,000 ki SIP ko har saal 10% badhayein (pehle saal ₹1,000, doosre saal ₹1,100, aise hi), to 20 saal mein aapka kul paisa ₹6.87 lakh lagta hai aur 12% par fund lagbhag **₹19.89 lakh** ban sakta hai. Yani seedhi SIP se lagbhag dugna. Step-up ka poora hisaab [Step Up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai.
 
 ## Twist jo zyaadatar log miss karte hain: tax aur mehangai
 

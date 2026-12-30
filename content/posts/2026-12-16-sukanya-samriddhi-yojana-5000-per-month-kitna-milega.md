@@ -62,7 +62,7 @@ Ek saath ₹60,000 nahi hain? Koi baat nahi, har mahine daaliye. Bas **5 tareekh
 - 15 saal baad: **₹17.28 lakh** (yahan paisa daalna band)
 - 21 saal baad: **₹27.73 lakh**
 
-Yani 15 saal ke baad aap kuch nahi daalte, phir bhi khaata **₹10.45 lakh** badhta hai. PPF mein bhi yahi hota hai. Uska hisaab [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) wale post mein hai.
+Yani 15 saal ke baad aap kuch nahi daalte, phir bhi khaata **₹10.45 lakh** badhta hai. PPF mein bhi yahi hota hai. Uska hisaab [PPF mein 1.5 lakh 15 saal](/ppf-mein-1-5-lakh-15-saal-maturity/) wale post mein hai.
 
 ## Beti ki abhi ki umar se sab badal jaata hai
 

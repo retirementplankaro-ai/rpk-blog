@@ -95,7 +95,7 @@ Yahan twist hai. Niyam aasaan hua, par annuity 20% hi li to pension bhi aadhi ho
 
 2026 mein "purchase price wapas" wale options ke rate moti taur par 5.7% se 6.4% dikhe hain. Asli rate aapki umar aur us din ke quote par nirbhar hai.
 
-Tax bhi dhyan se dekhiye. Tax-free sirf corpus ka 60% hai. 80% nikaala, to upar ka 20% slab ke hisaab se taxable ho sakta hai. Poora hisaab [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/) mein hai.
+Tax bhi dhyan se dekhiye. Tax-free sirf corpus ka 60% hai. 80% nikaala, to upar ka 20% slab ke hisaab se taxable ho sakta hai. Poora hisaab [NPS se kitni pension milegi](https://www.retirementplankaro.com/nps-calculator/) mein hai.
 
 ## Teen log, teen alag pension
 

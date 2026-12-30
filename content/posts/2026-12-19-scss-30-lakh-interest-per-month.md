@@ -64,7 +64,7 @@ SCSS ka interest 5 saal tak fix rehta hai. Par kharcha har saal badhta hai. 6% m
 - Aaj ke ₹20,500 ki value 5 saal baad lagbhag **₹15,319** jitni
 - 10 saal baad lagbhag **₹11,447** jitni
 
-Yani SCSS aapke retirement ka safe base hai, poora plan nahi. Isiliye retirement corpus ka ek hissa aise jagah bhi rehna chahiye jo lambe samay mein mehangai se aage badh sake. Ye hisaab hamare post [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) mein detail mein hai. Badhte kharche ke saath ek corpus kitne saal chalta hai, ye [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) mein dekhiye.
+Yani SCSS aapke retirement ka safe base hai, poora plan nahi. Isiliye retirement corpus ka ek hissa aise jagah bhi rehna chahiye jo lambe samay mein mehangai se aage badh sake. Ye hisaab hamare post [Inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/) mein detail mein hai. Badhte kharche ke saath ek corpus kitne saal chalta hai, ye [50 lakh corpus kitne saal chalega](/50-lakh-corpus-kitne-saal-chalega/) mein dekhiye.
 
 ## SCSS vs FD: ₹30 lakh par fark
 

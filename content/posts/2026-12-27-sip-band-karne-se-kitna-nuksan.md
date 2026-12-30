@@ -38,7 +38,7 @@ Ye sabse zaroori baat hai, aur zyada log ise miss karte hain. Teesre saal jo ₹
 
 Matlab SIP ke shuru ke saalon ka har rupaya sabse lamba chalta hai. Isliye shuru mein break lena sabse mehnga hai. Same 1 saal ka break agar aakhri (20th) saal mein lete, to nuksan sirf **₹1.28 lakh** hota. Break wahi, nuksan saat guna alag.
 
-Yahi compounding ka niyam aap [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) wale post mein bhi dekh sakte hain: aakhri saalon mein corpus sabse tez badhta hai, par wo badhat shuru ke paise se hi aati hai.
+Yahi compounding ka niyam aap [10000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) wale post mein bhi dekh sakte hain: aakhri saalon mein corpus sabse tez badhta hai, par wo badhat shuru ke paise se hi aati hai.
 
 ## Market girne par SIP rokna: asli twist
 
@@ -58,9 +58,9 @@ Kabhi-kabhi SIP rokna majboori hoti hai: job chali gayi, ghar mein medical kharc
 2. **Pause option dekhein.** Kai fund houses kuch mahino ke liye SIP pause karne ki suvidha dete hain. Pause ke baad wo apne aap shuru ho jaati hai, isliye "baad mein shuru karunga" bhool mein nahi badalta.
 3. **Jama paisa mat nikaalein.** SIP rokne se pehle wala paisa fund mein hi rehta hai aur badhta rehta hai. Nuksan tab bada hota hai jab log units bhi bech dete hain.
 4. **Wapas aate hi thoda zyada daalein.** 1 saal ke break ke baad agar baaki 17 saal **₹11,460** mahina daalein (₹10,000 ki jagah), to 20 saal ka target wapas pakad lete hain.
-5. **Agli baar ke liye emergency fund.** 6 mahine ka kharcha alag rakha ho to SIP ko haath lagane ki naubat kam aati hai. Kitna rakhein, ye [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein hai.
+5. **Agli baar ke liye emergency fund.** 6 mahine ka kharcha alag rakha ho to SIP ko haath lagane ki naubat kam aati hai. Kitna rakhein, ye [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) mein hai.
 
-Aur jab income badhe, to SIP bhi badhaiye. [Step-up SIP](/step-up-sip-se-kitna-zyada-banega/) wala hisaab dikhata hai ki har saal thoda badhana kitna bada fark laata hai.
+Aur jab income badhe, to SIP bhi badhaiye. [Step-up SIP](https://www.retirementplankaro.com/articles/step-up-sip-explained/) wala hisaab dikhata hai ki har saal thoda badhana kitna bada fark laata hai.
 
 ## Ek galti jo nuksan ko double kar deti hai
 

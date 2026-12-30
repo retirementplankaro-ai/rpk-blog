@@ -130,7 +130,7 @@ Meena ke paas EPF aur mutual fund milakar ₹60 lakh hain. 10% par ye ₹2.51 cr
 - ₹50,900 se shuru, har saal 10% badhakar: wahi target
 - 62 par retire ho to shuruaat sirf lagbhag **₹35,900** se
 
-Do saal zyada kaam, aur shuruaati SIP ₹15,000 kam. Step-up ka poora asar [step-up SIP wale article](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+Do saal zyada kaam, aur shuruaati SIP ₹15,000 kam. Step-up ka poora asar [step-up SIP wale article](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai.
 
 ## 6 galtiyan jo ₹1 lakh ki income tod deti hain
 

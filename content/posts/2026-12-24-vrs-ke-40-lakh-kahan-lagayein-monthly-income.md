@@ -63,7 +63,7 @@ SCSS ka paisa har 3 mahine aata hai. Isliye pehle quarter ka byaaj savings accou
 
 **Tax:** Agar Ramesh ji ki aur koi income nahi, to new tax regime mein basic chhoot ₹4 lakh hai aur ₹12 lakh tak ki income par rebate. kul ₹2.98 lakh byaaj (SCSS + MIS) par koi tax nahi banega. Bank ya post office TDS na kaate, iske liye Form 15G (60 se kam umar) ya 15H (60 ke upar) har saal jama karein.
 
-**Twist:** 6% mehngai par aaj ka ₹24,817, 5 saal baad sirf **₹18,544** jitna kaam karega, aur 10 saal baad **₹13,857** jitna. Yaani ye plan pehle 5 saal ke liye mazboot hai, par 10-15 saal ke liye isme growth ka hissa jodna padega. Example 3 mein yahi dikhaya hai. Mehngai ka poora asar [inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) wale post mein samjhaya hai.
+**Twist:** 6% mehngai par aaj ka ₹24,817, 5 saal baad sirf **₹18,544** jitna kaam karega, aur 10 saal baad **₹13,857** jitna. Yaani ye plan pehle 5 saal ke liye mazboot hai, par 10-15 saal ke liye isme growth ka hissa jodna padega. Example 3 mein yahi dikhaya hai. Mehngai ka poora asar [inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/) wale post mein samjhaya hai.
 
 SCSS ke quarterly byaaj ka poora hisaab [SCSS 30 lakh interest per month](/scss-30-lakh-interest-per-month/) mein hai, aur MIS ki single vs joint wali chaal [Post Office MIS 9 lakh](/post-office-mis-9-lakh-interest-per-month/) wale post mein.
 
@@ -93,7 +93,7 @@ Unhone ye chuna:
 
 Aaj income ₹18,450 hai, yaani Example 1 se kam. Par 10 saal baad jab SCSS ka byaaj mehngai ke kaaran halka lagega, tab ye ₹23.67 lakh ka bucket kharche ko upar khinchega. Isi ko "bucket strategy" kehte hain: paas ka kharcha safe jagah se, door ka kharcha growth se.
 
-Growth bucket se baad mein har mahine kitna nikal sakte hain, ye [free SWP Calculator](https://retirementplankaro.com/swp-calculator/?utm_source=blog&utm_medium=article&utm_campaign=vrs-ke-40-lakh-kahan-lagayein-monthly-income) se check karein. Ek idea ke liye: ₹40 lakh par 8% saalana return maan kar, 25 saal tak lagbhag **₹30,873 mahina** nikal sakte hain, aur 7% par **₹28,271**. Lekin isme 25 saal baad paisa khatam ho jaata hai aur return pakka nahi. Poora hisaab [SWP se har mahine kitna nikal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/) mein hai.
+Growth bucket se baad mein har mahine kitna nikal sakte hain, ye [free SWP Calculator](https://retirementplankaro.com/swp-calculator/?utm_source=blog&utm_medium=article&utm_campaign=vrs-ke-40-lakh-kahan-lagayein-monthly-income) se check karein. Ek idea ke liye: ₹40 lakh par 8% saalana return maan kar, 25 saal tak lagbhag **₹30,873 mahina** nikal sakte hain, aur 7% par **₹28,271**. Lekin isme 25 saal baad paisa khatam ho jaata hai aur return pakka nahi. Poora hisaab [SWP se har mahine kitna nikal sakte hain](https://www.retirementplankaro.com/articles/annuity-vs-swp-retirement-income/) mein hai.
 
 ## Galtiyan jo VRS ke baad sabse mehngi padti hain
 

@@ -73,7 +73,7 @@ Neeche table mein dekhiye ki alag umar mein PF shuru hone par 58 tak kitna baneg
 
 Apni row dhoondhiye. 25 aur 35 ke beech sirf 10 saal ka fark hai, par ₹30,000 basic par corpus ₹2.01 crore se ghat kar ₹70.2 lakh reh jaata hai. Lagbhag teen guna kam.
 
-Ab sawaal ye hai ki ye corpus retirement ke liye kaafi hai ya nahi. Uske liye padhiye: [Retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/). PF ke saath pension kaise jodein, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai.
+Ab sawaal ye hai ki ye corpus retirement ke liye kaafi hai ya nahi. Uske liye padhiye: [Retirement ke liye kitna corpus chahiye](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/). PF ke saath pension kaise jodein, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai.
 
 ## Sabse mehngi galti: job change par PF nikaal lena
 

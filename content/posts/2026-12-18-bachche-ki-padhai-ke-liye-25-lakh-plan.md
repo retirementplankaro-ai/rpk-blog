@@ -56,7 +56,7 @@ Rohit 32 saal ke hain, salary ₹85,000 mahina. Beta 3 saal ka hai. Target: aaj 
 
 **Option A: seedhi SIP.** ₹16,663 mahina, 15 saal tak, 12% maan kar. Kul jama: lagbhag ₹30 lakh. Baaki lagbhag ₹49.3 lakh compounding se.
 
-**Option B: step-up SIP.** ₹9,584 mahine se shuru, har saal 10% badhayein (jaise salary badhti hai). 15ve saal tak SIP lagbhag ₹36,400 ho jaayegi. Kul jama ₹36.5 lakh, par shuru mein jeb par bojh aadha. Step-up ka poora fayda hamare [step-up SIP](/step-up-sip-se-kitna-zyada-banega/) article mein hai.
+**Option B: step-up SIP.** ₹9,584 mahine se shuru, har saal 10% badhayein (jaise salary badhti hai). 15ve saal tak SIP lagbhag ₹36,400 ho jaayegi. Kul jama ₹36.5 lakh, par shuru mein jeb par bojh aadha. Step-up ka poora fayda hamare [step-up SIP](https://www.retirementplankaro.com/articles/step-up-sip-explained/) article mein hai.
 
 **Agar Rohit 5 saal ruk gaye?** Beta 8 saal ka, sirf 10 saal bache. Wahi ₹79.3 lakh ke liye ab 11% par **₹37,332 mahina** chahiye. Paanch saal ki deri ne SIP 2.2 guna kar di.
 

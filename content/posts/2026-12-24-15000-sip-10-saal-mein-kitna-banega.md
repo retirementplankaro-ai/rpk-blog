@@ -39,7 +39,7 @@ Par poora sach ye hai:
 - 12% par wahi SIP **₹75.69 lakh** banati hai.
 - 10% par **₹62.69 lakh**.
 
-Yani 3% ka fark ₹26 lakh ka fark bana deta hai. Plan 10% par banaiye. Zyada mila to bonus. Aur agar 10 saal mein hi ₹1 crore chahiye, to 12% par lagbhag **₹43,041 mahina** lagana padega, ₹15,000 nahi. ₹15,000 ki SIP 12% par ₹1 crore tak lagbhag 17 saal mein pahunchti hai. Kitne saal mein kitna, iska poora hisaab [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) wali post mein hai.
+Yani 3% ka fark ₹26 lakh ka fark bana deta hai. Plan 10% par banaiye. Zyada mila to bonus. Aur agar 10 saal mein hi ₹1 crore chahiye, to 12% par lagbhag **₹43,041 mahina** lagana padega, ₹15,000 nahi. ₹15,000 ki SIP 12% par ₹1 crore tak lagbhag 17 saal mein pahunchti hai. Kitne saal mein kitna, iska poora hisaab [₹10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) wali post mein hai.
 
 ## Do dost, ek hi SIP: 10 saal baad ka faisla
 
@@ -65,7 +65,7 @@ Har saal salary badhti hai. Agar SIP bhi har saal 10% badha dein (₹15,000, phi
 - Aapka kul paisa: ₹28.69 lakh
 - Banega: lagbhag **₹50.61 lakh** (12% par)
 
-Yani seedhi SIP se ₹15.76 lakh zyada. Isme se ₹10.69 lakh aapka extra paisa hai, baaki kamaai. Iska poora table [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+Yani seedhi SIP se ₹15.76 lakh zyada. Isme se ₹10.69 lakh aapka extra paisa hai, baaki kamaai. Iska poora table [step-up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai.
 
 ## Tax kitna katega?
 

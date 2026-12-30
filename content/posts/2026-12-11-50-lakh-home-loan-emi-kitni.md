@@ -74,7 +74,7 @@ Bank aam taur par dekhte hain ki saari EMI milakar net (in-hand) salary ka 40-50
 - **25 saal:** EMI ₹40,261, salary lagbhag **₹81,000 se ₹1.01 lakh**.
 - **30 saal:** EMI ₹38,446, salary lagbhag **₹77,000 se ₹96,000**.
 
-Car loan ya personal loan pehle se chal raha ho to ye limit kam ho jaati hai. Poora hisaab [salary par kitna home loan milega](/salary-par-kitna-home-loan-milega/) mein hai. Chhota loan soch rahe hain to [30 lakh home loan EMI](/30-lakh-home-loan-emi-kitni/) ki table dekhiye. Loan se pehle 6 mahine ki EMI ka [emergency fund](/emergency-fund-kitna-hona-chahiye/) alag rakhiye.
+Car loan ya personal loan pehle se chal raha ho to ye limit kam ho jaati hai. Poora hisaab [salary par kitna home loan milega](/salary-par-kitna-home-loan-milega/) mein hai. Chhota loan soch rahe hain to [30 lakh home loan EMI](/30-lakh-home-loan-emi-kitni/) ki table dekhiye. Loan se pehle 6 mahine ki EMI ka [emergency fund](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) alag rakhiye.
 
 ## ₹45.9 lakh byaaj kaise bachega?
 

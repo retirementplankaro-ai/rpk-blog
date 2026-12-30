@@ -57,7 +57,7 @@ Agar aap har saal SIP 10% badhaate hain (pehle saal ₹2,000, doosre saal ₹2,2
 - **15 saal mein:** lagbhag ₹17.37 lakh (aapka paisa ₹7.63 lakh)
 - **20 saal mein:** lagbhag ₹39.78 lakh (aapka paisa ₹13.75 lakh)
 
-20 saal mein seedhi SIP ₹20 lakh, step up wali lagbhag ₹40 lakh. Lagbhag dugna. Aur har saal sirf ₹200-₹400 ka izaafa, jo salary hike ke saamne bahut chhota hai. Iska poora hisaab [step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai. Thoda zyada laga sakte hain to [10000 SIP 10 saal mein kitna banega](/10000-sip-10-saal-mein-kitna-banega/) bhi dekhiye.
+20 saal mein seedhi SIP ₹20 lakh, step up wali lagbhag ₹40 lakh. Lagbhag dugna. Aur har saal sirf ₹200-₹400 ka izaafa, jo salary hike ke saamne bahut chhota hai. Iska poora hisaab [step up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai. Thoda zyada laga sakte hain to [10000 SIP 10 saal mein kitna banega](/10000-sip-10-saal-mein-kitna-banega/) bhi dekhiye.
 
 ## RD se tulna aur mehangai ka sach
 

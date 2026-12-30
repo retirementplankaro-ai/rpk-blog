@@ -65,7 +65,7 @@ Yahi ₹5,000 agar equity mutual fund SIP mein jaaye, to tasveer kuch aisi ho sa
 
 1. **1-5 saal ka pakka kharcha:** bachche ki fees, shaadi, gaadi ka down payment, ghar ki repair. Yahan paisa ghatna nahi chahiye, RD sahi hai.
 2. **Bachat ki aadat daalni ho:** har mahine auto-debit se RD, chhoti rakam se shuru. ₹1,000 se bhi.
-3. **Emergency fund banana ho:** RD se dheere-dheere jodein, phir FD ya savings mein rakhein. Kitna chahiye, [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein hai.
+3. **Emergency fund banana ho:** RD se dheere-dheere jodein, phir FD ya savings mein rakhein. Kitna chahiye, [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) mein hai.
 4. **Retirement jaisa 15-20 saal ka lakshya:** sirf RD kaafi nahi. Tax ke baad RD ka return mehngai ke kareeb hi rehta hai.
 
 Apni rakam, rate aur samay daal kar maturity khud nikaaliye [Free RD Calculator](https://retirementplankaro.com/rd-calculator/?utm_source=blog&utm_medium=article&utm_campaign=rd-mein-har-mahine-kitna-banega) se, aur SIP se milaane ke liye [SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=rd-mein-har-mahine-kitna-banega) dekhiye.

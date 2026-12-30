@@ -84,7 +84,7 @@ Itne deductions tab bante hain jab badi HRA (mehenge sheher mein kiraya), home l
 ## 12 lakh salary wale ye 3 galtiyan na karein
 
 1. **Sirf tax bachane ke liye 80C mein paisa daalna:** new regime mein 80C ka koi fayda nahi. Investment apne goal ke liye karein, tax ke liye nahi.
-2. **Employer NPS ko ignore karna:** new regime mein bhi employer ka NPS contribution (basic ka 14% tak) deduction mein jaata hai. Ye retirement ke liye bhi achha hai. Pension kitni ban sakti hai, yahan dekhein: [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/).
+2. **Employer NPS ko ignore karna:** new regime mein bhi employer ka NPS contribution (basic ka 14% tak) deduction mein jaata hai. Ye retirement ke liye bhi achha hai. Pension kitni ban sakti hai, yahan dekhein: [NPS se kitni pension milegi](https://www.retirementplankaro.com/nps-calculator/).
 3. **Bachat ko kharch mein udaa dena:** old regime ke mukaable bacha ₹9,300 mahina agar SIP ya VPF mein jaaye, to lambe samay mein bada corpus ban sakta hai. VPF ka hisaab: [VPF mein extra paisa kitna fayda](/vpf-mein-extra-paisa-kitna-fayda/).
 
 Regime har saal badal sakte hain (salaried ke liye), to ITR bharne se pehle dono ka hisaab zaroor karein. Badi ya complex income ho to CA se confirm karein.

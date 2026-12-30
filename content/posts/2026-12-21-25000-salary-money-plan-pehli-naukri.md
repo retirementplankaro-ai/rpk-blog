@@ -96,7 +96,7 @@ Order galat ho to sahi investment bhi kaam nahi aata. Ye kram rakhiye:
 1. **Mehnga karz pehle khatam.** Credit card ya loan app ka udhaar ho to SIP rok kar pehle wahi chukaiye.
 2. **Ek mahine ka zaroori kharcha** alag khate ya RD mein.
 3. **Suraksha.** Health cover (ESI, company ya apna). Saath mein PMJJBY (₹436 saal, ₹2 lakh life cover, umar 18 se 50) aur PMSBY (₹20 saal, ₹2 lakh accident cover, umar 18 se 70). Dono mila kar **₹456 saal**, yaani ₹38 mahina.
-4. **3 mahine ka emergency fund.** Akele kamaane wale hain to baad mein ise 6 mahine tak le jaaiye. Poora hisaab: [Emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
+4. **3 mahine ka emergency fund.** Akele kamaane wale hain to baad mein ise 6 mahine tak le jaaiye. Poora hisaab: [Emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/).
 5. **SIP badhaaiye,** 7 saal ya usse lambe goal ke liye.
 
 RD kyun? SBI ne 15 December 2026 se 1 se 2 saal ki RD par dar 6.50% ki hai. ₹4,500 mahina yahan surakshit rehta hai aur rozmarra ke khate se door bhi. 2-3 saal mein chahiye wala paisa (bike, course, shaadi) equity SIP mein mat rakhiye.

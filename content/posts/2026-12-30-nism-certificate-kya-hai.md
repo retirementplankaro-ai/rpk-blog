@@ -110,7 +110,7 @@ Ye sawaal hamne khud banaye hain, ye NISM workbook ya asli exam se nahi liye gay
 **Sawaal 5.** Series XVII (Retirement Adviser) kis regulator ke niyam ke tahat zaroori hai?
 (a) SEBI (b) RBI (c) PFRDA (d) IRDAI
 
-**Jawab: (c) PFRDA.** Ye exam PFRDA (Retirement Adviser) Regulations, 2016 ke tahat registered retirement advisers ke liye hai. NPS ki basic samajh ke liye hamara lekh [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/) bhi dekh sakte hain.
+**Jawab: (c) PFRDA.** Ye exam PFRDA (Retirement Adviser) Regulations, 2016 ke tahat registered retirement advisers ke liye hai. NPS ki basic samajh ke liye hamara lekh [NPS se kitni pension milegi](https://www.retirementplankaro.com/nps-calculator/) bhi dekh sakte hain.
 
 ## Aam galtiyan jo log karte hain
 

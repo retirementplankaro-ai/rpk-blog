@@ -87,7 +87,7 @@ Agar aapka naya loan 8% ki jagah 8.5% par mila:
 - **20 saal:** EMI **₹1,255 mahina** zyada (₹33,458 se ₹34,713).
 - **30 saal:** EMI **₹1,406 mahina** zyada (₹29,351 se ₹30,757).
 
-Floating loan par rate aage ghat bhi sakta hai aur badh bhi sakta hai. Isliye loan jitna jaldi khatam hoga, rate ka risk utna kam rahega. Loan se pehle 6 mahine ki EMI ka [emergency fund](/emergency-fund-kitna-hona-chahiye/) alag rakhiye, taaki naukri ya health ki dikkat mein EMI na tootey.
+Floating loan par rate aage ghat bhi sakta hai aur badh bhi sakta hai. Isliye loan jitna jaldi khatam hoga, rate ka risk utna kam rahega. Loan se pehle 6 mahine ki EMI ka [emergency fund](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) alag rakhiye, taaki naukri ya health ki dikkat mein EMI na tootey.
 
 ## Galtiyan jo bachni chahiye
 

@@ -75,7 +75,7 @@ Paisa wahi, return wahi. Fark sirf itna ki aakhir mein badi rakam par return lag
 
 Maan lijiye Meena ne paisa lagaaya aur pehle hi saal market **30% gir gaya**. ₹1 lakh ka ₹70,000 reh gaya. Phir baaki 19 saal 12% mila. 20 saal baad lagbhag **₹6.03 lakh**, yani saalana 9.4%.
 
-Number kam hua, par khel khatam nahi hua. Shart ek hi thi: usne ₹70,000 dekh kar paisa nikaala nahi. Isliye equity mein wahi ₹1 lakh jaaye jiski 10 saal ya zyada zaroorat na ho. Darr lage to paisa 6 se 12 hisson mein daal sakte hain. Uska poora hisaab [lumpsum vs SIP](/lumpsum-vs-sip-kya-behtar/) mein hai.
+Number kam hua, par khel khatam nahi hua. Shart ek hi thi: usne ₹70,000 dekh kar paisa nikaala nahi. Isliye equity mein wahi ₹1 lakh jaaye jiski 10 saal ya zyada zaroorat na ho. Darr lage to paisa 6 se 12 hisson mein daal sakte hain. Uska poora hisaab [lumpsum vs SIP](https://www.retirementplankaro.com/articles/lumpsum-vs-sip/) mein hai.
 
 ## 1% ka chhota sa kharcha, ₹1.58 lakh ka fark
 

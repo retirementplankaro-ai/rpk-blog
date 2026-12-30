@@ -75,7 +75,7 @@ Shart sirf ek: loan lene ke baad card phir se mat bhariye. Warna do karz ho jaay
 
 ₹2.61 lakh ka byaaj sirf kharcha nahi hai. Wahi ₹2,611 mahina agar 30 saal kisi lambi bachat mein jaata, to wo aapke retirement ka hissa ban sakta tha. 45% saal ka karz rakh kar 12% ki bachat karna, ek haath se paani bharna aur doosre se baalti mein chhed karna hai.
 
-Isliye retirement planning ka pehla kadam SIP nahi, **mehnga karz khatam karna** hai. Uske baad ek chhota emergency fund, taaki agli baar zaroorat pade to card na nikalna pade. Kitna emergency fund chahiye, iska hisaab [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein hai.
+Isliye retirement planning ka pehla kadam SIP nahi, **mehnga karz khatam karna** hai. Uske baad ek chhota emergency fund, taaki agli baar zaroorat pade to card na nikalna pade. Kitna emergency fund chahiye, iska hisaab [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) mein hai.
 
 ## 5 aadatein jo card ke byaaj se bachaati hain
 

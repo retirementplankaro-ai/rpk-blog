@@ -66,7 +66,7 @@ NISM ki curriculum mein 12 chapter hain. Neeche har chapter ka matlab simple sha
 
 Workbook ka current version kaunsa hai, ye nism.ac.in par check karein. NISM ke FAQ ke mutabik enrolment ke baad workbook ki soft copy milti hai, aur printed workbook Taxmann ke through milti hai. Hamesha latest version se hi padhein, kyunki SEBI ke niyam badalte rehte hain aur exam naye version se aata hai.
 
-Taxation chapter ke liye hamara lekh [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) madad karega, aur SIP ka concept samajhne ke liye [lumpsum vs SIP](/lumpsum-vs-sip-kya-behtar/) padh sakte hain.
+Taxation chapter ke liye hamara lekh [mutual fund par tax kaise lagta hai](/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/) madad karega, aur SIP ka concept samajhne ke liye [lumpsum vs SIP](https://www.retirementplankaro.com/articles/lumpsum-vs-sip/) padh sakte hain.
 
 ## 3 hafte ka study plan (roz 1.5 se 2 ghante)
 

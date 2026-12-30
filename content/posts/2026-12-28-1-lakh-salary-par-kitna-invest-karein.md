@@ -45,7 +45,7 @@ Agar aapka rent ya EMI bahut zyada hai aur zaroori kharche ₹60,000 tak jaate h
 
 ## Investment se pehle 3 neev
 
-**1. Emergency fund: 6 mahine ka kharcha.** Agar mahine ka kharcha ₹60,000 hai, to ₹3.6 lakh ka fund chahiye, bank FD ya liquid jagah mein. Isse job jaane ya bimaari ke waqt SIP todni nahi padti. Kitna fund kis haalat mein chahiye, ye [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein hai.
+**1. Emergency fund: 6 mahine ka kharcha.** Agar mahine ka kharcha ₹60,000 hai, to ₹3.6 lakh ka fund chahiye, bank FD ya liquid jagah mein. Isse job jaane ya bimaari ke waqt SIP todni nahi padti. Kitna fund kis haalat mein chahiye, ye [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) mein hai.
 
 **2. Term insurance: saal ki income ka 10 se 15 guna.** ₹12 lakh saal ki income par ₹1.2 crore se ₹1.8 crore ka cover. Agar ghar ka loan hai, to loan ki rakam bhi jodiye. Premium kitna lagta hai, ye [1 crore term insurance premium kitna](/1-crore-term-insurance-premium-kitna/) mein dekhiye.
 
@@ -74,7 +74,7 @@ Ye crore wale number bade lagte hain, par mehngai bhi dekhiye. Aaj ka ₹60,000 
 Ghar ki kamaai ₹1 lakh in-hand hai, ₹25,000 home loan EMI jaati hai. Investment ke liye ₹20,000 bachte hain. Wo ise do hisson mein baant-te hain:
 
 - **₹15,000 retirement SIP**, 25 saal (60 ki umar tak): 10% par lagbhag **₹2.01 crore**, 12% par lagbhag **₹2.85 crore**.
-- Agar har saal salary badhne par SIP 10% badhaayein (step-up), to yahi plan 10% par lagbhag **₹4.93 crore** aur 12% par lagbhag **₹6.41 crore** ban sakta hai. Step-up ka poora fayda [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein samjhaya gaya hai.
+- Agar har saal salary badhne par SIP 10% badhaayein (step-up), to yahi plan 10% par lagbhag **₹4.93 crore** aur 12% par lagbhag **₹6.41 crore** ban sakta hai. Step-up ka poora fayda [step-up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein samjhaya gaya hai.
 - **₹5,000 mahina Sukanya Samriddhi** (saal ka ₹60,000) beti ke liye, 15 saal jama. Abhi ki 8.2% dar par 21 saal mein lagbhag **₹28.7 lakh** banenge, jabki jama sirf ₹9 lakh hoga. Dhyan rahe, Sukanya ki dar har teen mahine sarkar tay karti hai, aage badal sakti hai.
 
 Neha aur Amit ke liye sabse bada kaam: home loan khatam hone par EMI ka ₹25,000 seedha SIP mein daalna, kharch mein nahi.

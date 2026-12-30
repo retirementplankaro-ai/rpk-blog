@@ -50,7 +50,7 @@ Aaj 60 ke kai log 85-90 tak jeete hain, isliye 25 se 30 saal ka plan banana chah
 - **25 saal** chalana hai: shuruaat mein lagbhag **₹19,359 mahina**.
 - **30 saal** chalana hai: shuruaat mein lagbhag **₹16,490 mahina** (uske baad har saal 6% badha kar).
 
-Aur agar kharcha ₹30,000 hi hai, to 30 saal ke liye corpus lagbhag **₹91 lakh** chahiye. 8% return mil jaaye to lagbhag ₹80 lakh. Pura hisaab umar aur kharche ke saath [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) mein hai.
+Aur agar kharcha ₹30,000 hi hai, to 30 saal ke liye corpus lagbhag **₹91 lakh** chahiye. 8% return mil jaaye to lagbhag ₹80 lakh. Pura hisaab umar aur kharche ke saath [retirement ke liye kitna corpus chahiye](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/) mein hai.
 
 ## ₹50 lakh ko lamba kaise chalaayein
 
@@ -59,7 +59,7 @@ Aur agar kharcha ₹30,000 hi hai, to 30 saal ke liye corpus lagbhag **₹91 lak
 3. **Teen baalti (bucket) banaiye.** 2-3 saal ka kharcha savings ya liquid fund mein, agle 5-7 saal ka SCSS/FD/debt mein, baaki lambi avadhi ke liye. SCSS ka rate October-December 2026 quarter ke liye 8.2% hai, aur ₹30 lakh tak ki limit hai. January-March 2027 ka rate abhi announce nahi hua (aam taur par 31 December ke aas-paas aata hai).
 4. **Har saal ek baar check kijiye.** Agar corpus anumaan se tez gir raha hai, to kharcha thoda kam karna 10 saal baad ki pareshani se behtar hai.
 
-SWP kaise set karein aur har mahine kitna nikaalna safe hai, ye [SWP se har mahine kitna nikal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/) mein detail mein hai. Badi rakam ke liye [1 crore retirement mein kitna milega](/1-crore-se-har-mahine-kitni-income/) bhi padhiye. Mashhoor 4% wala rule India mein kitna tikta hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein hai. Retirement ki poori guide main site par hai: [Retirement planning guide](https://www.retirementplankaro.com/articles/retirement/).
+SWP kaise set karein aur har mahine kitna nikaalna safe hai, ye [SWP se har mahine kitna nikal sakte hain](https://www.retirementplankaro.com/articles/annuity-vs-swp-retirement-income/) mein detail mein hai. Badi rakam ke liye [1 crore retirement mein kitna milega](/1-crore-se-har-mahine-kitni-income/) bhi padhiye. Mashhoor 4% wala rule India mein kitna tikta hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein hai. Retirement ki poori guide main site par hai: [Retirement planning guide](https://www.retirementplankaro.com/articles/retirement/).
 
 ## FAQ
 

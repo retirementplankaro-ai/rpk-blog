@@ -71,7 +71,7 @@ Apni EMI aur byaj [Loan EMI Calculator](https://retirementplankaro.com/loan-emi-
 
 ### Trick 5: Card se cash kabhi mat nikalo
 
-Cash withdrawal par interest-free period hota hi nahi. Byaj **pehle din se** lagta hai, aur upar se aam taur par 2.5% ya kam se kam ₹500 fee. ₹10,000 nikale aur 30 din mein chukaye, to bhi lagbhag ₹436 byaj + ₹500 fee + GST. Emergency ke liye card nahi, [emergency fund](/emergency-fund-kitna-hona-chahiye/) rakho.
+Cash withdrawal par interest-free period hota hi nahi. Byaj **pehle din se** lagta hai, aur upar se aam taur par 2.5% ya kam se kam ₹500 fee. ₹10,000 nikale aur 30 din mein chukaye, to bhi lagbhag ₹436 byaj + ₹500 fee + GST. Emergency ke liye card nahi, [emergency fund](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) rakho.
 
 ## Ye tricks kab kaam NAHI karti
 

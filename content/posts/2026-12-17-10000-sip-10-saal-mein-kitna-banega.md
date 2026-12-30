@@ -80,13 +80,13 @@ Isme wo SIP bhi hain jinka samay poora ho gaya. Isliye har band SIP ghabrahat na
 2. **Kuch mahine pause kijiye.** Kai fund house ye suvidha dete hain. Apne fund house se poochh lein.
 3. **Rokna hi pade to paisa mat nikaaliye.** Upar Rahul ka number yaad rakhiye.
 
-Baar baar SIP isliye rukti hai kyunki achanak kharcha aa jaata hai. Iska ilaaj pehle [emergency fund](/emergency-fund-kitna-hona-chahiye/) banana hai.
+Baar baar SIP isliye rukti hai kyunki achanak kharcha aa jaata hai. Iska ilaaj pehle [emergency fund](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) banana hai.
 
 ## Har saal thoda badhayein to?
 
 ₹10,000 se shuru karke har saal 10% badhayein, to 12% par 10 saal mein **₹33.7 lakh** banta hai. Aapka paisa ₹19.1 lakh lagta hai. 5% badhayein to ₹27.9 lakh.
 
-Agar aapka lakshya 1 crore hai, to ₹10,000 ki SIP ko 10 saal kaafi nahi. 10 saal mein 1 crore ke liye 12% par lagbhag ₹43,000 mahina chahiye. [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) wale post mein poora raasta hai.
+Agar aapka lakshya 1 crore hai, to ₹10,000 ki SIP ko 10 saal kaafi nahi. 10 saal mein 1 crore ke liye 12% par lagbhag ₹43,000 mahina chahiye. [₹10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) wale post mein poora raasta hai.
 
 ## Tax aur mehangai ke baad haath mein kitna?
 

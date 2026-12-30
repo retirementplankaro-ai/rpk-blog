@@ -33,7 +33,7 @@ Aaj ka ₹30,000, 6% mehngaai par:
 - 25 saal baad (35 ki umar wale ke liye 60 par): lagbhag **₹1,28,756 mahina**
 - 30 saal baad (30 ki umar wale ke liye 60 par): lagbhag **₹1,72,305 mahina**
 
-Ye lifestyle badhne ka number nahi hai. Ye sirf wahi doodh, sabzi, bijli aur dawai ka kharcha hai, 30 saal baad ke daam par. Mehngaai ka poora asar yahan samjhaaya hai: [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/).
+Ye lifestyle badhne ka number nahi hai. Ye sirf wahi doodh, sabzi, bijli aur dawai ka kharcha hai, 30 saal baad ke daam par. Mehngaai ka poora asar yahan samjhaaya hai: [Inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/).
 
 Retirement ke baad bhi kharcha har saal 6% badhta rahega. Isliye corpus aisa chahiye jo 30 saal tak badhti income de.
 
@@ -71,7 +71,7 @@ Ek baat dhyan dijiye: 40 wale Sanjay ka corpus number chhota dikhta hai, kyunki 
 
 Rohit ke paas 30 saal hain. Uske liye **₹4,098 ki SIP**, jo har saal 10% badhe, kaafi hai. Ye uski salary ka sirf 8% hai.
 
-Agar return 11% ki jagah 9% hi mila, to ye raqam badh kar **₹5,549** ho jaati hai. Isliye Rohit ke liye ₹5,500 se shuru karna ek safe raasta hai. Step-up SIP kaise kaam karti hai, yahan dekhein: [Step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/).
+Agar return 11% ki jagah 9% hi mila, to ye raqam badh kar **₹5,549** ho jaati hai. Isliye Rohit ke liye ₹5,500 se shuru karna ek safe raasta hai. Step-up SIP kaise kaam karti hai, yahan dekhein: [Step up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/).
 
 ### Example 2: Neha, 35 saal, shaadi ke baad shuru
 
@@ -101,7 +101,7 @@ Sirf 5 saal ki deri se SIP lagbhag double ho jaati hai. 10 saal ki deri par lagb
 - **Term aur health insurance premium:** lagbhag ₹2,000
 - **Baaki (ghoomna, kapde, tyohaar):** ₹4,500
 
-EPF ka ₹3,000 salary se pehle hi kat jaata hai, isliye budget haath mein aane wale lagbhag ₹47,000 ka hai. Pehle 6 mahine ka emergency fund banaiye, taaki kisi musibat mein SIP band na karni pade: [Emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
+EPF ka ₹3,000 salary se pehle hi kat jaata hai, isliye budget haath mein aane wale lagbhag ₹47,000 ka hai. Pehle 6 mahine ka emergency fund banaiye, taaki kisi musibat mein SIP band na karni pade: [Emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/).
 
 ## Tax ka sach: ₹50,000 salary par NPS ka tax fayda kaam nahi aata
 

@@ -52,7 +52,7 @@ Table ko dhyan se dekhiye (12% par):
 
 Aakhri 5 saal mein aapne sirf ₹12 lakh aur daale. Par fund **₹98.9 lakh** badh gaya. Pehle 15 saal mein jitna bana, lagbhag utna hi aakhri 5 saal mein ban gaya.
 
-Iska ulta matlab bhi samajhiye. Agar aap SIP 5 saal **der se** shuru karte hain, to aap sirf ₹12 lakh "kam" nahi lagate. Aap lagbhag ₹1 crore kho dete hain. Isliye "agle saal se shuru karunga" sabse mehngi soch hai. Kitne saal mein ₹1 crore banta hai, iska poora hisaab [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) wali post mein hai.
+Iska ulta matlab bhi samajhiye. Agar aap SIP 5 saal **der se** shuru karte hain, to aap sirf ₹12 lakh "kam" nahi lagate. Aap lagbhag ₹1 crore kho dete hain. Isliye "agle saal se shuru karunga" sabse mehngi soch hai. Kitne saal mein ₹1 crore banta hai, iska poora hisaab [₹10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) wali post mein hai.
 
 ## Step-up SIP: salary ke saath SIP bhi badhaiye
 
@@ -61,7 +61,7 @@ Har saal salary badhti hai. Agar SIP bhi har saal 10% badha dein (₹20,000, phi
 - Aapka kul paisa: ₹1.37 crore
 - Banega: lagbhag **₹3.98 crore**
 
-Yani seedhi SIP se lagbhag dugna. Bina 20% return maane, sirf thoda thoda badhaakar. Iska poora table [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai. Ghar mein do kamaane wale hain to dono ki SIP milakar retirement ka plan kaise banta hai, ye [pati patni retirement plan](/pati-patni-1-5-lakh-income-retirement-plan/) mein dekhiye.
+Yani seedhi SIP se lagbhag dugna. Bina 20% return maane, sirf thoda thoda badhaakar. Iska poora table [step-up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai. Ghar mein do kamaane wale hain to dono ki SIP milakar retirement ka plan kaise banta hai, ye [pati patni retirement plan](/pati-patni-1-5-lakh-income-retirement-plan/) mein dekhiye.
 
 ## Tax kitna katega?
 

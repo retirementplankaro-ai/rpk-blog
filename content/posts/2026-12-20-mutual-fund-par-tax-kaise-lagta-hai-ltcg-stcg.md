@@ -81,7 +81,7 @@ Rajesh ne equity fund mein ₹10 lakh ek saath lagaye. 12% par 10 saal baad valu
 
 **Bachat: ₹1,45,600.** Ye isliye kyunki har saal ki ₹1.25 lakh ki chhoot, jo warna bekaar jaati, use ho gayi.
 
-Dhyan rakhiye: wapas khareedne par 12 mahine ki ghadi phir se shuru hoti hai. Exit load wale fund mein pehle load check kariye. Lumpsum aur SIP mein kya behtar hai, wo [lumpsum vs SIP](/lumpsum-vs-sip-kya-behtar/) mein hai.
+Dhyan rakhiye: wapas khareedne par 12 mahine ki ghadi phir se shuru hoti hai. Exit load wale fund mein pehle load check kariye. Lumpsum aur SIP mein kya behtar hai, wo [lumpsum vs SIP](https://www.retirementplankaro.com/articles/lumpsum-vs-sip/) mein hai.
 
 ### Example 3: Sunita, 58 saal, debt fund mein ₹5 lakh
 

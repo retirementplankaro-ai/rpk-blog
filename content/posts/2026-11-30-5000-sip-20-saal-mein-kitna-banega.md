@@ -57,9 +57,9 @@ Sirf 2% return ke fark se ₹12-16 lakh ka fark aa jaata hai. Isliye plan banate
 
 12% return maan kar ₹5,000 SIP se ₹1 crore lagbhag **25.5 saal** mein banta hai. 10% return par lagbhag 28.8 saal, aur 14% par lagbhag 22.9 saal.
 
-Agar 1 crore 20 saal mein hi chahiye, to 12% par lagbhag ₹10,009 mahina SIP chahiye. Ye poori table yahan hai: [1 crore ke liye kitna SIP karna padega](/1-crore-ke-liye-kitna-sip/).
+Agar 1 crore 20 saal mein hi chahiye, to 12% par lagbhag ₹10,009 mahina SIP chahiye. Ye poori table yahan hai: [1 crore ke liye kitna SIP karna padega](https://www.retirementplankaro.com/articles/sip-for-1-crore/).
 
-Lekin ek aasaan raasta bhi hai: **step up**. ₹5,000 se shuru karke SIP har saal 10% badhaate rahein, to 20 saal mein (12% maan kar) lagbhag **₹99.4 lakh** banta hai, yaani lagbhag 1 crore. Isme aapka paisa ₹34.4 lakh hota hai. Poora step up hisaab padhein: [Step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/).
+Lekin ek aasaan raasta bhi hai: **step up**. ₹5,000 se shuru karke SIP har saal 10% badhaate rahein, to 20 saal mein (12% maan kar) lagbhag **₹99.4 lakh** banta hai, yaani lagbhag 1 crore. Isme aapka paisa ₹34.4 lakh hota hai. Poora step up hisaab padhein: [Step up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/).
 
 ## 5 saal der se shuru kiya to kitna nuksaan?
 
@@ -105,4 +105,4 @@ Lambe samay ke equity plan ke liye 10-12% maan kar chalna samajhdaari hai. Pichl
 
 ### Kya ₹5000 SIP retirement ke liye kaafi hai?
 
-Akele ₹5,000 se kaafi bada corpus banane mein lamba samay lagta hai. Pehle apna retirement number nikaalein, phir SIP tay karein: [Retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/).
+Akele ₹5,000 se kaafi bada corpus banane mein lamba samay lagta hai. Pehle apna retirement number nikaalein, phir SIP tay karein: [Retirement ke liye kitna corpus chahiye](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/).

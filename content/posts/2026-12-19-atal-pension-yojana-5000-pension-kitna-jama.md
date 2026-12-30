@@ -56,7 +56,7 @@ APY ki pension **inflation ke saath nahi badhti**. Aaj 30 ke ho to pension 30 sa
 - 5% mehangai par: aaj ke lagbhag **₹1,157** jitni
 - 6% mehangai par: aaj ke lagbhag **₹871** jitni
 
-Ulta dekhiye: aaj jo kharcha ₹5,000 mein chalta hai, wahi 30 saal baad 6% mehangai par lagbhag **₹28,717** ka hoga. Ye hisaab hamare post [Inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) mein detail mein hai.
+Ulta dekhiye: aaj jo kharcha ₹5,000 mein chalta hai, wahi 30 saal baad 6% mehangai par lagbhag **₹28,717** ka hoga. Ye hisaab hamare post [Inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/) mein detail mein hai.
 
 Isliye APY ko retirement ka base samjhiye, poora plan nahi.
 
@@ -68,7 +68,7 @@ Isliye APY ko retirement ka base samjhiye, poora plan nahi.
 - **Late payment:** contribution chhoot gaya to har mahine ₹1 se ₹10 tak penalty (amount ke hisaab se).
 - **Jaldi exit:** 60 se pehle apni marzi se nikalne par sirf aapka jama aur us par kamaai wapas milti hai, charges kaat kar.
 
-Matlab saaf hai: zyaadatar salaried log jo tax bharte hain, unke liye APY ka darwaza band hai. Unke liye NPS khula hai, jisme limit bhi nahi hai. NPS se kitni pension ban sakti hai, ye hamare post [NPS se kitni pension milegi](/nps-se-kitni-pension-milegi/) mein dekhiye, aur apna number [NPS calculator](https://retirementplankaro.com/nps-calculator/?utm_source=blog&utm_medium=article&utm_campaign=atal-pension-yojana-5000-pension-kitna-jama) se nikaaliye.
+Matlab saaf hai: zyaadatar salaried log jo tax bharte hain, unke liye APY ka darwaza band hai. Unke liye NPS khula hai, jisme limit bhi nahi hai. NPS se kitni pension ban sakti hai, ye hamare post [NPS se kitni pension milegi](https://www.retirementplankaro.com/nps-calculator/) mein dekhiye, aur apna number [NPS calculator](https://retirementplankaro.com/nps-calculator/?utm_source=blog&utm_medium=article&utm_campaign=atal-pension-yojana-5000-pension-kitna-jama) se nikaaliye.
 
 ## Kiske liye sahi hai APY?
 

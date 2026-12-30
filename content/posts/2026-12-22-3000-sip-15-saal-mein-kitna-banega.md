@@ -58,7 +58,7 @@ Agar aap 20 saal tak rukh sakte hain, to yahi ₹3,000 lagbhag ₹29.97 lakh tak
 
 ## Ek chhota badlaav: har saal 10% step-up
 
-Salary har saal badhti hai, to SIP bhi badhaiye. Agar ₹3,000 ki SIP ko har saal 10% badhayein (pehle saal ₹3,000, doosre saal ₹3,300, aise hi), to 15 saal mein aapka kul paisa lagbhag ₹11.44 lakh lagta hai aur 12% par fund lagbhag **₹26.05 lakh** ban sakta hai. Seedhi SIP se ₹10.9 lakh zyada. Poora hisaab [step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein dekhiye.
+Salary har saal badhti hai, to SIP bhi badhaiye. Agar ₹3,000 ki SIP ko har saal 10% badhayein (pehle saal ₹3,000, doosre saal ₹3,300, aise hi), to 15 saal mein aapka kul paisa lagbhag ₹11.44 lakh lagta hai aur 12% par fund lagbhag **₹26.05 lakh** ban sakta hai. Seedhi SIP se ₹10.9 lakh zyada. Poora hisaab [step up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein dekhiye.
 
 Aur agar shuru se hi ₹6,000 kar sakein, to 15 saal mein 12% par lagbhag ₹30.27 lakh. Amount dugna, fund bhi dugna.
 
@@ -84,7 +84,7 @@ Aur agar shuru se hi ₹6,000 kar sakein, to 15 saal mein 12% par lagbhag ₹30.
 
 ### Kya 3000 SIP se 1 crore ban sakta hai?
 
-12% return par lagbhag 30 saal mein ₹1.06 crore ban sakta hai. 15 saal mein 1 crore ke liye kahin zyada SIP chahiye. Iska poora hisaab [1 crore ke liye kitna SIP](/1-crore-ke-liye-kitna-sip/) mein hai.
+12% return par lagbhag 30 saal mein ₹1.06 crore ban sakta hai. 15 saal mein 1 crore ke liye kahin zyada SIP chahiye. Iska poora hisaab [1 crore ke liye kitna SIP](https://www.retirementplankaro.com/articles/sip-for-1-crore/) mein hai.
 
 ### 3000 SIP par tax kitna lagega?
 

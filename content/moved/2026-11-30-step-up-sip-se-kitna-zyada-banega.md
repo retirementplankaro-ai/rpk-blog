@@ -58,7 +58,7 @@ Agar target 20 saal mein ₹1 crore hai (12% return maan kar):
 - **5% step up:** ₹7,279 mahina se shuru
 - **10% step up:** sirf ₹5,028 mahina se shuru
 
-Yaani jinki abhi salary kam hai, unke liye step up SIP sabse aasaan raasta hai. Aaj chhota shuru kariye, har saal badhaate rahiye. 1 crore ke liye alag-alag saal ki poori table yahan hai: [1 crore ke liye kitna SIP karna padega](/1-crore-ke-liye-kitna-sip/). Aur agar ₹10,000 ki SIP pehle se chal rahi hai, to 1 crore kitne saal mein banega, ye bhi usi post ki dusri table mein hai.
+Yaani jinki abhi salary kam hai, unke liye step up SIP sabse aasaan raasta hai. Aaj chhota shuru kariye, har saal badhaate rahiye. 1 crore ke liye alag-alag saal ki poori table yahan hai: [1 crore ke liye kitna SIP karna padega](/1-crore-ke-liye-kitna-sip/). Aur agar ₹10,000 ki SIP pehle se chal rahi hai, to ye dekhein: [10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/).
 
 ## Step up SIP kitne percent rakhein?
 

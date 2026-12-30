@@ -40,7 +40,7 @@ Seedha asar chhota lagta hai. Par asli asar dusri jagah hai. Diesel mehenga hota
 
 - **Mahine ka budget 3-5% buffer ke saath banaiye.** Fuel aur ghar ka kharcha ek saath badh sakta hai. Apna asli kharcha [Expense Calculator](https://retirementplankaro.com/expense-calculator/?utm_source=blog&utm_medium=article&utm_campaign=petrol-diesel-price-badhega-2027) se ek baar nikal lijiye.
 - **Emergency fund check kijiye.** Kam se kam 6 mahine ka kharcha alag rakhiye. FD mein rakhte hain to rates ka taaza haal [bank liquidity crunch: FD rate aur EMI](/bank-liquidity-crunch-fd-rate-emi/) mein dekhiye.
-- **Retirement plan mein mehngai ko 6-7% maan kar chaliye**, 4% nahi. Aaj ka ₹50,000 ka kharcha aage kitna ho jayega, ye [Inflation Calculator](https://retirementplankaro.com/inflation-calculator/?utm_source=blog&utm_medium=article&utm_campaign=petrol-diesel-price-badhega-2027) se dekhiye. Lambi baat [is post](/inflation-se-retirement-kharcha-kitna-badhega/) mein hai.
+- **Retirement plan mein mehngai ko 6-7% maan kar chaliye**, 4% nahi. Aaj ka ₹50,000 ka kharcha aage kitna ho jayega, ye [Inflation Calculator](https://retirementplankaro.com/inflation-calculator/?utm_source=blog&utm_medium=article&utm_campaign=petrol-diesel-price-badhega-2027) se dekhiye. Lambi baat [is post](https://www.retirementplankaro.com/inflation-calculator/) mein hai.
 - **Dollar wale kharche (fees, foreign trip) pehle se plan kijiye** aur ek saath bada payment karne ki jagah thoda-thoda paisa alag rakhiye.
 
 ## Kya na karein

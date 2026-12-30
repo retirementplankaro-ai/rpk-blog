@@ -52,13 +52,13 @@ Agar aap 40 ke paas hain aur abhi shuru kar rahe hain, to ghabraiye mat, bas amo
 
 **2. Mehangai:** 6% mehangai maan lein to 30 saal baad ke ₹1.76 crore aaj ke lagbhag **₹30.7 lakh** jaise honge. Aaj ka ₹50,000 ka mahine ka kharcha 30 saal baad lagbhag ₹2.87 lakh ho jaayega. Matlab ₹5,000 ki SIP ek achhi shuruaat hai, poora retirement plan nahi.
 
-**3. Retirement par isse kitni income?** Agar ₹1.76 crore se har saal 4% nikaalein, to lagbhag **₹58,800 mahina** milta hai. 4% wala niyam India mein kitna chalta hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein dekhiye. Ye kaafi hai ya nahi, ye aapke kharche par nirbhar hai. Apna number [retirement ke liye kitna corpus chahiye](/retirement-ke-liye-kitna-corpus-chahiye/) se nikaaliye.
+**3. Retirement par isse kitni income?** Agar ₹1.76 crore se har saal 4% nikaalein, to lagbhag **₹58,800 mahina** milta hai. 4% wala niyam India mein kitna chalta hai, ye [4 percent rule India mein chalega?](/4-percent-rule-india-mein-chalega/) mein dekhiye. Ye kaafi hai ya nahi, ye aapke kharche par nirbhar hai. Apna number [retirement ke liye kitna corpus chahiye](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/) se nikaaliye.
 
 **Safe option se tulna:** Wahi ₹5,000 mahina kisi 7% waale safe option mein 30 saal lagaayein to lagbhag ₹61.4 lakh bante. Equity mein zyada sambhavna hai, par utaar-chadhaav bhi hai. Koi return guarantee nahi hota.
 
 ## Ek chhota badlaav, dugne se zyada fund: step-up SIP
 
-Salary har saal badhti hai, to SIP kyon nahi? Agar ₹5,000 ki SIP ko har saal 10% badhayein (pehle saal ₹5,000, doosre saal ₹5,500, aise hi), to 30 saal mein aapka kul paisa lagbhag ₹98.7 lakh lagta hai aur 12% par fund lagbhag **₹4.42 crore** ban sakta hai. Seedhi SIP ke ₹1.76 crore se dhai guna. Step-up ka poora hisaab [step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+Salary har saal badhti hai, to SIP kyon nahi? Agar ₹5,000 ki SIP ko har saal 10% badhayein (pehle saal ₹5,000, doosre saal ₹5,500, aise hi), to 30 saal mein aapka kul paisa lagbhag ₹98.7 lakh lagta hai aur 12% par fund lagbhag **₹4.42 crore** ban sakta hai. Seedhi SIP ke ₹1.76 crore se dhai guna. Step-up ka poora hisaab [step up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai.
 
 ## 30 saal tak SIP chalaane ke 4 niyam
 

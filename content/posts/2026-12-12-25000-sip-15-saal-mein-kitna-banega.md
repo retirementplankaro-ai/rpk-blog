@@ -52,11 +52,11 @@ Asli baat time ki hai:
 - **₹1 crore tak:** Rahul ko lagbhag 13 saal 5 mahine, Amit ko lagbhag 10 saal 10 mahine.
 - **₹2 crore tak:** Rahul ko lagbhag 18 saal 4 mahine, Amit ko lagbhag 14 saal 7 mahine.
 
-Matlab step up se ₹2 crore lagbhag 4 saal pehle. Step up ka poora hisaab aur alag-alag percentage ka asar humne [step up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein samjhaaya hai.
+Matlab step up se ₹2 crore lagbhag 4 saal pehle. Step up ka poora hisaab aur alag-alag percentage ka asar humne [step up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein samjhaaya hai.
 
 ## 5 saal der se shuru karne ki keemat
 
-Agar koi soche "abhi nahi, 5 saal baad shuru karunga", aur fir 10 saal hi SIP kar paaye, to 12% par uske paas lagbhag ₹58 lakh hoga. 15 saal wale ke ₹1.26 crore se lagbhag **₹68 lakh kam**. Aur paisa sirf ₹15 lakh kam daala tha. Pehle 5 saal ki der aakhri 5 saal ki sabse badi kamaai cheen leti hai. Kam amount se crore tak pahunchne ka hisaab [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) mein bhi dekh sakte hain. Lambe time ka asar [5000 SIP 30 saal mein kitna banega](/5000-sip-30-saal-mein-kitna-banega/) mein saaf dikhta hai.
+Agar koi soche "abhi nahi, 5 saal baad shuru karunga", aur fir 10 saal hi SIP kar paaye, to 12% par uske paas lagbhag ₹58 lakh hoga. 15 saal wale ke ₹1.26 crore se lagbhag **₹68 lakh kam**. Aur paisa sirf ₹15 lakh kam daala tha. Pehle 5 saal ki der aakhri 5 saal ki sabse badi kamaai cheen leti hai. Kam amount se crore tak pahunchne ka hisaab [₹10000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) mein bhi dekh sakte hain. Lambe time ka asar [5000 SIP 30 saal mein kitna banega](/5000-sip-30-saal-mein-kitna-banega/) mein saaf dikhta hai.
 
 ## RD se tulna, mehangai aur tax
 

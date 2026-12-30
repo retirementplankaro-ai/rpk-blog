@@ -46,7 +46,7 @@ Ye sirf theory nahi hai. Sarkari data (MoSPI, 14 December 2026) ke mutabik **Nov
 
 RBI ka apna andaaza hai ki 2026-27 mein CPI inflation lagbhag **5.3%** rahegi, aur October-December quarter mein lagbhag **6.3%**. RBI ka lambe samay ka target 4% hai (2% se 6% ki range ke andar).
 
-Lambe plan ke liye zyadatar log **6%** maan kar chalte hain. Ye na bahut kam hai, na bahut zyada. Retirement ke kharche par iska poora asar humne [inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) wale post mein dikhaya hai.
+Lambe plan ke liye zyadatar log **6%** maan kar chalte hain. Ye na bahut kam hai, na bahut zyada. Retirement ke kharche par iska poora asar humne [inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/) wale post mein dikhaya hai.
 
 ## Twist: FD mein paisa badha, par taakat ghati
 

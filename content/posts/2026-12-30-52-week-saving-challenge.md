@@ -69,11 +69,11 @@ Asli fayda tab hai jab ye challenge aadat bann jaaye. Agar aap har saal ₹68,90
 - 10 saal mein jama ₹6.89 lakh, maturity lagbhag **₹10.24 lakh**
 - 15 saal mein jama ₹10.34 lakh, maturity lagbhag **₹18.69 lakh**
 
-Ye 7.1% ko poore samay same maan kar hai. Dar badli to rakam badlegi. PPF ka poora hisaab [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) mein padhiye.
+Ye 7.1% ko poore samay same maan kar hai. Dar badli to rakam badlegi. PPF ka poora hisaab [PPF 15 saal mein kitna milega](https://www.retirementplankaro.com/ppf-calculator/) mein padhiye.
 
 Agar aap mahine ka ₹5,742 SIP mein lagaate hain, to apna andaaza is [SIP Calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=52-week-saving-challenge) se khud nikaalein. Mutual fund mein return guaranteed nahi hota, market ke saath upar-neeche hota hai.
 
-Pehli baar bachat shuru kar rahe hain? To pehla ₹68,900 **emergency fund** mein daalna sabse samajhdaari hai. Kitna chahiye, ye [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein dekhiye.
+Pehli baar bachat shuru kar rahe hain? To pehla ₹68,900 **emergency fund** mein daalna sabse samajhdaari hai. Kitna chahiye, ye [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) mein dekhiye.
 
 ## Ye trick kab kaam NAHI karti
 

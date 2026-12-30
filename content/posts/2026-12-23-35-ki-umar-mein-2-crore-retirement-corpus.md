@@ -44,7 +44,7 @@ Isiliye 2 crore ek achha pehla padaav hai, par har kisi ke liye final target nah
 
 **Step-up SIP:** ₹5,082 se shuru, har saal 10% badhao. 25ve saal mein SIP lagbhag ₹50,056 mahina hogi. Kul jama ₹60 lakh, par shuruaat mein bojh aadha se bhi kam.
 
-Kaunsa behtar? Agar aaj budget tight hai aur salary har saal badhti hai, to step-up asaan hai. Agar aap aaj zyada daal sakte hain, to flat SIP mein kam kul paisa lagta hai kyunki paisa zyada samay tak compound hota hai. Step-up ka poora hisaab [step-up SIP se kitna zyada banega](/step-up-sip-se-kitna-zyada-banega/) mein hai.
+Kaunsa behtar? Agar aaj budget tight hai aur salary har saal badhti hai, to step-up asaan hai. Agar aap aaj zyada daal sakte hain, to flat SIP mein kam kul paisa lagta hai kyunki paisa zyada samay tak compound hota hai. Step-up ka poora hisaab [step-up SIP se kitna zyada banega](https://www.retirementplankaro.com/articles/step-up-sip-explained/) mein hai.
 
 Apne number se check karna ho to [SIP calculator](https://retirementplankaro.com/sip-calculator/?utm_source=blog&utm_medium=article&utm_campaign=35-ki-umar-mein-2-crore-retirement-corpus) mein amount, saal aur return daal kar dekh lijiye.
 

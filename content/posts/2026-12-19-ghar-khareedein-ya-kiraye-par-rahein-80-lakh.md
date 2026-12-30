@@ -73,7 +73,7 @@ Rohit ₹80 lakh ka flat dekh raha hai. Waisa hi flat ₹20,000 mein kiraye par 
 
 Ab asli twist. Agar Rohit bachat ka sirf aadha nivesh kare aur aadha kharch kar de, to bhi **₹2.26 crore** banta hai, ghar se thoda hi zyada. Aur agar mahine ka bacha paisa kharch ho jaaye, sirf pehle din ke ₹21.6 lakh nivesh rahein, to sirf **₹1.29 crore**. Tab ghar saaf aage hai.
 
-Yaani kiraya tab jeetta hai jab SIP automatic ho, salary aate hi kat jaaye. Har saal kiraya badhe to SIP ghatane ka mann karega. Iska ulta sochiye: salary badhne par SIP badhaiye, [step-up SIP](/step-up-sip-se-kitna-zyada-banega/) yahi kaam karti hai.
+Yaani kiraya tab jeetta hai jab SIP automatic ho, salary aate hi kat jaaye. Har saal kiraya badhe to SIP ghatane ka mann karega. Iska ulta sochiye: salary badhne par SIP badhaiye, [step-up SIP](https://www.retirementplankaro.com/articles/step-up-sip-explained/) yahi kaam karti hai.
 
 ### Example 2: Neha aur Karan, 34 saal, Mumbai, old regime 30% slab
 
@@ -117,7 +117,7 @@ Paisa sab kuch nahi hai. Ghar ek suraksha bhi deta hai: makaan maalik nahi nikaa
 
 1. **Sirf EMI ko kiraye se milaana.** "EMI ₹53,000, kiraya ₹20,000" kehna adhoora hai. Down payment, stamp duty, maintenance aur us paise par chhoota return bhi gino.
 2. **Stamp duty bhool jaana.** ₹80 lakh par lagbhag ₹5.6 lakh. Ye paisa na wapas aata hai, na loan mein milta hai.
-3. **Emergency fund down payment mein laga dena.** Job gayi to EMI kahan se? Pehle 6 mahine ka kharcha aur EMI alag rakhiye: [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
+3. **Emergency fund down payment mein laga dena.** Job gayi to EMI kahan se? Pehle 6 mahine ka kharcha aur EMI alag rakhiye: [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/).
 4. **Kiraye par reh kar bachat kharch kar dena.** Example 1 dekhiye: bina nivesh kiraya ₹1.29 crore par ruk gaya, ghar ₹2.12 crore par.
 5. **Ghar ko "hamesha double" maanna.** RBI ka index ek saal mein 5.5% badha hai. Har shehar aur har project mein ye nahi hota, aur puraani building ki keemat dheere badhti hai.
 6. **Retirement ka paisa EMI mein jhonk dena.** 45 ke baad bada loan lene se retirement corpus kam reh jaata hai. Loan aur SIP ka santulan [home loan prepayment vs SIP](/home-loan-prepayment-vs-sip-50-lakh/) wale hisaab se samjhiye.

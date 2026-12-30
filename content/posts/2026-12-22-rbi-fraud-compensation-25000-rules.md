@@ -60,7 +60,7 @@ Bank ko domestic complaint 45 din mein aur foreign transaction wali complaint 60
 - Ye na sochein ki "ab to RBI paisa de dega". Ye fayda ek hi baar milta hai aur max ₹25,000 hai.
 - OTP, PIN ya password kisi ko na batayein, chahe call "bank" ka lage.
 - Report karne mein 5 din se zyada der na karein.
-- Emergency fund FD ya savings mein alag rakhein, taaki ek fraud se ghar ka budget na hile. Iska size jaanne ke liye hamara [Expense Calculator](https://retirementplankaro.com/expense-calculator/?utm_source=blog&utm_medium=article&utm_campaign=rbi-fraud-compensation-25000-rules) aur ye post padhein: [Emergency Fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
+- Emergency fund FD ya savings mein alag rakhein, taaki ek fraud se ghar ka budget na hile. Iska size jaanne ke liye hamara [Expense Calculator](https://retirementplankaro.com/expense-calculator/?utm_source=blog&utm_medium=article&utm_campaign=rbi-fraud-compensation-25000-rules) aur ye post padhein: [Emergency Fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/).
 
 Agar aapka paisa FD mein hai, to [SBI ke naye FD rates](/sbi-fd-rates-december-2026/) bhi dekh lijiye.
 

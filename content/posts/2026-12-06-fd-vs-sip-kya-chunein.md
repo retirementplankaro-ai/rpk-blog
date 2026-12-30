@@ -35,7 +35,7 @@ FD 6.5% par, har quarter compounding. Tax har saal ke byaaj par (30% slab = 31.2
 | 10 saal | ₹1.91 lakh | ₹1.57 lakh | ₹1.67 lakh | ₹2.16 lakh | ₹2.55 lakh | ₹2.99 lakh | ₹1.63 lakh |
 | 15 saal | ₹2.63 lakh | ₹1.96 lakh | ₹2.16 lakh | ₹3.05 lakh | ₹3.93 lakh | ₹5.05 lakh | ₹2.08 lakh |
 
-Aakhri column sabse zaroori hai. 10 saal baad aaj ka ₹1 lakh ka saamaan lagbhag ₹1.63 lakh ka hoga. 30% slab wale ki FD ₹1.57 lakh deti hai, yaani paisa badha, par asli kharid-shakti ghati. Mehngai ka poora asar [inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) mein dekhiye.
+Aakhri column sabse zaroori hai. 10 saal baad aaj ka ₹1 lakh ka saamaan lagbhag ₹1.63 lakh ka hoga. 30% slab wale ki FD ₹1.57 lakh deti hai, yaani paisa badha, par asli kharid-shakti ghati. Mehngai ka poora asar [inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/) mein dekhiye.
 
 Mutual fund ke numbers anumaan hain. 8%, 10%, 12% teeno pakke nahi hain, aur beech mein girawat aati rahegi.
 
@@ -57,12 +57,12 @@ Agar ₹1 lakh ek saath nahi, har mahine bachate hain to tulna RD (recurring dep
 - **SIP 10% par:** lagbhag **₹10.33 lakh**.
 - **SIP 12% par:** lagbhag **₹11.62 lakh**.
 
-Ek saath paisa ho to SIP mein daalein ya ek baar mein, ye [lumpsum vs SIP](/lumpsum-vs-sip-kya-behtar/) mein samjhaya hai.
+Ek saath paisa ho to SIP mein daalein ya ek baar mein, ye [lumpsum vs SIP](https://www.retirementplankaro.com/articles/lumpsum-vs-sip/) mein samjhaya hai.
 
 ## FD vs SIP: kiske liye kya?
 
 1. **Paisa 3 saal ke andar chahiye** (shaadi, ghar ka down payment, fees): FD. Itne chhote samay mein market ka risk lena theek nahi.
-2. **Emergency fund:** FD ya liquid fund. Kitna rakhna hai, [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/) mein dekhiye.
+2. **Emergency fund:** FD ya liquid fund. Kitna rakhna hai, [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) mein dekhiye.
 3. **Paisa 7 saal ya usse zyada baad chahiye:** bada hissa equity SIP mein. Lamba samay girawat ko barabar kar deta hai.
 4. **Senior citizen:** FD par 0.5% zyada byaaj milta hai. Old regime mein 80TTB ke tahat ₹50,000 tak byaaj par deduction. Bank har saal ₹1 lakh se zyada byaaj par hi TDS kaatta hai (baaki logon ke liye ₹50,000). Zyadatar seniors ke liye pakki income ka bada hissa FD jaise surakshit vikalpon mein, aur thoda equity mein, theek rehta hai. Bade amount par har mahine kitna byaaj aata hai, ye [10 lakh FD par mahine ka interest](/10-lakh-fd-par-mahine-ka-interest/) mein dekhiye.
 

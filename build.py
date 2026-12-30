@@ -203,7 +203,7 @@ def build():
     slugs = [p["slug"] for p in posts]
     if len(slugs) != len(set(slugs)):
         raise ValueError("duplicate slug in content/posts")
-    # Merged posts (data/redirects.json: {"old-slug": "kept-slug"}): the old URL gets a
+    # Merged or moved posts (data/redirects.json: {"old-slug": "kept-slug" or full main-site URL}): the old URL gets a
     # page that sends readers and Google to the kept post (instant meta refresh + canonical,
     # which Google treats as a permanent redirect; works behind the /blog/ proxy).
     redirects_file = ROOT / "data" / "redirects.json"
@@ -213,10 +213,12 @@ def build():
     for old, new in redirects.items():
         if old in by_slug:
             raise ValueError(f"{old} is both a live post and a redirect in data/redirects.json")
-        if new not in by_slug:
-            raise ValueError(f"redirect target {new} is not a post")
-        target = f"{SITE_URL}/{new}/"
-        title = html.escape(by_slug[new]["title"])
+        if new.startswith("https://"):
+            target, title = new, "Retirement Plan Karo"
+        elif new in by_slug:
+            target, title = f"{SITE_URL}/{new}/", html.escape(by_slug[new]["title"])
+        else:
+            raise ValueError(f"redirect target {new} is not a post or a full https URL")
         d = OUT / old
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(

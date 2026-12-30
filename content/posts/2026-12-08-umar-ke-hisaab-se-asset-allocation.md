@@ -61,7 +61,7 @@ Ab ulti kahaani. Sunita 58 saal ki hain, ₹50 lakh ka corpus hai, aur pichhle s
 - 80% equity par nuksaan: **₹12 lakh**.
 - 45% equity (100 minus 55 wala mix) par nuksaan: **₹6.75 lakh**.
 
-Retirement ke din ye paisa chahiye, aur market ke wapas aane ka intezaar karne ka samay nahi hai. Isliye har saal equity thoda-thoda kam karna (glide path) zaroori hai. Retirement ke liye kitna corpus chahiye, ye [yahan](/retirement-ke-liye-kitna-corpus-chahiye/) nikaal sakte hain (₹1 lakh mahine ke kharche ka hisaab [retirement ke baad 1 lakh mahina](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) mein hai), aur umar ke hisaab se poori retirement planning ki guide main site par [Retirement articles](https://www.retirementplankaro.com/articles/retirement/) mein hai.
+Retirement ke din ye paisa chahiye, aur market ke wapas aane ka intezaar karne ka samay nahi hai. Isliye har saal equity thoda-thoda kam karna (glide path) zaroori hai. Retirement ke liye kitna corpus chahiye, ye [yahan](https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/) nikaal sakte hain (₹1 lakh mahine ke kharche ka hisaab [retirement ke baad 1 lakh mahina](/retirement-ke-baad-1-lakh-mahina-kitna-corpus/) mein hai), aur umar ke hisaab se poori retirement planning ki guide main site par [Retirement articles](https://www.retirementplankaro.com/articles/retirement/) mein hai.
 
 ## Rebalancing: saal mein ek baar 10 minute
 
@@ -94,7 +94,7 @@ Apni umar ko 100 mein se ghata dijiye, jo bache wo equity ka % hai. 30 saal par 
 
 ### Retirement ke baad kitna equity?
 
-Zyadatar retirees 30-40% equity rakhte hain, kyunki corpus ko 25-30 saal chalna hai aur mehngai se aage rehna hai. Agle 3-5 saal ka kharcha debt mein rakhein, taaki market girne par equity bechni na pade. Har mahine paisa nikaalne ke liye [SWP ka hisaab](/swp-se-har-mahine-kitna-nikal-sakte-hain/) dekh sakte hain.
+Zyadatar retirees 30-40% equity rakhte hain, kyunki corpus ko 25-30 saal chalna hai aur mehngai se aage rehna hai. Agle 3-5 saal ka kharcha debt mein rakhein, taaki market girne par equity bechni na pade. Har mahine paisa nikaalne ke liye [SWP ka hisaab](https://www.retirementplankaro.com/articles/annuity-vs-swp-retirement-income/) dekh sakte hain.
 
 ### Gold kitna rakhein?
 

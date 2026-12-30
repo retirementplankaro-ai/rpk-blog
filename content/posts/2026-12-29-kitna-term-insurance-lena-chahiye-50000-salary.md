@@ -68,7 +68,7 @@ Group cover ko bonus maaniye, plan mein mat giniye. Apna alag term plan lijiye. 
 
 Hamare [₹1 crore term insurance premium wale lekh](/1-crore-term-insurance-premium-kitna/) ke hisaab se 30 saal ke healthy non-smoker ke liye ₹1 crore ka cover lagbhag ₹12,300 saal padta hai, yani ₹34 roz. ₹1.2 crore ka premium isse thoda hi zyada hota hai, kyunki cover badhne par rate per lakh aksar kam ho jaata hai. Ek achhi baat: **22 September 2025 se individual term plan par GST zero hai**, isliye premium pehle se sasta hai.
 
-Apni umar aur zarurat ka number seedha nikalne ke liye [Free Term Insurance Calculator](https://retirementplankaro.com/term-insurance-calculator/?utm_source=blog&utm_medium=article&utm_campaign=kitna-term-insurance-lena-chahiye-50000-salary) chalaiye. Emergency fund ka number bhi saath mein dekh lijiye: [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
+Apni umar aur zarurat ka number seedha nikalne ke liye [Free Term Insurance Calculator](https://retirementplankaro.com/term-insurance-calculator/?utm_source=blog&utm_medium=article&utm_campaign=kitna-term-insurance-lena-chahiye-50000-salary) chalaiye. Emergency fund ka number bhi saath mein dekh lijiye: [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/).
 
 ## Apna number 2 minute mein nikalein
 

@@ -1,5 +1,13 @@
 {
-  "_note": "Merged posts: old slug -> kept slug. build.py writes a redirect page at the old URL. A slug listed here counts as USED: never write a new post with it. Merged on 2026-12-30 because both posts answered the same search question.",
-  "10000-sip-se-1-crore-kitne-saal-mein": "1-crore-ke-liye-kitna-sip",
-  "ppf-mein-1-5-lakh-15-saal-maturity": "ppf-15-saal-mein-kitna-milega"
+  "_note": "Blog posts that no longer have their own page: old slug -> where the reader goes (a kept blog slug, or a full URL on the main site). A slug listed here counts as USED: never write a new post with it or on the same search question. The 10 entries below were moved to main-site pages by the main site's 301 redirects (live since about 20 Dec 2026, checked with curl on 30 Dec 2026); their old .md files are kept in content/moved/ for history and are not built.",
+  "1-crore-ke-liye-kitna-sip": "https://www.retirementplankaro.com/articles/sip-for-1-crore/",
+  "emergency-fund-kitna-hona-chahiye": "https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/",
+  "ppf-15-saal-mein-kitna-milega": "https://www.retirementplankaro.com/ppf-calculator/",
+  "inflation-se-retirement-kharcha-kitna-badhega": "https://www.retirementplankaro.com/inflation-calculator/",
+  "nps-se-kitni-pension-milegi": "https://www.retirementplankaro.com/nps-calculator/",
+  "retirement-ke-liye-kitna-corpus-chahiye": "https://www.retirementplankaro.com/articles/how-much-money-to-retire-in-india/",
+  "swp-se-har-mahine-kitna-nikal-sakte-hain": "https://www.retirementplankaro.com/articles/annuity-vs-swp-retirement-income/",
+  "step-up-sip-se-kitna-zyada-banega": "https://www.retirementplankaro.com/articles/step-up-sip-explained/",
+  "lumpsum-vs-sip-kya-behtar": "https://www.retirementplankaro.com/articles/lumpsum-vs-sip/",
+  "gratuity-kitni-milegi-formula": "https://www.retirementplankaro.com/gratuity-calculator/"
 }

@@ -82,7 +82,7 @@ Ye tab hai jab koi doosri EMI na chal rahi ho. Bank ka apna hisaab alag ho sakta
 
 Charge lagta ho tab bhi hisaab lagaiye. 24 EMI ke baad ₹3,32,060 baaki hota hai. 3% charge aur GST milakar ₹11,755 lagega, par aage ka ₹59,304 byaaj bachega. Yaani lagbhag **₹47,549** ka fayda.
 
-Lekin poori bachat loan mein mat daaliye. Pehle [emergency fund](/emergency-fund-kitna-hona-chahiye/) rakhiye, warna agli zaroorat par phir loan lena padega.
+Lekin poori bachat loan mein mat daaliye. Pehle [emergency fund](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) rakhiye, warna agli zaroorat par phir loan lena padega.
 
 ## Takeaway
 

@@ -82,7 +82,7 @@ Ye bhi galat hai. 33 saal mein company ka EPS hissa kul lagbhag ₹8.25 lakh hot
 **Myth 3: "Job badalte waqt EPS bhi nikaal lo, kya fark padta hai."**
 10 saal se kam service par EPS ka paisa nikaala ja sakta hai, par tab pension ke liye service ki ginti phir zero se shuru ho sakti hai. Behtar hai ki Scheme Certificate lein ya PF transfer karein, taaki purani service agli naukri mein jud jaaye.
 
-**Takeaway:** EPS ko retirement ka base maaniye, poora plan nahi. Baaki kharche ke liye EPF, PPF, NPS ya mutual fund se alag corpus chahiye. Retirement ke baad mehngai kharcha kitna badha deti hai, ye [is article](/inflation-se-retirement-kharcha-kitna-badhega/) mein dekhiye. Teeno jod kar kitni monthly income ban sakti hai, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai. EPF, PPF aur NPS mein kya behtar hai, iske liye hamari [poori guide](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) padhein.
+**Takeaway:** EPS ko retirement ka base maaniye, poora plan nahi. Baaki kharche ke liye EPF, PPF, NPS ya mutual fund se alag corpus chahiye. Retirement ke baad mehngai kharcha kitna badha deti hai, ye [is article](https://www.retirementplankaro.com/inflation-calculator/) mein dekhiye. Teeno jod kar kitni monthly income ban sakti hai, ye [private job pension ka hisaab](/private-job-pension-epf-eps-nps-hisaab/) mein hai. EPF, PPF aur NPS mein kya behtar hai, iske liye hamari [poori guide](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) padhein.
 
 ## Apni EPS pension kaise check karein?
 

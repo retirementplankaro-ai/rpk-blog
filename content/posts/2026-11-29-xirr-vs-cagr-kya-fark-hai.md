@@ -65,7 +65,7 @@ Iska matlab ye nahi ki SIP ka return kam tha. Dono ka saalana return 12% hi hai.
 - **Do funds ko compare karna ho:** Fund ka 3, 5, 10 saal ka CAGR dekhein, kyunki wo sabke liye same tareeke se nikalta hai.
 - **Apna portfolio kaisa chal raha:** App mein apna XIRR dekhein.
 
-Lambi SIP ka plan banana ho to hamara article [₹1 crore ke liye kitni SIP chahiye](/1-crore-ke-liye-kitna-sip/) padhein. Badi SIP ka hisaab: [₹25,000 SIP 15 saal mein kitna banega](/25000-sip-15-saal-mein-kitna-banega/). Retirement ke baad paisa nikaalne ka hisaab [SWP se har mahine kitna nikaal sakte hain](/swp-se-har-mahine-kitna-nikal-sakte-hain/) mein hai.
+Lambi SIP ka plan banana ho to hamara article [₹1 crore ke liye kitni SIP chahiye](https://www.retirementplankaro.com/articles/sip-for-1-crore/) padhein. Badi SIP ka hisaab: [₹25,000 SIP 15 saal mein kitna banega](/25000-sip-15-saal-mein-kitna-banega/). Retirement ke baad paisa nikaalne ka hisaab [SWP se har mahine kitna nikaal sakte hain](https://www.retirementplankaro.com/articles/annuity-vs-swp-retirement-income/) mein hai.
 
 ## 3 aam galtiyan
 

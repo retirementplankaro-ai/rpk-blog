@@ -62,7 +62,7 @@ Bank aam taur par dekhte hain ki aapki saari EMI milakar net (in-hand) salary ka
 - **20 saal:** EMI ₹26,035, salary lagbhag **₹52,000 se ₹65,000**.
 - **25 saal:** EMI ₹24,157, salary lagbhag **₹48,000 se ₹60,000**.
 
-Pehle se car loan ya personal loan chal raha ho to ye limit kam ho jaati hai. Ghar lena hi sahi hai ya kiraya, ye faisla [ghar khareedein ya kiraye par rahein](/ghar-khareedein-ya-kiraye-par-rahein-80-lakh/) wale hisaab se kijiye. Apni CTC se in-hand nikaalni ho to [CTC se in-hand salary](/ctc-se-in-hand-salary-kitni/) wala hisaab dekhiye. Aur loan lene se pehle 6 mahine ki EMI ka [emergency fund](/emergency-fund-kitna-hona-chahiye/) alag rakhiye, taaki naukri badalne par EMI na chooke.
+Pehle se car loan ya personal loan chal raha ho to ye limit kam ho jaati hai. Ghar lena hi sahi hai ya kiraya, ye faisla [ghar khareedein ya kiraye par rahein](/ghar-khareedein-ya-kiraye-par-rahein-80-lakh/) wale hisaab se kijiye. Apni CTC se in-hand nikaalni ho to [CTC se in-hand salary](/ctc-se-in-hand-salary-kitni/) wala hisaab dekhiye. Aur loan lene se pehle 6 mahine ki EMI ka [emergency fund](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/) alag rakhiye, taaki naukri badalne par EMI na chooke.
 
 ## Do log, ek loan: ₹11.7 lakh ka fark
 

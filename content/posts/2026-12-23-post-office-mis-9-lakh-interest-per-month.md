@@ -59,7 +59,7 @@ MIS ka ₹5,550 5 saal tak wahi rehta hai. Par kharche badhte rehte hain. 6% meh
 - 3 saal baad: ₹4,660
 - 5 saal baad: **₹4,147**
 
-Yaani number wahi, par kaam lagbhag ek-chauthai kam. Mehngai ka poora asar samajhne ke liye padhein: [inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/).
+Yaani number wahi, par kaam lagbhag ek-chauthai kam. Mehngai ka poora asar samajhne ke liye padhein: [inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/).
 
 Doosri baat, MIS ka byaaj **poora taxable** hai. Ye aapki baaki income mein judta hai aur slab ke hisaab se tax lagta hai. MIS mein 80C ki chhoot nahi milti. Agar aap 30% slab mein ho to ₹66,600 ke byaaj par lagbhag ₹20,779 tax (cess ke saath) jaayega, aur haath mein ₹3,818 mahina bachega. New regime mein jinki kul taxable income ₹12 lakh tak hai, unhe rebate ki wajah se tax nahi lagta.
 

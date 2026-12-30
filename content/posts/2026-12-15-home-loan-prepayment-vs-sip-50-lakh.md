@@ -125,7 +125,7 @@ Sunil ka ₹25 lakh loan bacha hai, 12 saal, 8.5%, EMI ₹27,751. Use ₹5 lakh 
 
 ## 5 galtiyan jo mehngi padti hain
 
-1. **Emergency fund khaali karke prepayment.** Loan mein gaya paisa job jaane par wapas nahi milta. Pehle 6 mahine ka kharcha aur EMI alag rakhiye: [emergency fund kitna hona chahiye](/emergency-fund-kitna-hona-chahiye/).
+1. **Emergency fund khaali karke prepayment.** Loan mein gaya paisa job jaane par wapas nahi milta. Pehle 6 mahine ka kharcha aur EMI alag rakhiye: [emergency fund kitna hona chahiye](https://www.retirementplankaro.com/articles/emergency-fund-how-much-and-where/).
 2. **Prepayment ke baad EMI kam karwa lena.** Zyada byaaj tab bachta hai jab EMI wahi rahe aur tenure ghate.
 3. **Der se prepayment.** Pehle mahine ₹1 lakh extra bharne par poore loan mein ₹4.2 lakh byaaj bachta hai. 10 saal baad wahi ₹1 lakh sirf ₹1.3 lakh bachata hai, kyunki us par byaaj lagne ke saal kam bache hain.
 4. **Mehnga loan chhod kar ghar ka loan chukaana.** Credit card aur personal loan ki dar aam taur par home loan se zyada hoti hai. Pehle unhe khatam kijiye.

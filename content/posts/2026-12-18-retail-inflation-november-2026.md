@@ -50,7 +50,7 @@ Yaani 20% ya 30% slab wale ke liye 6.17% mehngai mein FD ka asli return lagbhag 
 
 ### Lambe samay mein ye kitna bada hai?
 
-Agar mehngai 6% ke aas paas bani rahe, to aaj ka ₹50,000 ka kharcha 10 saal baad lagbhag **₹89,542** aur 20 saal baad **₹1,60,357** mahina ho jaayega. Retirement plan banate waqt yahi number sabse zyada log bhool jaate hain. Is par detail mein humne [inflation se retirement kharcha kitna badhega](/inflation-se-retirement-kharcha-kitna-badhega/) mein likha hai.
+Agar mehngai 6% ke aas paas bani rahe, to aaj ka ₹50,000 ka kharcha 10 saal baad lagbhag **₹89,542** aur 20 saal baad **₹1,60,357** mahina ho jaayega. Retirement plan banate waqt yahi number sabse zyada log bhool jaate hain. Is par detail mein humne [inflation se retirement kharcha kitna badhega](https://www.retirementplankaro.com/inflation-calculator/) mein likha hai.
 
 Apne kharche par ye hisaab khud lagana ho to hamara [free Inflation Calculator](https://retirementplankaro.com/inflation-calculator/?utm_source=blog&utm_medium=article&utm_campaign=retail-inflation-november-2026) use kariye.
 
