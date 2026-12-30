@@ -38,7 +38,7 @@ Ye sabse zaroori baat hai, aur zyada log ise miss karte hain. Teesre saal jo ₹
 
 Matlab SIP ke shuru ke saalon ka har rupaya sabse lamba chalta hai. Isliye shuru mein break lena sabse mehnga hai. Same 1 saal ka break agar aakhri (20th) saal mein lete, to nuksan sirf **₹1.28 lakh** hota. Break wahi, nuksan saat guna alag.
 
-Yahi compounding ka niyam aap [10000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) wale post mein bhi dekh sakte hain: aakhri saalon mein corpus sabse tez badhta hai, par wo badhat shuru ke paise se hi aati hai.
+Yahi compounding ka niyam aap [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) wale post mein bhi dekh sakte hain: aakhri saalon mein corpus sabse tez badhta hai, par wo badhat shuru ke paise se hi aati hai.
 
 ## Market girne par SIP rokna: asli twist
 

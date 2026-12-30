@@ -288,7 +288,8 @@
     "₹10,000 SIP 15 saal mein kitna?",
     "1 crore jaldi kaise banayein?",
     "Step up se kitne saal bachenge?"
-   ]
+   ],
+   "covered_by": "1-crore-ke-liye-kitna-sip"
   },
   {
    "keyword": "15 lakh salary tax",
@@ -384,7 +385,8 @@
     "PPF maturity amount kitna hota hai?",
     "15 saal ke baad PPF extend karein?",
     "PPF ka paisa tax free hai?"
-   ]
+   ],
+   "covered_by": "ppf-15-saal-mein-kitna-milega"
   },
   {
    "keyword": "epf 25000 basic salary",
@@ -796,7 +798,8 @@
     "NPS se kitni monthly pension milegi?",
     "NPS mein kitna paisa tax-free nikalta hai?"
    ],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "covered_by": "nps-se-kitni-pension-milegi"
   },
   {
    "keyword": "45 ki umar mein retirement ke liye kitna sip",

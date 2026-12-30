@@ -69,7 +69,7 @@ Rules ki pushti apne bank ya post office se ek baar zaroor kar lein, kyunki form
 
 **Band karke nikaal lo:** sirf tab jab paisa kisi tay kaam ke liye chahiye, jaise ghar ka down payment ya bachche ki padhai.
 
-Ek baat yaad rakhein: 7.1% lambi mehngai se thoda hi upar hai. PPF ko retirement ka **safe hissa** maanein, poora plan nahi. Baaki ke liye [PPF vs SIP: kahan zyada paisa](/ppf-vs-sip-kahan-zyada-paisa/) wala hisaab dekh lein. 15 saal ka poora calculation humare post [PPF mein 1.5 lakh 15 saal maturity](/ppf-mein-1-5-lakh-15-saal-maturity/) mein hai. EPF, PPF aur NPS ko retirement mein kaise milayein, iska bada guide [yahan main site par](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) hai.
+Ek baat yaad rakhein: 7.1% lambi mehngai se thoda hi upar hai. PPF ko retirement ka **safe hissa** maanein, poora plan nahi. Baaki ke liye [PPF vs SIP: kahan zyada paisa](/ppf-vs-sip-kahan-zyada-paisa/) wala hisaab dekh lein. 15 saal ka poora calculation humare post [PPF 15 saal mein kitna milega](/ppf-15-saal-mein-kitna-milega/) mein hai. EPF, PPF aur NPS ko retirement mein kaise milayein, iska bada guide [yahan main site par](https://www.retirementplankaro.com/articles/epf-vs-ppf-vs-nps-for-retirement/) hai.
 
 Apni rakam aur saal daal kar number dekhne ke liye [PPF Calculator](https://retirementplankaro.com/ppf-calculator/?utm_source=blog&utm_medium=article&utm_campaign=ppf-extension-5-saal-mein-kitna-milega) use karein. Retirement tak ka poora corpus dekhna ho to [Retirement Planner](https://retirementplankaro.com/retirement-planner/?utm_source=blog&utm_medium=article&utm_campaign=ppf-extension-5-saal-mein-kitna-milega) kholiye.
 

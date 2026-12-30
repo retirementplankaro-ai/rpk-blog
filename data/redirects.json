@@ -1,0 +1,5 @@
+{
+  "_note": "Merged posts: old slug -> kept slug. build.py writes a redirect page at the old URL. A slug listed here counts as USED: never write a new post with it. Merged on 2026-12-30 because both posts answered the same search question.",
+  "10000-sip-se-1-crore-kitne-saal-mein": "1-crore-ke-liye-kitna-sip",
+  "ppf-mein-1-5-lakh-15-saal-maturity": "ppf-15-saal-mein-kitna-milega"
+}

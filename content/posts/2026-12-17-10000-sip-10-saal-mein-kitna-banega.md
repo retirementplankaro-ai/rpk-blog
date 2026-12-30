@@ -86,7 +86,7 @@ Baar baar SIP isliye rukti hai kyunki achanak kharcha aa jaata hai. Iska ilaaj p
 
 ₹10,000 se shuru karke har saal 10% badhayein, to 12% par 10 saal mein **₹33.7 lakh** banta hai. Aapka paisa ₹19.1 lakh lagta hai. 5% badhayein to ₹27.9 lakh.
 
-Agar aapka lakshya 1 crore hai, to ₹10,000 ki SIP ko 10 saal kaafi nahi. 10 saal mein 1 crore ke liye 12% par lagbhag ₹43,000 mahina chahiye. [₹10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) wale post mein poora raasta hai.
+Agar aapka lakshya 1 crore hai, to ₹10,000 ki SIP ko 10 saal kaafi nahi. 10 saal mein 1 crore ke liye 12% par lagbhag ₹43,000 mahina chahiye. [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) wale post mein poora raasta hai.
 
 ## Tax aur mehangai ke baad haath mein kitna?
 

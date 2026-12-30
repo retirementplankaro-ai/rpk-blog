@@ -33,7 +33,7 @@ Inside the article body, also link 1-2 relevant calculators naturally, each with
 ?utm_source=blog&utm_medium=article&utm_campaign=<slug>.
 
 ## SEO rules (traffic first)
-- Topic: take the FIRST entry in `data/seo_plan.json` whose slug is not already in `content/posts/`. Use its slug, tool and tool_name. Only if every entry is used, pick a new long-tail question people search (e.g. "₹X SIP Y saal mein kitna banega", "X lakh salary par kitna tax") and append it to the plan.
+- Topic: take the FIRST entry in `data/seo_plan.json` whose slug is not already in `content/posts/` or `data/redirects.json` and that has no `covered_by` field (see "No repeat topics"). Use its slug, tool and tool_name. Only if every entry is used, pick a new long-tail question people search (e.g. "₹X SIP Y saal mein kitna banega", "X lakh salary par kitna tax") and append it to the plan.
 - Put the exact `keyword` near the start of the title, in the description, in the first 100 words and in one `## ` heading. Title under 65 characters if possible.
 - Answer the search question in the first 2-3 lines (the direct number), then explain. Searchers want the answer fast.
 - Use the plan's `faq` questions as `### ...?` headings in `## FAQ` (add 1-2 more).
@@ -113,8 +113,16 @@ Rules:
 - Audience: Indian salaried families, 25–60. Simple Hinglish (Roman script) or Hindi; short sentences.
 - 800–1,200 words. Real worked numbers, computed in code, never guessed.
 - Educational only: no named stock or fund recommendations, no guaranteed returns (SEBI rules). The disclaimer is added automatically.
-- Never repeat a topic or slug already in `content/posts/`.
+- Never repeat a topic or slug already in `content/posts/` or `data/redirects.json` (see "No repeat topics" below).
 - Do not use the word "AI" in article copy.
+
+## No repeat topics (owner's rule, 30 Dec 2026)
+Two posts that answer the same search question compete with each other on Google and both rank lower. So:
+1. BEFORE writing any post (all 5 daily types, and before appending new topics to any plan), list the titles and slugs in content/posts/ and the slugs in data/redirects.json and check the SEARCH QUESTION, not only the slug. Same question = same keyword or the same main answer (e.g. "1 crore ke liye kitna SIP" and "10000 SIP se 1 crore kitne saal mein" both answer "₹10,000 SIP, 20 saal = 1 crore"; "PPF 15 saal mein kitna milega" and "PPF 1.5 lakh 15 years maturity" both answer ₹40.68 lakh).
+2. If an existing post already answers it: do NOT write a new post. Add `"covered_by": "<existing-slug>"` to that plan entry, and take the next entry. If the new angle adds real value, add it to the existing post as a section + FAQ and refresh `updated:`.
+3. Allowed (different searches): the same calculator with a different amount, salary, age or years (₹5,000 vs ₹10,000 SIP; 15 vs 20 lakh salary tax), and a concept post vs a news post about a new rule. Each must still have its own answer number in the title.
+4. Do not write a blog post on a topic the main site already covers in /articles/ (check with WebFetch of https://www.retirementplankaro.com/articles/ when unsure); link that article instead.
+5. MERGING (used by the SEO audit): when two live posts answer the same question, keep the older or stronger URL, move every unique section, table, example and FAQ of the other post into it (numbers re-checked in Python), delete the other .md, add `"old-slug": "kept-slug"` to data/redirects.json (build.py then writes a redirect page at the old URL), point all internal links to the kept slug, and refresh `updated:` and `audited:` of the kept post. Never delete a post without adding its redirect. Never change the kept post's slug or date.
 
 ## Daily 5 blogs (owner's plan, 28 Dec 2026) - this replaces the topic choice of the older tasks
 The site now sells a Stock Market Masterclass (/courses/stock-market/), an F&O Masterclass (/courses/futures-options/) and NISM mock tests (/nism-mock-test/ + 8 certificate pages). Blogs should bring market-related traffic. Every day, 5 new posts, one of each type:
@@ -125,7 +133,7 @@ The site now sells a Stock Market Masterclass (/courses/stock-market/), an F&O M
 | 3:17 PM | NISM exam / certification guide | data/nism_plan.json | No |
 | 6:41 PM | Finance tricks (legal money hacks, savings, loans, cards, tax) | data/tricks_plan.json | Yes (as before) |
 | 8:41 PM | Share market education, fully compliant | data/market_plan.json | No |
-Pick the FIRST entry of the list whose slug is not in content/posts/; use its keyword, slug, title_idea, tool_name and tool_url (put them in the front matter). When a list is used up, research 10 new search-demand topics of the same type and append them.
+Pick the FIRST entry of the list whose slug is not already in `content/posts/` or `data/redirects.json` and that has no `covered_by` field (see "No repeat topics"); use its keyword, slug, title_idea, tool_name and tool_url (put them in the front matter). When a list is used up, research 10 new search-demand topics of the same type and append them.
 NEWS, NISM and MARKET posts are blog-only (no post.json, no slides, no reel) and add `linkedin: skip`; they still get a cover: public/social/<D>-news|<D>-nism|<D>-market/thumb.json + scripts/thumbs.py.
 
 ### MARKET rules (no SEBI registration: Retirement Plan Karo is NOT a SEBI Investment Adviser or Research Analyst) - apply to MARKET, NISM and NEWS posts
@@ -163,7 +171,7 @@ Both still need cover.jpg: write `public/social/<D>-news/thumb.json` or `public/
 - Log it in data/news_log.json (date, slug, topic, sources) and never repeat a news topic already in the log unless there is a new development.
 
 ### DEEP article (up to ~2,000 words, deep research)
-- Topic: FIRST entry in data/deep_plan.json whose slug is not in content/posts/. If none is left, add 5 new long-tail, high-intent questions (specific amount/salary/age, not a broad guide the main site already covers) and use the first.
+- Topic: FIRST entry in data/deep_plan.json whose slug is not already in `content/posts/` or `data/redirects.json` and that has no `covered_by` field (see "No repeat topics"). If none is left, add 5 new long-tail, high-intent questions (specific amount/salary/age, not a broad guide the main site already covers) and use the first.
 - Research first: at least 8 WebSearch queries (official rules, current rates, data from RBI/PFRDA/EPFO/IT dept/AMFI/NSO, plus what top-ranking pages cover and miss). Note sources as you go.
 - 1,700-2,200 words, simple Hinglish. SEO title under 65 characters with the keyword at the start; description under 160 characters; keyword in the first 100 words and one ## heading. Direct answer in the first 2-3 lines, then: a summary table, 2-3 worked examples for different people (computed in Python), mistakes to avoid, a step-by-step plan, ## FAQ with 5-6 ### questions, then ## Sources.
 - Link 2-3 older blog posts and 1-2 calculators inside the body.
@@ -173,3 +181,4 @@ Both still need cover.jpg: write `public/social/<D>-news/thumb.json` or `public/
 - For each: title under 65 characters with the main keyword at the start and the answer number or year if it helps clicks; description 120-160 characters with keyword + answer number; keyword in first 100 words and one ## heading; direct answer in the first 2-3 lines; FAQ as ### questions; 1-2 internal links to related newer posts; calculator link with UTM; check every rate/rule mentioned is still current (WebSearch; fix with the verified value).
 - NEVER change slug, date or file name (URLs must not break). After changes add/refresh `updated: <today>` (only if content changed) and `audited: <today>` in front matter.
 - Log in data/seo_audit.json: date, slug, old title, new title, what changed.
+- Duplicate check: for each audited post, compare its search question with all other posts ("No repeat topics" rule 1). If another post answers the same question, merge them as rule 5 says and log it in data/seo_audit.json ("merged": old slug into kept slug). The only exception to "never change slug" is a merged post, whose old URL keeps working through data/redirects.json.

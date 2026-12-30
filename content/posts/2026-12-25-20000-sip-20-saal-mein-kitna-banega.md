@@ -52,7 +52,7 @@ Table ko dhyan se dekhiye (12% par):
 
 Aakhri 5 saal mein aapne sirf ₹12 lakh aur daale. Par fund **₹98.9 lakh** badh gaya. Pehle 15 saal mein jitna bana, lagbhag utna hi aakhri 5 saal mein ban gaya.
 
-Iska ulta matlab bhi samajhiye. Agar aap SIP 5 saal **der se** shuru karte hain, to aap sirf ₹12 lakh "kam" nahi lagate. Aap lagbhag ₹1 crore kho dete hain. Isliye "agle saal se shuru karunga" sabse mehngi soch hai. Kitne saal mein ₹1 crore banta hai, iska poora hisaab [₹10,000 SIP se 1 crore kitne saal mein](/10000-sip-se-1-crore-kitne-saal-mein/) wali post mein hai.
+Iska ulta matlab bhi samajhiye. Agar aap SIP 5 saal **der se** shuru karte hain, to aap sirf ₹12 lakh "kam" nahi lagate. Aap lagbhag ₹1 crore kho dete hain. Isliye "agle saal se shuru karunga" sabse mehngi soch hai. Kitne saal mein ₹1 crore banta hai, iska poora hisaab [1 crore ke liye kitna SIP aur kitne saal](/1-crore-ke-liye-kitna-sip/) wali post mein hai.
 
 ## Step-up SIP: salary ke saath SIP bhi badhaiye
 

@@ -1375,5 +1375,21 @@
     "old_description": "Stock market holidays 2027: NSE aur BSE 10 weekdays par band rahenge. Poori list, Muhurat trading 29 October, long weekends aur T+1 par asar.",
     "new_description": "Stock market holidays 2027: NSE aur BSE 10 weekdays par band rahenge. Poori list, Muhurat trading 29 October, long weekends aur T+1 par asar.",
     "changes": "Title 65, description 141 theek. Naya internal link: IPO allotment status kaise check karein."
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "1-crore-ke-liye-kitna-sip",
+    "merged": "10000-sip-se-1-crore-kitne-saal-mein into 1-crore-ke-liye-kitna-sip",
+    "old_title": "1 Crore ke liye kitna SIP? 20 saal mein ₹10,000 mahina, table",
+    "new_title": "1 Crore ke liye kitna SIP aur kitne saal? ₹10,000 se 20 saal",
+    "changes": "Duplicate merge (both answered ₹10,000 SIP x 20 saal = 1 crore). Added 'kitne saal' table, return-wise time, aadha crore aakhri 5 saal, step-up times, LTCG tax, FAQs. Numbers re-checked in Python. Old URL redirects (data/redirects.json); 8 internal links updated."
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "ppf-15-saal-mein-kitna-milega",
+    "merged": "ppf-mein-1-5-lakh-15-saal-maturity into ppf-15-saal-mein-kitna-milega",
+    "old_title": "PPF 15 saal mein kitna milega? 7.1% par ₹40.68 lakh tak, table",
+    "new_title": "PPF 15 saal mein kitna milega? ₹1.5 lakh se ₹40.68 lakh, table",
+    "changes": "Duplicate merge (both answered ₹1.5 lakh saal = ₹40.68 lakh). Added rate 6.6/7.6% scenarios, do dost extension story, without-contribution values, 25 saal monthly income, 10.3% taxable equivalent, FAQs. Numbers re-checked in Python. Old URL redirects; rate 7.1% still current (Jan-Mar 2027 rate not yet announced on 30 Dec)."
   }
 ]

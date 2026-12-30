@@ -203,6 +203,30 @@ def build():
     slugs = [p["slug"] for p in posts]
     if len(slugs) != len(set(slugs)):
         raise ValueError("duplicate slug in content/posts")
+    # Merged posts (data/redirects.json: {"old-slug": "kept-slug"}): the old URL gets a
+    # page that sends readers and Google to the kept post (instant meta refresh + canonical,
+    # which Google treats as a permanent redirect; works behind the /blog/ proxy).
+    redirects_file = ROOT / "data" / "redirects.json"
+    redirects = json.loads(redirects_file.read_text(encoding="utf-8")) if redirects_file.exists() else {}
+    redirects = {k: v for k, v in redirects.items() if not k.startswith("_")}
+    by_slug = {p["slug"]: p for p in posts}
+    for old, new in redirects.items():
+        if old in by_slug:
+            raise ValueError(f"{old} is both a live post and a redirect in data/redirects.json")
+        if new not in by_slug:
+            raise ValueError(f"redirect target {new} is not a post")
+        target = f"{SITE_URL}/{new}/"
+        title = html.escape(by_slug[new]["title"])
+        d = OUT / old
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            '<!DOCTYPE html>\n<html lang="en-IN"><head><meta charset="utf-8">'
+            f'<title>{title}</title><link rel="canonical" href="{target}">'
+            f'<meta http-equiv="refresh" content="0; url={target}">'
+            f'<script>location.replace("{target}"+location.search+location.hash)</script>'
+            '<meta name="viewport" content="width=device-width,initial-scale=1"></head>'
+            f'<body><p>Ye article ab yahan hai: <a href="{target}">{title}</a></p></body></html>\n',
+            encoding="utf-8")
 
     md = markdown.Markdown(extensions=["tables", "toc", "sane_lists"])
     for p in posts:

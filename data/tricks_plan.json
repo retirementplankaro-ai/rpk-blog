@@ -97,14 +97,16 @@
    "keyword": "minimum due credit card",
    "title_idea": "Credit card minimum due trap: ₹50,000 ka bill kaise ₹80,000 banta hai",
    "tool_name": "Loan EMI Calculator",
-   "tool_url": "https://retirementplankaro.com/loan-emi-calculator/"
+   "tool_url": "https://retirementplankaro.com/loan-emi-calculator/",
+   "covered_by": "credit-card-minimum-due-50000-bill-kitna-byaaj"
   },
   {
    "slug": "step-up-sip-trick",
    "keyword": "step up sip",
    "title_idea": "Step-up SIP trick: har saal 10% badhao, corpus dugna ke kareeb",
    "tool_name": "SIP Calculator",
-   "tool_url": "https://retirementplankaro.com/sip-calculator/"
+   "tool_url": "https://retirementplankaro.com/sip-calculator/",
+   "covered_by": "step-up-sip-se-kitna-zyada-banega"
   },
   {
    "slug": "bonus-increment-ka-50-percent-rule",
@@ -153,7 +155,8 @@
    "keyword": "lifestyle inflation",
    "title_idea": "Lifestyle inflation: salary badhi, bachat kyun nahi? 5 tricks",
    "tool_name": "Expense Calculator",
-   "tool_url": "https://retirementplankaro.com/expense-calculator/"
+   "tool_url": "https://retirementplankaro.com/expense-calculator/",
+   "covered_by": "main site /articles/lifestyle-inflation/"
   },
   {
    "slug": "gold-loan-vs-personal-loan",
@@ -195,7 +198,8 @@
    "keyword": "emergency fund kaise banaye",
    "title_idea": "Emergency fund 6 mahine mein kaise banayein: step trick",
    "tool_name": "Expense Calculator",
-   "tool_url": "https://retirementplankaro.com/expense-calculator/"
+   "tool_url": "https://retirementplankaro.com/expense-calculator/",
+   "covered_by": "emergency-fund-kitna-hona-chahiye"
   },
   {
    "slug": "car-loan-ya-cash",
@@ -209,7 +213,8 @@
    "keyword": "rule of 72",
    "title_idea": "Rule of 72: paisa kitne saal mein double hoga, 5 second ki trick",
    "tool_name": "Lumpsum Calculator",
-   "tool_url": "https://retirementplankaro.com/lumpsum-calculator/"
+   "tool_url": "https://retirementplankaro.com/lumpsum-calculator/",
+   "covered_by": "paisa-double-kitne-saal-mein-hoga"
   }
  ]
 }
