@@ -27,14 +27,16 @@
    "keyword": "50 30 20 rule",
    "title_idea": "50-30-20 budget rule: salary ko 3 hisson mein baantne ki trick",
    "tool_name": "Expense Calculator",
-   "tool_url": "https://retirementplankaro.com/expense-calculator/"
+   "tool_url": "https://retirementplankaro.com/expense-calculator/",
+   "covered_by": "https://www.retirementplankaro.com/articles/50-30-20-budget-rule-india/"
   },
   {
    "slug": "fd-laddering-kya-hai",
    "keyword": "fd laddering",
    "title_idea": "FD laddering trick: zyada byaj aur paisa bhi haath mein",
    "tool_name": "FD Calculator",
-   "tool_url": "https://retirementplankaro.com/fd-calculator/"
+   "tool_url": "https://retirementplankaro.com/fd-calculator/",
+   "covered_by": "https://www.retirementplankaro.com/articles/fd-laddering/"
   },
   {
    "slug": "cibil-score-kaise-badhaye",
@@ -69,7 +71,8 @@
    "keyword": "prepayment emi or tenure",
    "title_idea": "Loan prepayment: EMI kam karein ya tenure? Sahi trick",
    "tool_name": "Loan EMI Calculator",
-   "tool_url": "https://retirementplankaro.com/loan-emi-calculator/"
+   "tool_url": "https://retirementplankaro.com/loan-emi-calculator/",
+   "covered_by": "https://www.retirementplankaro.com/articles/home-loan-prepayment-reduce-emi-or-tenure/"
   },
   {
    "slug": "pay-yourself-first-auto-sip",
@@ -177,7 +180,8 @@
    "keyword": "employer nps new regime",
    "title_idea": "New regime mein bhi tax bachat: employer NPS ki trick",
    "tool_name": "NPS Calculator",
-   "tool_url": "https://retirementplankaro.com/nps-calculator/"
+   "tool_url": "https://retirementplankaro.com/nps-calculator/",
+   "covered_by": "https://www.retirementplankaro.com/articles/nps-tax-benefits/"
   },
   {
    "slug": "salary-account-benefits",
@@ -206,7 +210,8 @@
    "keyword": "car loan or cash",
    "title_idea": "Car loan lein ya cash dein: ₹10 lakh car ka asli hisaab",
    "tool_name": "Loan EMI Calculator",
-   "tool_url": "https://retirementplankaro.com/loan-emi-calculator/"
+   "tool_url": "https://retirementplankaro.com/loan-emi-calculator/",
+   "covered_by": "https://www.retirementplankaro.com/articles/car-loan-or-pay-cash/"
   },
   {
    "slug": "rule-of-72-trick",
