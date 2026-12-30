@@ -1,0 +1,14 @@
+{
+ "angle": "Myth vs Sach: ₹18 lakh salary par '30% = ₹5.4 lakh' ka darr vs asli tax ₹1,50,800 (new regime, 8.4%); 30% slab aata hi nahi; ₹2 lakh increment par sirf ₹37,700 extra tax; old regime ₹2.81 lakh; CTC in-hand ₹1.24 lakh; employer NPS se ₹20,966 kam",
+ "slides": [
+  {"type": "hook", "kicker": "₹18 lakh salary?", "title": "Tax ka darr ya asli hisaab?", "highlight": "asli hisaab?", "number": "₹1.51 lakh", "number_label": "Asli tax, new regime"},
+  {"type": "stat", "label": "Log sochte hain: 18 lakh x 30%", "value": "₹5.4 lakh", "caption": "Ye myth hai. 18 lakh par 30% slab aata hi nahi. Kaise?"},
+  {"type": "stat", "label": "₹18 lakh salary, new regime tax", "value": "₹1,50,800", "caption": "Mahine ka ₹12,567. Salary ka sirf 8.4%. Ye bana kaise?"},
+  {"type": "bars", "title": "Har slab sirf apne hisse par", "unit": "₹", "items": [["4-8 lakh, 5%", 20000], ["8-12 lakh, 10%", 40000], ["12-16 lakh, 15%", 60000], ["16-17.25 lakh, 20%", 25000]], "caption": "Sabse upar 20%, sirf ₹1.25 lakh par. Plus 4% cess."},
+  {"type": "stat", "label": "Salary ₹16 lakh se ₹18 lakh hui, extra tax", "value": "₹37,700", "caption": "₹2 lakh mein se ₹1,62,300 aapke haath mein. Old regime ka kya?"},
+  {"type": "compare", "title": "Old regime se bachega?", "left": {"name": "New regime", "value": "₹1.51 L", "points": ["Bina deduction"]}, "right": {"name": "Old regime", "value": "₹2.81 L", "points": ["₹2.25 lakh deduction ke baad"]}, "winner": "left", "note": "Old tabhi barabar jab deductions ₹6.42 lakh hon"},
+  {"type": "stat", "label": "₹18 lakh CTC, in-hand har mahine", "value": "₹1,24,323", "caption": "Dono PF, tax aur professional tax ke baad. Ek bachat abhi baaki hai..."},
+  {"type": "stat", "label": "Employer NPS se tax kam (basic ₹7.2 lakh, 14%)", "value": "₹20,966", "caption": "Tax ₹1,50,800 se ₹1,29,834. Aur paisa retirement mein."},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jo 30% tax ke darr mein hai", "tool": "Free Income Tax Calculator", "url": "retirementplankaro.com"}
+ ]
+}

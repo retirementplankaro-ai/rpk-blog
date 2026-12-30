@@ -1,0 +1,54 @@
+{
+ "source": "vidIQ instagram outlier search (1 call, 5 credits; 20 left after it), Instagram, India audience, posted after 30 Jun 2026, sorted by outlier score",
+ "queries": [
+  "vidiq_instagram_tiktok_outlier_search: salary par kitna income tax new regime vs old regime, lakh salary tax explained",
+  "WebSearch: new tax regime slabs FY 2026-27 standard deduction 75000 Income-tax Act 2025 salaried"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DgsDYMEvUVU",
+   "views": "1.5M (861x median)",
+   "hook": "10% hike and in-hand",
+   "format": "salary hike + real in-hand number, data table",
+   "thumb_layout": "big number / table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghzlKfxvxB",
+   "views": "1.3M (488x median)",
+   "hook": "₹1.8 crore FD at 7% = ₹12.60 lakh a year tax-free",
+   "format": "shock number for one exact scenario",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dex76HOyEJZ",
+   "views": "737K (458x median)",
+   "hook": "Your CTC is 12 lakh rupees (actual in-hand?)",
+   "format": "exact salary, what people think vs real in-hand",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgwivjHqUYe",
+   "views": "419K (157x median)",
+   "hook": "CTC vs in-hand salary",
+   "format": "X vs Y table",
+   "thumb_layout": "versus split"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfJT98ISphY",
+   "views": "898K (107x median)",
+   "hook": "8th Pay commission hike (viral myth debunked)",
+   "format": "myth vs sach with data",
+   "thumb_layout": "question"
+  }
+ ],
+ "chosen_pattern": "Myth vs Sach on one exact salary with a VERSUS cover ('Log sochte: 30% = ₹5.4 lakh' vs 'New regime tax ₹1.51 lakh'), plus the hike twist (₹16 se ₹18 lakh par sirf ₹37,700 extra tax) and in-hand number from the top outlier",
+ "angle": "Myth vs Sach",
+ "why": "Top outliers in this audience are exact-salary 'what you think vs real number' reels (hike/in-hand 1.5M, CTC vs in-hand 737K/419K, myth-debunk 898K). Versus layout was not used in the last 2 posts (question, strike); angles of the last 2 posts were Umar ke hisaab se and Sirf X rupaye se.",
+ "cover_check": {
+  "who": "₹18 lakh salary wale (red tag)",
+  "rupees": "Tax ₹5.4 lakh nahi, ₹1.51 lakh: ₹3.89 lakh kam darr",
+  "labelled": "Yes: 'Log sochte: 30%' for ₹5.4 lakh, 'New regime tax' for ₹1.51 lakh",
+  "phone_grid": "Yes, two big numbers and 10 words",
+  "colour": "deep_teal, not in last 7 (jet_black, emerald, royal_purple, crimson, sunset_orange, maroon_gold, royal_blue, navy_cyan, charcoal_lime)"
+ }
+}

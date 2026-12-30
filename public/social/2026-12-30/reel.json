@@ -1,0 +1,24 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.45,
+ "scenes": [
+  {"type":"cover",
+   "say":"अठारह लाख की सैलरी पर टैक्स पाँच लाख चालीस हज़ार नहीं, सिर्फ़ एक लाख पचास हज़ार आठ सौ।",
+   "cap":"₹18 lakh salary par tax ₹5.4 lakh nahi, sirf ₹1,50,800."},
+  {"type":"count","title":"New regime tax, ₹18 lakh salary","value":150800,"prefix":"₹","note":"4% cess ke saath, salary ka 8.4%",
+   "say":"न्यू रिजीम में टैक्स है एक लाख पचास हज़ार आठ सौ रुपये।",
+   "cap":"New regime mein tax ₹1,50,800."},
+  {"type":"rows","title":"30% kahan hai?","items":["Taxable income ₹17.25 lakh","Sabse upar 20%, sirf ₹1.25 lakh par"],
+   "say":"तीस प्रतिशत लगता ही नहीं, सबसे ऊपर बीस प्रतिशत, वो भी सिर्फ़ सवा लाख पर।",
+   "cap":"30% lagta hi nahi. Sabse upar 20%, sirf ₹1.25 lakh par."},
+  {"type":"count","title":"₹16 se ₹18 lakh, extra tax","value":37700,"prefix":"₹","note":"₹2 lakh increment mein se ₹1,62,300 aapke",
+   "say":"सोलह से अठारह लाख हुए, तो टैक्स सिर्फ़ सैंतीस हज़ार सात सौ बढ़ा।",
+   "cap":"₹16 se ₹18 lakh hue, tax sirf ₹37,700 badha."},
+  {"type":"bars","title":"Kaunsa regime sasta?","items":[["New regime",1.508,"₹1.51 lakh"],["Old, ₹2.25L deduction",2.808,"₹2.81 lakh"]],
+   "say":"ओल्ड रिजीम में सवा दो लाख डिडक्शन के बाद भी दो लाख इक्यासी हज़ार।",
+   "cap":"Old regime mein ₹2.25 lakh deduction ke baad bhi ₹2.81 lakh."},
+  {"type":"cta","title":"Us dost ko bhejo jo 30% se darta hai","tool":"Free Income Tax Calculator",
+   "say":"ये रील उस दोस्त को भेजो, जो तीस प्रतिशत टैक्स से डरता है।",
+   "cap":"Us dost ko bhejo jo 30% tax se darta hai."}
+ ]
+}
