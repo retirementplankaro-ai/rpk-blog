@@ -1,0 +1,24 @@
+{
+ "queries": [
+  "income tax kaise bachaye salary new regime reel hindi instagram views",
+  "\"save tax\" salaried new tax regime shorts India meal voucher NPS salary restructure viral",
+  "CA Rachana Ranade OR Labour Law Advisor OR warikoo how to save tax new regime salary restructure 2026 video views",
+  "youtube shorts \"zero tax\" salary restructuring new tax regime 2026 lakh views"
+ ],
+ "source": "WebSearch fallback (vidIQ skipped: 14 credits, 3 days to reset, evening rule needs 5 + 15)",
+ "top": [
+  {"url": "https://www.youtube.com/shorts/n0LTKOMltZU", "views": "not visible", "hook": "Zero tax upto 12 Lakh (struck) - 14.65 lakh salary (tick)", "format": "Myth vs Sach / struck-out old limit", "thumb_layout": "strike"},
+  {"url": "https://www.youtube.com/shorts/ziuTVaJX61M", "views": "not visible", "hook": "How salaried employees can pay zero tax under the new regime", "format": "zero tax salary trick", "thumb_layout": "big_number"},
+  {"url": "https://www.youtube.com/watch?v=0R-2wZnQkgc", "views": "not visible (fetch rate-limited)", "hook": "How to pay zero tax upto 15.85 lakh salary", "format": "zero tax upto X salary", "thumb_layout": "big_number"},
+  {"url": "https://looknewsindia.com/salary-restructuring-tax-on-salary-of-rs-19-lakh-will-be-zero-save-entire-income-tax-without-investing-a-single-rupee-from-your-pocket/", "views": "article", "hook": "Tax on 19 lakh salary will be ZERO without investing a rupee", "format": "salary restructuring, two employees same CTC", "thumb_layout": "strike"}
+ ],
+ "chosen_pattern": "Struck-out tax number then zero (strike layout) + 'Do log, ek salary' story: Rahul pays 81,900, Amit pays 0 on the same 14 lakh",
+ "why": "Every top result for this search uses the 'zero tax on X lakh salary' hook with an old number crossed out. Our own number: 14 lakh salary, 81,900 to 0 via employer NPS + meal card (computed in Python). Strike layout not used in the last 2 posts (list, big_number).",
+ "cover_check": {
+  "who_is_it_for": "Yes - red tag '₹14 lakh salary?'",
+  "gain_or_loss_in_rupees": "Yes - tax ₹81,900 struck out, ₹0",
+  "every_number_labelled": "Yes - 'new regime tax, FY 2026-27' under the numbers, tag gives the salary",
+  "readable_at_grid_size": "Yes - checked at 432px width, ₹0 and ₹81,900 clear",
+  "colour_not_in_last_7": "Yes - royal_purple picked by theme auto"
+ }
+}

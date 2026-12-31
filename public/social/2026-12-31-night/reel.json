@@ -1,0 +1,12 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {"type": "cover", "say": "चौदह लाख सैलरी, टैक्स इक्यासी हज़ार नौ सौ नहीं, ज़ीरो।", "cap": "₹14 lakh salary, tax ₹81,900 nahi, ₹0."},
+  {"type": "bars", "title": "Same ₹14 lakh salary", "items": [["Rahul", 81900, "₹81,900"], ["Amit", 0, "₹0"]], "say": "राहुल और अमित, दोनों की सैलरी चौदह लाख। राहुल का टैक्स इक्यासी हज़ार नौ सौ, अमित का ज़ीरो।", "cap": "Rahul aur Amit, dono ₹14 lakh. Rahul ka tax ₹81,900, Amit ka ₹0."},
+  {"type": "rows", "title": "Amit ne HR se maanga", "items": ["Employer NPS: ₹78,400", "Meal card: ₹52,800"], "say": "अमित ने एच आर से एम्प्लॉयर एन पी एस और मील कार्ड माँगा।", "cap": "Amit ne HR se employer NPS aur meal card maanga."},
+  {"type": "count", "title": "Taxable income", "value": 1193800, "prefix": "₹", "note": "₹12 lakh se kam, tax zero", "say": "टैक्सेबल इनकम बारह लाख से नीचे, तो टैक्स ज़ीरो।", "cap": "Taxable income ₹12 lakh se neeche, to tax zero."},
+  {"type": "count", "title": "Har saal NPS mein", "value": 78400, "prefix": "₹", "note": "60 saal tak locked", "say": "और अठहत्तर हज़ार चार सौ हर साल रिटायरमेंट में।", "cap": "Aur ₹78,400 har saal retirement mein."},
+  {"type": "cta", "title": "Us dost ko bhejo jiski salary ₹13-15 lakh hai", "tool": "Free Income Tax Calculator", "say": "ये रील उस दोस्त को भेजो, जिसकी सैलरी तेरह से पंद्रह लाख है।", "cap": "Us dost ko bhejo jiski salary ₹13-15 lakh hai."}
+ ]
+}

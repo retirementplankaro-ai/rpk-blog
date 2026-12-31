@@ -1,0 +1,13 @@
+{
+ "angle": "Do log, ek salary: Rahul aur Amit dono ₹14 lakh; Rahul ka tax ₹81,900, Amit ka ₹0 (employer NPS ₹78,400 + meal card ₹52,800, taxable ₹11,93,800); twist: haath ka paisa ₹3,500 zyada aur ₹78,400 saal retirement mein; NPS 60 tak locked",
+ "slides": [
+  {"type": "hook", "kicker": "₹14 lakh salary?", "title": "Tax ₹81,900 ya ₹0? Same salary", "highlight": "₹0", "number": "₹0", "number_label": "new regime tax, FY 2026-27"},
+  {"type": "compare", "title": "Do log, ek salary", "left": {"name": "Rahul", "value": "₹81,900", "points": ["Kuch nahi badla", "₹6,825 mahina TDS"]}, "right": {"name": "Amit", "value": "₹0", "points": ["Salary structure badla", "Koi naya invest nahi"]}, "winner": "right", "note": "Dono ki salary ₹14 lakh. Amit ne kya kiya?"},
+  {"type": "list", "title": "Amit ne HR se 2 cheezein maangi", "items": ["Employer NPS: basic ka 14% = ₹78,400", "Meal card: ₹200 x 22 din x 12 = ₹52,800", "Dono taxable salary mein nahi gine jaate"]},
+  {"type": "stat", "label": "Amit ki taxable income", "value": "₹11.94 lakh", "caption": "₹12 lakh se kam, isliye rebate. Tax zero. Par kya haath mein paisa kam aaya?"},
+  {"type": "bars", "title": "Kharch karne layak paisa (saal)", "unit": "₹", "items": [["Rahul", 1318100], ["Amit", 1321600]], "labels": {"Rahul": "₹13.18 L", "Amit": "₹13.22 L"}, "caption": "Amit ke ₹3,500 zyada. Aur ek bonus bhi hai..."},
+  {"type": "stat", "label": "Har saal Amit ke NPS mein", "value": "₹78,400", "caption": "Jo pehle tax mein jaata, ab retirement mein. Par ye trick sabke liye nahi."},
+  {"type": "list", "title": "Kab kaam nahi karti", "items": ["Company NPS ya meal card na de", "Salary ₹12.75 lakh tak (tax pehle se 0)", "NPS 60 saal tak locked hai", "Meal card se grocery nahi"]},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jiski salary ₹13-15 lakh hai", "tool": "Free Income Tax Calculator", "url": "retirementplankaro.com"}
+ ]
+}
