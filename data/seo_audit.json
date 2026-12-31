@@ -1381,5 +1381,50 @@
     "slug": "(10 posts)",
     "moved": "1-crore-ke-liye-kitna-sip, emergency-fund-kitna-hona-chahiye, ppf-15-saal-mein-kitna-milega, inflation-se-retirement-kharcha-kitna-badhega, nps-se-kitni-pension-milegi, retirement-ke-liye-kitna-corpus-chahiye, swp-se-har-mahine-kitna-nikal-sakte-hain, step-up-sip-se-kitna-zyada-banega, lumpsum-vs-sip-kya-behtar, gratuity-kitni-milegi-formula",
     "changes": "Duplicate check of all 107 posts. These 10 already 301 to main-site pages (live check with curl), so they were duplicates of main-site articles/calculators: .md moved to content/moved/, mapped in data/redirects.json, removed from blog sitemap/list/related, 84 internal links in 59 posts now point straight to the final page. No two live blog posts answer the same question. 6 upcoming plan topics marked covered_by (already answered)."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "18-lakh-salary-par-kitna-tax",
+    "old_title": "18 lakh salary par kitna tax? ₹1.51 lakh, ₹5.4 lakh nahi",
+    "new_title": "18 lakh salary par kitna tax? ₹1.51 lakh, ₹5.4 lakh nahi",
+    "old_description": "18 lakh salary par kitna tax: new regime mein sirf ₹1,50,800 (8.4%), old mein ₹2.81 lakh. Slab-wise hisaab, in-hand salary aur NPS se ₹20,966 bachat.",
+    "new_description": "18 lakh salary par kitna tax: new regime mein sirf ₹1,50,800 (8.4%), old mein ₹2.81 lakh. Slab-wise hisaab, in-hand salary aur NPS se ₹20,966 bachat.",
+    "changes": "Title/description already fine (56/149 chars). Slabs verified unchanged for FY 2026-27. Added 2 internal links to newer posts (salaried-income-tax-bachane-ke-tarike, 25-lakh-salary-par-kitna-tax)."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "52-week-saving-challenge",
+    "old_title": "52 week saving challenge: ₹50 se shuru, saal mein ₹68,900",
+    "new_title": "52 week saving challenge: ₹50 se shuru, saal mein ₹68,900",
+    "old_description": "52 week saving challenge: hafte 1 mein ₹50, hafte 2 mein ₹100, aise badhate jao. 2027 ke ant tak ₹68,900 jama. Chart, ulti trick aur galtiyan.",
+    "new_description": "52 week saving challenge: hafte 1 mein ₹50, hafte 2 mein ₹100, aise badhate jao. 2027 ke ant tak ₹68,900 jama. Chart, ulti trick aur galtiyan.",
+    "changes": "PPF rate line updated: govt kept 7.1% for Jan-Mar 2027 (announced 31 Dec 2026). PPF calculator link now has UTM. Added 2 internal links (sip-band-karne-se-kitna-nuksan, 1-lakh-salary-par-kitna-invest-karein)."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "ipo-allotment-status-kaise-check-kare",
+    "old_title": "IPO allotment status kaise check karein: 3 tarike, step by step",
+    "new_title": "IPO allotment status kaise check karein: 3 tarike, step by step",
+    "old_description": "IPO allotment status BSE, NSE ya registrar ki site par PAN ya application number se check karein. T+1 shaam ko result, T+2 ko paisa unblock.",
+    "new_description": "IPO allotment status BSE, NSE ya registrar ki site par PAN ya application number se check karein. T+1 shaam ko result, T+2 ko paisa unblock.",
+    "changes": "Title/description fine (63/140). T+3 rule still current. Added internal link to newer option-chain-kaise-padhe."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "loan-recovery-agent-rules-2027",
+    "old_title": "Loan recovery agent rules 2027: call sirf subah 8 se shaam 7",
+    "new_title": "Loan recovery agent rules 2027: call sirf subah 8 se shaam 7",
+    "old_description": "Loan recovery agent rules 2027: 1 Jan se RBI niyam. Call sirf 8 se 7 baje, pehli visit se 1 din pehle soochna, phone lock mein deri par ₹250 har ghante.",
+    "new_description": "Loan recovery agent rules 2027: 1 Jan se RBI niyam. Call sirf 8 se 7 baje, pehli visit se 1 din pehle soochna, phone lock mein deri par ₹250 har ghante.",
+    "changes": "Opening line \"ab sirf do din door hain\" changed to \"1 January 2027 se lagu hain\" so it stays correct after 1 Jan. Rule verified on rbi.org.in. Added internal link to loan-ke-saath-insurance-zaroori-nahi-rbi-2027."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "nism-certificate-kya-hai",
+    "old_title": "NISM certificate kya hai: kaun sa exam kis job ke liye (2027)",
+    "new_title": "NISM certificate kya hai: kaun sa exam kis job ke liye (2027)",
+    "old_description": "NISM certificate kya hai? SEBI ke niyam wala certificate, zyadatar exam ki fees ₹1,500, 3 saal valid. Job ke hisaab se sahi NISM exam yahan chunein.",
+    "new_description": "NISM certificate kya hai? SEBI ke niyam wala certificate, zyadatar exam ki fees ₹1,500, 3 saal valid. Job ke hisaab se sahi NISM exam yahan chunein.",
+    "changes": "Title/description fine (61/148). Fees/validity per nism.ac.in. Added internal link to newer nism-series-viii-equity-derivatives-exam."
   }
 ]

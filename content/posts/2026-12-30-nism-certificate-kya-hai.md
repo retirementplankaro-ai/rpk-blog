@@ -6,6 +6,8 @@ slug: nism-certificate-kya-hai
 tool_name: NISM Mock Tests
 tool_url: https://www.retirementplankaro.com/nism-mock-test/
 linkedin: skip
+updated: 2026-12-31
+audited: 2026-12-31
 ---
 
 NISM certificate kya hai? Ye National Institute of Securities Markets (NISM) ka diya hua certificate hai, jo SEBI ke niyam ke tahat share market, mutual fund, broking, demat aur advisory ka kaam karne walon ke liye zaroori hai. nism.ac.in ki list mein (30 December 2026 ko dekhi gayi) SEBI ke 28 zaroori exam hain, zyadatar ki fees ₹1,500 hai, aur certificate 3 saal valid rehta hai. Koi umar ya padhai ki shart nahi hai. Sabse zaroori baat: har job ka exam alag hai, isliye pehle job dekhiye, phir exam chuniye.
@@ -53,7 +55,7 @@ Ek nazar mein 4 popular exams ka pattern (nism.ac.in, 30 December 2026):
 - **VIII, XV aur XVII:** 100 sawaal, 2 ghante, pass 60%, galat jawab par us sawaal ke 25% marks katte hain. XV ka naya version 20 January 2026 se laagu hai.
 - **X-A:** 150 marks, 3 ghante, pass 60% yaani 90 marks, 25% negative marking. Sawaalon ki sankhya nism.ac.in par check karein, kyunki page par do alag sankhya likhi hain.
 
-V-A ka poora syllabus aur plan hamare lekh [NISM Series V-A exam pattern aur syllabus](/nism-series-v-a-exam-pattern-syllabus/) mein hai.
+V-A ka poora syllabus aur plan hamare lekh [NISM Series V-A exam pattern aur syllabus](/nism-series-v-a-exam-pattern-syllabus/) mein hai. Series VIII ka pattern aur study plan: [NISM Series VIII exam 2027](/nism-series-viii-equity-derivatives-exam/).
 
 ## Certificate ke basic niyam (sab exams par)
 

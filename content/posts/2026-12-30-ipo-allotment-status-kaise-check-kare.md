@@ -6,6 +6,8 @@ slug: ipo-allotment-status-kaise-check-kare
 tool_name: Stock Market Masterclass
 tool_url: https://www.retirementplankaro.com/courses/stock-market/
 linkedin: skip
+updated: 2026-12-31
+audited: 2026-12-31
 ---
 
 IPO allotment status check karne ke 3 official tarike hain: BSE ki website (PAN ya application number se), NSE ki website (IPO symbol aur application number se), aur IPO ke registrar (RTA) ki website. Mainboard IPO mein issue band hone ke agle working din (T+1) ki raat tak allotment final ho jaata hai, T+2 ko shares demat mein aate hain ya blocked paisa unblock hota hai, aur T+3 ko listing hoti hai. Ye T+3 timeline SEBI ke 9 August 2023 ke circular se 1 December 2023 se zaroori hai.
@@ -98,7 +100,7 @@ SEBI ke March 2021 ke framework ke tahat der se unblock hone par bank ko ₹100 
 - Shikayat: scores.sebi.gov.in.
 - Shares aaye ya nahi: NSDL / CDSL ka consolidated account statement (CAS).
 
-Share market ki buniyaadi baatein (IPO process, demat, settlement, risk) aaram se seekhni hon to hamara [Stock Market Masterclass](https://www.retirementplankaro.com/courses/stock-market/?utm_source=blog&utm_medium=article&utm_campaign=ipo-allotment-status-kaise-check-kare) dekh sakte hain. Course sirf shiksha ke liye hai, nivesh salah nahi. Market ki certification exams ke baare mein jaanna ho to [NISM certificate kya hai](/nism-certificate-kya-hai/) padhein.
+Share market ki buniyaadi baatein (IPO process, demat, settlement, risk) aaram se seekhni hon to hamara [Stock Market Masterclass](https://www.retirementplankaro.com/courses/stock-market/?utm_source=blog&utm_medium=article&utm_campaign=ipo-allotment-status-kaise-check-kare) dekh sakte hain. Course sirf shiksha ke liye hai, nivesh salah nahi. Market ki certification exams ke baare mein jaanna ho to [NISM certificate kya hai](/nism-certificate-kya-hai/) padhein. Derivatives ki buniyaadi samajh ke liye [option chain kaise padhe](/option-chain-kaise-padhe/) bhi dekh sakte hain.
 
 ## FAQ
 

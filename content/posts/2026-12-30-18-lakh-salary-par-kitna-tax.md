@@ -6,6 +6,8 @@ slug: 18-lakh-salary-par-kitna-tax
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
 linkedin_text: "₹18 lakh salary. Log maan lete hain 30% slab hai, to tax ₹5.4 lakh. Asli tax hai sirf ₹1,50,800.\n\nNew tax regime mein ₹75,000 standard deduction ke baad taxable income ₹17.25 lakh bachti hai. Is par 30% kabhi lagta hi nahi. Sabse upar ka rate 20% hai, aur wo bhi sirf aakhri ₹1.25 lakh par. Cess ke saath tax ₹1,50,800, yaani mahine ka ₹12,567. Poori salary ka sirf 8.4%.\n\nOld regime ka sach: 80C, 80D aur NPS milakar ₹2.25 lakh claim karo, phir bhi tax ₹2,80,800. Old regime tabhi barabar aata hai jab deductions lagbhag ₹6.42 lakh hon.\n\nEk aur twist: ₹16 lakh se ₹18 lakh ka increment mila to tax sirf ₹37,700 badhta hai. Baaki ₹1,62,300 aapki jeb mein. Increment se darne ki zaroorat nahi.\n\nJanuary mein HR investment proof maangta hai. Us se pehle regime check karo aur poochho ki company employer NPS deti hai ya nahi. Basic ₹7.2 lakh par 14% NPS se tax ₹20,966 aur kam hota hai.\n\nAapne is saal kaunsa regime chuna hai?"
+updated: 2026-12-31
+audited: 2026-12-31
 ---
 
 **Seedha jawab:** ₹18 lakh saalana salary par **new tax regime mein tax ₹1,50,800** banta hai (FY 2026-27, 4% cess ke saath). Yaani mahine ka lagbhag **₹12,567**, aur poori salary par sirf **8.4%**. "30% slab hai to ₹5.4 lakh tax" wala darr ₹3,89,200 zyada bata deta hai.
@@ -91,6 +93,8 @@ January-February mein HR investment proof maangta hai, aur aakhri teen mahine ka
 **2. Employer NPS milta hai?** Ye new regime mein bhi chalne wali sabse kaam ki chhoot hai (purane Act ka 80CCD(2)). Basic ₹7.2 lakh par 14% yaani ₹1,00,800 NPS mein jaaye, to tax ₹1,50,800 se ghat kar **₹1,29,834** ho jaata hai. **₹20,966 ki bachat**, aur wo paisa seedha retirement mein. Detail: [NPS tax benefit](/nps-tax-benefit-80ccd-1b/). Ye NPS 60 ki umar tak kitna banega, [NPS Calculator](https://retirementplankaro.com/nps-calculator/?utm_source=blog&utm_medium=article&utm_campaign=18-lakh-salary-par-kitna-tax) mein dekhiye.
 
 Dhyaan rahe: employer NPS ka paisa 60 ki umar tak lock rehta hai. Emergency fund alag rakhiye.
+
+Salary par tax ghataane ke saare legal tarike ek jagah: [income tax kaise bachaye salary par](/salaried-income-tax-bachane-ke-tarike/). Aur salary isse kaafi upar hai to [25 lakh salary par kitna tax](/25-lakh-salary-par-kitna-tax/) dekhiye.
 
 ## FAQ
 

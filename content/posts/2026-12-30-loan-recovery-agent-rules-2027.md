@@ -6,9 +6,11 @@ slug: loan-recovery-agent-rules-2027
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
 linkedin: skip
+updated: 2026-12-31
+audited: 2026-12-31
 ---
 
-Loan recovery agent rules 2027 ab sirf do din door hain. 1 January 2027 se RBI ke naye niyam lagu ho rahe hain: recovery agent aapko sirf subah 8 se shaam 7 baje ke beech call ya visit kar sakta hai, pehli ghar visit se kam se kam 1 din pehle bank ko agency ki jaankari deni hogi, aur rishtedaaron ya office walon ko pareshan karna "harsh" bartaav maana jayega.
+Loan recovery agent rules 2027: 1 January 2027 se RBI ke naye niyam lagu hain: recovery agent aapko sirf subah 8 se shaam 7 baje ke beech call ya visit kar sakta hai, pehli ghar visit se kam se kam 1 din pehle bank ko agency ki jaankari deni hogi, aur rishtedaaron ya office walon ko pareshan karna "harsh" bartaav maana jayega.
 
 Seedha number: agar lender ne loan wala phone galat tarike se lock kiya ya paisa chukane ke baad 1 ghante mein unlock nahi kiya, to har ghante ₹250 ka muavza (loan rakam tak) dena hoga. 6 ghante ki deri = ₹1,500.
 
@@ -61,6 +63,7 @@ Apni EMI aur bacha hua loan dekhne ke liye [Loan EMI Calculator](https://retirem
 - EMI ko nazarandaaz na karein. Niyam harassment rokte hain, karz nahi.
 - Bank ki receipt ke bina agent ko cash na dein.
 - Kisi anjaan "loan settlement" agent ko OTP na dein. Fraud par naye niyam: [RBI fraud compensation ₹25,000 rules](/rbi-fraud-compensation-25000-rules/).
+- Loan ke saath insurance zabardasti na lein; 2027 ke naye niyam yahan: [loan ke saath insurance zaroori nahi](/loan-ke-saath-insurance-zaroori-nahi-rbi-2027/).
 
 ## FAQ
 
