@@ -1,0 +1,55 @@
+{
+ "source": "vidIQ instagram outlier search (1 call, 5 credits; 30 left after it), Instagram, India audience, posted after 1 Jul 2026, sorted by outlier score",
+ "queries": [
+  "vidiq_instagram_tiktok_outlier_search: NPS pension 5000 per month investment how much corpus and monthly pension at 60",
+  "WebSearch: NPS exit rules 2026 non-government 80% lump sum 20% annuity tax-free 60% PFRDA"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.2M (209x median)",
+   "hook": "Retire with 5 crore, aap kitni SIP karte ho? (age changes the monthly amount)",
+   "format": "umar ke hisaab se: start age vs result",
+   "thumb_layout": "big number + list of ages"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgQI5uaSf2F",
+   "views": "778K (269x median)",
+   "hook": "National Pension Yojana: ₹1,000 se ₹2 crore+ (30 saal table)",
+   "format": "small monthly amount to big corpus, table",
+   "thumb_layout": "list / table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgy3gR1BOrp",
+   "views": "366K (159x median)",
+   "hook": "NPS 2026: start at 30, see what you get at 60 (₹10,000 = ₹2.28 crore)",
+   "format": "NPS start-age table",
+   "thumb_layout": "list / table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgNKYgJh7r8",
+   "views": "507K (214x median)",
+   "hook": "Kitni SIP, kitne saal, kitna paisa (10/20/30 saal table)",
+   "format": "amount x years table",
+   "thumb_layout": "table"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df1yJDKNZlv",
+   "views": "471K (447x median)",
+   "hook": "₹10 lakh, ₹6,000 every month, value ₹44 lakh",
+   "format": "shock number for one exact scenario",
+   "thumb_layout": "number-first"
+  }
+ ],
+ "chosen_pattern": "Umar ke hisaab se NPS table: ₹5,000 mahina, kis umar se shuru kiya to 60 par kitna (25 / 35 / 45), answer row = 35 se 25 saal = ₹61.67 lakh",
+ "why": "Two of the top 3 NPS/retirement outliers are start-age tables (1.2M and 366K views) and people tag friends of their age. Previous 2 posts used Sirf X and Myth vs Sach, and big_number / versus covers, so list layout + Umar ke hisaab se is fresh.",
+ "angle": "Umar ke hisaab se",
+ "cover_check": {
+  "who": "Jo NPS shuru karna chahte hain (red tag 'NPS shuru karna hai?'), salaried 25-45",
+  "gain_in_rupees": "₹5,000 mahina se 60 par ₹61.67 lakh (35 se), ₹1.70 crore (25 se), ₹19.92 lakh (45 se)",
+  "every_number_labelled": "yes: ₹5,000 mahina NPS; each corpus row labelled with start age",
+  "readable_phone_grid": "yes: 3 big yellow numbers on black, under 15 words",
+  "colour_not_in_last_7": "yes: jet_black picked by thumbs.py auto (not in last 7 posts)",
+  "video_mid_frame": "checked at 7 s and 11.5 s: no cut or overlapping text"
+ }
+}

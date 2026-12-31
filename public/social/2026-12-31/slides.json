@@ -1,0 +1,14 @@
+{
+ "angle": "Umar ke hisaab se: ₹5,000 mahina NPS, 25 se ₹1.70 crore, 35 se (25 saal) ₹61.67 lakh, 45 se ₹19.92 lakh (10%); 80% lump sum ₹49.33 lakh, pension ₹6,167; twist: tax-free sirf 60%, inflation ke baad ₹14.4 lakh",
+ "slides": [
+  {"type":"hook","kicker":"NPS shuru karna hai?","title":"₹5,000 mahina NPS, 60 par kitna?","highlight":"60 par kitna?","number":"₹61.67 lakh","number_label":"35 se shuru, 25 saal, 10% par"},
+  {"type":"stat","label":"₹5,000 mahina x 25 saal (10%)","value":"₹61.67 lakh","caption":"Aapne daale sirf ₹15 lakh. Baaki kahan se aaya?","bars":[["Aapka paisa",15],["Compounding",46.67]]},
+  {"type":"bars","title":"Return kam-zyada hua to?","unit":"₹","items":[["8% par",4544955],["10% par",6166624],["12% par",8431033]],"caption":"Market return pakka nahi. Ab apni umar ki line dhoondo..."},
+  {"type":"list","title":"Umar ke hisaab se (10%)","items":["25 se shuru: ₹1.70 crore","30 se shuru: ₹1.03 crore","35 se shuru: ₹61.67 lakh","40 se shuru: ₹35.91 lakh","45 se shuru: ₹19.92 lakh"]},
+  {"type":"compare","title":"Sirf 5 saal ki der","left":{"name":"35 se","value":"₹61.67 L","points":["25 saal compounding"]},"right":{"name":"40 se","value":"₹35.91 L","points":["Sirf 20 saal"]},"winner":"left","note":"Fark ₹25.75 lakh. Par 60 par haath mein kitna aayega?"},
+  {"type":"bars","title":"60 par ₹61.67 lakh ka kya hoga?","unit":"₹","items":[["80% ek saath",4933299],["20% annuity",1233325]],"caption":"Pension lagbhag ₹6,167 mahina (6% annuity). Ab twist..."},
+  {"type":"list","title":"Twist jo log miss karte hain","items":["Tax-free sirf 60% (₹37 lakh)","60 se 80% wala ₹12.33 lakh taxable","40% annuity rakho to pension ₹12,333","6% mehngai: aaj ke sirf ₹14.4 lakh"]},
+  {"type":"list","title":"Toh kya karein?","items":["₹5,000 se aaj shuru karo","Har saal 10% badhao","EPF, PPF bhi saath rakho","Emergency fund alag rakho"]},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo NPS kal se shuru karega","tool":"Free NPS Calculator","url":"retirementplankaro.com"}
+ ]
+}

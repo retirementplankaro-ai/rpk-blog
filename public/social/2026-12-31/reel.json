@@ -1,0 +1,24 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.42,
+ "scenes": [
+  {"type":"cover",
+   "say":"एनपीएस में पाँच हज़ार महीना, पच्चीस साल। साठ पर इकसठ लाख सड़सठ हज़ार।",
+   "cap":"NPS mein ₹5,000 mahina, 25 saal. 60 par ₹61.67 lakh."},
+  {"type":"count","title":"₹5,000 x 25 saal (10%)","value":6166624,"prefix":"₹","note":"Aapne daale sirf ₹15 lakh",
+   "say":"आपने डाले सिर्फ़ पंद्रह लाख, बाकी कंपाउंडिंग ने बनाया।",
+   "cap":"Aapne daale sirf ₹15 lakh, baaki compounding ne banaya."},
+  {"type":"rows","title":"Umar ke hisaab se","items":["25 se: ₹1.70 crore","35 se: ₹61.67 lakh","45 se: ₹19.92 lakh"],
+   "say":"पच्चीस से शुरू किया तो एक करोड़ सत्तर लाख, पैंतालीस से सिर्फ़ बीस लाख।",
+   "cap":"25 se shuru: ₹1.70 crore. 45 se: sirf ₹19.92 lakh."},
+  {"type":"bars","title":"60 par kya milega?","items":[["80% ek saath",49.33,"₹49.33 lakh"],["20% annuity",12.33,"₹12.33 lakh"]],
+   "say":"उनचास लाख एक साथ, और छह हज़ार एक सौ सड़सठ रुपये महीना पेंशन।",
+   "cap":"₹49.33 lakh ek saath, aur ₹6,167 mahina pension."},
+  {"type":"rows","title":"Twist","items":["Tax-free sirf 60%","Aaj ke hisaab se ₹14.4 lakh"],
+   "say":"पर टैक्स फ़्री सिर्फ़ साठ प्रतिशत, और महंगाई के बाद ये आज के चौदह लाख जैसा।",
+   "cap":"Par tax-free sirf 60%. Mehngai ke baad aaj ke ₹14.4 lakh jaisa."},
+  {"type":"cta","title":"Us dost ko bhejo jo NPS kal se shuru karega","tool":"Free NPS Calculator",
+   "say":"ये रील उस दोस्त को भेजो, जो एनपीएस कल से शुरू करेगा।",
+   "cap":"Us dost ko bhejo jo NPS kal se shuru karega."}
+ ]
+}

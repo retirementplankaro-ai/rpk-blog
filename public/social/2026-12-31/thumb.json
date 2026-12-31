@@ -1,0 +1,24 @@
+{
+ "slug": "nps-mein-5000-per-month-25-saal-kitna-milega",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "NPS shuru karna hai?",
+ "l1": "₹5,000 mahina NPS",
+ "l2": "60 par kitna?",
+ "items": [
+  [
+   "25 se shuru",
+   "₹1.70 crore"
+  ],
+  [
+   "35 se shuru",
+   "₹61.67 lakh"
+  ],
+  [
+   "45 se shuru",
+   "₹19.92 lakh"
+  ]
+ ],
+ "chart": true,
+ "_theme_used": "jet_black"
+}
