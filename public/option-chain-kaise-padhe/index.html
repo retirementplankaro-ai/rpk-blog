@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<script>(function(l){if(l.hostname==='blog.retirementplankaro.com'||/\.pages\.dev$/.test(l.hostname)){var p=l.pathname.indexOf('/blog/')===0?l.pathname:'/blog'+l.pathname;l.replace('https://www.retirementplankaro.com'+p+l.search+l.hash);}})(location);</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P2T92LMS');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Option chain kaise padhe: CE, PE, OI ka matlab (beginners)</title>
+<meta name="description" content="Option chain kaise padhe: beech mein strike price, left mein CE (call), right mein PE (put), aur OI yaani khule contracts. Aasan udaharan ke saath.">
+<link rel="canonical" href="https://www.retirementplankaro.com/blog/option-chain-kaise-padhe/">
+<meta property="og:title" content="Option chain kaise padhe: CE, PE, OI ka matlab (beginners)">
+<meta property="og:description" content="Option chain kaise padhe: beech mein strike price, left mein CE (call), right mein PE (put), aur OI yaani khule contracts. Aasan udaharan ke saath.">
+<meta property="og:url" content="https://www.retirementplankaro.com/blog/option-chain-kaise-padhe/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Retirement Plan Karo Blog">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Retirement Plan Karo Blog" href="https://www.retirementplankaro.com/blog/rss.xml">
+<style>
+:root{--brand:#0f5132;--brand2:#198754;--accent:#f59f00;--ink:#1d2433;--muted:#5b6475;--bg:#f7f8fa;--card:#fff;--line:#e6e9ef}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:17px}
+a{color:var(--brand2)}header.top{background:var(--brand);color:#fff}header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px}
+header.top a{color:#fff;text-decoration:none;font-weight:700}.logo{font-size:20px}.logo span{color:var(--accent)}
+.cta-btn{background:var(--accent);color:#1d2433!important;padding:8px 14px;border-radius:8px;font-size:14px;white-space:nowrap}
+.wrap{max-width:780px;margin:0 auto;padding:0 18px}main{padding:28px 0 40px}
+h1{font-size:30px;line-height:1.3;margin:0 0 10px}h2{font-size:23px;margin-top:34px}h3{font-size:19px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:22px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid var(--line);padding:9px 10px;text-align:left}th{background:#eef6f1}
+blockquote{margin:16px 0;padding:12px 16px;background:#fff8e6;border-left:4px solid var(--accent);border-radius:6px}
+.tool-box{margin:28px 0;padding:20px;border-radius:12px;background:linear-gradient(135deg,#0f5132,#198754);color:#fff}
+.tool-box a{display:inline-block;margin-top:10px;background:var(--accent);color:#1d2433;padding:10px 18px;border-radius:8px;font-weight:700;text-decoration:none}
+.post-list{list-style:none;padding:0;margin:0}.post-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.post-list a.t{font-size:20px;font-weight:700;text-decoration:none;color:var(--ink)}.post-list p{margin:6px 0 0;color:var(--muted)}
+.disclaimer{font-size:13px;color:var(--muted);margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 12px}.crumbs a{color:var(--muted)}
+.post-list .when{font-size:13px;color:var(--muted);margin:0 0 4px}
+.guides{margin:30px 0 0}.guides a{display:inline-block;margin:4px 8px 4px 0}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 0 40px}
+footer .social{margin-top:8px;line-height:1.9}
+@media(max-width:600px){h1{font-size:25px}article{padding:18px}body{font-size:16px}}
+</style>
+<meta property="og:type" content="article"><meta property="og:title" content="Option chain kaise padhe: CE, PE, OI ka matlab (beginners)"><meta property="og:description" content="Option chain kaise padhe: beech mein strike price, left mein CE (call), right mein PE (put), aur OI yaani khule contracts. Aasan udaharan ke saath."><meta property="og:url" content="https://www.retirementplankaro.com/blog/option-chain-kaise-padhe/"><meta property="og:image" content="https://www.retirementplankaro.com/blog/option-chain-kaise-padhe/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Option chain kaise padhe: CE, PE, OI ka matlab (beginners)", "description": "Option chain kaise padhe: beech mein strike price, left mein CE (call), right mein PE (put), aur OI yaani khule contracts. Aasan udaharan ke saath.", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "inLanguage": "en-IN", "mainEntityOfPage": "https://www.retirementplankaro.com/blog/option-chain-kaise-padhe/", "isPartOf": {"@type": "Blog", "name": "Retirement Plan Karo Blog", "url": "https://www.retirementplankaro.com/blog/"}, "author": {"@type": "Organization", "name": "Retirement Plan Karo", "url": "https://www.retirementplankaro.com"}, "publisher": {"@type": "Organization", "name": "Retirement Plan Karo", "url": "https://www.retirementplankaro.com"}, "image": "https://www.retirementplankaro.com/blog/option-chain-kaise-padhe/cover.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Option chain mein CE aur PE ka matlab kya hai?", "acceptedAnswer": {"@type": "Answer", "text": "CE ka matlab call option aur PE ka matlab put option hai. Option chain mein CE ka data strike ke left side aur PE ka data right side hota hai."}}, {"@type": "Question", "name": "Option chain mein OI kya hota hai?", "acceptedAnswer": {"@type": "Answer", "text": "OI (Open Interest) batata hai ki us strike par kitne contracts abhi khule hain, yaani band nahi hue. OI badhna naye contracts khulne ka sanket hai, ghatna positions band hone ka."}}, {"@type": "Question", "name": "ATM, ITM aur OTM kaise pehchanein?", "acceptedAnswer": {"@type": "Answer", "text": "Underlying ke level ke sabse paas wali strike ATM hai. Call mein level se neeche ki strikes ITM aur upar ki OTM hoti hain; put mein iska ulta. NSE ki site par ITM khane shaded dikhte hain."}}, {"@type": "Question", "name": "PCR kya hota hai aur kaise nikalte hain?", "acceptedAnswer": {"@type": "Answer", "text": "PCR = kul put OI / kul call OI. Udaharan mein 4,14,000 / 4,67,000 = 0.89. Ye sirf ek ratio hai, akele iske bharose disha ka andaza lagana risky hai."}}, {"@type": "Question", "name": "Kya option chain dekh kar nafa tay ho sakta hai?", "acceptedAnswer": {"@type": "Answer", "text": "Nahi. Option chain sirf jaankari deti hai. SEBI ki study ke mutabik FY25 mein F&O ke 91% individual traders ko nuksaan hua."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.retirementplankaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.retirementplankaro.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Option chain kaise padhe: CE, PE, OI ka matlab (beginners)", "item": "https://www.retirementplankaro.com/blog/option-chain-kaise-padhe/"}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P2T92LMS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="top"><div class="wrap">
+<a class="logo" href="/blog/">Retirement Plan <span>Karo</span></a>
+<a class="cta-btn" href="https://www.retirementplankaro.com/retirement-planner/?utm_source=blog&amp;utm_medium=header&amp;utm_campaign=blog-header">Free Retirement Plan &rarr;</a>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.retirementplankaro.com/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; <span>Option chain kaise padhe: CE, PE, OI ka matlab (beginners)</span></nav><article><h1>Option chain kaise padhe: CE, PE, OI ka matlab (beginners)</h1><div class="meta"><time datetime="2026-12-31">31 December 2026</time> &middot; Retirement Plan Karo</div><p>Option chain kaise padhe, iska seedha jawab: table ke beech wale column mein strike price hota hai, uske left side Call options (CE) ka data aur right side Put options (PE) ka data. Har row ek strike ki kahani batati hai: premium (LTP), OI yaani kitne contracts abhi khule hain, OI mein badlav, volume aur IV. Bas itna samajh gaye to aadhi option chain padh li.</p>
+<blockquote>
+<p><strong>Zaroori soochna:</strong> Yeh lekh sirf shiksha (education) aur jaankari ke liye hai. Retirement Plan Karo aur iske lekhak SEBI-registered Investment Adviser ya Research Analyst nahi hain. Isme kisi share, fund ya security ko kharidne, bechne ya rakhne ki salah nahi di gayi hai. Share market mein nivesh market risk ke adheen hai. Koi bhi nivesh karne se pehle SEBI-registered Investment Adviser se salah lein.</p>
+</blockquote>
+<p>Is lekh ke saare numbers ek kaalpanik "MX50 index" ke hain (level 10,000, lot size 75). Ye asli bhav nahi hain.</p>
+<h2 id="option-chain-kya-hai-aur-kahan-dikhti-hai">Option chain kya hai aur kahan dikhti hai</h2>
+<p>Option chain ek list hai jismein kisi index ya share ke saare option contracts ek hi expiry ke liye, strike ke hisaab se line mein lage hote hain. NSE ki website par "Option Chain" page hai, aur har broker ke app mein bhi yahi data hota hai.</p>
+<p>Sabse upar underlying (index ya share) aur expiry date chunni hoti hai. Expiry badli to poora table badal jaata hai, isliye pehle expiry dekh lein.</p>
+<h2 id="ce-aur-pe-ka-matlab">CE aur PE ka matlab</h2>
+<ul>
+<li><strong>CE (Call European):</strong> call option. Ye haq deta hai ki expiry par underlying ko strike price par lene ka. Underlying upar jaaye to call ka premium aam taur par badhta hai.</li>
+<li><strong>PE (Put European):</strong> put option. Ye haq deta hai ki expiry par underlying ko strike price par dene ka. Underlying neeche jaaye to put ka premium aam taur par badhta hai.</li>
+</ul>
+<p>"European" ka matlab hai ki contract sirf expiry par settle hota hai. India mein index options cash settled hote hain, yaani asli shares ka len-den nahi, sirf fark ka paisa.</p>
+<p>Har option mein do log hote hain. <strong>Option holder</strong> premium deta hai aur uska nuksaan premium tak seemit rehta hai. <strong>Option writer</strong> premium leta hai, lekin uska nuksaan bahut bada ho sakta hai.</p>
+<h2 id="option-chain-kaise-padhe-ek-udaharan-table">Option chain kaise padhe: ek udaharan table</h2>
+<p>Maan lijiye MX50 index 10,000 par hai. Option chain ka ek chhota hissa aisa dikhega:</p>
+<table>
+<thead>
+<tr>
+<th>CE OI</th>
+<th>CE LTP (₹)</th>
+<th>Strike</th>
+<th>PE LTP (₹)</th>
+<th>PE OI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>42,000</td>
+<td>148</td>
+<td>9,900</td>
+<td>30</td>
+<td>1,18,000</td>
+</tr>
+<tr>
+<td>61,000</td>
+<td>112</td>
+<td>9,950</td>
+<td>44</td>
+<td>96,000</td>
+</tr>
+<tr>
+<td>1,04,000</td>
+<td>78</td>
+<td><strong>10,000 (ATM)</strong></td>
+<td>66</td>
+<td>1,12,000</td>
+</tr>
+<tr>
+<td>1,21,000</td>
+<td>52</td>
+<td>10,050</td>
+<td>96</td>
+<td>57,000</td>
+</tr>
+<tr>
+<td>1,39,000</td>
+<td>33</td>
+<td>10,100</td>
+<td>131</td>
+<td>31,000</td>
+</tr>
+</tbody>
+</table>
+<p>Isko row by row padhein:</p>
+<ol>
+<li><strong>Beech ka column (Strike):</strong> 10,000 index level ke sabse paas hai, isliye ise ATM (At The Money) kehte hain.</li>
+<li><strong>ITM aur OTM:</strong> 9,900 aur 9,950 ki calls ITM (In The Money) hain, kyunki index strike se upar hai. 10,050 aur 10,100 ki calls OTM (Out of The Money) hain. Puts mein ulta: 10,050 aur 10,100 ke puts ITM hain.</li>
+<li><strong>LTP (Last Traded Price):</strong> ek unit ka premium. 10,050 CE ka LTP ₹52 hai, to ek lot ka premium 52 x 75 = ₹3,900 hua.</li>
+<li><strong>OI (Open Interest):</strong> kitne contracts abhi khule hain (band nahi hue). 10,100 CE par 1,39,000 OI ka matlab hai wahan bahut log positions rakhe hue hain, bas itna. Isse ye pata nahi chalta ki kaun sahi hai.</li>
+</ol>
+<h2 id="premium-ke-do-hisse-intrinsic-value-aur-time-value">Premium ke do hisse: intrinsic value aur time value</h2>
+<p>Har premium do hisson se banta hai. Intrinsic value = option ki abhi ki "asli" keemat; baaki sab time value hai, jo expiry ki taraf jaate-jaate ghat kar zero ho jaati hai.</p>
+<ul>
+<li>9,900 CE: premium ₹148 = intrinsic ₹100 (10,000 - 9,900) + time value ₹48</li>
+<li>10,000 CE (ATM): premium ₹78, poora time value</li>
+<li>10,100 PE: premium ₹131 = intrinsic ₹100 + time value ₹31</li>
+</ul>
+<p>Beginners ki sabse aam galti yahi hai: sasta OTM option dekh kar sochna ki "sirf ₹33 hai". Wo ₹33 poora time value hai, aur expiry tak index wahan na pahuncha to wo poora khatam ho jaata hai.</p>
+<h2 id="breakeven-ka-hisaab-holder-aur-writer">Breakeven ka hisaab: holder aur writer</h2>
+<p><strong>Call holder (10,050 CE, premium ₹52, lot 75):</strong></p>
+<ul>
+<li>Kul premium diya: ₹3,900</li>
+<li>Breakeven = 10,050 + 52 = 10,102</li>
+<li>Expiry par index 9,950 ya 10,050 raha: poora ₹3,900 gaya</li>
+<li>Expiry par 10,102: na nafa na nuksaan</li>
+<li>Expiry par 10,200: (150 - 52) x 75 = ₹7,350 nafa</li>
+</ul>
+<p>Yaani index ko expiry tak 102 point se zyada upar jaana tha.</p>
+<p><strong>Put holder (9,950 PE, premium ₹44):</strong> kul premium ₹3,300, breakeven 9,950 - 44 = 9,906. Expiry par index 10,000 raha to ₹3,300 gaya; 9,800 par gaya to (150 - 44) x 75 = ₹7,950 nafa.</p>
+<p><strong>Call writer (10,050 CE):</strong> writer ko ₹3,900 milte hain. Lekin expiry par index 10,250 chala gaya to fark 200 point ka hua: (52 - 200) x 75 = ₹11,100 ka nuksaan. Isliye writer ko broker ke paas kaafi margin rakhna padta hai, aur uska risk premium se kahin bada hota hai.</p>
+<h2 id="oi-change-aur-pcr-kya-batate-hain-kya-nahi">OI change aur PCR: kya batate hain, kya nahi</h2>
+<p><strong>Change in OI:</strong> kisi strike par OI 1,20,000 se 1,50,000 hua, to 30,000 naye contracts khule. OI ghate to positions band ho rahi hain. Ye disha nahi batata.</p>
+<p><strong>PCR (Put Call Ratio):</strong> kul PE OI / kul CE OI. Hamari table mein 4,14,000 / 4,67,000 = 0.89. Kai log PCR ko "mood meter" maante hain, lekin ek hi number se andaza lagana kaafi galat ho sakta hai, kyunki har contract ke peeche holder aur writer dono hote hain.</p>
+<p><strong>IV (Implied Volatility):</strong> option ke premium se nikala gaya andaza ki market aage kitna utaar-chadhaav soch raha hai. IV zyada = premium mehenga. Results, budget ya kisi badi ghatna se pehle IV aksar badh jaata hai aur baad mein gir jaata hai.</p>
+<p><strong>Bid / Ask:</strong> Bid woh keemat hai jis par koi lene ko taiyaar hai, Ask jis par koi dene ko. Dono mein bada fark (spread) ho to us strike mein liquidity kam hai, aur order lagate hi nuksaan shuru ho sakta hai.</p>
+<h2 id="risk-aur-aam-galtiyan">Risk aur aam galtiyan</h2>
+<ol>
+<li><strong>Sirf OI dekh kar disha maan lena.</strong> Sabse zyada OI wali strike koi deewar nahi hai; OI har minute badalta hai.</li>
+<li><strong>Expiry na dekhna.</strong> Galat expiry ki chain padh li to poora hisaab galat.</li>
+<li><strong>Lot size bhool jaana.</strong> ₹52 premium dikhta hai, lekin asli kharcha ₹3,900 hai (75 units).</li>
+<li><strong>Time decay ko nazar-andaaz karna.</strong> Expiry paas aate hi OTM options ka premium tezi se ghatta hai.</li>
+<li><strong>Writing ko "aasan income" samajhna.</strong> Writer ka nuksaan premium se kai guna ho sakta hai, jaisa ₹11,100 wale udaharan mein dikha.</li>
+<li><strong>Charges bhoolna.</strong> Brokerage, STT, exchange charges aur GST har trade par lagte hain.</li>
+</ol>
+<p>SEBI study: FY25 mein F&amp;O ke 91% individual traders ko nuksaan hua. Usi study ke mutabik FY25 mein individual traders ka kul shuddh nuksaan ₹1,05,603 crore tha, yaani average lagbhag ₹1.1 lakh prati trader. Option chain padhna seekhna samajh ke liye zaroori hai, lekin ye kisi tarah ka nafa pakad lene ka formula nahi hai.</p>
+<h2 id="facts-khud-kaise-check-karein">Facts khud kaise check karein</h2>
+<ul>
+<li><strong>Option chain ka structure:</strong> nseindia.com par "Option Chain" page kholein, underlying aur expiry chunein, aur columns (OI, Chng in OI, Volume, IV, LTP, Bid, Ask, Strike) khud dekhein.</li>
+<li><strong>Lot size aur expiry:</strong> ye samay-samay par badalte hain. NSE ke circulars mein contract specifications dekhein, kisi purane blog ya video par bharosa na karein.</li>
+<li><strong>Shiksha ke niyam:</strong> SEBI ke 8 May 2026 ke circular ke hisaab se, 1 July 2026 se, shiksha ke liye market price data kam se kam 30 din purana hi istemaal ho sakta hai.</li>
+</ul>
+<p>Derivatives ki certification exam ke baare mein jaanna ho to hamara lekh <a href="/blog/nism-series-viii-equity-derivatives-exam/">NISM Series VIII equity derivatives exam</a> padhein. Expiry wale hafton mein chhuttiyan kab hain, ye <a href="/blog/stock-market-holidays-2027/">stock market holidays 2027</a> mein dekhein.</p>
+<p>Options, Greeks aur risk ko shuru se aaram se seekhna ho to hamara <a href="https://www.retirementplankaro.com/courses/futures-options/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=option-chain-kaise-padhe">Futures &amp; Options Masterclass</a> dekh sakte hain. Course sirf shiksha ke liye hai, nivesh salah nahi.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="option-chain-mein-ce-aur-pe-ka-matlab-kya-hai">Option chain mein CE aur PE ka matlab kya hai?</h3>
+<p>CE ka matlab call option aur PE ka matlab put option hai. Option chain mein CE ka data strike ke left side aur PE ka data right side hota hai.</p>
+<h3 id="option-chain-mein-oi-kya-hota-hai">Option chain mein OI kya hota hai?</h3>
+<p>OI (Open Interest) batata hai ki us strike par kitne contracts abhi khule hain, yaani band nahi hue. OI badhna naye contracts khulne ka sanket hai, ghatna positions band hone ka.</p>
+<h3 id="atm-itm-aur-otm-kaise-pehchanein">ATM, ITM aur OTM kaise pehchanein?</h3>
+<p>Underlying ke level ke sabse paas wali strike ATM hai. Call mein level se neeche ki strikes ITM aur upar ki OTM hoti hain; put mein iska ulta. NSE ki site par ITM khane shaded dikhte hain.</p>
+<h3 id="pcr-kya-hota-hai-aur-kaise-nikalte-hain">PCR kya hota hai aur kaise nikalte hain?</h3>
+<p>PCR = kul put OI / kul call OI. Udaharan mein 4,14,000 / 4,67,000 = 0.89. Ye sirf ek ratio hai, akele iske bharose disha ka andaza lagana risky hai.</p>
+<h3 id="kya-option-chain-dekh-kar-nafa-tay-ho-sakta-hai">Kya option chain dekh kar nafa tay ho sakta hai?</h3>
+<p>Nahi. Option chain sirf jaankari deti hai. SEBI ki study ke mutabik FY25 mein F&amp;O ke 91% individual traders ko nuksaan hua.</p>
+<h2 id="data-sources">Data sources</h2>
+<ul>
+<li><a href="https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778242522289.pdf">SEBI circular: shiksha ke liye price data ke niyam</a> - 8 May 2026, 1 July 2026 se laagu (30 din ka antar)</li>
+<li><a href="https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1751900271726.pdf">SEBI study: equity F&amp;O mein individual traders ka nafa-nuksaan</a> - FY 2024-25 ka data, July 2025 mein jaari</li>
+<li><a href="https://www.nseindia.com/option-chain">NSE Option Chain page</a> - structure 31 December 2026 ko dekha</li>
+<li><a href="https://www.nseindia.com/static/learn/greeks-mastery-program">NSE learn: Greeks mastery program</a> - 31 December 2026 ko dekha</li>
+<li><a href="https://www.business-standard.com/markets/news/net-losses-of-traders-in-fo-widens-in-fy25-sebi-study-125070701221_1.html">Business Standard: SEBI study, FY25 mein 91% traders ko nuksaan</a> - 7 July 2025</li>
+</ul>
+<blockquote>
+<p><strong>Zaroori soochna:</strong> Yeh lekh sirf shiksha (education) aur jaankari ke liye hai. Retirement Plan Karo aur iske lekhak SEBI-registered Investment Adviser ya Research Analyst nahi hain. Isme kisi share, fund ya security ko kharidne, bechne ya rakhne ki salah nahi di gayi hai. Share market mein nivesh market risk ke adheen hai. Koi bhi nivesh karne se pehle SEBI-registered Investment Adviser se salah lein.</p>
+</blockquote><div class="tool-box"><strong>Futures &amp; Options Masterclass</strong><div>Apna exact number 30 second mein nikaalein, bilkul free.</div><a href="https://www.retirementplankaro.com/courses/futures-options/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=option-chain-kaise-padhe">Try it free &rarr;</a></div><section class="related"><h2>Ye bhi padhein</h2><ul><li><a href="/blog/ipo-allotment-status-kaise-check-kare/">IPO allotment status kaise check karein: 3 tarike, step by step</a></li><li><a href="/blog/mutual-fund-par-tax-kaise-lagta-hai-ltcg-stcg/">Mutual fund par tax kaise lagta hai? 20% STCG, 12.5% LTCG (2026)</a></li><li><a href="/blog/apni-net-worth-kaise-nikalein/">Net Worth Calculator: 35 saal, ₹12 lakh income par ₹42 lakh</a></li><li><a href="/blog/nism-series-viii-equity-derivatives-exam/">NISM Series VIII exam 2027: pattern, syllabus, passing marks</a></li></ul></section><p class="disclaimer">This article is for education only and is not investment advice. Returns shown are assumptions, not guarantees. Please consult a SEBI-registered adviser before making investment decisions.</p></article>
+</div></main>
+<footer>&copy; 2026 <a href="https://www.retirementplankaro.com/?utm_source=blog&amp;utm_medium=footer&amp;utm_campaign=blog-footer">retirementplankaro.com</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/blog/rss.xml">RSS</a><div class="social">Follow: <a href="https://www.instagram.com/retirementplankaro/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/profile.php?id=61596801606729" target="_blank" rel="noopener">Facebook</a> &middot; <a href="https://www.youtube.com/@RetirementPlanKaro" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://www.linkedin.com/company/retirementplankaro" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://t.me/RetirementPlankaro_001" target="_blank" rel="noopener">Telegram</a> &middot; <a href="https://www.threads.com/@retirementplankaro" target="_blank" rel="noopener">Threads</a> &middot; <a href="https://chat.whatsapp.com/LlG1Zjwe8ih4BAq2xktQZ3" target="_blank" rel="noopener">WhatsApp</a></div></footer>
+</body>
+</html>

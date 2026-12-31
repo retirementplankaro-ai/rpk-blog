@@ -1,0 +1,17 @@
+{
+ "slug": "option-chain-kaise-padhe",
+ "layout": "versus",
+ "theme": "auto",
+ "tag": "F&O seekh rahe ho?",
+ "l1": "Option chain kaise padhe",
+ "l2": "OI ka matlab bhi",
+ "_theme_used": "sunset_orange",
+ "a": [
+  "Call option",
+  "CE"
+ ],
+ "b": [
+  "Put option",
+  "PE"
+ ]
+}
