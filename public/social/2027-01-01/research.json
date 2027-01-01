@@ -1,0 +1,55 @@
+{
+ "source": "vidIQ instagram outlier search (1 call, 5 credits; 9 left after it), Instagram, India audience, en+hi, posted after 1 Jul 2026, sorted by outlier score",
+ "queries": [
+  "vidiq_instagram_tiktok_outlier_search: 45 ki umar mein retirement ke liye kitna SIP karein, late start retirement planning India",
+  "WebSearch: small savings rates Q4 FY27 January March 2027 PPF 7.1%",
+  "WebSearch: India retail inflation CPI November 2026"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DgwTY_1tsBf",
+   "views": "2.3M (136x median)",
+   "hook": "SIP = ₹5,000 (number-first, table marked by hand)",
+   "format": "shock number + table",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgBI0g4REJR",
+   "views": "2.1M (779x median)",
+   "hook": "Newly married couple, ₹10,000 each every month. 20 years later...",
+   "format": "story / case study",
+   "thumb_layout": "text-only question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.2M (217x median)",
+   "hook": "Retire with 5 crore, aap kitni SIP karte ho?",
+   "format": "delay cost: start age changes the SIP (galti)",
+   "thumb_layout": "big number + question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dggy7yEqLq4",
+   "views": "680K (279x median)",
+   "hook": "10k SIP portfolio for 2027",
+   "format": "list (fund names, not usable for us)",
+   "thumb_layout": "list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgIUI7cgkvX",
+   "views": "318K (519x median)",
+   "hook": "How to get your 10 crore as per your age?",
+   "format": "umar ke hisaab se chart",
+   "thumb_layout": "question + chart"
+  }
+ ],
+ "chosen_pattern": "Question hook with the answer number first (Retire with 5 crore, kitni SIP?) + the delay-cost twist (start age changes the SIP) = our 'Galti jo 90% log karte hain' angle: 1 saal ruke to ₹4,360 mahina zyada",
+ "why": "Top retirement-SIP outliers open on a target corpus plus a question and then show how delay raises the monthly amount. 'Umar ke hisaab se' was used in the 31 Dec morning post, so we use the galti (delay) angle with a question cover.",
+ "cover_check": {
+  "who": "45 saal ke log (red tag '45 ke ho gaye?')",
+  "rupees": "₹23,489 mahina SIP se 60 par ₹2.67 crore",
+  "numbers_labelled": "yes: ₹23,489 labelled 'mahina SIP, 60 par ₹2.67 crore'",
+  "readable_phone_grid": "yes: giant number, 3 short lines, checked ig1/cover/yt",
+  "colour_new": "yes: deep_teal, last used 30 Dec morning, 9 posts ago (auto picker)",
+  "video_mid_frame": "checked frames at 0.5/7/11/15/18.5/22.5 s: no cut or overlapping text, audio AAC 48 kHz present"
+ }
+}

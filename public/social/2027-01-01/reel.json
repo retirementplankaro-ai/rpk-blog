@@ -1,0 +1,24 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.4,
+ "scenes": [
+  {"type":"cover",
+   "say":"पैंतालीस की उम्र में रिटायरमेंट के लिए कितना एसआईपी? तेईस हज़ार चार सौ नवासी रुपये महीना।",
+   "cap":"45 ki umar mein retirement ke liye kitna SIP? ₹23,489 mahina."},
+  {"type":"count","title":"60 par chahiye","value":26700000,"prefix":"₹","note":"Aaj kharcha ₹40,000 mahina",
+   "say":"आज चालीस हज़ार का खर्चा है, तो साठ पर दो करोड़ सड़सठ लाख चाहिए।",
+   "cap":"Aaj ₹40,000 kharcha, to 60 par ₹2.67 crore chahiye."},
+  {"type":"bars","title":"Kaun kitna banayega?","items":[["PF se",85.4,"₹85.4 lakh"],["SIP se",181.2,"₹1.81 crore"]],
+   "say":"पीएफ पचासी लाख बना देगा, बाकी एक करोड़ इक्यासी लाख एसआईपी से।",
+   "cap":"PF ₹85.4 lakh, baaki ₹1.81 crore SIP se."},
+  {"type":"rows","title":"Galti: ek saal baad","items":["45 se: ₹23,489","46 se: ₹27,849","Har mahine ₹4,360 zyada"],
+   "say":"एक साल रुके, तो हर महीने चार हज़ार तीन सौ साठ रुपये ज़्यादा।",
+   "cap":"1 saal ruke, to har mahine ₹4,360 zyada."},
+  {"type":"rows","title":"Sabse bada lever","items":["62 tak kaam","SIP sirf ₹16,543"],
+   "say":"और बासठ तक काम किया, तो एसआईपी सिर्फ़ सोलह हज़ार पाँच सौ तैंतालीस।",
+   "cap":"62 tak kaam kiya, to SIP sirf ₹16,543."},
+  {"type":"cta","title":"Us dost ko bhejo jo kehta hai 'ab der ho gayi'","tool":"Free Retirement Planner",
+   "say":"ये रील उस दोस्त को भेजो, जो कहता है अब देर हो गई।",
+   "cap":"Us dost ko bhejo jo kehta hai 'ab der ho gayi'."}
+ ]
+}

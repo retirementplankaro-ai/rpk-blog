@@ -1,0 +1,14 @@
+{
+ "angle": "Galti jo 90% log karte hain: 45 par 'ek saal baad shuru karenge'; ₹40,000 kharcha, 60 par ₹2.67 crore; PF ₹85.4 lakh dega; step-up SIP ₹23,489 (seedhi ₹41,464); 46 se shuru to ₹27,849 (₹4,360 zyada); 62 tak kaam to ₹16,543",
+ "slides": [
+  {"type":"hook","kicker":"45 ke ho gaye?","title":"Retirement ke liye kitna SIP?","highlight":"kitna SIP?","number":"₹23,489","number_label":"mahina SIP, 60 par ₹2.67 crore"},
+  {"type":"stat","label":"Aaj ghar ka kharcha ₹40,000 mahina","value":"₹95,862","caption":"60 ki umar par yahi kharcha (6% mehngaai). To kitna paisa chahiye?"},
+  {"type":"stat","label":"60 se 90 tak chalane ke liye","value":"₹2.67 crore","caption":"Ghabraiye mat. Iska ek-tihaai PF bana dega.","bars":[["PF se (lakh)",85.4],["SIP se (lakh)",181.2]]},
+  {"type":"compare","title":"Baaki ₹1.81 crore kaise?","left":{"name":"Seedhi SIP","value":"₹41,464","points":["15 saal same amount"]},"right":{"name":"Step-up SIP","value":"₹23,489","points":["Har saal 10% badhao"]},"winner":"right","note":"11% return maan kar. Par asli galti abhi baaki hai..."},
+  {"type":"compare","title":"Galti: ek saal baad karenge","left":{"name":"45 se","value":"₹23,489","points":["Aaj shuru"]},"right":{"name":"46 se","value":"₹27,849","points":["1 saal ruke"]},"winner":"left","note":"Har mahine ₹4,360 zyada, sirf 1 saal ki deri se"},
+  {"type":"bars","title":"Return kam-zyada hua to?","unit":"₹","items":[["10% par",25169],["11% par",23489],["12% par",21901]],"caption":"Return pakka nahi. Ab sabse bada lever..."},
+  {"type":"stat","label":"60 ki jagah 62 tak kaam kiya","value":"₹16,543","caption":"mahina step-up SIP. Sirf 2 saal se lagbhag 30% kam."},
+  {"type":"list","title":"Aaj kya karein?","items":["Ghar ka asli kharcha likho","PF passbook check karo","Step-up SIP aaj shuru karo","Term aur health cover pehle"]},
+  {"type":"cta","title":"Ye post us dost ko bhejo jo 45 ka hai aur kehta hai 'ab der ho gayi'","tool":"Free Retirement Planner","url":"retirementplankaro.com"}
+ ]
+}
