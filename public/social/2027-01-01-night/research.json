@@ -1,0 +1,45 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: PPF deposit before 5th of month trick to earn more interest (India, en/hi, since 2026-07-01, sort outlier_score)"
+ ],
+ "source": "vidIQ (29 credits before call, reset 3 Jan 2027; 24 >= 5 x 3 days, so one call allowed)",
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DgXXg_DzLGM",
+   "views": "2.4M (101x creator median)",
+   "hook": "30 November ke baad pension band? (date deadline)",
+   "format": "date deadline + consequence, share with affected people",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DeSH8b1hGQH",
+   "views": "4.5M (560x median)",
+   "hook": "Instead of buying gold on festivals she buys 1 gram every month",
+   "format": "old habit vs smarter timing (X vs Y)",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg87rrCJbK_",
+   "views": "152.5K (96x median)",
+   "hook": "EPF passbook ₹3,000 -> only ₹917? Where did the rest go?",
+   "format": "hidden rule explained, question first",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.2M (209x median)",
+   "hook": "Retire with 5 crore, aap kitni SIP karte ho?",
+   "format": "same goal, change one variable (timing), shocking difference",
+   "thumb_layout": "versus"
+  }
+ ],
+ "chosen_pattern": "Timing/date trick as 'Do log, ek salary' versus: same PPF money, 5 April vs 6 April, labelled A vs B",
+ "why": "No PPF-specific outlier; the winners are date-deadline hooks (pension 30 Nov, 2.4M) and same-money-different-timing comparisons (gold monthly vs festival 4.5M, SIP start age 1.2M). Our own number: ₹40.68 lakh vs ₹22,474 kam (Python). Versus layout not used in last 2 posts (question, strike).",
+ "cover_check": {
+  "who_is_it_for": "Yes - red tag 'PPF wale dhyan do'",
+  "gain_or_loss_in_rupees": "Yes - ₹40.68 lakh vs ₹22,474 kam",
+  "every_number_labelled": "Yes - '5 April tak' and '6 April ko' above the numbers, '15 saal ka nuksaan' sticker",
+  "readable_at_grid_size": "Yes - checked at 540px width, both numbers clear",
+  "colour_not_in_last_7": "Yes - charcoal_lime picked by theme auto"
+ }
+}

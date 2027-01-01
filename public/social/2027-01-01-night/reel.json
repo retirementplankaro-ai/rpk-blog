@@ -1,0 +1,66 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "पी पी एफ में एक दिन की देरी, बाईस हज़ार चार सौ चौहत्तर रुपये कम।",
+   "cap": "PPF mein 1 din ki deri, ₹22,474 kam."
+  },
+  {
+   "type": "rows",
+   "title": "PPF ka byaj ka rule",
+   "items": [
+    "5 tarikh ke baad ka",
+    "sabse kam balance",
+    "us par hi byaj"
+   ],
+   "say": "ब्याज पाँच तारीख के बाद के सबसे कम बैलेंस पर लगता है।",
+   "cap": "Byaj 5 tarikh ke baad ke sabse kam balance par."
+  },
+  {
+   "type": "bars",
+   "title": "₹1.5 lakh saal, 15 saal baad",
+   "items": [
+    [
+     "5 April tak",
+     4068209,
+     "₹40.68 lakh"
+    ],
+    [
+     "6 April ko",
+     4045735,
+     "₹40.46 lakh"
+    ]
+   ],
+   "say": "पाँच अप्रैल तक डाला तो चालीस लाख अड़सठ हज़ार। छह को डाला तो बाईस हज़ार कम।",
+   "cap": "5 April tak: ₹40.68 lakh. 6 April ko: ₹22,474 kam."
+  },
+  {
+   "type": "count",
+   "title": "Har saal March mein bharte ho?",
+   "value": 269694,
+   "prefix": "₹",
+   "note": "15 saal mein kam",
+   "say": "हर साल मार्च में भरा, तो दो लाख सत्तर हज़ार कम।",
+   "cap": "Har saal March mein bhara: ₹2.70 lakh kam."
+  },
+  {
+   "type": "rows",
+   "title": "Ye karo",
+   "items": [
+    "Saal ka paisa 1-4 April",
+    "Monthly: 1-2 tarikh"
+   ],
+   "say": "तो पैसा एक से चार अप्रैल तक डालो।",
+   "cap": "Paisa 1-4 April tak daalo."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jo PPF March mein bharta hai",
+   "tool": "Free PPF Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जो मार्च में भरता है।",
+   "cap": "Us dost ko bhejo jo PPF March mein bharta hai."
+  }
+ ]
+}

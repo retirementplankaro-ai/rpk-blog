@@ -1,0 +1,89 @@
+{
+ "angle": "Do log, ek salary: Rahul 5 April tak PPF bharta hai, Amit 6 April ko; 15 saal mein ₹40.68 lakh vs ₹40.46 lakh (₹22,474 kam); twist: March mein bharne wale ₹2.70 lakh kam; monthly wale bhi 5 tarikh tak",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "PPF wale dhyan do",
+   "title": "1 din ki deri, ₹22,474 kam",
+   "highlight": "₹22,474",
+   "number": "₹22,474",
+   "number_label": "15 saal mein kam (6 April ko jama)"
+  },
+  {
+   "type": "stat",
+   "label": "PPF ka byaj kaise judta hai",
+   "value": "5 tarikh",
+   "caption": "Har mahine 5 tarikh ke baad ke sabse kam balance par byaj. To 6 ko daala to?"
+  },
+  {
+   "type": "stat",
+   "label": "₹1.5 lakh, 6 April ko daala",
+   "value": "₹888",
+   "caption": "April ka poora byaj gaya (7.1% / 12). Har saal. 15 saal mein kitna?"
+  },
+  {
+   "type": "compare",
+   "title": "Rahul vs Amit",
+   "left": {
+    "name": "5 April tak",
+    "value": "₹40.68L",
+    "points": [
+     "Rahul",
+     "₹1.5 lakh saal, 15 saal"
+    ]
+   },
+   "right": {
+    "name": "6 April ko",
+    "value": "₹40.46L",
+    "points": [
+     "Amit",
+     "₹22,474 kam"
+    ]
+   },
+   "winner": "left",
+   "note": "7.1% rate maan kar, Python mein hisaab"
+  },
+  {
+   "type": "bars",
+   "title": "Asli nuksaan kiska?",
+   "unit": "₹",
+   "items": [
+    [
+     "1-5 April",
+     4068209
+    ],
+    [
+     "6 April ke baad",
+     4045735
+    ],
+    [
+     "Har saal March mein",
+     3798515
+    ]
+   ],
+   "caption": "15 saal baad. March mein tax ke liye bharne wale: ₹2.70 lakh kam"
+  },
+  {
+   "type": "stat",
+   "label": "Monthly ₹12,500 daalte ho?",
+   "value": "₹22,474",
+   "caption": "5 tarikh ke baad daala to 15 saal mein itna hi kam. To kya karein?"
+  },
+  {
+   "type": "list",
+   "title": "Ye karo abhi",
+   "items": [
+    "Saal ka paisa 1-4 April tak",
+    "Monthly: 1-2 tarikh ka auto-transfer",
+    "Cheque nahi, credit date gini jaati hai",
+    "Loan lekar mat bharo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jo PPF March mein bharta hai",
+   "tool": "Free PPF Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "ppf-5-tarikh-se-pehle-jama-trick",
+ "source": "vidIQ 2027-01-01",
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DgXXg_DzLGM",
+   "views": "2.4M (101x creator median)",
+   "hook": "30 November ke baad pension band? (date deadline)",
+   "format": "date deadline + consequence, share with affected people",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DeSH8b1hGQH",
+   "views": "4.5M (560x median)",
+   "hook": "Instead of buying gold on festivals she buys 1 gram every month",
+   "format": "old habit vs smarter timing (X vs Y)",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg87rrCJbK_",
+   "views": "152.5K (96x median)",
+   "hook": "EPF passbook ₹3,000 -> only ₹917? Where did the rest go?",
+   "format": "hidden rule explained, question first",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.2M (209x median)",
+   "hook": "Retire with 5 crore, aap kitni SIP karte ho?",
+   "format": "same goal, change one variable (timing), shocking difference",
+   "thumb_layout": "versus"
+  }
+ ],
+ "chosen_pattern": "Timing/date trick as 'Do log, ek salary' versus: same PPF money, 5 April vs 6 April, labelled A vs B"
+}
