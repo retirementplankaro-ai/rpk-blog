@@ -2,6 +2,8 @@
 title: "Income tax kaise bachaye salary par: ₹14 lakh par ₹81,900 se ₹0"
 description: "Income tax kaise bachaye salary par: ₹14 lakh salary, new regime tax ₹81,900. Employer NPS aur meal card se ₹0. FY 2026-27 ka hisaab aur 4 tricks."
 date: 2026-12-31
+updated: 2027-01-01
+audited: 2027-01-01
 slug: salaried-income-tax-bachane-ke-tarike
 tool_name: Free Income Tax Calculator
 tool_url: https://retirementplankaro.com/income-tax-calculator/
@@ -76,7 +78,7 @@ Employer NPS ke baare mein aur detail [NPS tax benefit 80CCD](/nps-tax-benefit-8
 
 - **Company option na de:** ye sab employer ke salary structure par chalta hai. Aap khud NPS mein daalein to new regime mein deduction nahi milta.
 - **Salary ₹12.75 lakh tak hai:** tax pehle se zero hai, isliye bachat nahi.
-- **NPS ka paisa 60 saal tak locked hai.** Ghar ya shaadi ke liye jaldi paisa chahiye to poora 14% NPS mein mat daaliye.
+- **NPS ka paisa 60 saal tak locked hai.** Ghar ya shaadi ke liye jaldi paisa chahiye to poora 14% NPS mein mat daaliye. NPS mein lambe samay mein kitna ban sakta hai, ye [NPS mein 5000 per month 25 saal](/nps-mein-5000-per-month-25-saal-kitna-milega/) mein dekhiye.
 - **Meal card se grocery nahi aati.** Sirf khana aur non-alcoholic peene ki cheezein, office ke kaam ke dino ke hisaab se.
 - **₹7.5 lakh ki limit:** employer ka PF + NPS + superannuation milakar saal mein ₹7.5 lakh se upar jaaye to upar wala hissa taxable hai. Badi salary walon ko dekhna chahiye.
 - **Old regime walon ke liye:** wahan employer NPS ki limit 10% hai, aur unke liye 80C, 80D, HRA, home loan interest zyada kaam ke hain. Kaunsa regime aapke liye sahi hai, ye main site par [New vs Old Tax Regime](https://www.retirementplankaro.com/articles/new-vs-old-tax-regime/) mein dekhiye.

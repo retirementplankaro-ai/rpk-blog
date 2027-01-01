@@ -2,6 +2,8 @@
 title: "NPS mein 5000 per month 25 saal: ₹61.67 lakh, pension ₹6,167"
 description: "NPS mein 5000 per month 25 saal: 10% return par ₹61.67 lakh corpus, ₹49.33 lakh lump sum aur ₹6,167 mahina pension. 8% aur 12% ka hisaab bhi."
 date: 2026-12-31
+updated: 2027-01-01
+audited: 2027-01-01
 slug: nps-mein-5000-per-month-25-saal-kitna-milega
 tool_name: Free NPS Calculator
 tool_url: https://retirementplankaro.com/nps-calculator/
@@ -68,7 +70,7 @@ Agar aap 60 tak ₹5,000 mahina daalte ho (10% return maan kar):
 - **40 ki umar se (20 saal):** ₹35.91 lakh, pension lagbhag ₹3,591
 - **45 ki umar se (15 saal):** ₹19.92 lakh, pension lagbhag ₹1,992
 
-35 ki jagah 40 se shuru kiya to sirf 5 saal ki der ka nuksaan **₹25.75 lakh** hai. Ye fark ₹5,000 ke amount se nahi, samay se aata hai.
+35 ki jagah 40 se shuru kiya to sirf 5 saal ki der ka nuksaan **₹25.75 lakh** hai. Ye fark ₹5,000 ke amount se nahi, samay se aata hai. 45 ki umar mein shuru kar rahe hain aur poora retirement target chahiye, to [45 ki umar mein retirement ke liye kitna SIP](/45-ki-umar-mein-retirement-ke-liye-kitna-sip/) ka hisaab bhi dekhein.
 
 ## Tax mein bhi faayda
 

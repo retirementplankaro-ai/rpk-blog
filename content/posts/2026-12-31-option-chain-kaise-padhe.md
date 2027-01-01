@@ -1,7 +1,9 @@
 ---
-title: "Option chain kaise padhe: CE, PE, OI ka matlab (beginners)"
+title: "Option chain kaise padhe 2027: CE, PE, OI ka matlab (beginners)"
 description: "Option chain kaise padhe: beech mein strike price, left mein CE (call), right mein PE (put), aur OI yaani khule contracts. Aasan udaharan ke saath."
 date: 2026-12-31
+updated: 2027-01-01
+audited: 2027-01-01
 slug: option-chain-kaise-padhe
 tool_name: Futures & Options Masterclass
 tool_url: https://www.retirementplankaro.com/courses/futures-options/
@@ -101,7 +103,7 @@ SEBI study: FY25 mein F&O ke 91% individual traders ko nuksaan hua. Usi study ke
 - **Lot size aur expiry:** ye samay-samay par badalte hain. NSE ke circulars mein contract specifications dekhein, kisi purane blog ya video par bharosa na karein.
 - **Shiksha ke niyam:** SEBI ke 8 May 2026 ke circular ke hisaab se, 1 July 2026 se, shiksha ke liye market price data kam se kam 30 din purana hi istemaal ho sakta hai.
 
-Derivatives ki certification exam ke baare mein jaanna ho to hamara lekh [NISM Series VIII equity derivatives exam](/nism-series-viii-equity-derivatives-exam/) padhein. Expiry wale hafton mein chhuttiyan kab hain, ye [stock market holidays 2027](/stock-market-holidays-2027/) mein dekhein.
+Derivatives ki certification exam ke baare mein jaanna ho to hamara lekh [NISM Series VIII equity derivatives exam](/nism-series-viii-equity-derivatives-exam/) padhein. Expiry wale hafton mein chhuttiyan kab hain, ye [stock market holidays 2027](/stock-market-holidays-2027/) mein dekhein. Market kis samay khulta hai aur F&O segment kab band hota hai, ye [share market timing 2027](/share-market-timing/) mein hai.
 
 Options, Greeks aur risk ko shuru se aaram se seekhna ho to hamara [Futures & Options Masterclass](https://www.retirementplankaro.com/courses/futures-options/?utm_source=blog&utm_medium=article&utm_campaign=option-chain-kaise-padhe) dekh sakte hain. Course sirf shiksha ke liye hai, nivesh salah nahi.
 

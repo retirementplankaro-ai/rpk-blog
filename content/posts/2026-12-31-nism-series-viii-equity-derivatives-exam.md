@@ -2,6 +2,8 @@
 title: "NISM Series VIII exam 2027: pattern, syllabus, passing marks"
 description: "NISM Series VIII exam: 100 sawaal, 2 ghante, 60% pass marks, 25% negative marking, fees ₹1,500. Syllabus, 4 hafte ka plan aur 5 practice sawaal."
 date: 2026-12-31
+updated: 2027-01-01
+audited: 2027-01-01
 slug: nism-series-viii-equity-derivatives-exam
 tool_name: NISM Series VIII Mock Test
 tool_url: https://www.retirementplankaro.com/nism-mock-test/series-viii-equity-derivatives/
@@ -42,7 +44,7 @@ NISM ke mutabik ye certificate un "associated persons" ke liye zaroori standard 
 - Broking firm ke dealer jo clients ke F&O orders terminal par daalte hain
 - F&O products samjhane wale sales aur relationship staff
 
-Students aur career badalne wale log bhi ye exam de sakte hain, kyunki koi minimum padhai ki shart nahi hai. Kaun sa NISM exam kis job ke liye hai, ye [NISM certificate kya hai](/nism-certificate-kya-hai/) mein detail mein hai.
+Students aur career badalne wale log bhi ye exam de sakte hain, kyunki koi minimum padhai ki shart nahi hai. Kaun sa NISM exam kis job ke liye hai, ye [NISM certificate kya hai](/nism-certificate-kya-hai/) mein detail mein hai. Agar aapka target mutual fund bechna hai, to uske liye alag raasta hai: [mutual fund distributor kaise bane (NISM V-A se ARN tak)](/mutual-fund-distributor-kaise-bane-arn/).
 
 Ek zaroori baat: certificate tabhi milta hai jab registration mein PAN diya ho. NISM ke FAQ ke mutabik PAN dene walon ko certificate do hafte mein milta hai; PAN na ho to sirf temporary mark sheet milti hai. PAN baad mein dashboard se bina alag fees ke upload ho sakta hai.
 

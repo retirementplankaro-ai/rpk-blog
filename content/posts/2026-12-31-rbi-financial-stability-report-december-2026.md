@@ -2,6 +2,8 @@
 title: "RBI Financial Stability Report Dec 2026: 3 loan wale savdhan"
 description: "RBI Financial Stability Report December 2026: household debt GDP ka 45.9%, chhote loan lene wale 10 mein 7 ke paas 3+ loan. EMI 40% se upar to kya karein."
 date: 2026-12-31
+updated: 2027-01-01
+audited: 2027-01-01
 slug: rbi-financial-stability-report-december-2026
 tool_name: Free Loan EMI Calculator
 tool_url: https://retirementplankaro.com/loan-emi-calculator/
@@ -62,6 +64,7 @@ Ek aur number: agar Suresh ke paas ₹50,000 bachat FD mein padi hai (7% par 1 s
 - Bina RBI-registered bank/NBFC ke app se loan na lein.
 - "Pre-approved" offer dekh kar zaroorat ke bina loan na lein. Pre-approved ka matlab sasta nahi hota.
 - Credit card par sirf minimum due bhar kar na chhodein.
+- Bachat ko saving account mein bekaar na padi rehne dein. Surakshit vikalp aur unki nayi dar [small savings interest rates Jan-Mar 2027](/small-savings-interest-rates-january-march-2027/) mein dekhein.
 
 ## FAQ
 

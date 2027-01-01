@@ -1426,5 +1426,50 @@
     "old_description": "NISM certificate kya hai? SEBI ke niyam wala certificate, zyadatar exam ki fees ₹1,500, 3 saal valid. Job ke hisaab se sahi NISM exam yahan chunein.",
     "new_description": "NISM certificate kya hai? SEBI ke niyam wala certificate, zyadatar exam ki fees ₹1,500, 3 saal valid. Job ke hisaab se sahi NISM exam yahan chunein.",
     "changes": "Title/description fine (61/148). Fees/validity per nism.ac.in. Added internal link to newer nism-series-viii-equity-derivatives-exam."
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "nism-series-viii-equity-derivatives-exam",
+    "old_title": "NISM Series VIII exam 2027: pattern, syllabus, passing marks",
+    "new_title": "NISM Series VIII exam 2027: pattern, syllabus, passing marks",
+    "old_description": "NISM Series VIII exam: 100 sawaal, 2 ghante, 60% pass marks, 25% negative marking, fees ₹1,500. Syllabus, 4 hafte ka plan aur 5 practice sawaal.",
+    "new_description": "NISM Series VIII exam: 100 sawaal, 2 ghante, 60% pass marks, 25% negative marking, fees ₹1,500. Syllabus, 4 hafte ka plan aur 5 practice sawaal.",
+    "changes": "Title/description fine (60/144). Pattern, fees ₹1,500, 60% pass, 25% negative marking re-checked (nism.ac.in). Added internal link to newer mutual-fund-distributor-kaise-bane-arn."
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "nps-mein-5000-per-month-25-saal-kitna-milega",
+    "old_title": "NPS mein 5000 per month 25 saal: ₹61.67 lakh, pension ₹6,167",
+    "new_title": "NPS mein 5000 per month 25 saal: ₹61.67 lakh, pension ₹6,167",
+    "old_description": "NPS mein 5000 per month 25 saal: 10% return par ₹61.67 lakh corpus, ₹49.33 lakh lump sum aur ₹6,167 mahina pension. 8% aur 12% ka hisaab bhi.",
+    "new_description": "NPS mein 5000 per month 25 saal: 10% return par ₹61.67 lakh corpus, ₹49.33 lakh lump sum aur ₹6,167 mahina pension. 8% aur 12% ka hisaab bhi.",
+    "changes": "Title/description fine (60/141). NPS exit rules (80% lump sum, 20% annuity, PFRDA Dec 2025) still current. Added internal link to newer 45-ki-umar-mein-retirement-ke-liye-kitna-sip."
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "option-chain-kaise-padhe",
+    "old_title": "Option chain kaise padhe: CE, PE, OI ka matlab (beginners)",
+    "new_title": "Option chain kaise padhe 2027: CE, PE, OI ka matlab (beginners)",
+    "old_description": "Option chain kaise padhe: beech mein strike price, left mein CE (call), right mein PE (put), aur OI yaani khule contracts. Aasan udaharan ke saath.",
+    "new_description": "Option chain kaise padhe: beech mein strike price, left mein CE (call), right mein PE (put), aur OI yaani khule contracts. Aasan udaharan ke saath.",
+    "changes": "Title: added year 2027 for freshness (63 chars). Description fine (147). Added internal link to newer share-market-timing. SEBI 30-day data rule and FY25 91% loss line still correct."
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "rbi-financial-stability-report-december-2026",
+    "old_title": "RBI Financial Stability Report Dec 2026: 3 loan wale savdhan",
+    "new_title": "RBI Financial Stability Report Dec 2026: 3 loan wale savdhan",
+    "old_description": "RBI Financial Stability Report December 2026: household debt GDP ka 45.9%, chhote loan lene wale 10 mein 7 ke paas 3+ loan. EMI 40% se upar to kya karein.",
+    "new_description": "RBI Financial Stability Report December 2026: household debt GDP ka 45.9%, chhote loan lene wale 10 mein 7 ke paas 3+ loan. EMI 40% se upar to kya karein.",
+    "changes": "Title/description fine (60/154). Report figures dated 30 Dec 2026. Added internal link to newer small-savings-interest-rates-january-march-2027."
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "salaried-income-tax-bachane-ke-tarike",
+    "old_title": "Income tax kaise bachaye salary par: ₹14 lakh par ₹81,900 se ₹0",
+    "new_title": "Income tax kaise bachaye salary par: ₹14 lakh par ₹81,900 se ₹0",
+    "old_description": "Income tax kaise bachaye salary par: ₹14 lakh salary, new regime tax ₹81,900. Employer NPS aur meal card se ₹0. FY 2026-27 ka hisaab aur 4 tricks.",
+    "new_description": "Income tax kaise bachaye salary par: ₹14 lakh salary, new regime tax ₹81,900. Employer NPS aur meal card se ₹0. FY 2026-27 ka hisaab aur 4 tricks.",
+    "changes": "Title/description fine (63/146). Meal card ₹200/meal (Income Tax Rules 2026) and employer NPS 14% re-checked. Added internal link to related nps-mein-5000-per-month-25-saal-kitna-milega (long-term NPS corpus)."
   }
 ]
