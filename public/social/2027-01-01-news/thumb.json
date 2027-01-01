@@ -1,0 +1,27 @@
+{
+ "slug": "small-savings-interest-rates-january-march-2027",
+ "layout": "list",
+ "theme": "auto",
+ "tag": "PPF, SSY wale",
+ "l1": "Jan-Mar 2027 rates",
+ "l2": "koi badlav nahi",
+ "items": [
+  [
+   "PPF",
+   "7.1%"
+  ],
+  [
+   "Sukanya (SSY)",
+   "8.2%"
+  ],
+  [
+   "Senior (SCSS)",
+   "8.2%"
+  ],
+  [
+   "NSC",
+   "7.7%"
+  ]
+ ],
+ "_theme_used": "maroon_gold"
+}
