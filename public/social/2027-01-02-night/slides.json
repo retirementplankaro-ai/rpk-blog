@@ -1,0 +1,92 @@
+{
+ "angle": "Galti jo 90% log karte hain: ₹3 lakh emergency fund sirf savings mein (2.5%, ₹7,500 saal); sweep-in FD se ₹17,900 (₹10,400 zyada); twist: ₹50,000 beech mein nikaala to bhi ₹8,991 zyada, penalty sirf toote hisse par",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Emergency fund wale",
+   "title": "Savings mein ₹3 lakh? ₹10,400 ka nuksaan",
+   "highlight": "₹10,400",
+   "number": "₹10,400",
+   "number_label": "har saal kam byaj"
+  },
+  {
+   "type": "stat",
+   "label": "₹3 lakh savings mein, 2.5% par",
+   "value": "₹7,500",
+   "caption": "Saal bhar ka poora byaj. Paisa wahi, byaj do guna kaise?"
+  },
+  {
+   "type": "stat",
+   "label": "Bank ka ek feature",
+   "value": "Sweep-in FD",
+   "caption": "₹50,000 se upar ka paisa apne aap FD ban jaata hai. Par emergency mein?"
+  },
+  {
+   "type": "compare",
+   "title": "Same ₹3 lakh, 1 saal",
+   "left": {
+    "name": "Sirf savings",
+    "value": "₹7,500",
+    "points": [
+     "2.5% byaj"
+    ]
+   },
+   "right": {
+    "name": "Sweep-in FD",
+    "value": "₹17,900",
+    "points": [
+     "₹2.5 lakh 6.5% FD",
+     "₹50,000 savings"
+    ]
+   },
+   "winner": "right",
+   "note": "SBI 1 saal FD 6.50% (15 Dec 2026 se), Python hisaab"
+  },
+  {
+   "type": "stat",
+   "label": "6 mahine baad ₹50,000 chahiye?",
+   "value": "₹8,991",
+   "caption": "Penalty ke baad bhi itna zyada. Kyunki penalty sirf toote hisse par. Aur bade fund par?"
+  },
+  {
+   "type": "bars",
+   "title": "Saal ka extra byaj",
+   "unit": "₹",
+   "items": [
+    [
+     "₹1 lakh fund",
+     2080
+    ],
+    [
+     "₹3 lakh fund",
+     10400
+    ],
+    [
+     "₹5 lakh fund",
+     18721
+    ],
+    [
+     "₹10 lakh fund",
+     39522
+    ]
+   ],
+   "caption": "Sweep-in FD vs sirf savings. To chalu kaise karein?"
+  },
+  {
+   "type": "list",
+   "title": "Ye karo abhi",
+   "items": [
+    "App mein 'Auto Sweep' ya MOD dhoondo",
+    "Threshold = 1 mahine ka kharcha",
+    "Tenure 1 saal",
+    "Roz ke kharche wale account mein nahi"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Ye post us dost ko bhejo jiska paisa savings mein soya pada hai",
+   "tool": "FD Calculator",
+   "url": "retirementplankaro.com"
+  }
+ ]
+}

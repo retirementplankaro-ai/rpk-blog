@@ -1,0 +1,17 @@
+{
+ "slug": "sweep-in-fd-emergency-fund",
+ "layout": "versus",
+ "theme": "auto",
+ "tag": "Savings mein ₹3 lakh?",
+ "l1": "Bank ka ek button",
+ "l2": "saal ka byaj",
+ "a": [
+  "Sirf savings",
+  "₹7,500"
+ ],
+ "b": [
+  "Sweep-in FD",
+  "₹17,900"
+ ],
+ "_theme_used": "emerald"
+}

@@ -1,0 +1,66 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.2,
+ "scenes": [
+  {
+   "type": "cover",
+   "say": "सेविंग्स में तीन लाख रखे हैं? हर साल दस हज़ार चार सौ रुपये कम ब्याज।",
+   "cap": "Savings mein ₹3 lakh? Har saal ₹10,400 kam byaj."
+  },
+  {
+   "type": "bars",
+   "title": "Same ₹3 lakh, 1 saal",
+   "items": [
+    [
+     "Sirf savings",
+     7500,
+     "₹7,500"
+    ],
+    [
+     "Sweep-in FD",
+     17900,
+     "₹17,900"
+    ]
+   ],
+   "say": "सेविंग्स में साढ़े सात हज़ार। स्वीप इन एफ डी में सत्रह हज़ार नौ सौ।",
+   "cap": "Savings: ₹7,500. Sweep-in FD: ₹17,900."
+  },
+  {
+   "type": "rows",
+   "title": "Sweep-in FD kya hai",
+   "items": [
+    "₹50,000 se upar ka paisa",
+    "apne aap FD ban jaata hai",
+    "zarurat par turant wapas"
+   ],
+   "say": "पचास हज़ार से ऊपर का पैसा अपने आप एफ डी बन जाता है।",
+   "cap": "₹50,000 se upar ka paisa apne aap FD ban jaata hai."
+  },
+  {
+   "type": "count",
+   "title": "Beech mein ₹50,000 nikaale to bhi",
+   "value": 8991,
+   "prefix": "₹",
+   "note": "zyada byaj, penalty ke baad",
+   "say": "बीच में पैसा निकाला, तब भी आठ हज़ार नौ सौ इक्यानवे ज़्यादा।",
+   "cap": "Beech mein nikaala, tab bhi ₹8,991 zyada."
+  },
+  {
+   "type": "rows",
+   "title": "Ye karo",
+   "items": [
+    "App mein Auto Sweep chalu",
+    "Threshold = 1 mahine ka kharcha"
+   ],
+   "say": "ऐप में ऑटो स्वीप चालू करो।",
+   "cap": "App mein Auto Sweep chalu karo."
+  },
+  {
+   "type": "cta",
+   "title": "Us dost ko bhejo jiska paisa savings mein soya hai",
+   "tool": "FD Calculator",
+   "say": "ये रील उस दोस्त को भेजो, जिसका पैसा सेविंग्स में सोया है।",
+   "cap": "Us dost ko bhejo jiska paisa savings mein soya hai."
+  }
+ ]
+}

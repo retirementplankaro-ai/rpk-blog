@@ -1,0 +1,45 @@
+{
+ "queries": [
+  "vidIQ instagram outlier search: sweep in FD trick, savings account money earns FD interest automatically, emergency fund (India, en/hi, since 2026-07-02, sort outlier_score)"
+ ],
+ "source": "vidIQ (39 credits before call, reset 3 Jan 2027 16:20 UTC; 34 >= 5 x 1 day, so one call allowed)",
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DelAKYoPuQ2",
+   "views": "1.3M (1350x creator median)",
+   "hook": "Amir log EMI aise bharte hain (FD ka byaj EMI bharta hai)",
+   "format": "smart people vs common habit, FD interest trick",
+   "thumb_layout": "question"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DheRdiZNoHI",
+   "views": "178.4K (728x median)",
+   "hook": "Rs 20 lakh FD @8% 1 year - 4 branches, 4 FDs, kya 4 guna safe?",
+   "format": "hidden bank rule explained (DICGC), twist",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgwh3T6AyCZ",
+   "views": "330.4K (139x median)",
+   "hook": "3 lakh ki ek FD ya 3 FD? Kaunsa tarika smart?",
+   "format": "X vs Y, common way vs smart way",
+   "thumb_layout": "versus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfylUeQShII",
+   "views": "505.2K (140x median)",
+   "hook": "Papa ne 1 lakh FD mein daala",
+   "format": "common belief then hidden downside (myth/galti)",
+   "thumb_layout": "big_number"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghzlKfxvxB",
+   "views": "1.3M (491x median)",
+   "hook": "1.8 crore FD at 7% = 12.60 lakh a year",
+   "format": "shock number first",
+   "thumb_layout": "big_number"
+  }
+ ],
+ "chosen_pattern": "Galti jo 90% log karte hain, in 'common way vs smart way' versus form: same ₹3 lakh emergency fund, savings ₹7,500 vs sweep-in FD ₹17,900 a year",
+ "why": "Bank/FD tricks are breaking out (1.3M 'amir log EMI aise bharte hain', 330K 'ek FD ya 3 FD?'). Winners show a common habit vs a smarter setup with one rupee number. Our own numbers from Python. Versus was not used by the previous 2 posts (news: strike, NISM: big_number); morning angle was 'Sirf X rupaye se', so tonight is 'Galti'."
+}
