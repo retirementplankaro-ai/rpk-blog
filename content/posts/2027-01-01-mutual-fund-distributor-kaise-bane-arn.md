@@ -1,11 +1,13 @@
 ---
-title: "Mutual fund distributor kaise bane 2027: NISM V-A se ARN tak"
+title: "Mutual fund distributor kaise bane 2027: ₹5,040 kharch, 6 step"
 description: "Mutual fund distributor kaise bane: NISM V-A pass karein (fees ₹1,500), phir AMFI se ARN (₹3,540). Kul kharch lagbhag ₹5,040, 6 step mein process."
 date: 2027-01-01
 slug: mutual-fund-distributor-kaise-bane-arn
 tool_name: NISM Series V-A Mock Test
 tool_url: https://www.retirementplankaro.com/nism-mock-test/series-v-a-mutual-fund-distributors/
 linkedin: skip
+updated: 2027-01-02
+audited: 2027-01-02
 ---
 
 Mutual fund distributor kaise bane, iska seedha jawab: pehle NISM Series V-A exam pass karein (100 sawaal, 2 ghante, 50% pass marks, fees ₹1,500), phir AMFI ki website par online apply karke ARN (AMFI Registration Number) lein, jiski fees individual ke liye ₹3,000 + 18% GST = ₹3,540 hai. Yaani shuruaat ka kul kharch lagbhag ₹5,040 (plus payment gateway charges). ARN ke baad har us AMC (mutual fund company) mein empanelment karna hota hai jiske scheme aap clients ko dena chahte hain. Ye sab nism.ac.in aur amfiindia.com ke pages se 1 January 2027 ko check kiya gaya.
@@ -67,6 +69,10 @@ Registration AMFI (Association of Mutual Funds in India) karta hai, aur ab ye pr
 5. ARN aur EUIN (Employee Unique Identification Number) milta hai. Individual distributor ko EUIN ke liye alag apply nahi karna padta; ye ARN ke saath apne aap milta hai.
 
 AMFI ke page ke mutabik naye ARN ke liye offline form ab nahi liye jaate.
+
+**MF ke saath SIF bhi:** July 2026 se AMFI ne individual ke liye MF aur SIF (Specialised Investment Fund) dono ka combined registration ₹5,000 + GST (3 saal) rakha hai, renewal ₹3,000 + GST. Sirf mutual fund bechne walon ke liye fees wahi ₹3,000 + GST hai. SIF ki alag shartein amfiindia.com par check karein.
+
+Exam ka registration step-by-step aur har NISM exam ki fees [NISM exam registration aur fees](/nism-exam-registration-fees/) mein hai.
 
 **ARN ki validity:** AMFI ke Master Circular (January 2026) ke mutabik ARN 3 saal ke liye hota hai, aur individual ke liye ye NISM certificate ki validity se juda hai. Matlab pehle NISM certificate renew hoga, tabhi ARN renew ho paayega.
 
@@ -176,6 +182,7 @@ AMFI ke niyam full-time ki shart nahi rakhte. Naukri wale log apni company ki po
 - [AMFI: ARN-EUIN Registration Fee Structure](https://www.amfiindia.com/Themes/Theme1/downloads/ARN-EUIN-RegistrationFeeStructure.pdf) (1 October 2024 se laagu)
 - [AMFI: Documents required](https://www.amfiindia.com/Themes/Theme1/downloads/Documentsrequired01-Oct-2024.pdf) (1 October 2024)
 - [AMFI: Master Circular for Mutual Fund Distributors](https://www.amfiindia.com/uploads/AMFI_Master_Cicular_for_MF_Ds_3c7f5ee44f.pdf) (14 January 2026; ARN validity, empanelment)
+- [Cafemutual: MFDs can get both MF and SIF distribution licences for Rs 5,000 for three years](https://cafemutual.com/news/industry/38373-mfds-can-get-both-mf-and-sif-distribution-licences-for-rs-5000-for-three-years) (29 July 2026; 2 January 2027 ko dekha)
 - [AMFI: Ready Reckoner for MFDs](https://amfiindia.com/Themes/Theme1/downloads/home/ReadyReckonerforMFDs.pdf) (renewal aur DSC ki tareekhein)
 
 Exam ki taiyari ke liye: [NISM Series V-A Mock Test](https://www.retirementplankaro.com/nism-mock-test/series-v-a-mutual-fund-distributors/?utm_source=blog&utm_medium=article&utm_campaign=mutual-fund-distributor-kaise-bane-arn). Retirement Plan Karo ka NISM se koi sambandh nahi hai; ye mock tests hamare apne banaye sawaal hain. Hum pass hone ka koi vaada nahi karte; mock test sirf practice ke liye hain.

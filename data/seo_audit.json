@@ -1471,5 +1471,50 @@
     "old_description": "Income tax kaise bachaye salary par: ₹14 lakh salary, new regime tax ₹81,900. Employer NPS aur meal card se ₹0. FY 2026-27 ka hisaab aur 4 tricks.",
     "new_description": "Income tax kaise bachaye salary par: ₹14 lakh salary, new regime tax ₹81,900. Employer NPS aur meal card se ₹0. FY 2026-27 ka hisaab aur 4 tricks.",
     "changes": "Title/description fine (63/146). Meal card ₹200/meal (Income Tax Rules 2026) and employer NPS 14% re-checked. Added internal link to related nps-mein-5000-per-month-25-saal-kitna-milega (long-term NPS corpus)."
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "45-ki-umar-mein-retirement-ke-liye-kitna-sip",
+    "old_title": "45 ki umar mein retirement ke liye kitna SIP? ₹23,489 se plan",
+    "new_title": "45 ki umar mein retirement ke liye kitna SIP? ₹23,489 se plan",
+    "old_description": "45 ki umar mein retirement ke liye kitna SIP: ₹40,000 kharche par 60 tak ₹2.67 crore chahiye. PF ke saath ₹23,489 ki step-up SIP, bina PF ₹34,558.",
+    "new_description": "45 ki umar mein retirement ke liye kitna SIP: ₹40,000 kharche par 60 tak ₹2.67 crore chahiye. PF ke saath ₹23,489 ki step-up SIP, bina PF ₹34,558.",
+    "changes": "Title/description already fine (61/146 chars, keyword first, answer number). Checked: CPI Nov 2026 6.17%, PPF 7.1% (Jan-Mar 2027), EPF 8.25% (2025-26) all current. Keyword in first 100 words and ## heading, 5 FAQ ### questions, 2 internal links, calculator UTM OK. No content change."
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "mutual-fund-distributor-kaise-bane-arn",
+    "old_title": "Mutual fund distributor kaise bane 2027: NISM V-A se ARN tak",
+    "new_title": "Mutual fund distributor kaise bane 2027: ₹5,040 kharch, 6 step",
+    "old_description": "Mutual fund distributor kaise bane: NISM V-A pass karein (fees ₹1,500), phir AMFI se ARN (₹3,540). Kul kharch lagbhag ₹5,040, 6 step mein process.",
+    "new_description": "Mutual fund distributor kaise bane: NISM V-A pass karein (fees ₹1,500), phir AMFI se ARN (₹3,540). Kul kharch lagbhag ₹5,040, 6 step mein process.",
+    "changes": "Title now has cost number (₹5,040). Added MF+SIF combined ARN fee (₹5,000 + GST, AMFI July 2026) note with Cafemutual source, and internal link to newer /nism-exam-registration-fees/. Verified ARN ₹3,000 + GST and renewal ₹1,500 still current."
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "share-market-timing",
+    "old_title": "Share market timing 2027: 9:00 pre-open se 4:00 PM tak schedule",
+    "new_title": "Share market timing 2027: 9:15 se 3:30 PM, F&O 3:45 tak",
+    "old_description": "Share market timing: pre-open 9:00-9:15, normal market 9:15-3:30, closing auction 3:30-3:40, post-close 3:50-4:00 PM. F&O 3:45 tak. Poora schedule.",
+    "new_description": "Share market timing: pre-open 9:00-9:15, normal market 9:15-3:30, closing auction 3:30-3:40, post-close 3:50-4:00 PM. F&O 3:45 tak. Poora schedule.",
+    "changes": "Title now leads with the main answer (9:15 se 3:30, F&O 3:45). Added internal link to newer /intraday-trading-kya-hai-risk/. Verified CAS 3:30-3:40 and F&O 3:45 from 7 Dec 2026 still in force."
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "ppf-5-tarikh-se-pehle-jama-trick",
+    "old_title": "PPF 5 tarikh trick: 6 ko daala to 15 saal mein ₹22,474 kam",
+    "new_title": "PPF 5 tarikh trick: 6 ko daala to 15 saal mein ₹22,474 kam",
+    "old_description": "PPF 5 tarikh ka rule: ₹1.5 lakh 5 April tak daalo to 15 saal mein ₹40.68 lakh, 6 April ko to ₹22,474 kam. March mein daalne par ₹2.70 lakh kam.",
+    "new_description": "PPF 5 tarikh ka rule: ₹1.5 lakh 5 April tak daalo to 15 saal mein ₹40.68 lakh, 6 April ko to ₹22,474 kam. March mein daalne par ₹2.70 lakh kam.",
+    "changes": "Added internal link to newer /5000-ppf-per-month-15-saal-kitna-milega/. PPF 7.1% for Jan-Mar 2027 verified. Title/description unchanged (58/143)."
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "small-savings-interest-rates-january-march-2027",
+    "old_title": "Small savings interest rates Jan-Mar 2027: PPF 7.1%, SSY 8.2%",
+    "new_title": "Small savings interest rates Jan-Mar 2027: PPF 7.1%, SSY 8.2%",
+    "old_description": "Small savings interest rates Jan-Mar 2027 nahi badle: PPF 7.1%, SSY aur SCSS 8.2%, NSC 7.7%. ₹1 lakh par post office vs bank FD ka seedha hisaab.",
+    "new_description": "Small savings interest rates Jan-Mar 2027 nahi badle: PPF 7.1%, SSY aur SCSS 8.2%, NSC 7.7%. ₹1 lakh par post office vs bank FD ka seedha hisaab.",
+    "changes": "Added internal link to /ppf-5-tarikh-se-pehle-jama-trick/. Verified rates unchanged for Jan-Mar 2027 and SBI 1-year FD 6.50% (from 15 Dec 2026). Title/description unchanged."
   }
 ]

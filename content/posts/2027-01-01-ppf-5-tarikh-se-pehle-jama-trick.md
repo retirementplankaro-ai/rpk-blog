@@ -6,6 +6,8 @@ slug: ppf-5-tarikh-se-pehle-jama-trick
 tool_name: PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
 linkedin: skip
+updated: 2027-01-02
+audited: 2027-01-02
 ---
 
 **Seedha jawab:** PPF mein paisa **5 tarikh tak** daalo. ₹1.5 lakh agar 1 se 5 April ke beech jama hua, to 15 saal mein **₹40,68,209** bante hain. Wahi paisa 6 April ko daala, to **₹22,474 kam** milte hain. Aur agar aap har saal March mein tax bachane ke liye daalte ho, to fark **₹2,69,694** ka ho jaata hai.
@@ -53,7 +55,7 @@ Bahut log saal ka ₹1.5 lakh ek saath nahi daal paate. Wo ₹12,500 har mahine 
 
 Fark phir se **₹22,474**. Kyunki har installment ka ek mahina ka byaj (₹12,500 x 7.1% / 12 = ₹74) kat jaata hai, aur 12 installments milkar wahi ₹888 saal ka nuksaan banta hai.
 
-Chhoti rakam par bhi fark hai. ₹5,000 har mahine daalne wale ko 15 saal mein **₹8,990** kam milte hain agar wo 5 tarikh ke baad daalein. ₹50,000 saal ek saath daalne wale ko **₹7,492** kam.
+Chhoti rakam par bhi fark hai. ₹5,000 har mahine daalne wale ko 15 saal mein **₹8,990** kam milte hain agar wo 5 tarikh ke baad daalein ([₹5,000 PPF per month 15 saal mein kitna milega](/5000-ppf-per-month-15-saal-kitna-milega/) mein poora hisaab hai). ₹50,000 saal ek saath daalne wale ko **₹7,492** kam.
 
 ## Ye trick kaise karein: 4 aasaan steps
 

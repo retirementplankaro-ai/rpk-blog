@@ -6,6 +6,8 @@ slug: small-savings-interest-rates-january-march-2027
 tool_name: Free PPF Calculator
 tool_url: https://retirementplankaro.com/ppf-calculator/
 linkedin: skip
+updated: 2027-01-02
+audited: 2027-01-02
 ---
 
 **Small savings interest rates Jan-Mar 2027** par sarkar ne 31 December 2026 ko faisla suna diya: koi badlav nahi. PPF 7.1%, Sukanya Samriddhi (SSY) aur Senior Citizen Savings Scheme (SCSS) 8.2%, NSC 7.7% aur KVP 7.5% par hi rahenge. Ye rates 1 January se 31 March 2027 tak lagu hain.
@@ -52,7 +54,7 @@ Apne PPF ka hisaab [PPF calculator](https://retirementplankaro.com/ppf-calculato
 ## Kya karein, kya na karein
 
 **Karein:**
-- PPF aur SSY mein saal ka paisa 5 tareekh se pehle jama karein. Mahine ka byaaj 5 tareekh se mahine ke aakhir tak ke sabse kam balance par lagta hai.
+- PPF aur SSY mein saal ka paisa 5 tareekh se pehle jama karein. Mahine ka byaaj 5 tareekh se mahine ke aakhir tak ke sabse kam balance par lagta hai ([PPF 5 tarikh trick](/ppf-5-tarikh-se-pehle-jama-trick/) mein rupee mein fark dekhein).
 - 1 se 3 saal ka paisa rakhna hai to bank FD aur post office Time Deposit, dono ki dar milaa kar dekhein. Aaj kai bank FD se post office aage hai.
 - Senior citizen SCSS aur bank ki senior FD ki dar ki tulna karein. SCSS mein ek vyakti ki seema ₹30 lakh hai.
 - Yaad rakhein: Time Deposit, NSC, KVP, SCSS aur RD ka byaaj aapki income mein judta hai aur slab ke hisaab se tax lagta hai. Sirf PPF aur SSY ki maturity tax-free hai.

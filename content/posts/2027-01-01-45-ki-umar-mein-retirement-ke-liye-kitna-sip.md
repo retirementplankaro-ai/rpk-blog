@@ -6,6 +6,7 @@ slug: 45-ki-umar-mein-retirement-ke-liye-kitna-sip
 tool_name: Free Retirement Planner
 tool_url: https://retirementplankaro.com/retirement-planner/
 linkedin_text: "45 ki umar. Retirement saving lagbhag zero. Kya ab der ho gayi?\n\nHisaab kiya. Aaj ghar ka kharcha ₹40,000 mahina hai, to 6% mehngaai par 60 ki umar tak yahi kharcha ₹95,862 ho jayega. 90 ki umar tak chalane ke liye lagbhag ₹2.67 crore ka corpus chahiye.\n\nAgar PF mein ₹10 lakh pade hain aur har mahine PF katta hai, to wo 60 tak lagbhag ₹85 lakh bana dega. Baaki ke liye ₹23,489 mahina ki SIP, jo har saal 10% badhe (11% return maan kar, pakka nahi).\n\nTwist ye hai ki sabse mehnga cheez SIP ki amount nahi, deri hai. Sirf 1 saal ruk kar 46 se shuru kiya, to wahi target ke liye ₹27,849 chahiye. Har mahine ₹4,360 zyada, sirf ek saal ki wajah se.\n\nAur agar 62 tak kaam kar lo, to SIP ₹16,543 par aa jaati hai.\n\n45 der nahi hai. 46 thodi zyada der hai.\n\nAapke hisaab se retirement planning shuru karne ki sahi umar kya hai?"
+audited: 2027-01-02
 ---
 
 **Seedha jawab:** **45 ki umar mein retirement ke liye kitna SIP** chahiye, ye aapke kharche par tay hota hai. Agar aaj ghar ka kharcha ₹40,000 mahina hai, to 60 ki umar par lagbhag **₹2.67 crore** chahiye. PF mein pehle se ₹10 lakh hain aur PF katta rehta hai, to baaki ke liye **₹23,489 mahina ki SIP** (har saal 10% badha kar) kaafi ho sakti hai. PF zero hai to ye **₹34,558** ho jaati hai.

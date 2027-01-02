@@ -1,11 +1,13 @@
 ---
-title: "Share market timing 2027: 9:00 pre-open se 4:00 PM tak schedule"
+title: "Share market timing 2027: 9:15 se 3:30 PM, F&O 3:45 tak"
 description: "Share market timing: pre-open 9:00-9:15, normal market 9:15-3:30, closing auction 3:30-3:40, post-close 3:50-4:00 PM. F&O 3:45 tak. Poora schedule."
 date: 2027-01-01
 slug: share-market-timing
 tool_name: Stock Market Masterclass
 tool_url: https://www.retirementplankaro.com/courses/stock-market/
 linkedin: skip
+updated: 2027-01-02
+audited: 2027-01-02
 ---
 
 Share market timing ka seedha jawab: NSE aur BSE ka equity (cash) market Monday se Friday subah **9:15 se dopahar 3:30 baje** tak normal trading ke liye khula rehta hai. Usse pehle **9:00 se 9:15** pre-open session hota hai, aur 7 December 2026 se F&O wale shares ke liye **3:30 se 3:40** tak Closing Auction Session (CAS), phir **3:50 se 4:00** post-close session. Equity F&O (derivatives) ki trading ab **3:45 PM** tak chalti hai.
@@ -104,6 +106,8 @@ SEBI study: FY25 mein F&O ke 91% individual traders ko nuksaan hua. Timing samaj
 3. **AMO ko turant saudaa samajhna.** AMO agle din ke bhav par hi chalega.
 4. **Expiry ka din bhoolna.** Expiring index contracts 3:30 par band hote hain, stock F&O 3:45 tak.
 5. **Chhutti ka din na dekhna.** Kai log chhutti wale din paise ya shares aane ka intezaar karte hain; settlement bhi trading days se chalta hai.
+
+Intraday (usi din kharid-bech) mein timing ki galti sabse mehngi padti hai. Iska risk aur SEBI ka data [intraday trading kya hai](/intraday-trading-kya-hai-risk/) mein samjhaya gaya hai.
 6. **CAS mein market order daal kar bhool jaana.** 3:36 ke baad market order ko na badal sakte, na cancel.
 
 ## Facts khud kaise check karein
