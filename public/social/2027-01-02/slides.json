@@ -1,0 +1,13 @@
+{
+ "angle": "Sirf X rupaye se: roz ₹165 se kam (₹5,000 mahina PPF) se 15 saal mein ₹15.78 lakh (₹9 lakh jama, ₹6.78 lakh byaj); aakhri 5 saal mein ₹4.13 lakh byaj; twist: 15 par band mat karo, 25 saal tak ₹39.98 lakh; 5 tarikh ke baad daala to ₹8,993 kam",
+ "slides": [
+  {"type": "hook", "kicker": "PPF mein ₹5,000?", "title": "Roz ₹165 se ₹15.78 lakh", "highlight": "₹15.78 lakh", "number": "₹15.78 lakh", "number_label": "15 saal baad, 7.1% par"},
+  {"type": "stat", "label": "₹5,000 mahina x 15 saal", "value": "₹15.78 lakh", "caption": "Aapne daale sirf ₹9 lakh. Baaki ₹6.78 lakh kab bana?", "bars": [["Aapka paisa", 9], ["Byaj (tax-free)", 6.78]]},
+  {"type": "bars", "title": "Byaj kab banta hai?", "unit": "₹", "items": [["Saal 1-5", 59030], ["Saal 6-10", 205916], ["Saal 11-15", 412895]], "caption": "Sabse zyada aakhri 5 saal mein. To 15 par band karein?"},
+  {"type": "compare", "title": "15 par band vs 25 tak chalu", "left": {"name": "25 saal tak", "value": "₹39.98L", "points": ["₹5,000 daalte raho", "Jama sirf ₹15 lakh"]}, "right": {"name": "15 par band", "value": "₹15.78L", "points": ["Jama ₹9 lakh", "Compounding ruk gayi"]}, "winner": "left", "note": "7.1% rate maan kar, Python mein hisaab"},
+  {"type": "stat", "label": "Paisa daalna band, account chalu", "value": "₹31.33 lakh", "caption": "15 saal ke baad 10 saal aur, bina ek rupaya daale. Par ek chhoti galti..."},
+  {"type": "bars", "title": "Kab daala, kitna mila?", "unit": "₹", "items": [["April 1-5, ₹60,000", 1627283], ["Har mahine 5 tak", 1577841], ["Har mahine 6 ke baad", 1568848], ["March mein ₹60,000", 1528395]], "caption": "15 saal baad. 5 tarikh ke baad daala to us mahine ka byaj nahi"},
+  {"type": "list", "title": "Ye karo abhi", "items": ["Auto-debit 1-2 tarikh ka", "31 March ka byaj passbook mein dekho", "15 saal se pehle extension lo", "Old regime: 80C mein ₹60,000"]},
+  {"type": "cta", "title": "Ye post us dost ko bhejo jo kehta hai ₹5,000 se kya hoga", "tool": "Free PPF Calculator", "url": "retirementplankaro.com"}
+ ]
+}

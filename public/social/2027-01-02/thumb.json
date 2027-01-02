@@ -1,0 +1,24 @@
+{
+ "slug": "5000-ppf-per-month-15-saal-kitna-milega",
+ "layout": "list",
+ "theme": "sunset_orange",
+ "tag": "PPF mein ₹5,000?",
+ "l1": "Mahina ₹5,000 PPF",
+ "l2": "kitna milega?",
+ "items": [
+  [
+   "15 saal",
+   "₹15.78 lakh"
+  ],
+  [
+   "20 saal",
+   "₹25.82 lakh"
+  ],
+  [
+   "25 saal",
+   "₹39.98 lakh"
+  ]
+ ],
+ "chart": true,
+ "_theme_used": "sunset_orange"
+}

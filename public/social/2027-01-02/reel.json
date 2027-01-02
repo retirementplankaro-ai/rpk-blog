@@ -1,0 +1,24 @@
+{
+ "voice": "hm_omega",
+ "speed": 1.4,
+ "scenes": [
+  {"type":"cover",
+   "say":"महीने के पाँच हज़ार रुपये पीपीएफ़ में, पंद्रह साल बाद? पंद्रह लाख अठहत्तर हज़ार।",
+   "cap":"Mahine ke ₹5,000 PPF mein, 15 saal baad? ₹15.78 lakh."},
+  {"type":"bars","title":"Aapka paisa vs byaj","items":[["Aapka paisa",900000,"₹9 lakh"],["Byaj (tax-free)",677841,"₹6.78 lakh"]],
+   "say":"आपने डाले सिर्फ़ नौ लाख, छह लाख अठहत्तर हज़ार ब्याज, वो भी टैक्स-फ्री।",
+   "cap":"Aapne daale sirf ₹9 lakh, ₹6.78 lakh byaj, tax-free."},
+  {"type":"count","title":"Aakhri 5 saal ka byaj","value":412895,"prefix":"₹","note":"Pehle 5 saal mein sirf ₹59,030",
+   "say":"और सबसे ज़्यादा ब्याज आख़िरी पाँच साल में बनता है, चार लाख तेरह हज़ार।",
+   "cap":"Sabse zyada byaj aakhri 5 saal mein: ₹4.13 lakh."},
+  {"type":"count","title":"25 saal chalu rakha","value":3997925,"prefix":"₹","note":"Jama sirf ₹15 lakh",
+   "say":"इसलिए पंद्रह पर बंद मत करो। पच्चीस साल चलाया, तो लगभग चालीस लाख।",
+   "cap":"15 par band mat karo. 25 saal chalaya to ₹39.98 lakh."},
+  {"type":"rows","title":"Ek chhota rule","items":["Har mahine 5 tarikh tak daalo","Der se daala: ₹8,993 kam"],
+   "say":"बस हर महीने पाँच तारीख़ तक डालो, वरना आठ हज़ार नौ सौ तिरानवे कम।",
+   "cap":"Har mahine 5 tarikh tak daalo, warna ₹8,993 kam."},
+  {"type":"cta","title":"Us dost ko bhejo jo kehta hai ₹5,000 se kya hoga","tool":"Free PPF Calculator",
+   "say":"ये रील उस दोस्त को भेजो, जो कहता है पाँच हज़ार से क्या होगा।",
+   "cap":"Us dost ko bhejo jo kehta hai ₹5,000 se kya hoga."}
+ ]
+}

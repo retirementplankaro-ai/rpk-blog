@@ -1,0 +1,47 @@
+{
+ "source": "vidIQ instagram outlier search (1 call, 5 credits; 19 left after it), Instagram, India audience, en+hi, posted after 2 Jul 2026, sorted by outlier score",
+ "queries": [
+  "vidiq_instagram_tiktok_outlier_search: PPF 5000 per month 15 years kitna milega, PPF investment returns explained",
+  "WebSearch: PPF interest rate January March 2027 quarter 7.1% small savings"
+ ],
+ "top": [
+  {
+   "url": "https://www.instagram.com/reel/DgQI5uaSf2F",
+   "views": "778.5K (269x median)",
+   "hook": "₹1,000 se ₹2 Crore+ ka wealth creation?",
+   "format": "sirf X rupaye se: tiny monthly amount, big result, table by years",
+   "thumb_layout": "table / list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgNKYgJh7r8",
+   "views": "560K (237x median)",
+   "hook": "Kitni SIP, kitne saal mein, kitna paisa?",
+   "format": "amount x years table",
+   "thumb_layout": "table / list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhQI-51BZFF",
+   "views": "512.3K (56x median)",
+   "hook": "Ek baar lagaya 1 lakh, 10 saal baad kitna? 8 Post Office schemes",
+   "format": "question + comparison list of safe schemes",
+   "thumb_layout": "question + list"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df1yJDKNZlv",
+   "views": "470.6K (447x median)",
+   "hook": "₹10 lakh, ₹6,000 every month, value ₹44.08 lakh",
+   "format": "shock number first",
+   "thumb_layout": "number-first"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgj-BtcPtOD",
+   "views": "1.2M (210x median)",
+   "hook": "Retire with 5 crore, aap kitni SIP karte ho?",
+   "format": "target + question",
+   "thumb_layout": "big number + question"
+  }
+ ],
+ "chosen_pattern": "Small monthly amount + 'kitna milega?' question with a years table (15/20/25 saal) = our 'Sirf X rupaye se' angle: roz ₹165 se kam, 15 saal mein ₹15.78 lakh, 25 saal mein ₹39.98 lakh",
+ "why": "The top safe-savings outliers open on a small amount with a question and show a table of years. Previous 2 social posts used 'Galti' and 'Do log', so 'Sirf X rupaye se' with a list cover. big_number was used in the last 2 covers (NISM/news), so list layout. jet_black (auto pick) was used on 29 and 31 Dec social posts, so sunset_orange (not in the last 7 posts) was set.",
+ "date": "2027-01-02"
+}
